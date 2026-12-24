@@ -1,0 +1,117 @@
+E7.1 independent check of 20261225_0205
+A. plan and inputs
+  parameters of the run against the plan                                                 12 values,        0 differ  ok
+  SHA-256 of the files of the run in this copy (14 of 14)                                14 values,        0 differ  ok
+  measured mass of E6.4 and counts of E0.1 named in config.json                           2 values,        0 differ  ok
+  w has order N modulo q                                                                  2 values,        0 differ  ok
+B. convergence of the miss probability
+  q P(k) - 1, convolution against sums of phi^k, relative 1e-9                         5278 values,        0 differ  ok
+  q P(k) read off the masses against inner products                                    2646 values,        0 differ  ok
+  K and mean K within t determined to K_MAX and beyond                                   92 values,        0 differ  ok
+  geometries.csv: rows and columns                                                        2 values,        0 differ  ok
+  geometries.csv: modulus                                                                16 values,        0 differ  ok
+  geometries.csv: q                                                                      16 values,        0 differ  ok
+  geometries.csv: cell_bits                                                              16 values,        0 differ  ok
+  geometries.csv: dac_bits                                                               16 values,        0 differ  ok
+  geometries.csv: alphabet                                                               16 values,        0 differ  ok
+  geometries.csv: q_over_A                                                               16 values,        0 differ  ok
+  geometries.csv: K_within_10%                                                           16 values,        0 differ  ok
+  geometries.csv: bound_10%                                                              16 values,        0 differ  ok
+  geometries.csv: mean_K_within_10%                                                      16 values,        0 differ  ok
+  geometries.csv: K_within_1%                                                            16 values,        0 differ  ok
+  geometries.csv: bound_1%                                                               16 values,        0 differ  ok
+  geometries.csv: mean_K_within_1%                                                       16 values,        0 differ  ok
+  geometries.csv: largest_phi                                                            16 values,        0 differ  ok
+  geometries.csv: qP_2                                                                   16 values,        0 differ  ok
+  geometries.csv: qP_3                                                                   16 values,        0 differ  ok
+  geometries.csv: qP_4                                                                   16 values,        0 differ  ok
+  geometries.csv: qP_8                                                                   16 values,        0 differ  ok
+  geometries.csv: qP_16                                                                  16 values,        0 differ  ok
+  geometries.csv: qP_24                                                                  16 values,        0 differ  ok
+  geometries.csv: qP_32                                                                  16 values,        0 differ  ok
+  geometries.csv: qP_64                                                                  16 values,        0 differ  ok
+  moduli.csv: rows and columns                                                            2 values,        0 differ  ok
+  moduli.csv: modulus                                                                     4 values,        0 differ  ok
+  moduli.csv: q                                                                           4 values,        0 differ  ok
+  moduli.csv: cell_bits                                                                   4 values,        0 differ  ok
+  moduli.csv: dac_bits                                                                    4 values,        0 differ  ok
+  moduli.csv: alphabet                                                                    4 values,        0 differ  ok
+  moduli.csv: q_over_A                                                                    4 values,        0 differ  ok
+  moduli.csv: K_within_10%                                                                4 values,        0 differ  ok
+  moduli.csv: bound_10%                                                                   4 values,        0 differ  ok
+  moduli.csv: mean_K_within_10%                                                           4 values,        0 differ  ok
+  moduli.csv: K_within_1%                                                                 4 values,        0 differ  ok
+  moduli.csv: bound_1%                                                                    4 values,        0 differ  ok
+  moduli.csv: mean_K_within_1%                                                            4 values,        0 differ  ok
+  moduli.csv: largest_phi                                                                 4 values,        0 differ  ok
+  moduli.csv: qP_2                                                                        4 values,        0 differ  ok
+  moduli.csv: qP_3                                                                        4 values,        0 differ  ok
+  moduli.csv: qP_4                                                                        4 values,        0 differ  ok
+  moduli.csv: qP_8                                                                        4 values,        0 differ  ok
+  moduli.csv: qP_16                                                                       4 values,        0 differ  ok
+  moduli.csv: qP_24                                                                       4 values,        0 differ  ok
+  moduli.csv: qP_32                                                                       4 values,        0 differ  ok
+  moduli.csv: qP_64                                                                       4 values,        0 differ  ok
+  masses.csv: rows and columns                                                            2 values,        0 differ  ok
+  masses.csv: mass                                                                        4 values,        0 differ  ok
+  masses.csv: values_with_mass                                                            4 values,        0 differ  ok
+  masses.csv: variance_over_mean_of_K                                                     4 values,        0 differ  ok
+  masses.csv: K_within_10%                                                                4 values,        0 differ  ok
+  masses.csv: bound_10%                                                                   4 values,        0 differ  ok
+  masses.csv: mean_K_within_10%                                                           4 values,        0 differ  ok
+  masses.csv: K_within_1%                                                                 4 values,        0 differ  ok
+  masses.csv: bound_1%                                                                    4 values,        0 differ  ok
+  masses.csv: mean_K_within_1%                                                            4 values,        0 differ  ok
+  masses.csv: largest_phi                                                                 4 values,        0 differ  ok
+  protocol: share of the events of E6.4 at the two latest times                           1 values,        0 differ  ok
+  protocol: variance over mean of K in E6.4 from that time on                             2 values,        0 differ  ok
+  |A| = 4 log2 q - 2 or - 4 for 2-bit cells and 1-bit digits                              4 values,        0 differ  ok
+  every bound at most K_MAX                                                              46 values,        0 differ  ok
+C. three wrong coefficients, exact
+  values of the mass of E6.4 outside A                                                   46 values,        0 differ  ok
+  ordered pairs (j, l) give whole totals N X / 6                                          2 values,        0 differ  ok
+  no two coefficients make the third free (flat places)                               64770 values,        0 differ  ok
+  12 triples by brute force over all values                                              12 values,        0 differ  ok
+  E0.1 limits.csv: positions, alphabet, triples                                           3 values,        0 differ  ok
+  E0.1 limits.csv: taken as single, 4 x silent quadruples (value test)                    2 values,        0 differ  ok
+  E0.1 limits.csv: share taken as single                                                  1 values,        0 differ  ok
+  three_wrong.csv: rows                                                                   2 values,        0 differ  ok
+  three_wrong.csv: share                                                                  2 values,        0 differ  ok
+  three_wrong.csv: in_units_of_N_over_q2                                                  2 values,        0 differ  ok
+  three_wrong.csv: with_value_test                                                        2 values,        0 differ  ok
+  three_wrong.csv: reduction                                                              2 values,        0 differ  ok
+D. many wrong coefficients, simulated
+  many_wrong.csv: weights                                                                 3 values,        0 differ  ok
+  outputs at least SAMPLES                                                                3 values,        0 differ  ok
+  many_wrong.csv: shares, units, exact intervals, upper limit of silent                  30 values,        0 differ  ok
+    upper limit of the silent share with a 2.5 % tail instead: 1.8e-08, 1.8e-08, 1.8e-08
+  many_wrong.csv: no silent output                                                        3 values,        0 differ  ok
+    weight 4: run 4.2280e-06 +- 1.4e-07, one by one 5.850e-06 (20 of 3418691), completed 4.3189e-06 +- 4.1e-08 (0.995 of uniform syndromes); value test run 1.77e-07, completed 1.28e-07 +- 1e-08; silent per output 0.0e+00
+    weight 6: run 4.2480e-06 +- 1.4e-07, one by one 3.940e-06 (13 of 3299328), completed 4.2776e-06 +- 4.2e-08 (0.986 of uniform syndromes); value test run 3.93e-08, completed 5.38e-08 +- 7e-09; silent per output 0.0e+00
+    weight 10: run 4.3060e-06 +- 1.5e-07, one by one 4.780e-06 (16 of 3347136), completed 4.3065e-06 +- 4.6e-08 (0.993 of uniform syndromes); value test run 3.48e-08, completed 2.81e-08 +- 5e-09; silent per output 0.0e+00
+  run against my simulation one by one, 3000000 outputs, 4 se                             6 values,        0 differ  ok
+  run against my exact completion, 200000 draws, 4 se                                     6 values,        0 differ  ok
+  my simulation one by one: no silent output                                              3 values,        0 differ  ok
+E. log
+  tables of the log against the CSV files                                                34 values,        0 differ  ok
+  log: N/q^2 and N |A| / q^3                                                              2 values,        0 differ  ok
+  log: values of A without measured mass                                                  4 values,        0 differ  ok
+F. gates
+  G1: mine, config.json, log                                                              3 values,        0 differ  ok
+  G2: mine, config.json, log                                                              3 values,        0 differ  ok
+  G3: mine, config.json, log                                                              3 values,        0 differ  ok
+G. record
+  bullets of the Record                                                                   8 values,        0 differ  ok
+  numbers of the Record found among my values or checked tables                         126 values,        0 differ  ok
+  Record, K of the geometries                                                            13 values,        0 differ  ok
+  Record, exceptions to K following |phi|                                                 5 values,        0 differ  ok
+  Record, bounds over K                                                                   2 values,        0 differ  ok
+  Record, moduli                                                                         14 values,        0 differ  ok
+  Record, masses                                                                         14 values,        0 differ  ok
+  Record, three wrong coefficients                                                       10 values,        0 differ  ok
+  Record, simulated wrong repairs                                                        23 values,        0 differ  ok
+  Record, simulated value test                                                           19 values,        0 differ  ok
+  Record, upper limit of silent outputs                                                   4 values,        0 differ  ok
+  exceptions at 1 % are exactly the pairs where K falls as |phi| grows                    2 values,        0 differ  ok
+  G1 to G3 PASS, as written                                                               3 values,        0 differ  ok
+R3 independent check: PASS

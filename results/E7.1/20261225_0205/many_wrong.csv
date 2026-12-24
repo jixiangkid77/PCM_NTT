@@ -1,0 +1,4 @@
+wrong_coefficients,outputs,repaired_wrongly,share,standard_error,over_uniform_syndromes,lo,hi,with_value_test,share_with_value_test,with_value_test_over_N_A_over_q3,value_test_lo,value_test_hi,silent,silent_upper_limit
+4,203162456,859,4.228e-06,1.4e-07,0.975,0.910,1.042,36,1.77e-07,6.27,4.39,8.69,0,1.5e-08
+6,203620925,865,4.248e-06,1.4e-07,0.979,0.915,1.047,8,3.93e-08,1.39,0.60,2.74,0,1.5e-08
+10,200874636,865,4.306e-06,1.5e-07,0.993,0.927,1.061,7,3.48e-08,1.23,0.50,2.54,0,1.5e-08

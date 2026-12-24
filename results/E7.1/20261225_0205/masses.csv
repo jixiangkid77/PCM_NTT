@@ -1,0 +1,5 @@
+mass,values_with_mass,variance_over_mean_of_K,largest_phi,K_within_10%,bound_10%,mean_K_within_10%,K_within_1%,bound_1%,mean_K_within_1%
+uniform,50,1,0.6673,12,28,15.4,17,34,21.0
+uniform,50,2,0.6673,12,28,18.9,17,34,25.1
+measured,46,1,0.7327,16,37,18.5,22,44,26.0
+measured,46,2,0.7327,16,37,21.7,22,44,29.8

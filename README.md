@@ -43,6 +43,7 @@ PCM_NTT/
 | [E6.4](experiments/E6.4) | [`E6_4_device_quantities.py`](experiments/E6.4/E6_4_device_quantities.py) | number, sign and value of the wrong converter decisions against time; input of E6.2, E7 and E20 | `20261224_2200`: [tables](results/E6.4/20261224_2200), [log](logs/E6.4/E6.4_20261224_2200.log) |
 | [E6.5](experiments/E6.5) | [`E6_5_event_dependence.py`](experiments/E6.5/E6_5_event_dependence.py) | dependence of the events of complete transforms and its effect on the miss probability: pairs by position and sign, pairs that can cancel, laws from one mass, from the device and by digit, counts and mass by time | `20261225_0010`: [tables](results/E6.5/20261225_0010), [log](logs/E6.5/E6.5_20261225_0010.log) |
 | [E7](experiments/E7) | [`E7_alphabet_theory.py`](experiments/E7/E7_alphabet_theory.py) | probability that K contributions of the alphabet cancel: closed form, simulation, sixteen storage geometries | `20261224_2201`: [tables](results/E7/20261224_2201), [log](logs/E7/E7_20261224_2201.log) |
+| [E7.1](experiments/E7.1) | [`E7_1_convergence.py`](experiments/E7.1/E7_1_convergence.py) | when the miss probability reaches 1/q, for sixteen storage geometries, four moduli and the measured mass; exact and simulated wrong repairs of three and more wrong coefficients, with and without a test of the value | `20261225_0205`: [tables](results/E7.1/20261225_0205), [log](logs/E7.1/E7.1_20261225_0205.log) |
 | [E10](experiments/E10) | [`E10_extract.py`](experiments/E10/E10_extract.py) | area, latency and energy of the array for one transform, from the simulator NeuroSim | `20261224_2206`: [tables](results/E10/20261224_2206), [log](logs/E10/E10_20261224_2206.log) |
 | [E11](experiments/E11) | [`E11_admissible_vectors.py`](experiments/E11/E11_admissible_vectors.py) | a collapsing vector cannot check the inner stages of a butterfly network | `20261224_2244`: [tables](results/E11/20261224_2244), [log](logs/E11/E11_20261224_2244.log) |
 | [E12](experiments/E12) | [`E12_radix_tradeoff.py`](experiments/E12/E12_radix_tradeoff.py) | converter energy and checking energy against the radix | `20261224_2201`: [tables](results/E12/20261224_2201), [log](logs/E12/E12_20261224_2201.log) |
@@ -66,6 +67,8 @@ PCM_NTT/
 pip install -r requirements.txt
 python experiments/E1/E1_exactness_baseline.py
 python experiments/E6.4/E6_4_device_quantities.py      # before E6.2, E7 and E20, which read its last run
+python experiments/E7.1/E7_1_convergence.py           # 6 minutes; --smoke for a short run
+python experiments/E7.1/independent/e7_1_check.py --run results/E7.1/<run>
 python experiments/E6.5/E6_5_event_dependence.py      # 50 minutes on two cores; --smoke for a short run
 python experiments/E6.5/independent/e6_5_check.py --run results/E6.5/<run>
 python experiments/E0.1/E0_1_references.py               # 7 minutes

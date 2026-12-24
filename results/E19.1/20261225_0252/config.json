@@ -1,0 +1,153 @@
+{
+  "config": {
+    "BATCH": 2048,
+    "CASES": {
+      "2-bit cells, 1-bit digits": [
+        2,
+        1,
+        1
+      ],
+      "2-bit cells, 2-bit digits": [
+        2,
+        2,
+        1
+      ],
+      "2-bit cells, 4-bit digits": [
+        2,
+        4,
+        1
+      ],
+      "3-bit cells, 1-bit digits": [
+        3,
+        1,
+        1
+      ],
+      "4-bit cells, 4-bit digits": [
+        4,
+        4,
+        1
+      ],
+      "drift spread x 2": [
+        2,
+        1,
+        2
+      ],
+      "drift spread x 4": [
+        2,
+        1,
+        4
+      ],
+      "drift spread x 8": [
+        2,
+        1,
+        8
+      ]
+    },
+    "EARLY": {
+      "2-bit cells, 2-bit digits": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "2-bit cells, 4-bit digits": [
+        1.5,
+        1.8,
+        2.5,
+        3
+      ],
+      "3-bit cells, 1-bit digits": [
+        8,
+        10,
+        12,
+        15
+      ],
+      "4-bit cells, 4-bit digits": [
+        1.08,
+        1.13,
+        1.2,
+        1.3
+      ]
+    },
+    "FIRST_SEED": 19100,
+    "INPUT_SEED": 1911,
+    "INSTANCES": 64,
+    "K_STRATA": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        15,
+        19
+      ],
+      [
+        20,
+        49
+      ],
+      [
+        50,
+        99
+      ],
+      [
+        100,
+        299
+      ],
+      [
+        300,
+        999
+      ],
+      [
+        1000,
+        1000000000
+      ]
+    ],
+    "N": 256,
+    "Q": 7681,
+    "R0_INPUTS": 64,
+    "TAUS": [
+      25,
+      40,
+      63,
+      100,
+      160,
+      250
+    ]
+  },
+  "files": {
+    "experiments/E19.1/E19_1_config.py": "9b9118947dfa594c93267fab92dfdee67d2e989866f8ff5cb0a2db385bdf33c3",
+    "experiments/E19.1/E19_1_outside_the_alphabet.py": "93c7c79cb9049e1fc7ee3984569cdf3408e2564013dabbf3186195379079449a",
+    "src/pcm_ntt/__init__.py": "f1feb4aec5f521835a4885c44179528dc4c7195ad34c5f36967c95ef222551f9",
+    "src/pcm_ntt/alphabet.py": "5a33130e2e9d7e16d2a6c3686ec9c77d8c3c6d9d7507e1f032784acc93416359",
+    "src/pcm_ntt/checker.py": "74b0c17d3d81cc1920cc2dc22fb506abd3ede741c05ea703f9cf4f7d7f368010",
+    "src/pcm_ntt/crossbar.py": "5e49c27bb5f09cbd9280da5eccbee043ec37f60588064f337d785e7f5692b154",
+    "src/pcm_ntt/decoders.py": "ecd7297f33ca4c091e153f716c1254c4849d7ad849780b13da82a1f2e6a11afb",
+    "src/pcm_ntt/devices.py": "a881c3c840664a4dd7401da3af423ff5f2a2f1e8735715c69e07c17347882a43",
+    "src/pcm_ntt/events.py": "268eaae394771d8fa5518f4c43dc658fa9bed08295ea03d97a40557b2bcc5227",
+    "src/pcm_ntt/report.py": "5f58d3dbee98012d4c17681bf0a295e22ab99a7633568127253f291cc8180d56",
+    "src/pcm_ntt/runs.py": "d4260d7b72a810e4133a1df661067e569ad499be441e2bce326c20e038912462",
+    "src/pcm_ntt/stats.py": "52e4a4f192afd02a6706e9257f60155945da71691e1917469f0331d5ef14dd06",
+    "src/pcm_ntt/traces.py": "00e32b5fe40da51c542658b5a712135e2503fea5e87045e31b8fce1e16d59a0e",
+    "src/pcm_ntt/transform.py": "abd6037de1362183457c0ae8cec2b189bebd1cacc9114786106d2469ea09225c"
+  },
+  "gates": {
+    "G1_every_case_at_1_over_q_from_100_events": true,
+    "G2_all_cases_at_1_over_q_from_100_events": true
+  }
+}

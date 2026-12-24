@@ -1,0 +1,184 @@
+E19.1 independent check of 20261225_0252
+A. plan and files
+  parameters of the run against the plan                                                        11 values,       0 differ  ok
+  modulus and length                                                                             2 values,       0 differ  ok
+  SHA-256 of the files of the run that are in this tree                                         14 values,       0 differ  ok
+  the plan is among them                                                                         1 values,       0 differ  ok
+  plan, code and check named by the protocol                                                     3 values,       0 differ  ok
+  early times belong to cases of the plan                                                        1 values,       0 differ  ok
+  keys and shapes of the records                                                                40 values,       0 differ  ok
+  records are integers                                                                          40 values,       0 differ  ok
+B. arithmetic and alphabets
+  w is a root of order N                                                                         2 values,       0 differ  ok
+  rows of W add up to N at column 0 and to 0 elsewhere                                         256 values,       0 differ  ok
+  alphabet sizes, A = {+-2^(c s + d k) mod q}, against by_time.csv                              64 values,       0 differ  ok
+  the values +-2^(c s + d k) of distinct exponents are distinct                                  8 values,       0 differ  ok
+C. transforms with the converter-level model
+  12 instances and times (4 early), 2048 transforms each: K                                  24576 values,       0 differ  ok
+  12 instances and times (4 early), 2048 transforms each: weight                             24576 values,       0 differ  ok
+  12 instances and times (4 early), 2048 transforms each: s0                                 24576 values,       0 differ  ok
+  12 instances and times (4 early), 2048 transforms each: mass                               92172 values,       0 differ  ok
+  12 instances and times (4 early), 2048 transforms each: events over one level                 12 values,       0 differ  ok
+  at t0 the slices and digits recompose W x mod q                                          6291456 values,       0 differ  ok
+  spread k at t equals the control's devices at t^k (instance 2, 16 inputs)                    864 values,       0 differ  ok
+  8 cases, 3 instances, every time, 32 transforms: K                                          6144 values,       0 differ  ok
+  8 cases, 3 instances, every time, 32 transforms: weight                                     6144 values,       0 differ  ok
+  8 cases, 3 instances, every time, 32 transforms: s0                                         6144 values,       0 differ  ok
+  silent transforms (s0 = 0, wrong output), 96 of 5733: K, weight, s0                          288 values,       0 differ  ok
+  transforms with events and a correct output, 12 of 12: K, weight, s0                          36 values,       0 differ  ok
+D. identities over all records
+  0 <= s0 < q, 0 <= weight <= N, K >= 0                                                    8388608 values,       0 differ  ok
+  weight <= K (an event changes one output)                                                8388608 values,       0 differ  ok
+  no event: no wrong output                                                                 336781 values,       0 differ  ok
+  no wrong output: s0 = 0                                                                   336793 values,       0 differ  ok
+  one event: one wrong output and s0 != 0                                                   115755 values,       0 differ  ok
+  no event carries the value 0 (mass at 0)                                                    4096 values,       0 differ  ok
+  events = sum of K = sum of the mass, every instance and time                                4096 values,       0 differ  ok
+  events over one level <= events, every instance and time                                    4096 values,       0 differ  ok
+  events outside the alphabet <= events over one level, every instance and time               4096 values,       0 differ  ok
+  s0 of transforms with one event is covered by the mass                                  31461376 values,       0 differ  ok
+E. tables from the records
+  silent <= wrong outputs <= transforms in every row of the tables                             137 values,       0 differ  ok
+  by_time.csv: rows and their keys                                                             128 values,       0 differ  ok
+  by_time.csv: alphabet                                                                         64 values,       0 differ  ok
+  by_time.csv: transforms                                                                       64 values,       0 differ  ok
+  by_time.csv: events                                                                           64 values,       0 differ  ok
+  by_time.csv: mean_K                                                                           64 values,       0 differ  ok
+  by_time.csv: smallest_K                                                                       64 values,       0 differ  ok
+  by_time.csv: wrong_decisions                                                                  64 values,       0 differ  ok
+  by_time.csv: events_over_one_level                                                            64 values,       0 differ  ok
+  by_time.csv: events_outside                                                                   64 values,       0 differ  ok
+  by_time.csv: outside_not_over_several                                                         64 values,       0 differ  ok
+  by_time.csv: distinct_values                                                                  64 values,       0 differ  ok
+  by_time.csv: largest_phi                                                                      64 values,       0 differ  ok
+  by_time.csv: bound_at_smallest_K                                                              64 values,       0 differ  ok
+  by_time.csv: one_mass_law_times_q                                                             64 values,       0 differ  ok
+  by_time.csv: wrong_outputs                                                                    64 values,       0 differ  ok
+  by_time.csv: silent                                                                           64 values,       0 differ  ok
+  by_time.csv: expected_at_1_over_q                                                             64 values,       0 differ  ok
+  by_time.csv: rate_times_q                                                                     64 values,       0 differ  ok
+  by_time.csv: lo within the range of 4000-replicate intervals                                  64 values,       0 differ  ok
+  by_time.csv: hi within the range of 4000-replicate intervals                                  64 values,       0 differ  ok
+  by_time.csv: exact_lo                                                                         64 values,       0 differ  ok
+  by_time.csv: exact_hi                                                                         64 values,       0 differ  ok
+  by_time.csv: law_per_instance_silent                                                          64 values,       0 differ  ok
+  by_time.csv: simulated_over_law_per_instance                                                  64 values,       0 differ  ok
+  by_time.csv: law_lo within the range of 4000-replicate intervals                              64 values,       0 differ  ok
+  by_time.csv: law_hi within the range of 4000-replicate intervals                              64 values,       0 differ  ok
+    values that differ as printed but agree up to the rounding at a boundary: 0
+  by_K.csv: rows and their keys                                                                174 values,       0 differ  ok
+  by_K.csv: transforms                                                                          58 values,       0 differ  ok
+  by_K.csv: wrong_outputs                                                                       58 values,       0 differ  ok
+  by_K.csv: silent                                                                              58 values,       0 differ  ok
+  by_K.csv: expected_at_1_over_q                                                                58 values,       0 differ  ok
+  by_K.csv: rate_times_q                                                                        58 values,       0 differ  ok
+  by_K.csv: lo within the range of 4000-replicate intervals                                     58 values,       0 differ  ok
+  by_K.csv: hi within the range of 4000-replicate intervals                                     58 values,       0 differ  ok
+  by_K.csv: exact_lo                                                                            58 values,       0 differ  ok
+  by_K.csv: exact_hi                                                                            58 values,       0 differ  ok
+    values that differ as printed but agree up to the rounding at a boundary: 0
+  hundred_or_more_events_at_every_time.csv: rows and their keys                                 14 values,       0 differ  ok
+  hundred_or_more_events_at_every_time.csv: alphabet                                             7 values,       0 differ  ok
+  hundred_or_more_events_at_every_time.csv: transforms                                           7 values,       0 differ  ok
+  hundred_or_more_events_at_every_time.csv: events                                               7 values,       0 differ  ok
+  hundred_or_more_events_at_every_time.csv: mean_K                                               7 values,       0 differ  ok
+  hundred_or_more_events_at_every_time.csv: smallest_K                                           7 values,       0 differ  ok
+  hundred_or_more_events_at_every_time.csv: events_over_one_level                                7 values,       0 differ  ok
+  hundred_or_more_events_at_every_time.csv: events_outside                                       7 values,       0 differ  ok
+  hundred_or_more_events_at_every_time.csv: outside_not_over_several                             7 values,       0 differ  ok
+  hundred_or_more_events_at_every_time.csv: distinct_values                                      7 values,       0 differ  ok
+  hundred_or_more_events_at_every_time.csv: largest_phi                                          7 values,       0 differ  ok
+  hundred_or_more_events_at_every_time.csv: bound_at_smallest_K                                  7 values,       0 differ  ok
+  hundred_or_more_events_at_every_time.csv: one_mass_law_times_q                                 7 values,       0 differ  ok
+  hundred_or_more_events_at_every_time.csv: wrong_outputs                                        7 values,       0 differ  ok
+  hundred_or_more_events_at_every_time.csv: silent                                               7 values,       0 differ  ok
+  hundred_or_more_events_at_every_time.csv: expected_at_1_over_q                                 7 values,       0 differ  ok
+  hundred_or_more_events_at_every_time.csv: rate_times_q                                         7 values,       0 differ  ok
+  hundred_or_more_events_at_every_time.csv: lo within the range of 4000-replicate intervals         7 values,       0 differ  ok
+  hundred_or_more_events_at_every_time.csv: hi within the range of 4000-replicate intervals         7 values,       0 differ  ok
+  hundred_or_more_events_at_every_time.csv: exact_lo                                             7 values,       0 differ  ok
+  hundred_or_more_events_at_every_time.csv: exact_hi                                             7 values,       0 differ  ok
+  hundred_or_more_events_at_every_time.csv: law_per_instance_silent                              7 values,       0 differ  ok
+  hundred_or_more_events_at_every_time.csv: simulated_over_law_per_instance                      7 values,       0 differ  ok
+  hundred_or_more_events_at_every_time.csv: law_lo within the range of 4000-replicate intervals         7 values,       0 differ  ok
+  hundred_or_more_events_at_every_time.csv: law_hi within the range of 4000-replicate intervals         7 values,       0 differ  ok
+    values that differ as printed but agree up to the rounding at a boundary: 0
+  hundred_or_more_events.csv: rows and their keys                                                7 values,       0 differ  ok
+  hundred_or_more_events.csv: wrong_outputs                                                      7 values,       0 differ  ok
+  hundred_or_more_events.csv: silent                                                             7 values,       0 differ  ok
+  hundred_or_more_events.csv: expected_at_1_over_q                                               7 values,       0 differ  ok
+  hundred_or_more_events.csv: rate_times_q                                                       7 values,       0 differ  ok
+  hundred_or_more_events.csv: lo within the range of 4000-replicate intervals                    7 values,       0 differ  ok
+  hundred_or_more_events.csv: hi within the range of 4000-replicate intervals                    7 values,       0 differ  ok
+  hundred_or_more_events.csv: exact_lo                                                           7 values,       0 differ  ok
+  hundred_or_more_events.csv: exact_hi                                                           7 values,       0 differ  ok
+  hundred_or_more_events.csv: level                                                              7 values,       0 differ  ok
+  hundred_or_more_events.csv: corrected_lo                                                       7 values,       0 differ  ok
+  hundred_or_more_events.csv: corrected_hi                                                       7 values,       0 differ  ok
+    values that differ as printed but agree up to the rounding at a boundary: 0
+  all_cases.csv: rows and their keys                                                             1 values,       0 differ  ok
+  all_cases.csv: wrong_outputs                                                                   1 values,       0 differ  ok
+  all_cases.csv: silent                                                                          1 values,       0 differ  ok
+  all_cases.csv: expected_at_1_over_q                                                            1 values,       0 differ  ok
+  all_cases.csv: rate_times_q                                                                    1 values,       0 differ  ok
+  all_cases.csv: lo within the range of 4000-replicate intervals                                 1 values,       0 differ  ok
+  all_cases.csv: hi within the range of 4000-replicate intervals                                 1 values,       0 differ  ok
+  all_cases.csv: exact_lo                                                                        1 values,       0 differ  ok
+  all_cases.csv: exact_hi                                                                        1 values,       0 differ  ok
+    values that differ as printed but agree up to the rounding at a boundary: 0
+    my bootstrap of all cases together: 1.014 (0.945 to 1.083); ranges of the endpoints 0.938..0.950 and 1.077..1.090
+    terms left out of the pooled law: below 7.7e-22 in every row
+F. gates, evaluated here
+    G1: 7 cases, level 0.9929, 0 without 1 in the corrected interval
+    G2: 1 in 0.945 to 1.083; in the narrowest plausible interval: True
+    G1 finds a rate of 1.3/q in one case with probability 0.55 to 0.77 (exact, corrected level); G2 finds 1.11/q in all with 0.86 (exact 95 %)
+    reported: largest bound at the smallest K where every transform has 100 events or more 245; times with more events outside the alphabet than over one level: 0
+  G1_every_case_at_1_over_q_from_100_events: mine, config.json                                   2 values,       0 differ  ok
+  G2_all_cases_at_1_over_q_from_100_events: mine, config.json                                    2 values,       0 differ  ok
+G. log
+  first line names the run, last line is done                                                    2 values,       0 differ  ok
+  R0 lines: every case in the order of the plan, inputs, one count per time, True               32 values,       0 differ  ok
+  progress lines                                                                                 8 values,       0 differ  ok
+  table by_time printed in the log equals the csv                                               65 values,       0 differ  ok
+  table by_K printed in the log equals the csv                                                  59 values,       0 differ  ok
+  table hundred_or_more_events_at_every_time printed in the log equals the csv                   8 values,       0 differ  ok
+  table hundred_or_more_events printed in the log equals the csv                                 8 values,       0 differ  ok
+  table all_cases printed in the log equals the csv                                              2 values,       0 differ  ok
+  gate lines of the log against my gates                                                         2 values,       0 differ  ok
+  reported lines of the log: largest bound and outside <= several                                2 values,       0 differ  ok
+H. numbers of the protocol and the Record
+  cases of cells, digits and spread as in the plan, spread of E1                                 1 values,       0 differ  ok
+  the same seeds of the instances in every case; 2-bit cases share the control's cells           1 values,       0 differ  ok
+  the spread cases as the control's devices at t^k                                               1 values,       0 differ  ok
+  common and early times as in the plan                                                          1 values,       0 differ  ok
+  strata of K as in the plan                                                                     1 values,       0 differ  ok
+  4000 bootstrap replicates                                                                      1 values,       0 differ  ok
+  R0 on the first instance and R0_INPUTS inputs                                                  1 values,       0 differ  ok
+  power: counts expected per case and in all, 1.3/q per case, 1.10/q in all                      1 values,       0 differ  ok
+  two-level events in the alphabet: with 1-bit digits except at the largest exponent, never with wider digits         1 values,       0 differ  ok
+  run, start and end of the log                                                                  1 values,       0 differ  ok
+  tables and log named                                                                           1 values,       0 differ  ok
+  R0 for all cases at every time, range of the events compared                                   1 values,       0 differ  ok
+  G1 and G2 pass                                                                                 1 values,       0 differ  ok
+  by K: two events and 3 to 5 events                                                             1 values,       0 differ  ok
+  by K: control, (2, 2), (3, 1) at 1/q in every stratum from 15 on; control and (3, 1) together at 10 to 14         1 values,       0 differ  ok
+  by K: (2, 4) with few transforms from 15 to 49 events, at 1/q from 50 on                       1 values,       0 differ  ok
+  by K: 4-bit cells with 4-bit digits                                                            1 values,       0 differ  ok
+  by K: the cases with 1000 wrong outputs or more at 100 to 299 events together                  1 values,       0 differ  ok
+  by time: the first early times of the wider geometries, inside the alphabet                    1 values,       0 differ  ok
+  by time: where events leave the alphabet, and how many decisions are wrong                     1 values,       0 differ  ok
+  law per instance: ratios with 1 inside, the row without an interval, the exceptions            1 values,       0 differ  ok
+  law pooled over the instances, control at 40 and 63 t0                                         1 values,       0 differ  ok
+  bound: rows with a transform without events, rows with a smallest K from 1 to 99               1 values,       0 differ  ok
+  bound: rows where every transform has 100 events or more                                       1 values,       0 differ  ok
+  G1: level, silent counts, counts at 1/q, q x rate, corrected interval, control                 1 values,       0 differ  ok
+  G2: cases, silent, wrong, count at 1/q, q x rate and interval                                  1 values,       0 differ  ok
+  by_time.csv: saturated rows, the one outside its exact interval, the count by chance           1 values,       0 differ  ok
+  by_time.csv: the bootstrap interval excludes 1 also at one more saturated row                  1 values,       0 differ  ok
+  outside the alphabet never more than over one level (log)                                      1 values,       0 differ  ok
+    rows of by_time.csv whose exact interval excludes 1: 9 of 64, 1 of them among the 46 rows where every transform has 100 events or more (2.3 by chance)
+    bound of 4-bit cells and digits where it is not small, unrounded: 1.2 t0: 244.79; 1.3 t0: 0.35459
+    power at 1.3/q per case 0.550 to 0.768; 0.8 from 1.310/q to 1.383/q; 1.10/q in all 0.792 (exact 95 %)
+    not traced here: the first run named in Known before the run, and the records said to be attached to the releases
+items: 158, failed: 0
+R3 independent check: PASS

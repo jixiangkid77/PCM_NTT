@@ -54,6 +54,7 @@ PCM_NTT/
 | [E17](experiments/E17) | [`E17_lifetime_by_radix.py`](experiments/E17/E17_lifetime_by_radix.py) | wrong transforms against time for radix 256, 16 and 4 | `20261224_2201`: [tables](results/E17/20261224_2201), [log](logs/E17/E17_20261224_2201.log) |
 | [E18](experiments/E18) | [`E18_radix4_lifetime.py`](experiments/E18/E18_radix4_lifetime.py) | the radix-4 row of E17 with 40 instances | `20261224_2202`: [tables](results/E18/20261224_2202), [log](logs/E18/E18_20261224_2202.log) |
 | [E19](experiments/E19) | [`E19_alphabet_across_geometries.py`](experiments/E19/E19_alphabet_across_geometries.py) | alphabet and cancellation of two events at three storage geometries | `20261224_2201`: [tables](results/E19/20261224_2201), [log](logs/E19/E19_20261224_2201.log) |
+| [E19.1](experiments/E19.1) | [`E19_1_outside_the_alphabet.py`](experiments/E19.1/E19_1_outside_the_alphabet.py) | the miss probability where the assumptions behind the alphabet fail: wider cells and digits, two to eight times the spread of the drift exponent, early times with few events; by time and by number of events, against 1/q and against the bound (q - 1) m^K | `20261225_0252`: [tables](results/E19.1/20261225_0252), [log](logs/E19.1/E19.1_20261225_0252.log) |
 | [E20](experiments/E20) | [`E20_miss_probability_of_counts.py`](experiments/E20/E20_miss_probability_of_counts.py) | miss probability with the measured number of events and with a Poisson number of the same mean | `20261224_2201`: [tables](results/E20/20261224_2201), [log](logs/E20/E20_20261224_2201.log) |
 | [E21](experiments/E21) | [`E21_rtl_model_comparison.py`](experiments/E21/E21_rtl_model_comparison.py) | the locator circuit against the decision of the algorithm, 800 cases | `20261224_2201`: [tables](results/E21/20261224_2201), [log](logs/E21/E21_20261224_2201.log) |
 | [E21.1](experiments/E21.1) | [`E21_1_decision_rule.py`](experiments/E21.1/E21_1_decision_rule.py) | the verdict of the check against the error that is really there, for two decision rules: 6.3 million transforms, all errors of one and two coefficients, RTL, area, timing and energy | `20261224_2311`: [tables](results/E21.1/20261224_2311), [log](logs/E21.1/E21.1_20261224_2311.log) |
@@ -67,6 +68,8 @@ PCM_NTT/
 pip install -r requirements.txt
 python experiments/E1/E1_exactness_baseline.py
 python experiments/E6.4/E6_4_device_quantities.py      # before E6.2, E7 and E20, which read its last run
+python experiments/E19.1/E19_1_outside_the_alphabet.py   # 35 minutes on two cores; --smoke for a short run
+python experiments/E19.1/independent/e19_1_check.py --run results/E19.1/<run>
 python experiments/E7.1/E7_1_convergence.py           # 6 minutes; --smoke for a short run
 python experiments/E7.1/independent/e7_1_check.py --run results/E7.1/<run>
 python experiments/E6.5/E6_5_event_dependence.py      # 50 minutes on two cores; --smoke for a short run

@@ -1,0 +1,2 @@
+cases,wrong_outputs,silent,expected_at_1_over_q,rate_times_q,lo,hi,exact_lo,exact_hi
+7,6220754,821,809.9,1.014,0.946,1.084,0.946,1.085

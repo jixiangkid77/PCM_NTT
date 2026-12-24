@@ -1,0 +1,68 @@
+E6.5 independent check of 20261225_0010
+A  plan of the run against the plan file                                                   13 values, 0 differ                          ok
+A  sha256 of the files of the run                                                          14 values, 0 differ                          ok
+A  order of the primitive root                                                             256 different powers                         ok
+A  shapes of the records                                                                   21 values, 0 differ                          ok
+A  times of the records                                                                    1152 values, 0 differ                        ok
+B  all instances: events of each stratum, K against mass                                   5760 values, 0 differ                        ok
+B  all instances: pairs against K(K-1)/2                                                   1152 values, 0 differ                        ok
+B  all instances: s0 of transforms with one event against mass                             57600 values, 0 differ                       ok
+B  all instances: K, weight and s0 possible together                                       4718592 values, 0 differ                     ok
+B  all instances: pairs of the same sign not above the pairs                               5760 values, 0 differ                        ok
+B  all instances: digit classes and cancelling pairs inside their relations                1152 values, 0 differ                        ok
+B  all instances: events of more than one level and the largest level                      1152 values, 0 differ                        ok
+B  all instances: pairs with equal probabilities, relative                                 largest difference 9.65e-14, limit 1e-09     ok
+B  3 instances, all times: events per transform                                            110592 values, 0 differ                      ok
+B  3 instances, all times: wrong coefficients per transform                                110592 values, 0 differ                      ok
+B  3 instances, all times: s0 per transform                                                110592 values, 0 differ                      ok
+B  3 instances, all times: events outside the alphabet                                     27 values, 0 differ                          ok
+B  3 instances, all times: events of more than one level                                   27 values, 0 differ                          ok
+B  3 instances, all times: largest level                                                   27 values, 0 differ                          ok
+B  3 instances, all times: mass by stratum of K                                            6750 values, 0 differ                        ok
+B  3 instances, all times: pairs by relation                                               135 values, 0 differ                         ok
+B  3 instances, all times: pairs of the same sign by relation                              135 values, 0 differ                         ok
+B  3 instances, all times: same row and slice by digit class                               54 values, 0 differ                          ok
+B  3 instances, all times: cancelling pairs, same digit and other digits                   54 values, 0 differ                          ok
+D  3 instances, all times: law 4, P(S=0) and P(no event)                                   largest difference 0.00e+00, limit 1e-12     ok
+C  decisions drawn at random against my inversion, 288 probabilities                       largest 2.7 standard errors, limit 5         ok
+C  events of the device, 152 blocks, relative                                              largest difference 1.18e-03, limit 5e-03     ok
+C  pairs of the device, each relation, 152 blocks, relative                                largest difference 2.90e-03, limit 1e-02     ok
+C  pairs of the same sign of the device, each relation, 152 blocks, relative               largest difference 2.90e-03, limit 1e-02     ok
+C  same row and slice by digit class, device, 152 blocks, relative                         largest difference 3.16e-03, limit 1e-02     ok
+C  cancelling pairs of the device, 152 blocks, relative                                    largest difference 2.81e-03, limit 1e-02     ok
+C  sum of p^2 of the device, 152 blocks, relative                                          largest difference 2.89e-03, limit 1e-02     ok
+C  mass of the device, sum of the differences, 152 blocks, relative                        largest difference 1.18e-03, limit 5e-03     ok
+D  law 3: logarithm of P(no event), 152 blocks, relative                                   largest difference 1.19e-03, limit 5e-03     ok
+D  law 3: 1 - P(e=0), 152 blocks, relative                                                 largest difference 1.12e-03, limit 5e-03     ok
+D  law 3: P(S=0) - P(e=0), 152 blocks, relative                                            largest difference 2.36e-03, limit 1e-02     ok
+C  opposite signs of the device, 546 relations of blocks with 0.01 pairs or more, relative largest difference 2.27e-03, limit 2e-02     ok
+C  opposite signs of the device, the other 214, absolute in pairs                          largest difference 1.71e-05, limit 1e-03     ok
+     opposite signs of the device, same row and slice, 152 blocks: mine 13.2592, recorded 13.2359 pairs; all blocks recorded 104.8429
+D  law 3: P(e=0) - P(no event), effect on P(S=0) - P(e=0)                                  largest difference 5.65e-05, limit 5e-04     ok
+D  law 3: sum of P(e=0) - P(no event), 152 blocks, relative                                largest difference 7.46e-06, limit 5e-02     ok
+     law 3: cancellations of three or more events, left out, change P(S=0) - P(e=0) by at most 7.1e-04 (relative)
+D  all instances: P(no event) between its bounds from events and pairs                     1152 values, 0 differ                        ok
+C  all instances: mass of the device against its events, relative                          largest difference 2.44e-15, limit 1e-09     ok
+C  all instances: sum of p^2 against events and pairs of the device, relative              largest difference 3.19e-13, limit 1e-06     ok
+C  all instances, device: same sign not above the pairs                                    1152 values, 0 differ                        ok
+C  all instances, device: classes not above same row and slice                             1152 values, 0 differ                        ok
+C  all instances, device: cancelling, same digit, not above opposite signs of other rows   1152 values, 0 differ                        ok
+C  all instances, device: cancelling not above sum of U_e D_e from the mass                1152 values, 0 differ                        ok
+E  counts.csv                                                                              135 values, 0 differ                         ok
+E  miss.csv                                                                                250 values, 0 differ                         ok
+E  dependence.csv                                                                          567 values, 0 differ                         ok
+E  mass.csv                                                                                165 values, 0 differ                         ok
+E  cancel.csv                                                                              99 values, 0 differ                          ok
+E  counts.csv: of_poisson_counts against my own Poisson counts                             largest 1.8 standard errors, limit 4         ok
+E  events outside the alphabet, config.json                                                1 values, 0 differ                           ok
+E  log: R0 at every time                                                                   256 inputs, True                             ok
+E  log: R0 events compared against my own model                                            9 values, 0 differ                           ok
+E  log: events outside the alphabet and of more than one level                             found                                        ok
+E  log: same row and slice, opposite signs and their interval                              found                                        ok
+E  log: gates against my evaluation                                                        4 values, 0 differ                           ok
+E  config.json: gates against my evaluation                                                4 values, 0 differ                           ok
+G1_alphabet_and_one_level                  events outside the alphabet 0 of 56566650, of more than one level 0, largest level 1                                     PASS
+G2_events_of_the_device_within_2_percent   farthest from 1 from 40 t0 on: 1.0016 at 50 t0                                                                           PASS
+G3_same_row_and_slice                      factor 25.9 or more; opposite signs 111, device 104.8, 99 % 80.1 to 132.8; over the device 0.984 to 1.000                PASS
+G4_law_4_inside_its_paired_interval        law 4 inside its paired interval at 9 of 9 times (law 3 at 6)                                                            PASS
+R3 independent check: PASS

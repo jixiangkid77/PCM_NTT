@@ -1,0 +1,64 @@
+time_t0,pair,pairs,opposite_sign,opposite_sign_of_the_device,over_equal_probabilities,over_the_device,lo,hi
+25,same row and slice,230,0,0.0,1191.07,1.012,0.865,1.199
+25,same row and digit,0,0,0.0,0.00,0.000,0.000,0.000
+25,"same row, other slice and digit",0,0,0.0,0.00,0.000,0.000,0.000
+25,"other row, same digit",15,5,4.7,0.52,1.369,0.578,2.239
+25,other row and digit,112,50,52.0,0.32,0.930,0.778,1.156
+25,"same row and slice, both digits below 9",146,,,,0.970,0.802,1.113
+25,"same row and slice, both digits 9 to 12",6,,,,1.064,0.398,2.148
+32,same row and slice,2494,0,0.0,850.32,0.984,0.941,1.033
+32,same row and digit,0,0,0.1,0.00,0.000,0.000,0.000
+32,"same row, other slice and digit",1,0,1.0,0.06,0.581,0.000,1.930
+32,"other row, same digit",329,161,112.1,0.75,1.355,1.185,1.526
+32,other row and digit,2720,1258,1249.9,0.52,1.003,0.959,1.052
+32,"same row and slice, both digits below 9",1594,,,,0.986,0.934,1.032
+32,"same row and slice, both digits 9 to 12",41,,,,0.556,0.410,0.684
+40,same row and slice,13754,0,0.0,591.70,0.995,0.976,1.015
+40,same row and digit,5,2,1.5,0.43,1.829,0.000,3.933
+40,"same row, other slice and digit",30,15,16.8,0.22,0.972,0.601,1.383
+40,"other row, same digit",3321,1648,1166.7,0.96,1.356,1.286,1.425
+40,other row and digit,27578,13136,13160.0,0.66,0.998,0.983,1.011
+40,"same row and slice, both digits below 9",8531,,,,0.997,0.971,1.025
+40,"same row and slice, both digits 9 to 12",307,,,,0.678,0.604,0.744
+50,same row and slice,54667,0,0.0,382.78,1.000,0.986,1.012
+50,same row and digit,39,24,15.1,0.55,1.374,0.890,1.923
+50,"same row, other slice and digit",336,170,172.0,0.39,1.040,0.955,1.126
+50,"other row, same digit",22390,10973,8475.1,1.05,1.280,1.243,1.312
+50,other row and digit,199473,96753,96481.9,0.78,1.001,0.994,1.009
+50,"same row and slice, both digits below 9",33511,,,,1.016,1.004,1.029
+50,"same row and slice, both digits 9 to 12",1336,,,,0.678,0.621,0.717
+63,same row and slice,176423,0,0.0,235.80,0.992,0.983,0.998
+63,same row and digit,250,131,109.6,0.67,1.192,1.030,1.354
+63,"same row, other slice and digit",2429,1318,1257.0,0.54,1.010,0.963,1.059
+63,"other row, same digit",122021,59689,49221.8,1.10,1.212,1.196,1.227
+63,other row and digit,1152874,562875,564710.8,0.86,0.998,0.994,1.003
+63,"same row and slice, both digits below 9",105158,,,,1.002,0.993,1.011
+63,"same row and slice, both digits 9 to 12",5143,,,,0.740,0.695,0.772
+80,same row and slice,494059,0,0.0,145.77,0.993,0.989,0.997
+80,same row and digit,1351,732,606.2,0.80,1.148,1.063,1.235
+80,"same row, other slice and digit",13660,7004,6997.6,0.67,1.005,0.987,1.022
+80,"other row, same digit",563653,277509,235645.0,1.12,1.175,1.167,1.183
+80,other row and digit,5540614,2723650,2721276.5,0.92,1.000,0.998,1.003
+80,"same row and slice, both digits below 9",288661,,,,1.003,0.998,1.009
+80,"same row and slice, both digits 9 to 12",15488,,,,0.746,0.709,0.774
+100,same row and slice,1126413,1,0.2,95.64,0.989,0.986,0.992
+100,same row and digit,5197,2628,2355.8,0.88,1.124,1.081,1.167
+100,"same row, other slice and digit",53457,27428,27334.7,0.76,0.997,0.986,1.007
+100,"other row, same digit",1966944,968696,841400.3,1.12,1.151,1.146,1.157
+100,other row and digit,19852829,9775444,9766078.2,0.94,1.001,0.999,1.003
+100,"same row and slice, both digits below 9",649950,,,,1.002,0.998,1.006
+100,"same row and slice, both digits 9 to 12",38414,,,,0.768,0.745,0.787
+160,same row and slice,4743759,8,6.6,45.27,0.990,0.988,0.992
+160,same row and digit,51677,26053,23519.1,0.99,1.103,1.084,1.122
+160,"same row, other slice and digit",549689,275775,275169.6,0.87,1.003,0.999,1.007
+160,"other row, same digit",17246300,8503027,7662105.3,1.11,1.110,1.108,1.112
+160,other row and digit,181973207,89739806,89667660.6,0.97,1.001,1.000,1.002
+160,"same row and slice, both digits below 9",2660972,,,,1.001,0.999,1.003
+160,"same row and slice, both digits 9 to 12",180851,,,,0.792,0.777,0.806
+250,same row and slice,14010584,102,98.0,25.89,0.991,0.990,0.992
+250,same row and digit,274246,137056,126589.2,1.01,1.078,1.067,1.089
+250,"same row, other slice and digit",2999105,1492910,1489474.8,0.92,1.002,1.000,1.004
+250,"other row, same digit",87478625,43120880,39798514.2,1.09,1.084,1.083,1.085
+250,other row and digit,951028062,468957146,468361112.7,0.98,1.001,1.000,1.002
+250,"same row and slice, both digits below 9",7696487,,,,1.001,1.000,1.002
+250,"same row and slice, both digits 9 to 12",581836,,,,0.815,0.805,0.825

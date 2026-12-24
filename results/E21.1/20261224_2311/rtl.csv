@@ -1,0 +1,45 @@
+rule,test,vectors,count,clean,corrected,rejected,mismatches,cycles_min,cycles_max
+s0,decision,"transforms, 0 wrong, clean",300,300,0,0,0,1,1
+s0,decision,"transforms, 1 wrong, corrected",300,0,300,0,0,138,392
+s0,decision,"transforms, 2 wrong, rejected",300,8,0,292,0,1,387
+s0,decision,"transforms, 3 wrong, rejected",300,1,0,299,0,1,391
+s0,decision,"transforms, 4-9 wrong, corrected",5,0,5,0,0,192,338
+s0,decision,"transforms, 4-9 wrong, rejected",300,0,0,300,0,197,388
+s0,decision,"transforms, 10+ wrong, corrected",12,0,12,0,0,138,350
+s0,decision,"transforms, 10+ wrong, rejected",300,0,0,300,0,195,387
+s0,decision,"transforms, wrong with s0 = 0",2000,2000,0,0,0,1,1
+s0,decision,one wrong coefficient,1024,0,1024,0,0,137,392
+s0,decision,"s0 = s1 = 0, s2 nonzero",256,256,0,0,0,1,1
+s0,decision,"s0 = s2 = 0, s1 nonzero",256,256,0,0,0,1,1
+s0,decision,uniform syndromes,1024,0,0,1024,0,144,389
+s0,complete output,no error,10,10,0,0,0,3885,3885
+s0,complete output,one,10,0,10,0,0,4034,4266
+s0,complete output,pair that cancels in s0,10,10,0,0,0,3885,3885
+s0,complete output,pair,10,0,0,10,0,4271,4271
+s0,complete output,s0 = s1 = 0,10,10,0,0,0,3885,3885
+s0,complete output,drift,10,0,0,10,0,4271,4271
+s0,back to back,enable held high,60,10,0,50,30,3886,4272
+s0,back to back,enable at random,60,10,0,50,30,3886,4275
+all,decision,"transforms, 0 wrong, clean",300,300,0,0,0,1,1
+all,decision,"transforms, 1 wrong, corrected",300,0,300,0,0,138,392
+all,decision,"transforms, 2 wrong, rejected",300,0,0,300,0,1,387
+all,decision,"transforms, 3 wrong, rejected",300,0,0,300,0,1,391
+all,decision,"transforms, 4-9 wrong, corrected",5,0,5,0,0,192,338
+all,decision,"transforms, 4-9 wrong, rejected",300,0,0,300,0,197,388
+all,decision,"transforms, 10+ wrong, corrected",12,0,12,0,0,138,350
+all,decision,"transforms, 10+ wrong, rejected",300,0,0,300,0,195,387
+all,decision,"transforms, wrong with s0 = 0",2000,0,0,2000,0,1,1
+all,decision,one wrong coefficient,1024,0,1024,0,0,137,392
+all,decision,"s0 = s1 = 0, s2 nonzero",256,0,0,256,0,1,1
+all,decision,"s0 = s2 = 0, s1 nonzero",256,0,0,256,0,1,1
+all,decision,uniform syndromes,1024,0,0,1024,0,144,389
+all,complete output,no error,10,10,0,0,0,3885,3885
+all,complete output,one,10,0,10,0,0,4034,4266
+all,complete output,pair that cancels in s0,10,0,0,10,0,3885,3885
+all,complete output,pair,10,0,0,10,0,4271,4271
+all,complete output,s0 = s1 = 0,10,0,0,10,0,3885,3885
+all,complete output,drift,10,0,0,10,0,4271,4271
+all,back to back,enable held high,60,10,10,40,0,3888,4274
+all,back to back,enable at random,60,10,10,40,0,3888,4278
+s0,"netlist, complete output",all cases,60,30,10,20,0,3885,4271
+all,"netlist, complete output",all cases,60,10,10,40,0,3885,4271

@@ -12,16 +12,17 @@ Every experiment has an id (E0, E1, ..., E24), and each top-level directory hold
 
 ```
 PCM_NTT/
-├── experiments/<id>/    script
+├── experiments/<id>/    script; from E21.1 on also the plan (*_config.py) and the protocol with its record
+│   └── independent/     independent check, written from the protocol alone
 ├── results/<id>/<run>/  tables and configuration of the run
 ├── logs/<id>/           log of the run (E10: outputs of the array simulator)
-├── rtl/<id>/            design files: E5.1 units and checker
+├── rtl/<id>/            design files: E5.1 units and checker, E21.1 checker with the full zero test
 ├── tb/<id>/             testbenches
 ├── synth/<id>/          yosys and OpenSTA scripts; netlists and reports in out/
 └── src/pcm_ntt/         shared library: transform, crossbar, alphabet, traces, checker, stats, runs, report
 ```
 
-`<run>` is the start time of the run (YYYYMMDD_HHMM, JST); a run never overwrites an earlier one. `config.json` holds the parameters and the SHA-256 of the code of the run.
+`<run>` is the start time of the run (YYYYMMDD_HHMM, JST); a run never overwrites an earlier one. `config.json` holds the parameters and the SHA-256 of the code of the run. Records of single transforms (`.npz`) are attached to the releases of this repository.
 
 ## Experiments
 
@@ -52,6 +53,7 @@ PCM_NTT/
 | [E19](experiments/E19) | [`E19_alphabet_across_geometries.py`](experiments/E19/E19_alphabet_across_geometries.py) | alphabet and cancellation of two events at three storage geometries | `20261224_2201`: [tables](results/E19/20261224_2201), [log](logs/E19/E19_20261224_2201.log) |
 | [E20](experiments/E20) | [`E20_miss_probability_of_counts.py`](experiments/E20/E20_miss_probability_of_counts.py) | miss probability with the measured number of events and with a Poisson number of the same mean | `20261224_2201`: [tables](results/E20/20261224_2201), [log](logs/E20/E20_20261224_2201.log) |
 | [E21](experiments/E21) | [`E21_rtl_model_comparison.py`](experiments/E21/E21_rtl_model_comparison.py) | the locator circuit against the decision of the algorithm, 800 cases | `20261224_2201`: [tables](results/E21/20261224_2201), [log](logs/E21/E21_20261224_2201.log) |
+| [E21.1](experiments/E21.1) | [`E21_1_decision_rule.py`](experiments/E21.1/E21_1_decision_rule.py) | the verdict of the check against the error that is really there, for two decision rules: 6.3 million transforms, all errors of one and two coefficients, RTL, area, timing and energy | `20261224_2311`: [tables](results/E21.1/20261224_2311), [log](logs/E21.1/E21.1_20261224_2311.log) |
 | [E22](experiments/E22) | [`E22_clock_gating.py`](experiments/E22/E22_clock_gating.py) | does automatic clock gating change the area of the units and of the checker | `20261224_2206`: [tables](results/E22/20261224_2206), [log](logs/E22/E22_20261224_2206.log) |
 | [E23](experiments/E23) | [`E23_alphabet_at_stage_outputs.py`](experiments/E23/E23_alphabet_at_stage_outputs.py) | the alphabet at the output of a stage, for arrays of 256, 16 and 4 rows | `20261224_2201`: [tables](results/E23/20261224_2201), [log](logs/E23/E23_20261224_2201.log) |
 | [E24](experiments/E24) | [`E24_drift_distributions.py`](experiments/E24/E24_drift_distributions.py) | the alphabet under four distributions of the drift exponent | `20261224_2201`: [tables](results/E24/20261224_2201), [log](logs/E24/E24_20261224_2201.log) |
@@ -62,11 +64,13 @@ PCM_NTT/
 pip install -r requirements.txt
 python experiments/E1/E1_exactness_baseline.py
 python experiments/E6.4/E6_4_device_quantities.py      # before E6.2, E7 and E20, which read its last run
+python experiments/E21.1/E21_1_decision_rule.py        # 50 minutes on two cores; --smoke for a short run
+python experiments/E21.1/independent/e21_1_check.py --run results/E21.1/<run>
 ```
 
 Every other script runs the same way, without arguments, from the top directory of the repository. E17 takes one minute, E18 six, the others less than one, except E5.1 with two.
 
-E5.1, E21 and E22 need Icarus Verilog, E5.1 and E22 yosys, E5.1 OpenSTA, with the library files named in [`synth/README.md`](synth/README.md). E22 needs a yosys version with the pass `clockgate`, given by `--yosys`. E10 writes the input of NeuroSim (`E10_make_layer.py`) and reads its output (`E10_extract.py`); the settings are in [`E10_settings.md`](experiments/E10/E10_settings.md).
+E5.1, E21 and E22 need Icarus Verilog, E5.1 and E22 yosys, E5.1 OpenSTA, with the library files named in [`synth/README.md`](synth/README.md); E21.1 all three. E22 needs a yosys version with the pass `clockgate`, given by `--yosys`. E10 writes the input of NeuroSim (`E10_make_layer.py`) and reads its output (`E10_extract.py`); the settings are in [`E10_settings.md`](experiments/E10/E10_settings.md).
 
 Seeds are fixed, so every table is reproduced exactly.
 

@@ -1,0 +1,9 @@
+rule,area_um2,cells,flip_flops,isolation_cells,setup_slack_ns,worst_path_ns,setup_slack_with_io_ns,output,verdict,cycles,power_mW,sequential_share,energy_nJ
+s0,37958.9056,4900,541,115,1.5149,8.3466,1.5149,no error,clean,3885,2.397200,0.9414,93.131
+s0,37958.9056,4900,541,115,1.5149,8.3466,1.5149,one wrong coefficient,corrected,4059,2.394862,0.9418,97.207
+s0,37958.9056,4900,541,115,1.5149,8.3466,1.5149,a pair that cancels in s0,clean,3885,2.396704,0.9415,93.112
+s0,37958.9056,4900,541,115,1.5149,8.3466,1.5149,a pair that does not cancel,rejected,4271,2.410194,0.9360,102.939
+all,37965.1616,4908,542,111,1.6861,8.1760,1.6861,no error,clean,3885,2.398947,0.9426,93.199
+all,37965.1616,4908,542,111,1.6861,8.1760,1.6861,one wrong coefficient,corrected,4059,2.396706,0.9429,97.282
+all,37965.1616,4908,542,111,1.6861,8.1760,1.6861,a pair that cancels in s0,rejected,3885,2.398427,0.9427,93.179
+all,37965.1616,4908,542,111,1.6861,8.1760,1.6861,a pair that does not cancel,rejected,4271,2.412028,0.9371,103.018

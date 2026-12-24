@@ -1,0 +1,5 @@
+errors,count,rule,correct_output,repaired,rejected,silent,wrong_repair,false_alarm
+"one coefficient, every coordinate and value",1966080,s0,0,1966080,0,0,0,0
+"one coefficient, every coordinate and value",1966080,all,0,1966080,0,0,0,0
+"two coefficients, every pair of coordinates, values in the alphabet",81600000,s0,0,0,79968000,1632000,0,0
+"two coefficients, every pair of coordinates, values in the alphabet",81600000,all,0,0,81600000,0,0,0

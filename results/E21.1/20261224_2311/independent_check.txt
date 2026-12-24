@@ -1,0 +1,150 @@
+E21.1 independent check of 20261224_2311
+A. plan and files
+  parameters of the run against the plan                                                 20 values,        0 differ  ok
+  modulus, length, cell and input bits                                                    4 values,        0 differ  ok
+  SHA-256 of the files of the run                                                        26 values,        0 differ  ok
+  plan, RTL, tables and testbenches are among them                                       12 values,        0 differ  ok
+  SHA-256 of the liberty file against synth/README.md                                     1 values,        0 differ  ok
+B. exact part
+  order of the transform root                                                             2 values,        0 differ  ok
+  tables of the circuit are w^-i and w^-2i                                              512 values,        0 differ  ok
+  size of the alphabet                                                                    1 values,        0 differ  ok
+  exact.csv, one wrong coefficient, rule s0                                               7 values,        0 differ  ok
+  exact.csv, one wrong coefficient, rule all                                              7 values,        0 differ  ok
+  exact.csv, two wrong coefficients, rule s0                                              7 values,        0 differ  ok
+  exact.csv, two wrong coefficients, rule all                                             7 values,        0 differ  ok
+  rows of exact.csv                                                                       1 values,        0 differ  ok
+  two wrong coefficients never give s0 s2 = s1^2                                   81600000 values,        0 differ  ok
+  roots of two coordinates are distinct                                               32640 values,        0 differ  ok
+  3 x 3 systems of three coordinates are regular                                    2763520 values,        0 differ  ok
+  number of triples                                                                       1 values,        0 differ  ok
+  counts in config.json                                                                   2 values,        0 differ  ok
+C. transforms, converter-level model
+  6 instances, 6 times, 256 inputs: events                                             9216 values,        0 differ  ok
+  6 instances, 6 times, 256 inputs: weight                                             9216 values,        0 differ  ok
+  6 instances, 6 times, 256 inputs: s0                                                 9216 values,        0 differ  ok
+  6 instances, 6 times, 256 inputs: s1                                                 9216 values,        0 differ  ok
+  6 instances, 6 times, 256 inputs: s2                                                 9216 values,        0 differ  ok
+  6 instances, 6 times, 256 inputs: verdict_s0                                         9216 values,        0 differ  ok
+  6 instances, 6 times, 256 inputs: verdict_all                                        9216 values,        0 differ  ok
+  6 instances, 6 times, 256 inputs: outcome_s0                                         9216 values,        0 differ  ok
+  6 instances, 6 times, 256 inputs: outcome_all                                        9216 values,        0 differ  ok
+  6 instances, 6 times, 256 inputs: where_s0                                           9216 values,        0 differ  ok
+  6 instances, 6 times, 256 inputs: where_all                                          9216 values,        0 differ  ok
+  6 instances, 6 times, 256 inputs: value_s0                                           9216 values,        0 differ  ok
+  6 instances, 6 times, 256 inputs: value_all                                          9216 values,        0 differ  ok
+  wrong repairs, 17 transforms, all fields                                              221 values,        0 differ  ok
+  silent errors of rule s0, 64 transforms, all fields                                   832 values,        0 differ  ok
+D. records and tables
+  length of the records                                                                  15 values,        0 differ  ok
+  order of the records: instance                                                    6291456 values,        0 differ  ok
+  order of the records: time                                                        6291456 values,        0 differ  ok
+  every transform: verdict_s0                                                       6291456 values,        0 differ  ok
+  every transform: verdict_all                                                      6291456 values,        0 differ  ok
+  every transform: outcome_s0                                                       6291456 values,        0 differ  ok
+  every transform: outcome_all                                                      6291456 values,        0 differ  ok
+  every transform: where_s0                                                         6291456 values,        0 differ  ok
+  every transform: where_all                                                        6291456 values,        0 differ  ok
+  every transform: value_s0                                                         6291456 values,        0 differ  ok
+  every transform: value_all                                                        6291456 values,        0 differ  ok
+  no more wrong coefficients than events                                            6291456 values,        0 differ  ok
+  no error, no syndrome                                                             2005247 values,        0 differ  ok
+  by_weight.csv                                                                         120 values,        0 differ  ok
+  by_time.csv, counts                                                                   168 values,        0 differ  ok
+  by_time.csv, rates                                                                     56 values,        0 differ  ok
+  by_time.csv, 95 % intervals                                                           112 values,        0 differ  ok
+  by_time.csv, exact 95 % intervals                                                     140 values,        0 differ  ok
+  by_time.csv, silent per output with two or more wrong coefficients, times q            14 values,        0 differ  ok
+  repair_values.csv                                                                      49 values,        0 differ  ok
+  summary lines of the log                                                               13 values,        0 differ  ok
+E. circuit
+  own syndromes through the RTL, rule s0: verdict, place, value, clocks                9108 values,        0 differ  ok
+  own complete outputs through the RTL, rule s0                                          72 values,        0 differ  ok
+  own simulations, unexpected lines, rule s0                                           2295 values,        0 differ  ok
+  own syndromes through the RTL, rule all: verdict, place, value, clocks               9108 values,        0 differ  ok
+  own complete outputs through the RTL, rule all                                         72 values,        0 differ  ok
+  own simulations, unexpected lines, rule all                                          2295 values,        0 differ  ok
+  own outputs back to back, rule all, enable held high: verdict, place, value            54 values,        0 differ  ok
+  own outputs back to back, rule all, enable held high: clocks                           17 values,        0 differ  ok
+  own outputs back to back, enable held high: unexpected lines                           18 values,        0 differ  ok
+  own outputs back to back, rule all, enable at random: verdict, place, value            54 values,        0 differ  ok
+  own outputs back to back, rule all, enable at random: clocks, none below held high         17 values,        0 differ  ok
+  own outputs back to back, enable at random: unexpected lines                           18 values,        0 differ  ok
+  rtl/decision_s0.txt: verdict, place, value, clocks                                  25508 values,        0 differ  ok
+  rtl/decision_s0.txt against a repeated simulation                                   25508 values,        0 differ  ok
+  rtl/decision_s0.txt: unexpected lines                                                6377 values,        0 differ  ok
+  rtl/chain_s0.txt: verdict, place, value, clocks                                       240 values,        0 differ  ok
+  rtl/chain_s0.txt against a repeated simulation                                        240 values,        0 differ  ok
+  rtl/chain_s0.txt: unexpected lines                                                     60 values,        0 differ  ok
+  rtl/back_to_back_s0_0.txt against a repeated simulation                               240 values,        0 differ  ok
+  rtl/back_to_back_s0_0.txt: unexpected lines                                            60 values,        0 differ  ok
+  rtl/back_to_back_s0_1.txt against a repeated simulation                               240 values,        0 differ  ok
+  rtl/back_to_back_s0_1.txt: unexpected lines                                            60 values,        0 differ  ok
+  rtl/gate_chain_s0.txt: verdict, place, value, clocks                                  240 values,        0 differ  ok
+  rtl/gate_chain_s0.txt: unexpected lines                                                60 values,        0 differ  ok
+  rtl/decision_all.txt: verdict, place, value, clocks                                 25508 values,        0 differ  ok
+  rtl/decision_all.txt against a repeated simulation                                  25508 values,        0 differ  ok
+  rtl/decision_all.txt: unexpected lines                                               6377 values,        0 differ  ok
+  rtl/chain_all.txt: verdict, place, value, clocks                                      240 values,        0 differ  ok
+  rtl/chain_all.txt against a repeated simulation                                       240 values,        0 differ  ok
+  rtl/chain_all.txt: unexpected lines                                                    60 values,        0 differ  ok
+  rtl/back_to_back_all_0.txt against a repeated simulation                              240 values,        0 differ  ok
+  rtl/back_to_back_all_0.txt: unexpected lines                                           60 values,        0 differ  ok
+  rtl/back_to_back_all_0.txt: verdict, place, value                                     180 values,        0 differ  ok
+  rtl/back_to_back_all_0.txt: clocks                                                     59 values,        0 differ  ok
+  rtl/back_to_back_all_1.txt against a repeated simulation                              240 values,        0 differ  ok
+  rtl/back_to_back_all_1.txt: unexpected lines                                           60 values,        0 differ  ok
+  rtl/back_to_back_all_1.txt: verdict, place, value                                     180 values,        0 differ  ok
+  rtl/back_to_back_all_1.txt: clocks, none below held high                               59 values,        0 differ  ok
+  rtl/gate_chain_all.txt: verdict, place, value, clocks                                 240 values,        0 differ  ok
+  rtl/gate_chain_all.txt: unexpected lines                                               60 values,        0 differ  ok
+  rtl.csv, groups and their sizes                                                       176 values,        0 differ  ok
+  rtl.csv, verdicts, mismatches, clocks                                                 264 values,        0 differ  ok
+  rule s0 back to back shows the fault of the first version                               1 values,        0 differ  ok
+  vectors of a group are of the kind that it names                                     6617 values,        0 differ  ok
+  vectors in the groups                                                                  10 values,        0 differ  ok
+F. implementation
+  transactions: wrong coefficients                                                        4 values,        0 differ  ok
+  transactions: the wrong coefficient is at coordinate 37                                 1 values,        0 differ  ok
+  transactions: output without an error, pair that cancels, pair that does not            3 values,        0 differ  ok
+  RTL files in the synthesis script, rule s0                                              4 values,        0 differ  ok
+  synthesis repeated, rule s0: area, cells, flip-flops, isolation                         4 values,        0 differ  ok
+  synthesis repeated, rule s0: lines of the netlist                                   31761 values,        0 differ  ok
+  timing repeated, rule s0: slack, longest path                                           2 values,        0 differ  ok
+  timing with inputs and outputs repeated, rule s0                                        2 values,        0 differ  ok
+  rule s0 has the area and the slack of E5.1                                              2 values,        0 differ  ok
+  rtl/gate_chain_s0.txt against a simulation of this netlist                            240 values,        0 differ  ok
+  own complete outputs through this netlist, rule s0                                     72 values,        0 differ  ok
+  netlist, rule s0, no error: verdict, clocks                                             2 values,        0 differ  ok
+  power repeated, rule s0, no error: total, sequential share                              2 values,        0 differ  ok
+  netlist, rule s0, one wrong coefficient: verdict, clocks                                2 values,        0 differ  ok
+  power repeated, rule s0, one wrong coefficient: total, sequential share                 2 values,        0 differ  ok
+  netlist, rule s0, a pair that cancels in s0: verdict, clocks                            2 values,        0 differ  ok
+  power repeated, rule s0, a pair that cancels in s0: total, sequential share             2 values,        0 differ  ok
+  netlist, rule s0, a pair that does not cancel: verdict, clocks                          2 values,        0 differ  ok
+  power repeated, rule s0, a pair that does not cancel: total, sequential share           2 values,        0 differ  ok
+  RTL files in the synthesis script, rule all                                             4 values,        0 differ  ok
+  synthesis repeated, rule all: area, cells, flip-flops, isolation                        4 values,        0 differ  ok
+  synthesis repeated, rule all: lines of the netlist                                  31816 values,        0 differ  ok
+  timing repeated, rule all: slack, longest path                                          2 values,        0 differ  ok
+  timing with inputs and outputs repeated, rule all                                       2 values,        0 differ  ok
+  rtl/gate_chain_all.txt against a simulation of this netlist                           240 values,        0 differ  ok
+  own complete outputs through this netlist, rule all                                    72 values,        0 differ  ok
+  netlist, rule all, no error: verdict, clocks                                            2 values,        0 differ  ok
+  power repeated, rule all, no error: total, sequential share                             2 values,        0 differ  ok
+  netlist, rule all, one wrong coefficient: verdict, clocks                               2 values,        0 differ  ok
+  power repeated, rule all, one wrong coefficient: total, sequential share                2 values,        0 differ  ok
+  netlist, rule all, a pair that cancels in s0: verdict, clocks                           2 values,        0 differ  ok
+  power repeated, rule all, a pair that cancels in s0: total, sequential share            2 values,        0 differ  ok
+  netlist, rule all, a pair that does not cancel: verdict, clocks                         2 values,        0 differ  ok
+  power repeated, rule all, a pair that does not cancel: total, sequential share          2 values,        0 differ  ok
+  implementation.csv                                                                    112 values,        0 differ  ok
+  mapping.csv, area and slack with headers of other lengths                              48 values,        0 differ  ok
+gates
+  G1_single_always_repaired                                                               2 values,        0 differ  ok
+  G2_pairs_always_rejected                                                                2 values,        0 differ  ok
+  G3_no_equal_roots_no_singular_triple                                                    2 values,        0 differ  ok
+  G4_no_silent_wrong_output                                                               2 values,        0 differ  ok
+  G5_circuit_equals_model                                                                 2 values,        0 differ  ok
+  G6_setup_met                                                                            2 values,        0 differ  ok
+R3 independent check: PASS

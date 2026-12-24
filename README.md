@@ -8,7 +8,7 @@ Parameters unless stated otherwise: N = 256, q = 7681, 2 bits per cell, 1 bit pe
 
 ## Repository layout
 
-Every experiment has an id (E0, E1, ..., E24), and each top-level directory holds one folder per id, so everything about an experiment is found under the same folder name.
+Every experiment has an id (E0, E1, ...; a decimal marks an extension of an experiment, as E21.1 of E21), and each top-level directory holds one folder per id, so everything about an experiment is found under the same folder name.
 
 ```
 PCM_NTT/
@@ -19,6 +19,7 @@ PCM_NTT/
 ├── rtl/<id>/            design files: E5.1 units and checker, E21.1 checker with the full zero test
 ├── tb/<id>/             testbenches
 ├── synth/<id>/          yosys and OpenSTA scripts; netlists and reports in out/
+├── third_party/         unmodified files of another project that an experiment compares with (E25: aihwkit 1.2.0)
 └── src/pcm_ntt/         shared library: transform, crossbar, alphabet, traces, checker, events, decoders, devices, stats, runs, report
 ```
 
@@ -61,6 +62,7 @@ PCM_NTT/
 | [E22](experiments/E22) | [`E22_clock_gating.py`](experiments/E22/E22_clock_gating.py) | does automatic clock gating change the area of the units and of the checker | `20261224_2206`: [tables](results/E22/20261224_2206), [log](logs/E22/E22_20261224_2206.log) |
 | [E23](experiments/E23) | [`E23_alphabet_at_stage_outputs.py`](experiments/E23/E23_alphabet_at_stage_outputs.py) | the alphabet at the output of a stage, for arrays of 256, 16 and 4 rows | `20261224_2201`: [tables](results/E23/20261224_2201), [log](logs/E23/E23_20261224_2201.log) |
 | [E24](experiments/E24) | [`E24_drift_distributions.py`](experiments/E24/E24_drift_distributions.py) | the alphabet under four distributions of the drift exponent | `20261224_2201`: [tables](results/E24/20261224_2201), [log](logs/E24/E24_20261224_2201.log) |
+| [E25](experiments/E25) | [`E25_measured_devices.py`](experiments/E25/E25_measured_devices.py) | the events and the check with device statistics fitted to measurements (two HERMES fits and an earlier PCM model, as in aihwkit 1.2.0): four converter calibrations, arrays of 4 to 256 rows, 1- and 2-bit cells, up to a year; miss probability of s0 and verdicts of three references where events are few | `20261225_0414`: [tables](results/E25/20261225_0414), [log](logs/E25/E25_20261225_0414.log) |
 
 ## Reproducing
 
@@ -68,6 +70,8 @@ PCM_NTT/
 pip install -r requirements.txt
 python experiments/E1/E1_exactness_baseline.py
 python experiments/E6.4/E6_4_device_quantities.py      # before E6.2, E7 and E20, which read its last run
+python experiments/E25/E25_measured_devices.py          # 25 minutes on two cores; --smoke for a short run
+python experiments/E25/independent/e25_check.py --run results/E25/<run>
 python experiments/E19.1/E19_1_outside_the_alphabet.py   # 35 minutes on two cores; --smoke for a short run
 python experiments/E19.1/independent/e19_1_check.py --run results/E19.1/<run>
 python experiments/E7.1/E7_1_convergence.py           # 6 minutes; --smoke for a short run

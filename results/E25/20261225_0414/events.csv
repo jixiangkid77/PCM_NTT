@@ -1,0 +1,661 @@
+calibration,device,cell_bits,rows,time,events_per_product,standard_error,wrong_products,over_one_level,outside_alphabet
+"two-point, population",hermes1,1,4,0,0.555,0.33,0.1219,0.0000,0.0000
+"two-point, population",hermes1,1,4,1 h,0.7767,0.4,0.1587,0.0000,0.0000
+"two-point, population",hermes1,1,4,1 day,0.9019,0.45,0.1626,0.0000,0.0000
+"two-point, population",hermes1,1,4,30 days,2.054,0.59,0.3893,0.0000,0.0000
+"two-point, population",hermes1,1,4,1 year,2.641,0.62,0.5469,0.0000,0.0000
+"two-point, population",hermes1,1,8,0,9.198,1,0.9469,0.0000,0.0000
+"two-point, population",hermes1,1,8,1 h,11.49,1.2,0.9549,0.0000,0.0000
+"two-point, population",hermes1,1,8,1 day,14.26,1.5,0.9484,0.0000,0.0000
+"two-point, population",hermes1,1,8,30 days,19.07,1.7,0.9919,0.0000,0.0000
+"two-point, population",hermes1,1,8,1 year,24.13,1.8,0.9998,0.0000,0.0000
+"two-point, population",hermes1,1,16,0,90.68,2.7,1.0000,0.0000,0.0000
+"two-point, population",hermes1,1,16,1 h,105.1,3.3,1.0000,0.0002,0.0000
+"two-point, population",hermes1,1,16,1 day,127.8,4.1,1.0000,0.0003,0.0000
+"two-point, population",hermes1,1,16,30 days,162.8,5,1.0000,0.0005,0.0000
+"two-point, population",hermes1,1,16,1 year,194.6,5.6,1.0000,0.0008,0.0000
+"two-point, population",hermes1,1,32,0,663.8,6.3,1.0000,0.0008,0.0000
+"two-point, population",hermes1,1,32,1 h,725.8,6.3,1.0000,0.0011,0.0000
+"two-point, population",hermes1,1,32,1 day,824.9,6.7,1.0000,0.0016,0.0000
+"two-point, population",hermes1,1,32,30 days,962.5,7.2,1.0000,0.0027,0.0000
+"two-point, population",hermes1,1,32,1 year,1080,7.5,1.0000,0.0039,0.0000
+"two-point, population",hermes1,1,64,0,3009,12,1.0000,0.0084,0.0000
+"two-point, population",hermes1,1,64,1 h,3177,13,1.0000,0.0107,0.0001
+"two-point, population",hermes1,1,64,1 day,3428,13,1.0000,0.0151,0.0001
+"two-point, population",hermes1,1,64,30 days,3761,14,1.0000,0.0227,0.0002
+"two-point, population",hermes1,1,64,1 year,4030,14,1.0000,0.0306,0.0004
+"two-point, population",hermes1,1,128,0,9758,20,1.0000,0.0620,0.0012
+"two-point, population",hermes1,1,128,1 h,1.009e+04,20,1.0000,0.0720,0.0016
+"two-point, population",hermes1,1,128,1 day,1.056e+04,21,1.0000,0.0879,0.0026
+"two-point, population",hermes1,1,128,30 days,1.117e+04,21,1.0000,0.1119,0.0045
+"two-point, population",hermes1,1,128,1 year,1.164e+04,20,1.0000,0.1334,0.0069
+"two-point, population",hermes1,1,256,0,2.593e+04,18,1.0000,0.2003,0.0177
+"two-point, population",hermes1,1,256,1 h,2.645e+04,19,1.0000,0.2168,0.0216
+"two-point, population",hermes1,1,256,1 day,2.72e+04,20,1.0000,0.2421,0.0284
+"two-point, population",hermes1,1,256,30 days,2.815e+04,20,1.0000,0.2764,0.0392
+"two-point, population",hermes1,1,256,1 year,2.887e+04,20,1.0000,0.3046,0.0496
+"two-point, population",hermes1,2,4,0,24.86,2.5,0.9998,0.0190,0.0000
+"two-point, population",hermes1,2,4,1 h,33.42,2.6,1.0000,0.0158,0.0000
+"two-point, population",hermes1,2,4,1 day,53.84,2.4,1.0000,0.0167,0.0000
+"two-point, population",hermes1,2,4,30 days,77.04,2.4,1.0000,0.0216,0.0000
+"two-point, population",hermes1,2,4,1 year,92.63,2,1.0000,0.0359,0.0000
+"two-point, population",hermes1,2,8,0,145,4,1.0000,0.0225,0.0003
+"two-point, population",hermes1,2,8,1 h,196,4.1,1.0000,0.0323,0.0001
+"two-point, population",hermes1,2,8,1 day,292.2,4,1.0000,0.0740,0.0014
+"two-point, population",hermes1,2,8,30 days,368.2,3.6,1.0000,0.1650,0.0082
+"two-point, population",hermes1,2,8,1 year,403.9,3.4,1.0000,0.2436,0.0210
+"two-point, population",hermes1,2,16,0,562.4,5.2,1.0000,0.0762,0.0024
+"two-point, population",hermes1,2,16,1 h,744.8,6.7,1.0000,0.1454,0.0085
+"two-point, population",hermes1,2,16,1 day,985.2,5.1,1.0000,0.3226,0.0457
+"two-point, population",hermes1,2,16,30 days,1104,3.7,1.0000,0.5229,0.1331
+"two-point, population",hermes1,2,16,1 year,1144,3.3,1.0000,0.6285,0.2047
+"two-point, population",hermes1,2,32,0,1628,5.4,1.0000,0.2030,0.0223
+"two-point, population",hermes1,2,32,1 h,2214,6.4,1.0000,0.4481,0.1051
+"two-point, population",hermes1,2,32,1 day,2585,3.1,1.0000,0.7547,0.2989
+"two-point, population",hermes1,2,32,30 days,2672,2,1.0000,0.8892,0.4666
+"two-point, population",hermes1,2,32,1 year,2692,1.7,1.0000,0.9221,0.5433
+"two-point, population",hermes1,2,64,0,4048,7,1.0000,0.3868,0.0915
+"two-point, population",hermes1,2,64,1 h,5297,3.7,1.0000,0.7901,0.3538
+"two-point, population",hermes1,2,64,1 day,5609,1.4,1.0000,0.9587,0.6269
+"two-point, population",hermes1,2,64,30 days,5641,1.2,1.0000,0.9790,0.7444
+"two-point, population",hermes1,2,64,1 year,5648,1.2,1.0000,0.9818,0.7748
+"two-point, population",hermes1,2,128,0,9198,5.4,1.0000,0.5593,0.1977
+"two-point, population",hermes1,2,128,1 h,1.134e+04,2.7,1.0000,0.9552,0.6408
+"two-point, population",hermes1,2,128,1 day,1.148e+04,1,1.0000,0.9920,0.8060
+"two-point, population",hermes1,2,128,30 days,1.149e+04,0.96,1.0000,0.9933,0.8237
+"two-point, population",hermes1,2,128,1 year,1.149e+04,0.9,1.0000,0.9937,0.8118
+"two-point, population",hermes1,2,256,0,1.994e+04,7.7,1.0000,0.6946,0.3209
+"two-point, population",hermes1,2,256,1 h,2.312e+04,1.1,1.0000,0.9937,0.8096
+"two-point, population",hermes1,2,256,1 day,2.315e+04,0.67,1.0000,0.9974,0.8294
+"two-point, population",hermes1,2,256,30 days,2.315e+04,0.63,1.0000,0.9977,0.9174
+"two-point, population",hermes1,2,256,1 year,2.315e+04,0.59,1.0000,0.9979,0.8868
+"two-point, population",hermes2,1,4,0,0,0,0.0000,,
+"two-point, population",hermes2,1,4,1 h,0,0,0.0000,,
+"two-point, population",hermes2,1,4,1 day,0,0,0.0000,,
+"two-point, population",hermes2,1,4,30 days,0,0,0.0000,,
+"two-point, population",hermes2,1,4,1 year,0,0,0.0000,,
+"two-point, population",hermes2,1,8,0,0.09001,0.047,0.0693,0.0000,0.0000
+"two-point, population",hermes2,1,8,1 h,0.1569,0.076,0.1021,0.0000,0.0000
+"two-point, population",hermes2,1,8,1 day,0.402,0.16,0.2025,0.0000,0.0000
+"two-point, population",hermes2,1,8,30 days,1.167,0.26,0.4863,0.0000,0.0000
+"two-point, population",hermes2,1,8,1 year,2.352,0.33,0.7619,0.0000,0.0000
+"two-point, population",hermes2,1,16,0,4.3,0.63,0.8895,0.0000,0.0000
+"two-point, population",hermes2,1,16,1 h,5.877,0.82,0.9219,0.0000,0.0000
+"two-point, population",hermes2,1,16,1 day,10.18,1.2,0.9801,0.0000,0.0000
+"two-point, population",hermes2,1,16,30 days,20.44,1.7,0.9998,0.0000,0.0000
+"two-point, population",hermes2,1,16,1 year,33.1,2.1,1.0000,0.0000,0.0000
+"two-point, population",hermes2,1,32,0,82.08,1.9,1.0000,0.0000,0.0000
+"two-point, population",hermes2,1,32,1 h,105,2.2,1.0000,0.0000,0.0000
+"two-point, population",hermes2,1,32,1 day,156.3,2.8,1.0000,0.0000,0.0000
+"two-point, population",hermes2,1,32,30 days,248.7,3.9,1.0000,0.0000,0.0000
+"two-point, population",hermes2,1,32,1 year,341.8,4.9,1.0000,0.0001,0.0000
+"two-point, population",hermes2,1,64,0,850.7,7.5,1.0000,0.0000,0.0000
+"two-point, population",hermes2,1,64,1 h,988.9,7.8,1.0000,0.0000,0.0000
+"two-point, population",hermes2,1,64,1 day,1262,8.4,1.0000,0.0001,0.0000
+"two-point, population",hermes2,1,64,30 days,1673,9,1.0000,0.0005,0.0000
+"two-point, population",hermes2,1,64,1 year,2027,9.2,1.0000,0.0012,0.0000
+"two-point, population",hermes2,1,128,0,4742,17,1.0000,0.0018,0.0000
+"two-point, population",hermes2,1,128,1 h,5174,18,1.0000,0.0029,0.0000
+"two-point, population",hermes2,1,128,1 day,5959,18,1.0000,0.0060,0.0000
+"two-point, population",hermes2,1,128,30 days,7007,19,1.0000,0.0131,0.0001
+"two-point, population",hermes2,1,128,1 year,7825,18,1.0000,0.0223,0.0002
+"two-point, population",hermes2,1,256,0,1.679e+04,36,1.0000,0.0282,0.0002
+"two-point, population",hermes2,1,256,1 h,1.767e+04,36,1.0000,0.0361,0.0004
+"two-point, population",hermes2,1,256,1 day,1.919e+04,34,1.0000,0.0533,0.0008
+"two-point, population",hermes2,1,256,30 days,2.115e+04,31,1.0000,0.0831,0.0020
+"two-point, population",hermes2,1,256,1 year,2.261e+04,28,1.0000,0.1119,0.0041
+"two-point, population",hermes2,2,4,0,5.284,1.2,0.6908,0.0000,0.0000
+"two-point, population",hermes2,2,4,1 h,10.99,1.4,0.9129,0.0000,0.0000
+"two-point, population",hermes2,2,4,1 day,33.72,1.7,1.0000,0.0000,0.0000
+"two-point, population",hermes2,2,4,30 days,60.36,2.1,1.0000,0.0064,0.0000
+"two-point, population",hermes2,2,4,1 year,78.06,1.9,1.0000,0.0253,0.0000
+"two-point, population",hermes2,2,8,0,54.06,2.5,1.0000,0.0000,0.0000
+"two-point, population",hermes2,2,8,1 h,112.4,3.9,1.0000,0.0026,0.0000
+"two-point, population",hermes2,2,8,1 day,244.9,4.4,1.0000,0.0228,0.0001
+"two-point, population",hermes2,2,8,30 days,339.4,3.2,1.0000,0.1070,0.0020
+"two-point, population",hermes2,2,8,1 year,379.5,2.8,1.0000,0.1970,0.0083
+"two-point, population",hermes2,2,16,0,289.7,5.1,1.0000,0.0068,0.0000
+"two-point, population",hermes2,2,16,1 h,594.4,6.4,1.0000,0.0418,0.0003
+"two-point, population",hermes2,2,16,1 day,965.3,4.1,1.0000,0.2258,0.0137
+"two-point, population",hermes2,2,16,30 days,1092,2.9,1.0000,0.5003,0.0976
+"two-point, population",hermes2,2,16,1 year,1128,2.7,1.0000,0.6327,0.1885
+"two-point, population",hermes2,2,32,0,1096,6.3,1.0000,0.0449,0.0005
+"two-point, population",hermes2,2,32,1 h,2138,6.9,1.0000,0.2849,0.0277
+"two-point, population",hermes2,2,32,1 day,2592,3.2,1.0000,0.7415,0.2559
+"two-point, population",hermes2,2,32,30 days,2654,2.4,1.0000,0.9016,0.4600
+"two-point, population",hermes2,2,32,1 year,2670,2.3,1.0000,0.9309,0.5378
+"two-point, population",hermes2,2,64,0,3178,8.6,1.0000,0.1584,0.0110
+"two-point, population",hermes2,2,64,1 h,5383,3.6,1.0000,0.7484,0.2730
+"two-point, population",hermes2,2,64,1 day,5605,2,1.0000,0.9699,0.6105
+"two-point, population",hermes2,2,64,30 days,5620,1.7,1.0000,0.9789,0.7545
+"two-point, population",hermes2,2,64,1 year,5628,1.5,1.0000,0.9799,0.7730
+"two-point, population",hermes2,2,128,0,7880,8.7,1.0000,0.3353,0.0653
+"two-point, population",hermes2,2,128,1 h,1.141e+04,1.9,1.0000,0.9680,0.6031
+"two-point, population",hermes2,2,128,1 day,1.146e+04,1.3,1.0000,0.9904,0.7883
+"two-point, population",hermes2,2,128,30 days,1.147e+04,1.2,1.0000,0.9912,0.8351
+"two-point, population",hermes2,2,128,1 year,1.147e+04,1.2,1.0000,0.9918,0.8010
+"two-point, population",hermes2,2,256,0,1.803e+04,12,1.0000,0.5141,0.1633
+"two-point, population",hermes2,2,256,1 h,2.312e+04,1.3,1.0000,0.9954,0.7868
+"two-point, population",hermes2,2,256,1 day,2.313e+04,1.1,1.0000,0.9965,0.7814
+"two-point, population",hermes2,2,256,30 days,2.314e+04,0.93,1.0000,0.9970,0.9320
+"two-point, population",hermes2,2,256,1 year,2.314e+04,0.81,1.0000,0.9973,0.8832
+"two-point, population",pcmlike,1,4,0,0,0,0.0000,,
+"two-point, population",pcmlike,1,4,1 h,0,0,0.0000,,
+"two-point, population",pcmlike,1,4,1 day,0,0,0.0000,,
+"two-point, population",pcmlike,1,4,30 days,0.2204,0.14,0.0988,0.0000,0.0000
+"two-point, population",pcmlike,1,4,1 year,0.3934,0.2,0.1486,0.0000,0.0000
+"two-point, population",pcmlike,1,8,0,0,0,0.0000,,
+"two-point, population",pcmlike,1,8,1 h,0.07731,0.077,0.0376,0.0000,0.0000
+"two-point, population",pcmlike,1,8,1 day,0.7118,0.22,0.3421,0.0000,0.0000
+"two-point, population",pcmlike,1,8,30 days,4.791,0.58,0.9320,0.0000,0.0000
+"two-point, population",pcmlike,1,8,1 year,11.35,1.1,0.9969,0.0000,0.0000
+"two-point, population",pcmlike,1,16,0,0.1694,0.058,0.1328,0.0000,0.0000
+"two-point, population",pcmlike,1,16,1 h,2.782,0.32,0.8389,0.0000,0.0000
+"two-point, population",pcmlike,1,16,1 day,16.41,1,0.9998,0.0000,0.0000
+"two-point, population",pcmlike,1,16,30 days,57.69,2.1,1.0000,0.0000,0.0000
+"two-point, population",pcmlike,1,16,1 year,111.3,3.2,1.0000,0.0000,0.0000
+"two-point, population",pcmlike,1,32,0,9.313,0.56,0.9989,0.0000,0.0000
+"two-point, population",pcmlike,1,32,1 h,63.44,2.2,1.0000,0.0000,0.0000
+"two-point, population",pcmlike,1,32,1 day,208.7,4.8,1.0000,0.0000,0.0000
+"two-point, population",pcmlike,1,32,30 days,491.7,7.4,1.0000,0.0002,0.0000
+"two-point, population",pcmlike,1,32,1 year,750,9.1,1.0000,0.0011,0.0000
+"two-point, population",pcmlike,1,64,0,232.7,3.4,1.0000,0.0000,0.0000
+"two-point, population",pcmlike,1,64,1 h,752,5.5,1.0000,0.0000,0.0000
+"two-point, population",pcmlike,1,64,1 day,1540,7.8,1.0000,0.0005,0.0000
+"two-point, population",pcmlike,1,64,30 days,2553,10,1.0000,0.0044,0.0000
+"two-point, population",pcmlike,1,64,1 year,3277,11,1.0000,0.0128,0.0001
+"two-point, population",pcmlike,1,128,0,2231,17,1.0000,0.0000,0.0000
+"two-point, population",pcmlike,1,128,1 h,4390,17,1.0000,0.0011,0.0000
+"two-point, population",pcmlike,1,128,1 day,6626,17,1.0000,0.0094,0.0001
+"two-point, population",pcmlike,1,128,30 days,8890,16,1.0000,0.0396,0.0005
+"two-point, population",pcmlike,1,128,1 year,1.029e+04,16,1.0000,0.0776,0.0019
+"two-point, population",pcmlike,1,256,0,1.083e+04,26,1.0000,0.0031,0.0000
+"two-point, population",pcmlike,1,256,1 h,1.603e+04,26,1.0000,0.0228,0.0002
+"two-point, population",pcmlike,1,256,1 day,2.045e+04,24,1.0000,0.0720,0.0015
+"two-point, population",pcmlike,1,256,30 days,2.442e+04,19,1.0000,0.1565,0.0096
+"two-point, population",pcmlike,1,256,1 year,2.673e+04,17,1.0000,0.2263,0.0241
+"two-point, population",pcmlike,2,4,0,0.9382,0.29,0.3099,0.0000,0.0000
+"two-point, population",pcmlike,2,4,1 h,3.224,0.57,0.7466,0.0000,0.0000
+"two-point, population",pcmlike,2,4,1 day,9.854,1.2,0.9061,0.0000,0.0000
+"two-point, population",pcmlike,2,4,30 days,17.07,1.5,0.9821,0.0000,0.0000
+"two-point, population",pcmlike,2,4,1 year,22.63,1.7,0.9998,0.0059,0.0000
+"two-point, population",pcmlike,2,8,0,19.39,1.4,0.9971,0.0000,0.0000
+"two-point, population",pcmlike,2,8,1 h,37.62,2,1.0000,0.0011,0.0000
+"two-point, population",pcmlike,2,8,1 day,63.49,2.8,1.0000,0.0028,0.0000
+"two-point, population",pcmlike,2,8,30 days,97.79,3.4,1.0000,0.0131,0.0000
+"two-point, population",pcmlike,2,8,1 year,123.8,3.8,1.0000,0.0233,0.0000
+"two-point, population",pcmlike,2,16,0,162.8,4.5,1.0000,0.0010,0.0000
+"two-point, population",pcmlike,2,16,1 h,252.6,5.5,1.0000,0.0046,0.0000
+"two-point, population",pcmlike,2,16,1 day,345.4,5.9,1.0000,0.0162,0.0000
+"two-point, population",pcmlike,2,16,30 days,448,5.9,1.0000,0.0421,0.0007
+"two-point, population",pcmlike,2,16,1 year,517.4,5.9,1.0000,0.0696,0.0026
+"two-point, population",pcmlike,2,32,0,769.1,7.4,1.0000,0.0108,0.0000
+"two-point, population",pcmlike,2,32,1 h,990,8.1,1.0000,0.0329,0.0003
+"two-point, population",pcmlike,2,32,1 day,1192,7.9,1.0000,0.0712,0.0020
+"two-point, population",pcmlike,2,32,30 days,1398,7.1,1.0000,0.1316,0.0087
+"two-point, population",pcmlike,2,32,1 year,1530,6.6,1.0000,0.1818,0.0186
+"two-point, population",pcmlike,2,64,0,2598,7.7,1.0000,0.0716,0.0015
+"two-point, population",pcmlike,2,64,1 h,2994,7.3,1.0000,0.1318,0.0070
+"two-point, population",pcmlike,2,64,1 day,3342,7,1.0000,0.2055,0.0213
+"two-point, population",pcmlike,2,64,30 days,3679,6.3,1.0000,0.2936,0.0505
+"two-point, population",pcmlike,2,64,1 year,3888,6.1,1.0000,0.3550,0.0777
+"two-point, population",pcmlike,2,128,0,7022,13,1.0000,0.2168,0.0228
+"two-point, population",pcmlike,2,128,1 h,7602,11,1.0000,0.2987,0.0504
+"two-point, population",pcmlike,2,128,1 day,8119,9.3,1.0000,0.3812,0.0885
+"two-point, population",pcmlike,2,128,30 days,8617,7.5,1.0000,0.4660,0.1367
+"two-point, population",pcmlike,2,128,1 year,8925,6.9,1.0000,0.5205,0.1728
+"two-point, population",pcmlike,2,256,0,1.687e+04,13,1.0000,0.4096,0.0997
+"two-point, population",pcmlike,2,256,1 h,1.764e+04,11,1.0000,0.4812,0.1425
+"two-point, population",pcmlike,2,256,1 day,1.837e+04,9.7,1.0000,0.5504,0.1911
+"two-point, population",pcmlike,2,256,30 days,1.908e+04,9.1,1.0000,0.6181,0.2481
+"two-point, population",pcmlike,2,256,1 year,1.952e+04,8.5,1.0000,0.6595,0.2886
+"two-point, per line",hermes1,1,4,0,0,0,0.0000,,
+"two-point, per line",hermes1,1,4,1 h,0,0,0.0000,,
+"two-point, per line",hermes1,1,4,1 day,0,0,0.0000,,
+"two-point, per line",hermes1,1,4,30 days,0,0,0.0000,,
+"two-point, per line",hermes1,1,4,1 year,0,0,0.0000,,
+"two-point, per line",hermes1,1,8,0,0.0236,0.024,0.0187,0.0000,0.0000
+"two-point, per line",hermes1,1,8,1 h,0.06201,0.044,0.0448,0.0000,0.0000
+"two-point, per line",hermes1,1,8,1 day,0.1326,0.059,0.0970,0.0000,0.0000
+"two-point, per line",hermes1,1,8,30 days,0.2663,0.087,0.1800,0.0000,0.0000
+"two-point, per line",hermes1,1,8,1 year,0.5996,0.22,0.2648,0.0000,0.0000
+"two-point, per line",hermes1,1,16,0,5.483,0.42,0.9880,0.0000,0.0000
+"two-point, per line",hermes1,1,16,1 h,7.457,0.53,0.9950,0.0000,0.0000
+"two-point, per line",hermes1,1,16,1 day,11.35,0.68,0.9998,0.0000,0.0000
+"two-point, per line",hermes1,1,16,30 days,18.57,0.88,1.0000,0.0000,0.0000
+"two-point, per line",hermes1,1,16,1 year,26.64,1.1,1.0000,0.0000,0.0000
+"two-point, per line",hermes1,1,32,0,151.7,2,1.0000,0.0000,0.0000
+"two-point, per line",hermes1,1,32,1 h,179.1,2.3,1.0000,0.0000,0.0000
+"two-point, per line",hermes1,1,32,1 day,227,2.7,1.0000,0.0000,0.0000
+"two-point, per line",hermes1,1,32,30 days,301.7,3.2,1.0000,0.0000,0.0000
+"two-point, per line",hermes1,1,32,1 year,372,3.7,1.0000,0.0000,0.0000
+"two-point, per line",hermes1,1,64,0,1386,3.3,1.0000,0.0001,0.0000
+"two-point, per line",hermes1,1,64,1 h,1523,3.5,1.0000,0.0002,0.0000
+"two-point, per line",hermes1,1,64,1 day,1739,4.1,1.0000,0.0004,0.0000
+"two-point, per line",hermes1,1,64,30 days,2040,4.8,1.0000,0.0009,0.0000
+"two-point, per line",hermes1,1,64,1 year,2294,5,1.0000,0.0016,0.0000
+"two-point, per line",hermes1,2,4,0,2.162,0.71,0.3911,0.0000,0.0000
+"two-point, per line",hermes1,2,4,1 h,2.162,0.71,0.3643,0.0000,0.0000
+"two-point, per line",hermes1,2,4,1 day,2.57,0.77,0.5021,0.0000,0.0000
+"two-point, per line",hermes1,2,4,30 days,4.799,0.97,0.8521,0.0000,0.0000
+"two-point, per line",hermes1,2,4,1 year,5.522,0.93,0.9342,0.0000,0.0000
+"two-point, per line",hermes1,2,8,0,50.22,3,1.0000,0.0007,0.0000
+"two-point, per line",hermes1,2,8,1 h,52.64,2.7,1.0000,0.0001,0.0000
+"two-point, per line",hermes1,2,8,1 day,67.1,2.5,1.0000,0.0002,0.0000
+"two-point, per line",hermes1,2,8,30 days,92.11,2.7,1.0000,0.0014,0.0000
+"two-point, per line",hermes1,2,8,1 year,113.4,2.9,1.0000,0.0035,0.0000
+"two-point, per line",hermes1,2,16,0,328.4,2.8,1.0000,0.0084,0.0000
+"two-point, per line",hermes1,2,16,1 h,343.7,3,1.0000,0.0094,0.0000
+"two-point, per line",hermes1,2,16,1 day,399.8,3.2,1.0000,0.0170,0.0001
+"two-point, per line",hermes1,2,16,30 days,477.5,3.3,1.0000,0.0358,0.0002
+"two-point, per line",hermes1,2,16,1 year,533.8,3.3,1.0000,0.0569,0.0007
+"two-point, per line",hermes1,2,32,0,1217,3.1,1.0000,0.0628,0.0010
+"two-point, per line",hermes1,2,32,1 h,1250,3,1.0000,0.0686,0.0012
+"two-point, per line",hermes1,2,32,1 day,1365,3,1.0000,0.1000,0.0030
+"two-point, per line",hermes1,2,32,30 days,1515,2.5,1.0000,0.1549,0.0095
+"two-point, per line",hermes1,2,32,1 year,1616,2.4,1.0000,0.2005,0.0188
+"two-point, per line",hermes1,2,64,0,3403,2.4,1.0000,0.2088,0.0213
+"two-point, per line",hermes1,2,64,1 h,3457,2.3,1.0000,0.2208,0.0242
+"two-point, per line",hermes1,2,64,1 day,3641,2,1.0000,0.2706,0.0400
+"two-point, per line",hermes1,2,64,30 days,3870,2.1,1.0000,0.3395,0.0688
+"two-point, per line",hermes1,2,64,1 year,4024,1.9,1.0000,0.3889,0.0934
+"two-point, per line",hermes2,1,4,0,0,0,0.0000,,
+"two-point, per line",hermes2,1,4,1 h,0,0,0.0000,,
+"two-point, per line",hermes2,1,4,1 day,0,0,0.0000,,
+"two-point, per line",hermes2,1,4,30 days,0,0,0.0000,,
+"two-point, per line",hermes2,1,4,1 year,0,0,0.0000,,
+"two-point, per line",hermes2,1,8,0,0,0,0.0000,,
+"two-point, per line",hermes2,1,8,1 h,0,0,0.0000,,
+"two-point, per line",hermes2,1,8,1 day,0,0,0.0000,,
+"two-point, per line",hermes2,1,8,30 days,0,0,0.0000,,
+"two-point, per line",hermes2,1,8,1 year,0,0,0.0000,,
+"two-point, per line",hermes2,1,16,0,0.01253,0.0055,0.0120,0.0000,0.0000
+"two-point, per line",hermes2,1,16,1 h,0.02848,0.011,0.0277,0.0000,0.0000
+"two-point, per line",hermes2,1,16,1 day,0.09847,0.025,0.0884,0.0000,0.0000
+"two-point, per line",hermes2,1,16,30 days,0.3621,0.071,0.2679,0.0000,0.0000
+"two-point, per line",hermes2,1,16,1 year,0.9046,0.14,0.5127,0.0000,0.0000
+"two-point, per line",hermes2,1,32,0,2.95,0.14,0.9377,0.0000,0.0000
+"two-point, per line",hermes2,1,32,1 h,4.786,0.19,0.9854,0.0000,0.0000
+"two-point, per line",hermes2,1,32,1 day,10.34,0.25,0.9998,0.0000,0.0000
+"two-point, per line",hermes2,1,32,30 days,25.34,0.41,1.0000,0.0000,0.0000
+"two-point, per line",hermes2,1,32,1 year,46.37,0.61,1.0000,0.0000,0.0000
+"two-point, per line",hermes2,1,64,0,146.1,0.8,1.0000,0.0000,0.0000
+"two-point, per line",hermes2,1,64,1 h,192.9,0.99,1.0000,0.0000,0.0000
+"two-point, per line",hermes2,1,64,1 day,300.9,1.4,1.0000,0.0000,0.0000
+"two-point, per line",hermes2,1,64,30 days,500.6,2,1.0000,0.0000,0.0000
+"two-point, per line",hermes2,1,64,1 year,706.1,2.5,1.0000,0.0000,0.0000
+"two-point, per line",hermes2,2,4,0,0.2085,0.21,0.0417,0.0000,0.0000
+"two-point, per line",hermes2,2,4,1 h,0.06006,0.06,0.0322,0.0000,0.0000
+"two-point, per line",hermes2,2,4,1 day,0.2005,0.15,0.0750,0.0000,0.0000
+"two-point, per line",hermes2,2,4,30 days,0.7454,0.3,0.2306,0.0000,0.0000
+"two-point, per line",hermes2,2,4,1 year,1.894,0.38,0.6048,0.0000,0.0000
+"two-point, per line",hermes2,2,8,0,5.145,0.47,0.9738,0.0000,0.0000
+"two-point, per line",hermes2,2,8,1 h,7.201,0.46,0.9922,0.0000,0.0000
+"two-point, per line",hermes2,2,8,1 day,20.51,0.87,1.0000,0.0000,0.0000
+"two-point, per line",hermes2,2,8,30 days,46.24,1.2,1.0000,0.0000,0.0000
+"two-point, per line",hermes2,2,8,1 year,69.25,1.6,1.0000,0.0002,0.0000
+"two-point, per line",hermes2,2,16,0,100,1.8,1.0000,0.0001,0.0000
+"two-point, per line",hermes2,2,16,1 h,124.8,1.6,1.0000,0.0001,0.0000
+"two-point, per line",hermes2,2,16,1 day,210.2,1.8,1.0000,0.0011,0.0000
+"two-point, per line",hermes2,2,16,30 days,322,2,1.0000,0.0086,0.0000
+"two-point, per line",hermes2,2,16,1 year,396.8,2,1.0000,0.0235,0.0000
+"two-point, per line",hermes2,2,32,0,627.6,2.4,1.0000,0.0029,0.0000
+"two-point, per line",hermes2,2,32,1 h,707.8,1.9,1.0000,0.0051,0.0000
+"two-point, per line",hermes2,2,32,1 day,942,1.8,1.0000,0.0227,0.0000
+"two-point, per line",hermes2,2,32,30 days,1199,1.7,1.0000,0.0740,0.0011
+"two-point, per line",hermes2,2,32,1 year,1354,1.9,1.0000,0.1250,0.0051
+"two-point, per line",hermes2,2,64,0,2317,3.4,1.0000,0.0409,0.0003
+"two-point, per line",hermes2,2,64,1 h,2481,2.6,1.0000,0.0567,0.0006
+"two-point, per line",hermes2,2,64,1 day,2917,2.2,1.0000,0.1238,0.0050
+"two-point, per line",hermes2,2,64,30 days,3356,1.7,1.0000,0.2254,0.0255
+"two-point, per line",hermes2,2,64,1 year,3608,1.7,1.0000,0.2962,0.0508
+"two-point, per line",pcmlike,1,4,0,0,0,0.0000,,
+"two-point, per line",pcmlike,1,4,1 h,0,0,0.0000,,
+"two-point, per line",pcmlike,1,4,1 day,0,0,0.0000,,
+"two-point, per line",pcmlike,1,4,30 days,0,0,0.0000,,
+"two-point, per line",pcmlike,1,4,1 year,0,0,0.0000,,
+"two-point, per line",pcmlike,1,8,0,0,0,0.0000,,
+"two-point, per line",pcmlike,1,8,1 h,0,0,0.0000,,
+"two-point, per line",pcmlike,1,8,1 day,0,0,0.0000,,
+"two-point, per line",pcmlike,1,8,30 days,0.01986,0.016,0.0169,0.0000,0.0000
+"two-point, per line",pcmlike,1,8,1 year,0.06087,0.032,0.0493,0.0000,0.0000
+"two-point, per line",pcmlike,1,16,0,0.000651,0.00065,0.0007,0.0000,0.0000
+"two-point, per line",pcmlike,1,16,1 h,0.007161,0.0049,0.0068,0.0000,0.0000
+"two-point, per line",pcmlike,1,16,1 day,0.2054,0.072,0.1493,0.0000,0.0000
+"two-point, per line",pcmlike,1,16,30 days,2.146,0.3,0.7896,0.0000,0.0000
+"two-point, per line",pcmlike,1,16,1 year,8.125,0.52,0.9980,0.0000,0.0000
+"two-point, per line",pcmlike,1,32,0,0.05387,0.0093,0.0513,0.0000,0.0000
+"two-point, per line",pcmlike,1,32,1 h,1.786,0.07,0.8226,0.0000,0.0000
+"two-point, per line",pcmlike,1,32,1 day,17.4,0.34,1.0000,0.0000,0.0000
+"two-point, per line",pcmlike,1,32,30 days,89.65,1.1,1.0000,0.0000,0.0000
+"two-point, per line",pcmlike,1,32,1 year,198.3,1.9,1.0000,0.0000,0.0000
+"two-point, per line",pcmlike,1,64,0,12.22,0.19,1.0000,0.0000,0.0000
+"two-point, per line",pcmlike,1,64,1 h,113.8,0.91,1.0000,0.0000,0.0000
+"two-point, per line",pcmlike,1,64,1 day,425.8,2.1,1.0000,0.0000,0.0000
+"two-point, per line",pcmlike,1,64,30 days,1049,3.2,1.0000,0.0000,0.0000
+"two-point, per line",pcmlike,1,64,1 year,1620,3.6,1.0000,0.0002,0.0000
+"two-point, per line",pcmlike,2,4,0,0,0,0.0000,,
+"two-point, per line",pcmlike,2,4,1 h,0,0,0.0000,,
+"two-point, per line",pcmlike,2,4,1 day,0.4837,0.34,0.0833,0.0000,0.0000
+"two-point, per line",pcmlike,2,4,30 days,1.348,0.52,0.2415,0.0000,0.0000
+"two-point, per line",pcmlike,2,4,1 year,2.361,0.73,0.3662,0.0000,0.0000
+"two-point, per line",pcmlike,2,8,0,0.7409,0.15,0.4235,0.0000,0.0000
+"two-point, per line",pcmlike,2,8,1 h,4.049,0.51,0.9202,0.0000,0.0000
+"two-point, per line",pcmlike,2,8,1 day,10.97,1,0.9993,0.0000,0.0000
+"two-point, per line",pcmlike,2,8,30 days,24.4,1.7,1.0000,0.0000,0.0000
+"two-point, per line",pcmlike,2,8,1 year,35.87,2.1,1.0000,0.0001,0.0000
+"two-point, per line",pcmlike,2,16,0,32.01,0.92,1.0000,0.0000,0.0000
+"two-point, per line",pcmlike,2,16,1 h,73.88,1.4,1.0000,0.0000,0.0000
+"two-point, per line",pcmlike,2,16,1 day,135,1.6,1.0000,0.0002,0.0000
+"two-point, per line",pcmlike,2,16,30 days,218.7,2,1.0000,0.0024,0.0000
+"two-point, per line",pcmlike,2,16,1 year,282.4,2.6,1.0000,0.0070,0.0000
+"two-point, per line",pcmlike,2,32,0,340.1,1.9,1.0000,0.0001,0.0000
+"two-point, per line",pcmlike,2,32,1 h,532.9,2.8,1.0000,0.0016,0.0000
+"two-point, per line",pcmlike,2,32,1 day,734.9,3.3,1.0000,0.0080,0.0000
+"two-point, per line",pcmlike,2,32,30 days,958.8,3.6,1.0000,0.0271,0.0001
+"two-point, per line",pcmlike,2,32,1 year,1112,3.4,1.0000,0.0516,0.0007
+"two-point, per line",pcmlike,2,64,0,1628,2.7,1.0000,0.0080,0.0000
+"two-point, per line",pcmlike,2,64,1 h,2095,3.4,1.0000,0.0284,0.0001
+"two-point, per line",pcmlike,2,64,1 day,2517,3.5,1.0000,0.0670,0.0010
+"two-point, per line",pcmlike,2,64,30 days,2940,3.1,1.0000,0.1307,0.0061
+"two-point, per line",pcmlike,2,64,1 year,3209,3.1,1.0000,0.1848,0.0154
+"two-point, 32 reference cells",hermes1,1,4,0,0.5207,0.32,0.1291,0.0000,0.0000
+"two-point, 32 reference cells",hermes1,1,4,1 h,0.6398,0.33,0.1759,0.0000,0.0000
+"two-point, 32 reference cells",hermes1,1,4,1 day,1.266,0.43,0.3115,0.0000,0.0000
+"two-point, 32 reference cells",hermes1,1,4,30 days,2.278,0.51,0.5218,0.0000,0.0000
+"two-point, 32 reference cells",hermes1,1,4,1 year,3.035,0.59,0.6421,0.0000,0.0000
+"two-point, 32 reference cells",hermes1,1,8,0,14.57,2,0.9779,0.0000,0.0000
+"two-point, 32 reference cells",hermes1,1,8,1 h,16.92,2.1,0.9928,0.0000,0.0000
+"two-point, 32 reference cells",hermes1,1,8,1 day,20.13,2.4,0.9971,0.0000,0.0000
+"two-point, 32 reference cells",hermes1,1,8,30 days,25.89,2.6,1.0000,0.0000,0.0000
+"two-point, 32 reference cells",hermes1,1,8,1 year,31.54,2.7,1.0000,0.0000,0.0000
+"two-point, 32 reference cells",hermes1,1,16,0,122.7,11,1.0000,0.0001,0.0000
+"two-point, 32 reference cells",hermes1,1,16,1 h,140.3,11,1.0000,0.0002,0.0000
+"two-point, 32 reference cells",hermes1,1,16,1 day,168.3,12,1.0000,0.0004,0.0000
+"two-point, 32 reference cells",hermes1,1,16,30 days,208,13,1.0000,0.0006,0.0000
+"two-point, 32 reference cells",hermes1,1,16,1 year,244.9,14,1.0000,0.0010,0.0000
+"two-point, 32 reference cells",hermes1,1,32,0,921.1,74,1.0000,0.0041,0.0000
+"two-point, 32 reference cells",hermes1,1,32,1 h,977.3,72,1.0000,0.0048,0.0000
+"two-point, 32 reference cells",hermes1,1,32,1 day,1069,70,1.0000,0.0062,0.0001
+"two-point, 32 reference cells",hermes1,1,32,30 days,1197,67,1.0000,0.0088,0.0001
+"two-point, 32 reference cells",hermes1,1,32,1 year,1308,65,1.0000,0.0118,0.0002
+"two-point, 32 reference cells",hermes1,1,64,0,3869,2.1e+02,1.0000,0.0275,0.0003
+"two-point, 32 reference cells",hermes1,1,64,1 h,4030,2.1e+02,1.0000,0.0324,0.0004
+"two-point, 32 reference cells",hermes1,1,64,1 day,4261,2e+02,1.0000,0.0407,0.0006
+"two-point, 32 reference cells",hermes1,1,64,30 days,4559,1.9e+02,1.0000,0.0539,0.0010
+"two-point, 32 reference cells",hermes1,1,64,1 year,4800,1.8e+02,1.0000,0.0668,0.0016
+"two-point, 32 reference cells",hermes1,2,4,0,24.67,2.5,0.9998,0.0108,0.0000
+"two-point, 32 reference cells",hermes1,2,4,1 h,33.93,2.7,0.9980,0.0155,0.0000
+"two-point, 32 reference cells",hermes1,2,4,1 day,53.6,2.5,1.0000,0.0123,0.0000
+"two-point, 32 reference cells",hermes1,2,4,30 days,76.52,2.7,1.0000,0.0216,0.0000
+"two-point, 32 reference cells",hermes1,2,4,1 year,92.96,2.3,1.0000,0.0374,0.0000
+"two-point, 32 reference cells",hermes1,2,8,0,149.5,4.2,1.0000,0.0266,0.0007
+"two-point, 32 reference cells",hermes1,2,8,1 h,202.5,5.2,1.0000,0.0358,0.0002
+"two-point, 32 reference cells",hermes1,2,8,1 day,298.9,5.4,1.0000,0.0799,0.0018
+"two-point, 32 reference cells",hermes1,2,8,30 days,374.6,4.5,1.0000,0.1715,0.0098
+"two-point, 32 reference cells",hermes1,2,8,1 year,406.9,3.9,1.0000,0.2546,0.0232
+"two-point, 32 reference cells",hermes1,2,16,0,576.7,7.6,1.0000,0.0893,0.0045
+"two-point, 32 reference cells",hermes1,2,16,1 h,731,13,1.0000,0.1431,0.0093
+"two-point, 32 reference cells",hermes1,2,16,1 day,969.2,10,1.0000,0.3103,0.0435
+"two-point, 32 reference cells",hermes1,2,16,30 days,1095,6.3,1.0000,0.5086,0.1264
+"two-point, 32 reference cells",hermes1,2,16,1 year,1139,5,1.0000,0.6163,0.1967
+"two-point, 32 reference cells",hermes1,2,32,0,1699,25,1.0000,0.2433,0.0354
+"two-point, 32 reference cells",hermes1,2,32,1 h,2229,39,1.0000,0.4716,0.1210
+"two-point, 32 reference cells",hermes1,2,32,1 day,2583,17,1.0000,0.7586,0.3083
+"two-point, 32 reference cells",hermes1,2,32,30 days,2675,8,1.0000,0.8886,0.4713
+"two-point, 32 reference cells",hermes1,2,32,1 year,2698,5.8,1.0000,0.9217,0.5471
+"two-point, 32 reference cells",hermes1,2,64,0,4236,40,1.0000,0.4520,0.1282
+"two-point, 32 reference cells",hermes1,2,64,1 h,5250,58,1.0000,0.7846,0.3639
+"two-point, 32 reference cells",hermes1,2,64,1 day,5602,10,1.0000,0.9538,0.6250
+"two-point, 32 reference cells",hermes1,2,64,30 days,5647,2.6,1.0000,0.9792,0.7442
+"two-point, 32 reference cells",hermes1,2,64,1 year,5655,1.9,1.0000,0.9830,0.7776
+"two-point, 32 reference cells",hermes2,1,4,0,0,0,0.0000,,
+"two-point, 32 reference cells",hermes2,1,4,1 h,0,0,0.0000,,
+"two-point, 32 reference cells",hermes2,1,4,1 day,0,0,0.0000,,
+"two-point, 32 reference cells",hermes2,1,4,30 days,0,0,0.0000,,
+"two-point, 32 reference cells",hermes2,1,4,1 year,0,0,0.0000,,
+"two-point, 32 reference cells",hermes2,1,8,0,0.193,0.094,0.1217,0.0000,0.0000
+"two-point, 32 reference cells",hermes2,1,8,1 h,0.2996,0.14,0.1611,0.0000,0.0000
+"two-point, 32 reference cells",hermes2,1,8,1 day,0.6475,0.24,0.2777,0.0000,0.0000
+"two-point, 32 reference cells",hermes2,1,8,30 days,1.642,0.41,0.5203,0.0000,0.0000
+"two-point, 32 reference cells",hermes2,1,8,1 year,3.677,0.53,0.8283,0.0000,0.0000
+"two-point, 32 reference cells",hermes2,1,16,0,6.958,0.9,0.9290,0.0000,0.0000
+"two-point, 32 reference cells",hermes2,1,16,1 h,9.221,1.2,0.9684,0.0000,0.0000
+"two-point, 32 reference cells",hermes2,1,16,1 day,16.06,1.9,0.9985,0.0000,0.0000
+"two-point, 32 reference cells",hermes2,1,16,30 days,31.1,3.1,1.0000,0.0000,0.0000
+"two-point, 32 reference cells",hermes2,1,16,1 year,48.06,4.3,1.0000,0.0000,0.0000
+"two-point, 32 reference cells",hermes2,1,32,0,126.9,11,1.0000,0.0000,0.0000
+"two-point, 32 reference cells",hermes2,1,32,1 h,147.5,11,1.0000,0.0000,0.0000
+"two-point, 32 reference cells",hermes2,1,32,1 day,200.5,12,1.0000,0.0000,0.0000
+"two-point, 32 reference cells",hermes2,1,32,30 days,300.2,14,1.0000,0.0000,0.0000
+"two-point, 32 reference cells",hermes2,1,32,1 year,400.8,16,1.0000,0.0001,0.0000
+"two-point, 32 reference cells",hermes2,1,64,0,1397,1.3e+02,1.0000,0.0003,0.0000
+"two-point, 32 reference cells",hermes2,1,64,1 h,1576,1.4e+02,1.0000,0.0005,0.0000
+"two-point, 32 reference cells",hermes2,1,64,1 day,1914,1.4e+02,1.0000,0.0011,0.0000
+"two-point, 32 reference cells",hermes2,1,64,30 days,2391,1.4e+02,1.0000,0.0027,0.0000
+"two-point, 32 reference cells",hermes2,1,64,1 year,2783,1.4e+02,1.0000,0.0052,0.0000
+"two-point, 32 reference cells",hermes2,2,4,0,5.818,1.1,0.8211,0.0000,0.0000
+"two-point, 32 reference cells",hermes2,2,4,1 h,11.47,1.4,0.9128,0.0000,0.0000
+"two-point, 32 reference cells",hermes2,2,4,1 day,34.07,1.8,1.0000,0.0000,0.0000
+"two-point, 32 reference cells",hermes2,2,4,30 days,60.44,2.3,1.0000,0.0064,0.0000
+"two-point, 32 reference cells",hermes2,2,4,1 year,77.76,2.2,1.0000,0.0237,0.0000
+"two-point, 32 reference cells",hermes2,2,8,0,56.88,2.5,1.0000,0.0001,0.0000
+"two-point, 32 reference cells",hermes2,2,8,1 h,109.7,5.4,1.0000,0.0028,0.0000
+"two-point, 32 reference cells",hermes2,2,8,1 day,240.2,5.9,1.0000,0.0226,0.0001
+"two-point, 32 reference cells",hermes2,2,8,30 days,336,4,1.0000,0.1010,0.0019
+"two-point, 32 reference cells",hermes2,2,8,1 year,374.6,3.1,1.0000,0.1878,0.0075
+"two-point, 32 reference cells",hermes2,2,16,0,317.2,10,1.0000,0.0117,0.0000
+"two-point, 32 reference cells",hermes2,2,16,1 h,581.8,19,1.0000,0.0438,0.0005
+"two-point, 32 reference cells",hermes2,2,16,1 day,951,12,1.0000,0.2149,0.0137
+"two-point, 32 reference cells",hermes2,2,16,30 days,1087,5.4,1.0000,0.4812,0.0908
+"two-point, 32 reference cells",hermes2,2,16,1 year,1126,4.2,1.0000,0.6154,0.1778
+"two-point, 32 reference cells",hermes2,2,32,0,1185,15,1.0000,0.0658,0.0016
+"two-point, 32 reference cells",hermes2,2,32,1 h,2114,45,1.0000,0.2948,0.0335
+"two-point, 32 reference cells",hermes2,2,32,1 day,2582,11,1.0000,0.7298,0.2513
+"two-point, 32 reference cells",hermes2,2,32,30 days,2654,3.9,1.0000,0.8945,0.4530
+"two-point, 32 reference cells",hermes2,2,32,1 year,2671,3.1,1.0000,0.9272,0.5325
+"two-point, 32 reference cells",hermes2,2,64,0,3496,97,1.0000,0.2445,0.0357
+"two-point, 32 reference cells",hermes2,2,64,1 h,5397,41,1.0000,0.7771,0.3086
+"two-point, 32 reference cells",hermes2,2,64,1 day,5616,4.8,1.0000,0.9698,0.6246
+"two-point, 32 reference cells",hermes2,2,64,30 days,5631,3.8,1.0000,0.9799,0.7537
+"two-point, 32 reference cells",hermes2,2,64,1 year,5637,3.4,1.0000,0.9812,0.7769
+"two-point, 32 reference cells",pcmlike,1,4,0,0,0,0.0000,,
+"two-point, 32 reference cells",pcmlike,1,4,1 h,0,0,0.0000,,
+"two-point, 32 reference cells",pcmlike,1,4,1 day,0,0,0.0000,,
+"two-point, 32 reference cells",pcmlike,1,4,30 days,0.2368,0.15,0.1011,0.0000,0.0000
+"two-point, 32 reference cells",pcmlike,1,4,1 year,0.5269,0.3,0.1486,0.0000,0.0000
+"two-point, 32 reference cells",pcmlike,1,8,0,0.002604,0.0026,0.0026,0.0000,0.0000
+"two-point, 32 reference cells",pcmlike,1,8,1 h,0.1281,0.068,0.0838,0.0000,0.0000
+"two-point, 32 reference cells",pcmlike,1,8,1 day,1.561,0.41,0.4723,0.0000,0.0000
+"two-point, 32 reference cells",pcmlike,1,8,30 days,6.696,1.2,0.9250,0.0000,0.0000
+"two-point, 32 reference cells",pcmlike,1,8,1 year,14.76,1.9,0.9967,0.0000,0.0000
+"two-point, 32 reference cells",pcmlike,1,16,0,0.3792,0.11,0.2427,0.0000,0.0000
+"two-point, 32 reference cells",pcmlike,1,16,1 h,5.965,1.3,0.8690,0.0000,0.0000
+"two-point, 32 reference cells",pcmlike,1,16,1 day,28.37,4,1.0000,0.0000,0.0000
+"two-point, 32 reference cells",pcmlike,1,16,30 days,86.48,8.1,1.0000,0.0001,0.0000
+"two-point, 32 reference cells",pcmlike,1,16,1 year,151.9,11,1.0000,0.0008,0.0000
+"two-point, 32 reference cells",pcmlike,1,32,0,25.01,5,1.0000,0.0000,0.0000
+"two-point, 32 reference cells",pcmlike,1,32,1 h,130.8,20,1.0000,0.0000,0.0000
+"two-point, 32 reference cells",pcmlike,1,32,1 day,353.2,39,1.0000,0.0002,0.0000
+"two-point, 32 reference cells",pcmlike,1,32,30 days,719.8,56,1.0000,0.0010,0.0000
+"two-point, 32 reference cells",pcmlike,1,32,1 year,1023,64,1.0000,0.0032,0.0000
+"two-point, 32 reference cells",pcmlike,1,64,0,595.8,92,1.0000,0.0000,0.0000
+"two-point, 32 reference cells",pcmlike,1,64,1 h,1424,1.4e+02,1.0000,0.0003,0.0000
+"two-point, 32 reference cells",pcmlike,1,64,1 day,2376,1.8e+02,1.0000,0.0032,0.0000
+"two-point, 32 reference cells",pcmlike,1,64,30 days,3434,1.9e+02,1.0000,0.0168,0.0002
+"two-point, 32 reference cells",pcmlike,1,64,1 year,4139,1.9e+02,1.0000,0.0377,0.0006
+"two-point, 32 reference cells",pcmlike,2,4,0,1.104,0.32,0.3537,0.0000,0.0000
+"two-point, 32 reference cells",pcmlike,2,4,1 h,3.533,0.68,0.6919,0.0000,0.0000
+"two-point, 32 reference cells",pcmlike,2,4,1 day,9.591,1.2,0.8706,0.0000,0.0000
+"two-point, 32 reference cells",pcmlike,2,4,30 days,17.48,1.7,0.9577,0.0000,0.0000
+"two-point, 32 reference cells",pcmlike,2,4,1 year,23.56,2.1,0.9998,0.0100,0.0000
+"two-point, 32 reference cells",pcmlike,2,8,0,21.15,1.5,1.0000,0.0000,0.0000
+"two-point, 32 reference cells",pcmlike,2,8,1 h,40.39,2.3,1.0000,0.0006,0.0000
+"two-point, 32 reference cells",pcmlike,2,8,1 day,66.17,3.2,1.0000,0.0040,0.0000
+"two-point, 32 reference cells",pcmlike,2,8,30 days,101.6,3.8,1.0000,0.0140,0.0000
+"two-point, 32 reference cells",pcmlike,2,8,1 year,129.3,4,1.0000,0.0255,0.0000
+"two-point, 32 reference cells",pcmlike,2,16,0,177.6,6.7,1.0000,0.0025,0.0000
+"two-point, 32 reference cells",pcmlike,2,16,1 h,278.1,7.6,1.0000,0.0073,0.0000
+"two-point, 32 reference cells",pcmlike,2,16,1 day,374.4,9.2,1.0000,0.0224,0.0002
+"two-point, 32 reference cells",pcmlike,2,16,30 days,477.1,10,1.0000,0.0554,0.0012
+"two-point, 32 reference cells",pcmlike,2,16,1 year,545.3,11,1.0000,0.0870,0.0037
+"two-point, 32 reference cells",pcmlike,2,32,0,845.9,18,1.0000,0.0179,0.0001
+"two-point, 32 reference cells",pcmlike,2,32,1 h,1084,21,1.0000,0.0508,0.0011
+"two-point, 32 reference cells",pcmlike,2,32,1 day,1292,22,1.0000,0.1017,0.0053
+"two-point, 32 reference cells",pcmlike,2,32,30 days,1495,23,1.0000,0.1738,0.0179
+"two-point, 32 reference cells",pcmlike,2,32,1 year,1624,22,1.0000,0.2285,0.0333
+"two-point, 32 reference cells",pcmlike,2,64,0,2954,77,1.0000,0.1242,0.0058
+"two-point, 32 reference cells",pcmlike,2,64,1 h,3403,76,1.0000,0.2202,0.0243
+"two-point, 32 reference cells",pcmlike,2,64,1 day,3734,72,1.0000,0.3098,0.0561
+"two-point, 32 reference cells",pcmlike,2,64,30 days,4031,65,1.0000,0.4016,0.1013
+"two-point, 32 reference cells",pcmlike,2,64,1 year,4209,60,1.0000,0.4597,0.1354
+per level,hermes1,1,4,0,0.555,0.33,0.1219,0.0000,0.0000
+per level,hermes1,1,4,1 h,0.7767,0.4,0.1587,0.0000,0.0000
+per level,hermes1,1,4,1 day,0.9019,0.45,0.1626,0.0000,0.0000
+per level,hermes1,1,4,30 days,2.054,0.59,0.3893,0.0000,0.0000
+per level,hermes1,1,4,1 year,2.641,0.62,0.5469,0.0000,0.0000
+per level,hermes1,1,8,0,9.198,1,0.9469,0.0000,0.0000
+per level,hermes1,1,8,1 h,11.49,1.2,0.9549,0.0000,0.0000
+per level,hermes1,1,8,1 day,14.26,1.5,0.9484,0.0000,0.0000
+per level,hermes1,1,8,30 days,19.07,1.7,0.9919,0.0000,0.0000
+per level,hermes1,1,8,1 year,24.13,1.8,0.9998,0.0000,0.0000
+per level,hermes1,1,16,0,90.68,2.7,1.0000,0.0000,0.0000
+per level,hermes1,1,16,1 h,105.1,3.3,1.0000,0.0002,0.0000
+per level,hermes1,1,16,1 day,127.8,4.1,1.0000,0.0003,0.0000
+per level,hermes1,1,16,30 days,162.8,5,1.0000,0.0005,0.0000
+per level,hermes1,1,16,1 year,194.6,5.6,1.0000,0.0008,0.0000
+per level,hermes1,1,32,0,663.8,6.3,1.0000,0.0008,0.0000
+per level,hermes1,1,32,1 h,725.8,6.3,1.0000,0.0011,0.0000
+per level,hermes1,1,32,1 day,824.9,6.7,1.0000,0.0016,0.0000
+per level,hermes1,1,32,30 days,962.5,7.2,1.0000,0.0027,0.0000
+per level,hermes1,1,32,1 year,1080,7.5,1.0000,0.0039,0.0000
+per level,hermes1,1,64,0,3009,12,1.0000,0.0084,0.0000
+per level,hermes1,1,64,1 h,3177,13,1.0000,0.0107,0.0001
+per level,hermes1,1,64,1 day,3428,13,1.0000,0.0151,0.0001
+per level,hermes1,1,64,30 days,3761,14,1.0000,0.0227,0.0002
+per level,hermes1,1,64,1 year,4030,14,1.0000,0.0306,0.0004
+per level,hermes1,2,4,0,24.92,2.5,0.9998,0.0189,0.0000
+per level,hermes1,2,4,1 h,24.26,2.4,1.0000,0.0217,0.0000
+per level,hermes1,2,4,1 day,24.19,2.1,1.0000,0.0310,0.0000
+per level,hermes1,2,4,30 days,25.7,1.9,1.0000,0.0359,0.0000
+per level,hermes1,2,4,1 year,26.04,2,1.0000,0.0442,0.0000
+per level,hermes1,2,8,0,144.2,4.1,1.0000,0.0225,0.0003
+per level,hermes1,2,8,1 h,136.5,3.8,1.0000,0.0240,0.0001
+per level,hermes1,2,8,1 day,134.6,3.7,1.0000,0.0271,0.0001
+per level,hermes1,2,8,30 days,137.6,3.8,1.0000,0.0321,0.0002
+per level,hermes1,2,8,1 year,143.4,3.4,1.0000,0.0363,0.0006
+per level,hermes1,2,16,0,560.4,5.1,1.0000,0.0764,0.0026
+per level,hermes1,2,16,1 h,539.4,5.1,1.0000,0.0729,0.0020
+per level,hermes1,2,16,1 day,533.4,5.1,1.0000,0.0772,0.0025
+per level,hermes1,2,16,30 days,539.9,5.6,1.0000,0.0891,0.0041
+per level,hermes1,2,16,1 year,550.3,5.7,1.0000,0.1002,0.0059
+per level,hermes1,2,32,0,1621,5.1,1.0000,0.2011,0.0220
+per level,hermes1,2,32,1 h,1580,5.5,1.0000,0.1913,0.0199
+per level,hermes1,2,32,1 day,1565,6.1,1.0000,0.1947,0.0208
+per level,hermes1,2,32,30 days,1573,6.6,1.0000,0.2097,0.0247
+per level,hermes1,2,32,1 year,1587,6.7,1.0000,0.2244,0.0290
+per level,hermes1,2,64,0,4026,6.4,1.0000,0.3822,0.0898
+per level,hermes1,2,64,1 h,3957,6.5,1.0000,0.3678,0.0836
+per level,hermes1,2,64,1 day,3928,6.8,1.0000,0.3679,0.0846
+per level,hermes1,2,64,30 days,3929,6.7,1.0000,0.3798,0.0912
+per level,hermes1,2,64,1 year,3945,6.4,1.0000,0.3937,0.0989
+per level,hermes2,1,4,0,0,0,0.0000,,
+per level,hermes2,1,4,1 h,0,0,0.0000,,
+per level,hermes2,1,4,1 day,0,0,0.0000,,
+per level,hermes2,1,4,30 days,0,0,0.0000,,
+per level,hermes2,1,4,1 year,0,0,0.0000,,
+per level,hermes2,1,8,0,0.09001,0.047,0.0693,0.0000,0.0000
+per level,hermes2,1,8,1 h,0.1569,0.076,0.1021,0.0000,0.0000
+per level,hermes2,1,8,1 day,0.402,0.16,0.2025,0.0000,0.0000
+per level,hermes2,1,8,30 days,1.167,0.26,0.4863,0.0000,0.0000
+per level,hermes2,1,8,1 year,2.352,0.33,0.7619,0.0000,0.0000
+per level,hermes2,1,16,0,4.3,0.63,0.8895,0.0000,0.0000
+per level,hermes2,1,16,1 h,5.877,0.82,0.9219,0.0000,0.0000
+per level,hermes2,1,16,1 day,10.18,1.2,0.9801,0.0000,0.0000
+per level,hermes2,1,16,30 days,20.44,1.7,0.9998,0.0000,0.0000
+per level,hermes2,1,16,1 year,33.1,2.1,1.0000,0.0000,0.0000
+per level,hermes2,1,32,0,82.08,1.9,1.0000,0.0000,0.0000
+per level,hermes2,1,32,1 h,105,2.2,1.0000,0.0000,0.0000
+per level,hermes2,1,32,1 day,156.3,2.8,1.0000,0.0000,0.0000
+per level,hermes2,1,32,30 days,248.7,3.9,1.0000,0.0000,0.0000
+per level,hermes2,1,32,1 year,341.8,4.9,1.0000,0.0001,0.0000
+per level,hermes2,1,64,0,850.7,7.5,1.0000,0.0000,0.0000
+per level,hermes2,1,64,1 h,988.9,7.8,1.0000,0.0000,0.0000
+per level,hermes2,1,64,1 day,1262,8.4,1.0000,0.0001,0.0000
+per level,hermes2,1,64,30 days,1673,9,1.0000,0.0005,0.0000
+per level,hermes2,1,64,1 year,2027,9.2,1.0000,0.0012,0.0000
+per level,hermes2,2,4,0,5.28,1.1,0.7017,0.0000,0.0000
+per level,hermes2,2,4,1 h,5.586,1.2,0.7093,0.0000,0.0000
+per level,hermes2,2,4,1 day,6.584,1.2,0.7585,0.0000,0.0000
+per level,hermes2,2,4,30 days,9.449,1.2,0.9543,0.0000,0.0000
+per level,hermes2,2,4,1 year,12.3,1.2,0.9993,0.0000,0.0000
+per level,hermes2,2,8,0,53.69,2.4,1.0000,0.0000,0.0000
+per level,hermes2,2,8,1 h,50.8,2.2,1.0000,0.0000,0.0000
+per level,hermes2,2,8,1 day,51.82,2,1.0000,0.0000,0.0000
+per level,hermes2,2,8,30 days,58.99,2.5,1.0000,0.0000,0.0000
+per level,hermes2,2,8,1 year,67.48,2.7,1.0000,0.0019,0.0000
+per level,hermes2,2,16,0,288.7,5.2,1.0000,0.0069,0.0000
+per level,hermes2,2,16,1 h,277.4,5.1,1.0000,0.0070,0.0000
+per level,hermes2,2,16,1 day,285.5,4.8,1.0000,0.0096,0.0000
+per level,hermes2,2,16,30 days,311.6,4.8,1.0000,0.0161,0.0001
+per level,hermes2,2,16,1 year,334.9,4.5,1.0000,0.0240,0.0002
+per level,hermes2,2,32,0,1092,6.2,1.0000,0.0449,0.0005
+per level,hermes2,2,32,1 h,1061,6.8,1.0000,0.0435,0.0004
+per level,hermes2,2,32,1 day,1072,7,1.0000,0.0503,0.0006
+per level,hermes2,2,32,30 days,1117,7.1,1.0000,0.0657,0.0013
+per level,hermes2,2,32,1 year,1160,6.7,1.0000,0.0812,0.0023
+per level,hermes2,2,64,0,3165,8.5,1.0000,0.1558,0.0105
+per level,hermes2,2,64,1 h,3103,8.4,1.0000,0.1506,0.0097
+per level,hermes2,2,64,1 day,3109,8.6,1.0000,0.1617,0.0117
+per level,hermes2,2,64,30 days,3175,8.9,1.0000,0.1879,0.0172
+per level,hermes2,2,64,1 year,3241,9.1,1.0000,0.2126,0.0232
+per level,pcmlike,1,4,0,0,0,0.0000,,
+per level,pcmlike,1,4,1 h,0,0,0.0000,,
+per level,pcmlike,1,4,1 day,0,0,0.0000,,
+per level,pcmlike,1,4,30 days,0.2204,0.14,0.0988,0.0000,0.0000
+per level,pcmlike,1,4,1 year,0.3934,0.2,0.1486,0.0000,0.0000
+per level,pcmlike,1,8,0,0,0,0.0000,,
+per level,pcmlike,1,8,1 h,0.07731,0.077,0.0376,0.0000,0.0000
+per level,pcmlike,1,8,1 day,0.7118,0.22,0.3421,0.0000,0.0000
+per level,pcmlike,1,8,30 days,4.791,0.58,0.9320,0.0000,0.0000
+per level,pcmlike,1,8,1 year,11.35,1.1,0.9969,0.0000,0.0000
+per level,pcmlike,1,16,0,0.1694,0.058,0.1328,0.0000,0.0000
+per level,pcmlike,1,16,1 h,2.782,0.32,0.8389,0.0000,0.0000
+per level,pcmlike,1,16,1 day,16.41,1,0.9998,0.0000,0.0000
+per level,pcmlike,1,16,30 days,57.69,2.1,1.0000,0.0000,0.0000
+per level,pcmlike,1,16,1 year,111.3,3.2,1.0000,0.0000,0.0000
+per level,pcmlike,1,32,0,9.313,0.56,0.9989,0.0000,0.0000
+per level,pcmlike,1,32,1 h,63.44,2.2,1.0000,0.0000,0.0000
+per level,pcmlike,1,32,1 day,208.7,4.8,1.0000,0.0000,0.0000
+per level,pcmlike,1,32,30 days,491.7,7.4,1.0000,0.0002,0.0000
+per level,pcmlike,1,32,1 year,750,9.1,1.0000,0.0011,0.0000
+per level,pcmlike,1,64,0,232.7,3.4,1.0000,0.0000,0.0000
+per level,pcmlike,1,64,1 h,752,5.5,1.0000,0.0000,0.0000
+per level,pcmlike,1,64,1 day,1540,7.8,1.0000,0.0005,0.0000
+per level,pcmlike,1,64,30 days,2553,10,1.0000,0.0044,0.0000
+per level,pcmlike,1,64,1 year,3277,11,1.0000,0.0128,0.0001
+per level,pcmlike,2,4,0,0.8986,0.29,0.3050,0.0000,0.0000
+per level,pcmlike,2,4,1 h,3.279,0.56,0.7521,0.0000,0.0000
+per level,pcmlike,2,4,1 day,9.843,1.2,0.9061,0.0000,0.0000
+per level,pcmlike,2,4,30 days,16.98,1.5,0.9933,0.0000,0.0000
+per level,pcmlike,2,4,1 year,22.61,1.7,0.9998,0.0059,0.0000
+per level,pcmlike,2,8,0,19.45,1.4,0.9982,0.0000,0.0000
+per level,pcmlike,2,8,1 h,37.9,2,1.0000,0.0011,0.0000
+per level,pcmlike,2,8,1 day,63.66,2.8,1.0000,0.0029,0.0000
+per level,pcmlike,2,8,30 days,97.73,3.4,1.0000,0.0135,0.0000
+per level,pcmlike,2,8,1 year,123.8,3.8,1.0000,0.0235,0.0000
+per level,pcmlike,2,16,0,161,4.4,1.0000,0.0011,0.0000
+per level,pcmlike,2,16,1 h,251.3,5.7,1.0000,0.0047,0.0000
+per level,pcmlike,2,16,1 day,344,6.1,1.0000,0.0165,0.0000
+per level,pcmlike,2,16,30 days,446.6,6.2,1.0000,0.0425,0.0008
+per level,pcmlike,2,16,1 year,515.9,6.1,1.0000,0.0701,0.0027
+per level,pcmlike,2,32,0,757.5,7,1.0000,0.0106,0.0000
+per level,pcmlike,2,32,1 h,984,7.9,1.0000,0.0331,0.0004
+per level,pcmlike,2,32,1 day,1188,7.8,1.0000,0.0714,0.0022
+per level,pcmlike,2,32,30 days,1395,7.1,1.0000,0.1317,0.0089
+per level,pcmlike,2,32,1 year,1527,6.6,1.0000,0.1818,0.0188
+per level,pcmlike,2,64,0,2546,7.5,1.0000,0.0676,0.0013
+per level,pcmlike,2,64,1 h,2966,7.6,1.0000,0.1297,0.0068
+per level,pcmlike,2,64,1 day,3323,7.2,1.0000,0.2039,0.0212
+per level,pcmlike,2,64,30 days,3667,6.6,1.0000,0.2924,0.0503
+per level,pcmlike,2,64,1 year,3878,6.4,1.0000,0.3540,0.0774

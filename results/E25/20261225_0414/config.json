@@ -1,0 +1,105 @@
+{
+  "config": {
+    "A_BATCH": 256,
+    "A_INSTANCES": 24,
+    "A_ROWS_OTHER": [
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "B_BATCH": 2048,
+    "B_CALIBRATIONS": [
+      "two-point, population",
+      "two-point, per line"
+    ],
+    "B_CELL_BITS": 1,
+    "B_INSTANCES": 128,
+    "B_ROWS": [
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "CALIBRATIONS": [
+      "two-point, population",
+      "two-point, per line",
+      "two-point, 32 reference cells",
+      "per level"
+    ],
+    "CALIBRATION_CELLS": 200000,
+    "CELL_BITS": [
+      1,
+      2
+    ],
+    "C_BATCH": 1024,
+    "C_CASES": [
+      [
+        "hermes1",
+        4
+      ],
+      [
+        "hermes2",
+        8
+      ],
+      [
+        "pcmlike",
+        16
+      ]
+    ],
+    "C_INSTANCES": 1536,
+    "MODELS": [
+      "hermes1",
+      "hermes2",
+      "pcmlike"
+    ],
+    "N": 256,
+    "Q": 7681,
+    "REFERENCE_CELLS": 32,
+    "ROWS": [
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256
+    ],
+    "SEED": 2500,
+    "TIMES_S": {
+      "0": 0.0,
+      "1 h": 3600.0,
+      "1 day": 86400.0,
+      "30 days": 2592000.0,
+      "1 year": 31536000.0
+    }
+  },
+  "files": {
+    "experiments/E25/E25_config.py": "924c4e8216df5fa7e097f3089efea8d7c17e473131849a87ac23efd7ad39b9c9",
+    "experiments/E25/E25_g1_aihwkit.py": "1b21d66df503d6b9b2c19e3d68210241a9ad0a981e44ce2e222dade6d838b132",
+    "experiments/E25/E25_measured_devices.py": "a4f5ae56f94476231aeea8d81d50553fa1a95a27e06dc4e8ccbdd4bd793ec954",
+    "src/pcm_ntt/__init__.py": "f1feb4aec5f521835a4885c44179528dc4c7195ad34c5f36967c95ef222551f9",
+    "src/pcm_ntt/alphabet.py": "5a33130e2e9d7e16d2a6c3686ec9c77d8c3c6d9d7507e1f032784acc93416359",
+    "src/pcm_ntt/checker.py": "74b0c17d3d81cc1920cc2dc22fb506abd3ede741c05ea703f9cf4f7d7f368010",
+    "src/pcm_ntt/crossbar.py": "5e49c27bb5f09cbd9280da5eccbee043ec37f60588064f337d785e7f5692b154",
+    "src/pcm_ntt/decoders.py": "ecd7297f33ca4c091e153f716c1254c4849d7ad849780b13da82a1f2e6a11afb",
+    "src/pcm_ntt/devices.py": "a881c3c840664a4dd7401da3af423ff5f2a2f1e8735715c69e07c17347882a43",
+    "src/pcm_ntt/events.py": "268eaae394771d8fa5518f4c43dc658fa9bed08295ea03d97a40557b2bcc5227",
+    "src/pcm_ntt/report.py": "5f58d3dbee98012d4c17681bf0a295e22ab99a7633568127253f291cc8180d56",
+    "src/pcm_ntt/runs.py": "d4260d7b72a810e4133a1df661067e569ad499be441e2bce326c20e038912462",
+    "src/pcm_ntt/stats.py": "52e4a4f192afd02a6706e9257f60155945da71691e1917469f0331d5ef14dd06",
+    "src/pcm_ntt/traces.py": "00e32b5fe40da51c542658b5a712135e2503fea5e87045e31b8fce1e16d59a0e",
+    "src/pcm_ntt/transform.py": "abd6037de1362183457c0ae8cec2b189bebd1cacc9114786106d2469ea09225c",
+    "third_party/aihwkit_1_2_0_noise/base.py": "97d9786715590b03dbea7141e3c1fd15bc96b0445d6d0a28cec5fb8b01bed03a",
+    "third_party/aihwkit_1_2_0_noise/hermes.py": "9f9da7f4d8da6b1457ae04145ef4f69c3e49488261dc75404609002d1388fd99",
+    "third_party/aihwkit_1_2_0_noise/pcm.py": "2d5621763b19e62de96f9a3f42f82da2afb083e380685bbbe21bb48e559ea2cc"
+  },
+  "gates": {
+    "G1_devices_equal_the_source": true,
+    "G2_every_product_wrong_at_2_bits_256_rows": true,
+    "G3_alphabet_where_events_are_few": true,
+    "G4_no_wrong_output_clean": true
+  }
+}

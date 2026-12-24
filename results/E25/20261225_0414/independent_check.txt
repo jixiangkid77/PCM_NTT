@@ -1,0 +1,340 @@
+E25 independent check of 20261225_0414
+A. plan and files
+  parameters of the run against the plan                                                      21 values,       0 differ  ok
+  SHA-256 of the files of the run that are in this tree                                       18 values,       0 differ  ok
+    files of the run not in this tree, not compared: 0
+  plan and the three noise-model files are among them                                          4 values,       0 differ  ok
+  SHA-256 of the noise-model files against MANIFEST.md                                         4 values,       0 differ  ok
+  MANIFEST.md names the source distribution of aihwkit 1.2.0                                   2 values,       0 differ  ok
+  log of the run is present and names the run                                                  2 values,       0 differ  ok
+B. device models: my implementation against the source files
+  constants of the three models (g_max, t0, t_read, programming fit, scales)                  32 values,       0 differ  ok
+  hermes1: programmed, exponent, read at 7 times (19520 cells, shared draws)              175680 values,       0 differ  ok
+    hermes1: bit-identical 165555 of 175680, the others within 1e-12 (order of the operations)
+  hermes1: cells on both sides of each branch or clip point of the fits                        8 values,       0 differ  ok
+  hermes2: programmed, exponent, read at 7 times (19520 cells, shared draws)              175680 values,       0 differ  ok
+    hermes2: bit-identical 165431 of 175680, the others within 1e-12 (order of the operations)
+  hermes2: cells on both sides of each branch or clip point of the fits                        8 values,       0 differ  ok
+  pcmlike: programmed, exponent, read at 7 times (19520 cells, shared draws)              175680 values,       0 differ  ok
+    pcmlike: bit-identical 174385 of 175680, the others within 1e-12 (order of the operations)
+  pcmlike: cells on both sides of each branch or clip point of the fits                       10 values,       0 differ  ok
+  devices.csv: models, every value equal (differ 0)                                            6 values,       0 differ  ok
+    devices.csv compares the experiment's own implementation with the source on its draws; I cannot repeat it without them. Section F tests its outputs instead.
+C. records: shapes and identities
+  names of the arrays against the plan                                                      1980 values,       0 differ  ok
+  shapes of the arrays (instances, times, ...)                                              1980 values,       0 differ  ok
+  K histogram, weight histogram and outcomes each sum to the batch                        174240 values,       0 differ  ok
+  events = sum of k K(k) where the K histogram is not clipped                              58080 values,       0 differ  ok
+  events >= sum of k K(k) where it is clipped (last bin 63+)                               58080 values,       0 differ  ok
+  products without events: K(0) = batch - wrong - right_with_events                        58080 values,       0 differ  ok
+  weight(0) = correct outputs = batch - wrong                                              58080 values,       0 differ  ok
+  one wrong coefficient is always repaired: repaired = weight(1)                           58080 values,       0 differ  ok
+  rejected + silent + wrong repairs = outputs with two or more wrong coefficients          58080 values,       0 differ  ok
+  no false alarm                                                                           58080 values,       0 differ  ok
+  silent (three references) <= silent under s0 <= outputs with 2+ wrong                    58080 values,       0 differ  ok
+  s0 = 0 by weight: bin 0 = weight(0), bin 1 = 0, the rest sum to silent under s0          58080 values,       0 differ  ok
+  s0 = 0 by weight <= weight histogram                                                     58080 values,       0 differ  ok
+  wrong coefficients in the alphabet <= wrong coefficients                                 58080 values,       0 differ  ok
+  outside the alphabet <= over one level <= events                                         58080 values,       0 differ  ok
+  mass sums to the events inside the alphabet                                              58080 values,       0 differ  ok
+  events <= batch x rows x slices x digits                                                 58080 values,       0 differ  ok
+  a product with one event is wrong: wrong >= K(1)                                         58080 values,       0 differ  ok
+  no more wrong coefficients than events: #(weight >= m) <= #(K >= m)                    1132320 values,       0 differ  ok
+  1-bit cells: the records per level equal those of the population                           180 values,       0 differ  ok
+D. tables from the records
+  events.csv: every row and column                                                          6600 values,       0 differ  ok
+  miss.csv: every column but the bootstrap limits                                           4950 values,       0 differ  ok
+  miss.csv: lo and hi at 2.5 % and 97.5 % of my bootstrap over instances (+-0.01)            330 values,       0 differ  ok
+  log, table devices against devices.csv                                                       3 values,       0 differ  ok
+  log, table events against events.csv                                                       660 values,       0 differ  ok
+  log, table miss against miss.csv                                                           165 values,       0 differ  ok
+E. parts against each other (same devices and calibration, independent instances)
+  A against B, B against C: events per product (|z| <= 4, rms 0.97)                          165 values,       0 differ  ok
+  A against B, B against C: share of wrong products (|z| <= 4, rms 0.69)                     165 values,       0 differ  ok
+  A against B, B against C: share of events over one level (|z| <= 4, rms 0.66)              115 values,       0 differ  ok
+  A against B, B against C: share of events outside the alphabet (|z| <= 4, rms 0.75)        115 values,       0 differ  ok
+  A against B, B against C: share of wrong outputs repaired (|z| <= 4, rms 0.60)             115 values,       0 differ  ok
+  A against B, B against C: share of wrong coefficients in the alphabet (|z| <= 4, rms 1.09)       115 values,       0 differ  ok
+  A against B, B against C: silent under s0 per wrong output (|z| <= 4, rms 0.85)            115 values,       0 differ  ok
+  A against B, B against C: two draws of the mass cancel (|z| <= 4, rms 0.84)                115 values,       0 differ  ok
+F. rebuild with my devices, calibrations and crossbar model, against the records
+    B hermes1 1-bit  8 rows, two-point, population, mine/recorded, events per product: 8.4/8.09  10.2/9.8  13.1/13  18/18.5  23.3/23.6
+                              q x silent under s0 per wrong output: 7.99/9.51  4.81/6.1  6.17/3.94  1.64/1.44  0.703/1.55
+    B hermes2 1-bit  8 rows, two-point, population, mine/recorded, events per product: 0.0801/0.0475  0.162/0.105  0.367/0.339  0.979/0.881  1.92/1.72
+                              q x silent under s0 per wrong output: 0/0  9.96/0  6.11/27.3  5.12/16.6  8.07/13.3
+    B pcmlike 1-bit  8 rows, two-point, population, mine/recorded, events per product: 0.000916/0.000343  0.0254/0.119  0.688/0.769  4.59/4.81  11.1/11
+                              q x silent under s0 per wrong output: 0/0  0/1.32  7.62/3.26  11.7/10.5  3.79/8.03
+    B hermes1 1-bit 16 rows, two-point, population, mine/recorded, events per product: 93.4/89.6  107/104  130/127  164/163  196/195
+                              q x silent under s0 per wrong output: 1.41/0.762  0.938/0.908  1.41/0.82  1.17/0.996  0.703/1.08
+    B hermes2 1-bit 16 rows, two-point, population, mine/recorded, events per product: 3.94/3.79  5.73/5.6  10.4/10.3  20.8/20.9  33.8/33.9
+                              q x silent under s0 per wrong output: 32.8/28.4  20.2/20.6  6.82/5.64  1.88/1.14  0.938/1.05
+    B pcmlike 1-bit 16 rows, two-point, population, mine/recorded, events per product: 0.197/0.228  2.75/2.79  16.3/15.8  58.5/58.3  112/112
+                              q x silent under s0 per wrong output: 3.42/3.82  44/32.1  3.05/2.05  0.469/1.14  0.703/0.879
+    B hermes1 1-bit 32 rows, two-point, population, mine/recorded, events per product: 645/650  708/712  808/810  948/947  1.07e+03/1.06e+03
+                              q x silent under s0 per wrong output: 0.625/1.17  1.88/1.08  0.625/0.996  1.25/0.85  1.25/1.35
+    B hermes2 1-bit 32 rows, two-point, population, mine/recorded, events per product: 82.6/80.2  106/103  158/155  252/248  348/343
+                              q x silent under s0 per wrong output: 0.625/0.996  0/0.82  1.25/1.29  0.625/0.82  1.25/1.03
+    B pcmlike 1-bit 32 rows, two-point, population, mine/recorded, events per product: 9.83/9.44  64.6/65.5  211/214  490/497  746/755
+                              q x silent under s0 per wrong output: 4.38/6.92  1.25/0.674  0/1.2  0.625/1.05  1.25/0.908
+    A hermes1 2-bit  4 rows, two-point, population, mine/recorded, events per product: 26.6/24.9  31.5/33.4  50.8/53.8  72.2/77  89.2/92.6
+                              q x silent under s0 per wrong output: 0.625/1.25  0.625/1.25  0/0  0.625/2.5  1.25/1.25
+    A hermes2 2-bit  4 rows, two-point, population, mine/recorded, events per product: 5.68/5.28  12/11  36.3/33.7  63.4/60.4  79/78.1
+                              q x silent under s0 per wrong output: 8.57/0  2.63/0  0/0  1.25/1.25  3.13/0
+    A pcmlike 2-bit  4 rows, two-point, population, mine/recorded, events per product: 1.13/0.938  3.51/3.22  8.99/9.85  15.5/17.1  22/22.6
+                              q x silent under s0 per wrong output: 0/0  62.3/1.67  23.3/1.38  2.5/1.27  0.625/1.25
+    A hermes1 2-bit  8 rows, two-point, population, mine/recorded, events per product: 143/145  193/196  286/292  362/368  398/404
+                              q x silent under s0 per wrong output: 1.25/0  0.625/1.25  0.625/0  0.625/2.5  0/2.5
+    A hermes2 2-bit  8 rows, two-point, population, mine/recorded, events per product: 50.9/54.1  107/112  243/245  342/339  379/379
+                              q x silent under s0 per wrong output: 1.88/2.5  1.88/1.25  0.625/0  0.625/0  1.25/0
+    A pcmlike 2-bit  8 rows, two-point, population, mine/recorded, events per product: 19.7/19.4  39.7/37.6  66/63.5  101/97.8  128/124
+                              q x silent under s0 per wrong output: 3.75/5.02  1.25/2.5  0.625/1.25  2.5/0  0.625/2.5
+    B hermes1 1-bit  8 rows, two-point, per line, mine/recorded, events per product: 0.0437/0.084  0.0607/0.128  0.113/0.178  0.242/0.322  0.429/0.575
+                              q x silent under s0 per wrong output: 15.5/0  16.9/2.09  9.68/1.54  9.67/2.48  5.97/5.21
+    B hermes2 1-bit  8 rows, two-point, per line, mine/recorded, events per product: 0/0  0/0  0.00253/0  0.00647/0.000698  0.00815/0.00573
+                              q x silent under s0 per wrong output: nan/nan  nan/nan  0/nan  0/0  0/0
+    B pcmlike 1-bit  8 rows, two-point, per line, mine/recorded, events per product: 0/0  0/0  0/0.00079  0.0135/0.0234  0.107/0.117
+                              q x silent under s0 per wrong output: nan/nan  nan/nan  nan/0  0/0  0/0
+    B hermes1 1-bit 16 rows, two-point, per line, mine/recorded, events per product: 6.19/6.04  8.17/7.93  12/11.7  18.9/18.5  26.8/26.3
+                              q x silent under s0 per wrong output: 13.7/17.6  7.51/10.1  1.17/3.22  0.938/1.44  0.703/0.82
+    B hermes2 1-bit 16 rows, two-point, per line, mine/recorded, events per product: 0.0219/0.0156  0.0357/0.0302  0.103/0.099  0.376/0.372  0.898/0.937
+                              q x silent under s0 per wrong output: 0/0  6.94/2.08  5.19/3.69  19/15.6  37.7/39.4
+    B pcmlike 1-bit 16 rows, two-point, per line, mine/recorded, events per product: 9.16e-05/3.05e-05  0.00668/0.00618  0.184/0.18  2.6/2.36  9.15/8.62
+                              q x silent under s0 per wrong output: 0/0  0/0  5.97/9.75  38.7/45.3  7.51/7.01
+    B hermes1 1-bit 32 rows, two-point, per line, mine/recorded, events per product: 152/152  180/180  229/229  304/304  376/376
+                              q x silent under s0 per wrong output: 1.25/0.908  0/0.967  1.25/0.615  1.25/0.967  0.625/0.82
+    B hermes2 1-bit 32 rows, two-point, per line, mine/recorded, events per product: 2.86/2.77  4.63/4.43  9.86/9.61  24.1/23.7  44.4/44
+                              q x silent under s0 per wrong output: 50.9/53.6  23.4/31.3  2.5/4.43  0.625/0.908  0.625/1.08
+    B pcmlike 1-bit 32 rows, two-point, per line, mine/recorded, events per product: 0.0543/0.0502  1.89/1.76  18.2/17.7  91.1/89.9  199/198
+                              q x silent under s0 per wrong output: 0/0.611  62.2/60.2  1.25/1.03  2.5/1.05  0.625/0.967
+    A hermes1 2-bit  8 rows, two-point, per line, mine/recorded, events per product: 45.4/50.2  48.1/52.6  63.3/67.1  88.1/92.1  109/113
+                              q x silent under s0 per wrong output: 0.625/1.25  1.25/5  1.25/0  0.625/0  1.88/0
+    A hermes2 2-bit  8 rows, two-point, per line, mine/recorded, events per product: 5.04/5.14  7.12/7.2  19.6/20.5  45.4/46.2  67.5/69.2
+                              q x silent under s0 per wrong output: 23.7/25.7  8.97/5.04  1.88/0  0.625/2.5  0.625/1.25
+    A pcmlike 2-bit  8 rows, two-point, per line, mine/recorded, events per product: 0.783/0.741  3.58/4.05  10/11  22.9/24.4  35.8/35.9
+                              q x silent under s0 per wrong output: 22.3/20.7  18.3/24.5  5.01/2.5  1.88/0  1.88/2.5
+    A hermes1 1-bit  8 rows, two-point, 32 reference cells, mine/recorded, events per product: 10.1/14.6  12.2/16.9  15.8/20.1  20.9/25.9  26.1/31.5
+                              q x silent under s0 per wrong output: 3.31/3.84  2.54/0  0.627/2.51  1.25/1.25  0.625/0
+    A hermes2 1-bit  8 rows, two-point, 32 reference cells, mine/recorded, events per product: 0.0848/0.193  0.0818/0.3  0.353/0.647  0.932/1.64  2.02/3.68
+                              q x silent under s0 per wrong output: 0/0  0/0  3.69/0  0/0  40.3/12.1
+    A pcmlike 1-bit  8 rows, two-point, 32 reference cells, mine/recorded, events per product: 0.00911/0.0026  0.218/0.128  1.46/1.56  6.84/6.7  15.2/14.8
+                              q x silent under s0 per wrong output: 0/0  0/0  1.43/0  14/4.05  3.13/5.02
+    A hermes1 1-bit 16 rows, two-point, 32 reference cells, mine/recorded, events per product: 122/123  137/140  163/168  201/208  234/245
+                              q x silent under s0 per wrong output: 0.625/1.25  0.625/1.25  0/0  0.625/0  0.625/0
+    A hermes2 1-bit 16 rows, two-point, 32 reference cells, mine/recorded, events per product: 7.48/6.96  10.3/9.22  17.8/16.1  32.8/31.1  50.3/48.1
+                              q x silent under s0 per wrong output: 13.6/25.6  8.2/33.6  1.25/8.76  1.88/1.25  0/2.5
+    A pcmlike 1-bit 16 rows, two-point, 32 reference cells, mine/recorded, events per product: 0.34/0.379  5.66/5.96  28.3/28.4  85.6/86.5  149/152
+                              q x silent under s0 per wrong output: 0/0  23.5/27.3  1.88/3.75  0/1.25  0.625/1.25
+    A hermes1 2-bit  4 rows, two-point, 32 reference cells, mine/recorded, events per product: 27.4/24.7  32.1/33.9  50.6/53.6  73.4/76.5  89/93
+                              q x silent under s0 per wrong output: 1.88/1.25  1.88/55.1  0.625/1.25  0.625/1.25  0.625/0
+    A hermes2 2-bit  4 rows, two-point, 32 reference cells, mine/recorded, events per product: 7.2/5.82  12.1/11.5  32.6/34.1  59.7/60.4  76.6/77.8
+                              q x silent under s0 per wrong output: 0.733/15.2  3.3/1.37  0.625/0  0.625/0  0.625/2.5
+    A pcmlike 2-bit  4 rows, two-point, 32 reference cells, mine/recorded, events per product: 0.769/1.1  3.74/3.53  8.83/9.59  17.7/17.5  24.4/23.6
+                              q x silent under s0 per wrong output: 0/0  4.61/3.61  1.35/0  1.25/3.92  1.88/0
+    A hermes1 2-bit  4 rows, per level, mine/recorded, events per product: 24.8/24.9  23.4/24.3  23.3/24.2  24.5/25.7  25.7/26
+                              q x silent under s0 per wrong output: 1.88/1.25  1.25/0  1.25/1.25  1.88/0  2.5/0
+    A hermes2 2-bit  4 rows, per level, mine/recorded, events per product: 5.25/5.28  5.09/5.59  6.6/6.58  8.04/9.45  9.84/12.3
+                              q x silent under s0 per wrong output: 17.5/0  8.43/0  203/1.65  14.4/0  0.691/17.5
+    A pcmlike 2-bit  4 rows, per level, mine/recorded, events per product: 1.41/0.899  4.22/3.28  7.47/9.84  14.3/17  21.6/22.6
+                              q x silent under s0 per wrong output: 1.58/4.1  22.2/0  0.688/2.76  0.639/5.03  0.625/1.25
+    A hermes1 2-bit  8 rows, per level, mine/recorded, events per product: 144/144  137/137  135/135  138/138  141/143
+                              q x silent under s0 per wrong output: 1.88/2.5  1.25/1.25  1.88/0  1.25/1.25  0.625/1.25
+    A hermes2 2-bit  8 rows, per level, mine/recorded, events per product: 51.4/53.7  48.9/50.8  51.5/51.8  60.1/59  67.6/67.5
+                              q x silent under s0 per wrong output: 0.625/1.25  0.625/2.5  1.88/1.25  2.5/1.25  0.625/2.5
+    A pcmlike 2-bit  8 rows, per level, mine/recorded, events per product: 17.7/19.5  37.8/37.9  64.2/63.7  100/97.7  127/124
+                              q x silent under s0 per wrong output: 1.88/1.25  3.13/1.25  0.625/2.5  0.625/0  0/0
+    C hermes1 1-bit  4 rows, two-point, population, mine/recorded, events per product: 0.521/0.608  0.668/0.757  0.914/1.07  1.41/1.62  1.9/2.2
+                              q x silent under s0 per wrong output: 0/0.946  1.36/0.664  2.06/0.851  1.74/7.95  1.94/4.32
+    C pcmlike 1-bit 16 rows, two-point, population, mine/recorded, events per product: 0.179/0.18  2.83/2.88  16.5/16.6  59/59.7  113/114
+                              q x silent under s0 per wrong output: 12.1/8.81  30.6/31.4  1.56/1.87  1.41/1.1  0.625/0.943
+  rebuild against the records: events per product (|z| <= 4, rms 0.93)                       220 values,       0 differ  ok
+  rebuild against the records: share of wrong products (|z| <= 4, rms 0.72)                  220 values,       0 differ  ok
+  rebuild against the records: share of events over one level (|z| <= 4, rms 0.71)           202 values,       0 differ  ok
+  rebuild against the records: share of events outside the alphabet (|z| <= 4, rms 0.30)       202 values,       0 differ  ok
+  rebuild against the records: share of wrong outputs repaired (|z| <= 4, rms 0.75)          202 values,       0 differ  ok
+  rebuild against the records: share of wrong coefficients in the alphabet (|z| <= 4, rms 0.87)       202 values,       0 differ  ok
+  rebuild against the records: silent under s0 per wrong output (|z| <= 4, rms 0.84)         202 values,       0 differ  ok
+  rebuild against the records: two draws of the mass cancel (|z| <= 4, rms 0.94)             202 values,       0 differ  ok
+    my devices after the population calibration, deviation in levels (mean, standard deviation) at the five times:
+      hermes1 1-bit level 0: -0.0000 0.0091  +0.0000 0.0067  -0.0000 0.0049  -0.0000 0.0037  +0.0000 0.0031
+      hermes1 1-bit level 1: +0.0000 0.1249  +0.0000 0.1294  -0.0000 0.1362  -0.0000 0.1456  +0.0000 0.1537
+      hermes2 1-bit level 0: -0.0000 0.0048  -0.0000 0.0037  -0.0000 0.0027  -0.0000 0.0020  +0.0000 0.0017
+      hermes2 1-bit level 1: -0.0000 0.0759  +0.0000 0.0793  +0.0000 0.0857  +0.0000 0.0949  +0.0000 0.1028
+      pcmlike 1-bit level 0: +0.0000 0.0075  -0.0000 0.0063  +0.0000 0.0060  -0.0000 0.0059  +0.0000 0.0059
+      pcmlike 1-bit level 1: -0.0000 0.0563  -0.0000 0.0728  +0.0000 0.0913  +0.0000 0.1143  -0.0000 0.1323
+      hermes1 2-bit level 0: +0.0000 0.0273  -0.0000 0.0199  -0.0000 0.0148  +0.0000 0.0112  +0.0000 0.0093
+      hermes1 2-bit level 1: -0.0109 0.2306  -0.1373 0.2060  -0.2532 0.1876  -0.3609 0.1733  -0.4296 0.1650
+      hermes1 2-bit level 2: -0.0062 0.3253  -0.1652 0.3106  -0.3188 0.3061  -0.4698 0.3090  -0.5712 0.3137
+      hermes1 2-bit level 3: +0.0000 0.3747  +0.0000 0.3880  -0.0000 0.4083  -0.0000 0.4364  -0.0000 0.4605
+      hermes2 2-bit level 0: -0.0000 0.0144  -0.0000 0.0110  +0.0000 0.0082  +0.0000 0.0061  +0.0000 0.0051
+      hermes2 2-bit level 1: -0.0074 0.1585  -0.1199 0.1438  -0.2387 0.1311  -0.3502 0.1212  -0.4214 0.1156
+      hermes2 2-bit level 2: -0.0039 0.1958  -0.1438 0.1921  -0.2993 0.1958  -0.4539 0.2050  -0.5581 0.2128
+      hermes2 2-bit level 3: +0.0000 0.2272  +0.0000 0.2374  +0.0000 0.2566  -0.0000 0.2843  +0.0000 0.3082
+      pcmlike 2-bit level 0: -0.0000 0.0225  -0.0000 0.0191  -0.0000 0.0182  +0.0000 0.0179  -0.0000 0.0180
+      pcmlike 2-bit level 1: -0.0089 0.1216  -0.0070 0.1350  -0.0063 0.1486  -0.0056 0.1665  -0.0053 0.1812
+      pcmlike 2-bit level 2: -0.0035 0.1592  -0.0027 0.1870  -0.0024 0.2185  -0.0022 0.2594  -0.0022 0.2924
+      pcmlike 2-bit level 3: +0.0000 0.1688  -0.0000 0.2190  +0.0000 0.2746  -0.0000 0.3436  -0.0000 0.3977
+G. gates
+  G1_devices_equal_the_source: mine, config.json, log                                          3 values,       0 differ  ok
+  G2_every_product_wrong_at_2_bits_256_rows: mine, config.json, log                            3 values,       0 differ  ok
+  G3_alphabet_where_events_are_few: mine, config.json, log                                     3 values,       0 differ  ok
+  G4_no_wrong_output_clean: mine, config.json, log                                             3 values,       0 differ  ok
+H. numbers of the Record (R4)
+  run 20261225_0414 from 04:14 to 04:38 JST                                                    1 values,       0 differ  ok
+  G1 to G4 PASS                                                                                1 values,       0 differ  ok
+  G1: 294 336 values per device, none differs                                                  1 values,       0 differ  ok
+  A, 2-bit, 256 rows: least events per product, at pcmlike t = 0 (computed 16868.7)            1 values,       0 differ  ok
+  A, 2-bit, 256 rows, hermes2 at 1 h (computed 23119.2)                                        1 values,       0 differ  ok
+  A, 2-bit, 256 rows, hermes2 at 1 day (computed 23131.7)                                      1 values,       0 differ  ok
+  A, 2-bit, 256 rows, hermes2 at 30 days (computed 23140.3)                                    1 values,       0 differ  ok
+  A, 2-bit, 256 rows, hermes2 at 1 year (computed 23144.6)                                     1 values,       0 differ  ok
+  A, 2-bit, 256 rows, hermes1 at 1 h (computed 23119.1)                                        1 values,       0 differ  ok
+  A, 2-bit, 256 rows, hermes1 at 1 day (computed 23147.8)                                      1 values,       0 differ  ok
+  A, 2-bit, 256 rows, hermes1 at 30 days (computed 23151.4)                                    1 values,       0 differ  ok
+  A, 2-bit, 256 rows, hermes1 at 1 year (computed 23153.6)                                     1 values,       0 differ  ok
+  A, 2-bit, 256 rows: most events per product of all (computed 23153.6)                        1 values,       0 differ  ok
+  A, 2-bit, 256 rows: every product wrong (G2)                                                 1 values,       0 differ  ok
+  A, 2-bit, 256 rows, t = 0, pcmlike: % over one level (computed 40.9596)                      1 values,       0 differ  ok
+  A, 2-bit, 256 rows, t = 0, pcmlike: % outside the alphabet (computed 9.96811)                1 values,       0 differ  ok
+  A, 2-bit, 256 rows, t = 0, hermes2: % over one level (computed 51.4104)                      1 values,       0 differ  ok
+  A, 2-bit, 256 rows, t = 0, hermes2: % outside the alphabet (computed 16.3306)                1 values,       0 differ  ok
+  A, 2-bit, 256 rows, t = 0, hermes1: % over one level (computed 69.4572)                      1 values,       0 differ  ok
+  A, 2-bit, 256 rows, t = 0, hermes1: % outside the alphabet (computed 32.0885)                1 values,       0 differ  ok
+  A, 2-bit, 256 rows, by 30 days: largest % outside (computed 93.1986)                         1 values,       0 differ  ok
+  A, 1-bit, t = 0, hermes1 4 rows (computed 0.555013)                                          1 values,       0 differ  ok
+  A, 1-bit, t = 0, hermes1 8 rows (computed 9.19759)                                           1 values,       0 differ  ok
+  A, 1-bit, t = 0, hermes2 4 rows: no event (computed 0)                                       1 values,       0 differ  ok
+  A, 1-bit, t = 0, hermes2 8 rows (computed 0.0900065)                                         1 values,       0 differ  ok
+  A, 1-bit, t = 0, hermes2 16 rows (computed 4.2998)                                           1 values,       0 differ  ok
+  A, 1-bit, t = 0, pcmlike 4 rows: no event (computed 0)                                       1 values,       0 differ  ok
+  A, 1-bit, t = 0, pcmlike 8 rows: no event (computed 0)                                       1 values,       0 differ  ok
+  A, 1-bit, t = 0, pcmlike 16 rows (computed 0.169434)                                         1 values,       0 differ  ok
+  A, 1-bit, t = 0, pcmlike 32 rows (computed 9.31283)                                          1 values,       0 differ  ok
+  A, 1-bit, t = 1 year, hermes1 4 rows (computed 2.64111)                                      1 values,       0 differ  ok
+  A, 1-bit, t = 1 year, hermes1 8 rows (computed 24.1297)                                      1 values,       0 differ  ok
+  A, 1-bit, t = 1 year, hermes2 4 rows (computed 0)                                            1 values,       0 differ  ok
+  A, 1-bit, t = 1 year, hermes2 8 rows (computed 2.35238)                                      1 values,       0 differ  ok
+  A, 1-bit, t = 1 year, hermes2 16 rows (computed 33.1029)                                     1 values,       0 differ  ok
+  A, 1-bit, t = 1 year, pcmlike 4 rows (computed 0.393392)                                     1 values,       0 differ  ok
+  A, 1-bit, t = 1 year, pcmlike 8 rows (computed 11.3488)                                      1 values,       0 differ  ok
+  A, 1-bit, t = 1 year, pcmlike 16 rows (computed 111.342)                                     1 values,       0 differ  ok
+  A, 1-bit, t = 1 year, pcmlike 32 rows (computed 750.029)                                     1 values,       0 differ  ok
+  B, t = 0, per line, hermes1 8 rows: mean K (computed 0.0840454)                              1 values,       0 differ  ok
+  B, t = 0, population, hermes1 8 rows: mean K (computed 8.09367)                              1 values,       0 differ  ok
+  B, t = 0, per line, hermes1 16 rows: mean K (computed 6.04323)                               1 values,       0 differ  ok
+  B, t = 0, population, hermes1 16 rows: mean K (computed 89.5529)                             1 values,       0 differ  ok
+  B, t = 0, per line, hermes2 16 rows: mean K (computed 0.0156097)                             1 values,       0 differ  ok
+  B, t = 0, population, hermes2 16 rows: mean K (computed 3.79081)                             1 values,       0 differ  ok
+  B, t = 0, per line, hermes2 32 rows: mean K (computed 2.76591)                               1 values,       0 differ  ok
+  B, t = 0, population, hermes2 32 rows: mean K (computed 80.2402)                             1 values,       0 differ  ok
+  B, t = 0, per line, pcmlike 32 rows: mean K (computed 0.0502052)                             1 values,       0 differ  ok
+  B, t = 0, population, pcmlike 32 rows: mean K (computed 9.43843)                             1 values,       0 differ  ok
+  B, t = 0, per line, pcmlike 64 rows: mean K (computed 11.8761)                               1 values,       0 differ  ok
+  B, t = 0, population, pcmlike 64 rows: mean K (computed 229.455)                             1 values,       0 differ  ok
+  A, 1-bit, t = 0, 32 reference cells, hermes1 8 rows (computed 14.5671)                       1 values,       0 differ  ok
+  A, 1-bit, t = 0, 32 reference cells, hermes2 16 rows (computed 6.95752)                      1 values,       0 differ  ok
+  A, 1-bit, t = 0, 32 reference cells, pcmlike 32 rows (computed 25.0094)                      1 values,       0 differ  ok
+  A, 32 reference cells: more events than the population in the three examples (and in 116 of 141 cases and times with events)         1 values,       0 differ  ok
+  A, 2-bit, 4 rows, hermes1, population, t = 0 (computed 24.8556)                              1 values,       0 differ  ok
+  A, 2-bit, 4 rows, hermes1, population, 1 year (computed 92.6271)                             1 values,       0 differ  ok
+  A, 2-bit, 4 rows, hermes1, per level, t = 0 (computed 24.9215)                               1 values,       0 differ  ok
+  A, 2-bit, 4 rows, hermes1, per level, 1 year (computed 26.0423)                              1 values,       0 differ  ok
+  A, 2-bit, 4 rows, hermes2, population, t = 0 (computed 5.28434)                              1 values,       0 differ  ok
+  A, 2-bit, 4 rows, hermes2, population, 1 year (computed 78.0638)                             1 values,       0 differ  ok
+  A, 2-bit, 4 rows, hermes2, per level, t = 0 (computed 5.27995)                               1 values,       0 differ  ok
+  A, 2-bit, 4 rows, hermes2, per level, 1 year (computed 12.3047)                              1 values,       0 differ  ok
+  A, 1-bit: per level equals the population                                                    1 values,       0 differ  ok
+  A: no event outside the alphabet where a product has fewer than 100 events (computed 0 in 275 cases and times, both cell widths, every calibration)         1 values,       0 differ  ok
+  B and C: cases and times with wrong outputs (computed 143)                                   1 values,       0 differ  ok
+  B and C: of them with a mean K of 100 or less (computed 90)                                  1 values,       0 differ  ok
+  B and C: largest share outside the alphabet there (computed 7.67e-07)                        1 values,       0 differ  ok
+  B and C: it is hermes1, 16 rows, population, t = 0 (computed hermes1, 16 rows, two-point, population, 0)         1 values,       0 differ  ok
+  B and C: mean K there (computed 89.5529)                                                     1 values,       0 differ  ok
+  B and C: least P2 (computed 0)                                                               1 values,       0 differ  ok
+  B and C: largest P2 (computed 0.0387623)                                                     1 values,       0 differ  ok
+  B and C: P2 = 0 (no pair a, -a in the mass) (computed 3)                                     1 values,       0 differ  ok
+  B and C, mean K 10 or less: least % of wrong coefficients in the alphabet (computed 12.97)         1 values,       0 differ  ok
+  B and C, mean K 10 or less: largest % (computed 100)                                         1 values,       0 differ  ok
+  miss: cases and times with a mean K from 1 to 50 (computed 40)                               1 values,       0 differ  ok
+  miss: least q x rate among them (computed 0)                                                 1 values,       0 differ  ok
+  miss: largest q x rate among them (computed 60.24)                                           1 values,       0 differ  ok
+  miss: B pcmlike 32 rows two-point, per line 1 h: mean K (computed 1.75775)                   1 values,       0 differ  ok
+  miss: B pcmlike 32 rows two-point, per line 1 h: silent under s0 (computed 1673)             1 values,       0 differ  ok
+  miss: B pcmlike 32 rows two-point, per line 1 h: wrong outputs (computed 213335)             1 values,       0 differ  ok
+  miss: B pcmlike 32 rows two-point, per line 1 h: q x rate (computed 60.24)                   1 values,       0 differ  ok
+  miss: B pcmlike 32 rows two-point, per line 1 h: bootstrap lo of the table (computed 56.91)         1 values,       0 differ  ok
+  miss: B pcmlike 32 rows two-point, per line 1 h: bootstrap hi of the table (computed 63.5)         1 values,       0 differ  ok
+  miss: B hermes2 32 rows two-point, per line 0: mean K (computed 2.76591)                     1 values,       0 differ  ok
+  miss: B hermes2 32 rows two-point, per line 0: q x rate (computed 53.64)                     1 values,       0 differ  ok
+  miss: B hermes2 32 rows two-point, per line 0: bootstrap lo of the table (computed 50.81)         1 values,       0 differ  ok
+  miss: B hermes2 32 rows two-point, per line 0: bootstrap hi of the table (computed 56.49)         1 values,       0 differ  ok
+  miss: B pcmlike 16 rows two-point, per line 30 days: mean K (computed 2.36451)               1 values,       0 differ  ok
+  miss: B pcmlike 16 rows two-point, per line 30 days: q x rate (computed 45.27)               1 values,       0 differ  ok
+  miss: B pcmlike 16 rows two-point, per line 30 days: bootstrap lo of the table (computed 41.55)         1 values,       0 differ  ok
+  miss: B pcmlike 16 rows two-point, per line 30 days: bootstrap hi of the table (computed 49.14)         1 values,       0 differ  ok
+  miss: C pcmlike 16 rows two-point, population 1 h: mean K (computed 2.8785)                  1 values,       0 differ  ok
+  miss: C pcmlike 16 rows two-point, population 1 h: silent under s0 (computed 5458)           1 values,       0 differ  ok
+  miss: C pcmlike 16 rows two-point, population 1 h: wrong outputs (computed 1.33563e+06)         1 values,       0 differ  ok
+  miss: C pcmlike 16 rows two-point, population 1 h: q x rate (computed 31.39)                 1 values,       0 differ  ok
+  miss: C pcmlike 16 rows two-point, population 1 h: bootstrap lo of the table (computed 29.69)         1 values,       0 differ  ok
+  miss: C pcmlike 16 rows two-point, population 1 h: bootstrap hi of the table (computed 33.07)         1 values,       0 differ  ok
+  miss: C hermes1 4 rows two-point, population 0: mean K (computed 0.607742)                   1 values,       0 differ  ok
+  miss: C hermes1 4 rows two-point, population 0: q x rate (computed 0.95)                     1 values,       0 differ  ok
+  miss: C hermes1 4 rows two-point, population 0: bootstrap lo of the table (computed 0.05)         1 values,       0 differ  ok
+  miss: C hermes1 4 rows two-point, population 0: bootstrap hi of the table (computed 2.59)         1 values,       0 differ  ok
+  miss: C hermes2 8 rows two-point, population 0: mean K (computed 0.0977809)                  1 values,       0 differ  ok
+  miss: C hermes2 8 rows two-point, population 0: q x rate (computed 5.92)                     1 values,       0 differ  ok
+  miss: C hermes2 8 rows two-point, population 0: bootstrap lo of the table (computed 0.5)         1 values,       0 differ  ok
+  miss: C hermes2 8 rows two-point, population 0: bootstrap hi of the table (computed 16.78)         1 values,       0 differ  ok
+  miss: C pcmlike 16 rows two-point, population 0: mean K (computed 0.180221)                  1 values,       0 differ  ok
+  miss: C pcmlike 16 rows two-point, population 0: q x rate (computed 8.81)                    1 values,       0 differ  ok
+  miss: C pcmlike 16 rows two-point, population 0: bootstrap lo of the table (computed 6.3)         1 values,       0 differ  ok
+  miss: C pcmlike 16 rows two-point, population 0: bootstrap hi of the table (computed 12.03)         1 values,       0 differ  ok
+  miss: the first three listed are the three largest rates                                     1 values,       0 differ  ok
+  miss: the fourth largest is the part-B case of the part-C example (computed B pcmlike 16 two-point, population 1 h)         1 values,       0 differ  ok
+  miss: that part-B case, q x rate (computed 32.14)                                            1 values,       0 differ  ok
+  miss: B hermes2 16 rows per line 30 days: mean K (computed 0.372307)                         1 values,       0 differ  ok
+  miss: B hermes2 16 rows per line 30 days: q x rate (computed 15.63)                          1 values,       0 differ  ok
+  miss: B hermes2 16 rows per line 30 days: bootstrap lo of the table (computed 10.17)         1 values,       0 differ  ok
+  miss: B hermes2 16 rows per line 30 days: bootstrap hi of the table (computed 22.18)         1 values,       0 differ  ok
+  miss: B hermes2 16 rows per line 1 year: mean K (computed 0.936852)                          1 values,       0 differ  ok
+  miss: B hermes2 16 rows per line 1 year: q x rate (computed 39.35)                           1 values,       0 differ  ok
+  miss: B hermes2 16 rows per line 1 year: bootstrap lo of the table (computed 32.76)          1 values,       0 differ  ok
+  miss: B hermes2 16 rows per line 1 year: bootstrap hi of the table (computed 47.32)          1 values,       0 differ  ok
+  miss: B hermes2 16 rows per line 1 year: % of products wrong (computed 55.4695)              1 values,       0 differ  ok
+  miss, the four cases: least % of products wrong (computed 81.3808)                           1 values,       0 differ  ok
+  miss, the four cases: most % of products wrong (computed 92.6445)                            1 values,       0 differ  ok
+  miss, the four cases: least % of wrong outputs rejected (computed 60.3844)                   1 values,       0 differ  ok
+  miss, the four cases: most % rejected (computed 78.5388)                                     1 values,       0 differ  ok
+  miss, the four cases: almost all the others repaired (computed least 0.99998)                1 values,       0 differ  ok
+  miss: below one event per product most wrong outputs have one wrong coefficient (computed least 66.8% over 44 cases and times)         1 values,       0 differ  ok
+  instances: largest 90th percentile (computed 86.17)                                          1 values,       0 differ  ok
+  instances: it is pcmlike at 32 rows per line at 1 h (computed B pcmlike 32 two-point, per line 1 h)         1 values,       0 differ  ok
+  instances: largest instance (computed 2594.93)                                               1 values,       0 differ  ok
+  instances: it is hermes1 4 rows 30 days in C with 604 such instances, median 0 (computed C hermes1 4 30 days, 604, 0.00)         1 values,       0 differ  ok
+  1/q: cases and times with a mean K of 50 or more (computed 59)                               1 values,       0 differ  ok
+  1/q outside the bootstrap interval of the table (computed 5)                                 1 values,       0 differ  ok
+  1/q outside: least rate (computed 0.62)                                                      1 values,       0 differ  ok
+  1/q outside: largest rate (computed 1.44)                                                    1 values,       0 differ  ok
+  of them also outside the exact interval (computed 4)                                         1 values,       0 differ  ok
+  about 3 expected at 95 % (computed 2.95)                                                     1 values,       0 differ  ok
+  outputs with two wrong coefficients (computed 2.223e+06)                                     1 values,       0 differ  ok
+  of them missed by s0 (computed 20676)                                                        1 values,       0 differ  ok
+  share missed (computed 0.00930092)                                                           1 values,       0 differ  ok
+  share missed, times q (computed 71.4404)                                                     1 values,       0 differ  ok
+  rule all: wrong outputs of parts B and C (computed 3.47475e+07)                              1 values,       0 differ  ok
+  rule all: none clean (G4)                                                                    1 values,       0 differ  ok
+  rule all: repaired (computed 6.09077e+06)                                                    1 values,       0 differ  ok
+  rule all: rejected (computed 2.86567e+07)                                                    1 values,       0 differ  ok
+  rule all: repaired wrongly (computed 24)                                                     1 values,       0 differ  ok
+  rule all: wrong repairs expected for uniform syndromes (unrounded sum) (computed 15.3122)         1 values,       0 differ  ok
+  rule all: no false alarm                                                                     1 values,       0 differ  ok
+  rule all, mean K of 30 or less: wrong repairs (computed 10)                                  1 values,       0 differ  ok
+  rule all, mean K of 30 or less: expected (computed 2.51557)                                  1 values,       0 differ  ok
+  rule all, mean K of 30 or less: outputs with three or more wrong coefficients (computed 7.82149e+06)         1 values,       0 differ  ok
+  rule all, mean K above 100: wrong repairs (computed 12)                                      1 values,       0 differ  ok
+  rule all, mean K above 100: expected (computed 11.5881)                                      1 values,       0 differ  ok
+  silent_upper_limit of miss.csv is over all wrong outputs of a case (recomputed so in D)         1 values,       0 differ  ok
+  rule all: outputs with four or more wrong coefficients (computed 2.50645e+07)                1 values,       0 differ  ok
+  rule all: 95 % upper limit of the silent share over them (computed 1.19521e-07)              1 values,       0 differ  ok
+R4 numbers of the Record: PASS
+R3 independent check: PASS

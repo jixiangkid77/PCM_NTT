@@ -1,0 +1,4 @@
+radix,stages,adc_bits,wrong_coefficients
+256,1,10,0
+16,2,6,0
+4,4,4,0

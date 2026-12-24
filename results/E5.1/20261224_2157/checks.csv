@@ -1,0 +1,9 @@
+energy,references,check_pJ,digital_transform_pJ,share
+total,1,353.5,15594.0,0.0227
+total,2,1844.3,15594.0,0.1183
+total,3,3490.5,15594.0,0.2238
+total,search,312.4,15594.0,0.0200
+without idle,1,206.4,11506.7,0.0179
+without idle,2,1228.0,11506.7,0.1067
+without idle,3,2405.1,11506.7,0.2090
+without idle,search,241.1,11506.7,0.0210

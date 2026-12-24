@@ -1,0 +1,14 @@
+# Library files
+
+The synthesis, timing and power steps use the open SkyWater 130 nm library sky130_fd_sc_hd (typical corner, 25 °C, 1.8 V). The files belong to the PDK and are not part of this repository. Copy them from an installed PDK (`libs.ref/sky130_fd_sc_hd/`):
+
+| from the PDK | to |
+|---|---|
+| `lib/sky130_fd_sc_hd__tt_025C_1v80.lib` | `synth/` |
+| `verilog/primitives.v`, `verilog/sky130_fd_sc_hd.v` | `synth/cells/` |
+
+SHA-256 of the liberty file: `ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9`.
+
+`synth/<experiment>/` holds the yosys and OpenSTA scripts, `synth/<experiment>/out/` the netlists and reports. Every script runs from the top directory of the repository.
+
+The netlists of `synth/E5.1/out/` and `synth/E21.1/out/` are those of yosys 0.33 and are reproduced by it byte for byte; other versions map differently (E22). E22 needs a version with the pass `clockgate`; the reports of `synth/E22/out/` are those of yosys 0.68.

@@ -1,0 +1,4 @@
+weights,nonzero_entries,position,expected,value
+1,1,0,0,256
+w^(1j),1,255,255,256
+w^(5j),1,251,251,256

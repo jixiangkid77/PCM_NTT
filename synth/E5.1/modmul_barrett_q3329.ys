@@ -1,0 +1,8 @@
+read_liberty -lib synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_verilog -sv -DQ_MODULUS=3329 -DQ_WIDTH=12 -DACC_W=32 -DPART_W=10 rtl/E5.1/modmul_barrett.v
+synth -top modmul_barrett
+dfflibmap -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+abc -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+clean
+tee -o synth/E5.1/out/modmul_barrett_q3329_stat.txt stat -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+write_verilog -noattr synth/E5.1/out/modmul_barrett_q3329.v

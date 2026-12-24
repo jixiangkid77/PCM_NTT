@@ -1,0 +1,5 @@
+values,errors,cases,clean,corrected,rejected
+alphabet,1,200,0,200,0
+alphabet,2,200,4,0,196
+uniform,1,200,0,200,0
+uniform,2,200,0,1,199

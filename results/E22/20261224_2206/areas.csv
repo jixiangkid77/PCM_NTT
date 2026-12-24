@@ -1,0 +1,6 @@
+design,area_um2,gated_area_um2,clock_gates
+modadd,930.892800,930.892800,0
+modmul_barrett,9624.230400,9624.230400,0
+shift_accum,2806.441600,2806.441600,0
+shift_accum_horner,1686.617600,1686.617600,0
+protection_top,37419.638400,37176.905600,1

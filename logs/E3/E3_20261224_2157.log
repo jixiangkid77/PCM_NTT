@@ -1,0 +1,16 @@
+[2026-12-24 21:57:22 JST] E3 run 20261224_2157: structure of the checksum
+[2026-12-24 21:57:22 JST] collapse
+[2026-12-24 21:57:22 JST]   weights  nonzero_entries  position  expected  value
+[2026-12-24 21:57:22 JST]         1                1         0         0    256
+[2026-12-24 21:57:22 JST]    w^(1j)                1       255       255    256
+[2026-12-24 21:57:22 JST]    w^(5j)                1       251       251    256
+[2026-12-24 21:57:22 JST] digital transform: 1024 modular multiplications
+[2026-12-24 21:57:22 JST] operations
+[2026-12-24 21:57:22 JST]   references        kind  modular_multiplications  share_of_digital_transform
+[2026-12-24 21:57:22 JST]            2     general                     1024                        1.00
+[2026-12-24 21:57:22 JST]            2  collapsing                      256                        0.25
+[2026-12-24 21:57:22 JST]            8     general                     4096                        4.00
+[2026-12-24 21:57:22 JST]            8  collapsing                     1792                        1.75
+[2026-12-24 21:57:22 JST]           16     general                     8192                        8.00
+[2026-12-24 21:57:22 JST]           16  collapsing                     3840                        3.75
+[2026-12-24 21:57:22 JST] done

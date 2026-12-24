@@ -1,0 +1,7 @@
+[2026-12-24 22:02:07 JST] E18 run 20261224_2202: lifetime of radix 4
+[2026-12-24 22:06:11 JST] wrong_transforms
+[2026-12-24 22:06:11 JST]   time_t0  transforms  wrong  mean_wrong_coefficients
+[2026-12-24 22:06:11 JST]     1e+10         240      0                        0
+[2026-12-24 22:06:11 JST]     1e+12         240      0                        0
+[2026-12-24 22:06:11 JST]     1e+14         240     18                    174.2
+[2026-12-24 22:06:11 JST] done

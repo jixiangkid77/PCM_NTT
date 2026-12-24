@@ -1,0 +1,5 @@
+WARNING: tb/E21/tb_locator_xcheck.v:37: $readmemh(results/E21/20261224_2201/vectors.hex): Not enough words in the file for the requested range [0:4095].
+  locator against the model
+    800 cases: 4 clean, 401 corrected, 395 rejected
+    PASS, the circuit and the model agree on every case
+tb/E21/tb_locator_xcheck.v:86: $finish called at 2614325000 (1ps)

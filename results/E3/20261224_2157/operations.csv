@@ -1,0 +1,7 @@
+references,kind,modular_multiplications,share_of_digital_transform
+2,general,1024,1.00
+2,collapsing,256,0.25
+8,general,4096,4.00
+8,collapsing,1792,1.75
+16,general,8192,8.00
+16,collapsing,3840,3.75

@@ -1,0 +1,8 @@
+[2026-12-24 22:01:59 JST] E24 run 20261224_2201: alphabet under four drift distributions
+[2026-12-24 22:02:06 JST] distributions
+[2026-12-24 22:02:06 JST]   distribution    events  events_per_transform  events_in_alphabet  distinct_values  values_outside  largest_share  largest_shift_from_normal
+[2026-12-24 22:02:06 JST]         normal     29271                 16.26               29271               46               0         0.0462                     0.0000
+[2026-12-24 22:02:06 JST]           wide  12108773               6727.10            12106487               96              46         0.0451                     0.0082
+[2026-12-24 22:02:06 JST]      lognormal     28988                 16.10               28988               46               0         0.0447                     0.0022
+[2026-12-24 22:02:06 JST]        bimodal   4572654               2540.36             4572654               50               0         0.0421                     0.0091
+[2026-12-24 22:02:06 JST] done

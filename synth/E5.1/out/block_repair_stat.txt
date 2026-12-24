@@ -1,0 +1,19 @@
+
+10. Printing statistics.
+
+=== repair ===
+
+   Number of wires:                 31
+   Number of wire bits:             69
+   Number of public wires:           9
+   Number of public wire bits:      47
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 44
+     sky130_fd_sc_hd__and2_0        21
+     sky130_fd_sc_hd__and3_1         1
+     sky130_fd_sc_hd__dfxtp_1       22
+
+   Chip area for module '\repair': 578.054400
+

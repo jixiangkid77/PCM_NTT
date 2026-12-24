@@ -1,0 +1,8 @@
+read_liberty -lib synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_verilog -sv -DQ_MODULUS=7681 -DQ_WIDTH=13 -DACC_W=32 -DPART_W=10 rtl/E5.1/modadd.v
+synth -top modadd
+dfflibmap -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+abc -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+clean
+tee -o synth/E5.1/out/modadd_q7681_stat.txt stat -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+write_verilog -noattr synth/E5.1/out/modadd_q7681.v

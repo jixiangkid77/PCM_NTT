@@ -1,0 +1,9 @@
+read_liberty -lib synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_verilog -sv -DQ_MODULUS=7681 -DQ_WIDTH=13 -DN_POINTS=256 -DN_WIDTH=8 -DTAB_INV="rtl/E5.1/tab_inv.hex" -DTAB_G="rtl/E5.1/tab_g.hex" rtl/E5.1/protection.v rtl/E5.1/modadd.v rtl/E5.1/modmul_const.v rtl/E5.1/modmul_barrett.v
+hierarchy -check -top protection_top
+synth -top protection_top -flatten
+dfflibmap -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+abc -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+clean
+tee -o synth/E22/out/protection_top_plain_stat.txt stat -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+tee -o synth/E22/out/protection_top_plain_gates.txt select -count t:sky130_fd_sc_hd__dlclkp_1

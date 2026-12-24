@@ -1,0 +1,5 @@
+distribution,events,events_per_transform,events_in_alphabet,distinct_values,values_outside,largest_share,largest_shift_from_normal
+normal,29271,16.26,29271,46,0,0.0462,0.0000
+wide,12108773,6727.10,12106487,96,46,0.0451,0.0082
+lognormal,28988,16.10,28988,46,0,0.0447,0.0022
+bimodal,4572654,2540.36,4572654,50,0,0.0421,0.0091

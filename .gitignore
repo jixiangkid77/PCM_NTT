@@ -1,0 +1,28 @@
+# byte code and build
+__pycache__/
+*.py[cod]
+build/
+
+# EDA: compiled simulations and activity files
+*.vvp
+*.vcd
+# SkyWater PDK files, to be fetched from the PDK (see synth/README.md)
+synth/*.lib
+synth/cells/
+
+# smoke runs stay local
+results/**/*_smoke/
+logs/**/*_smoke.log
+# records of each transform and files for resuming; the records of a formal run are
+# attached to the releases of this repository
+results/**/*.npz
+results/**/partial/
+
+# working documents
+docs/
+
+# editors and OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

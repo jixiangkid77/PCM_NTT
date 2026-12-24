@@ -1,0 +1,16 @@
+[2026-12-24 21:57:24 JST] E5 run 20261224_2157: residue channels against bit slicing
+[2026-12-24 21:57:24 JST] dynamic range: 2^34
+[2026-12-24 21:57:24 JST] schemes
+[2026-12-24 21:57:24 JST]                        scheme  passes  adc_bits  conversions  relative_effort
+[2026-12-24 21:57:24 JST]                   bit slicing      91        10        23296             1.00
+[2026-12-24 21:57:24 JST]                  3-bit moduli      72        14        18432            12.66
+[2026-12-24 21:57:24 JST]                  4-bit moduli      72        16        18432            50.64
+[2026-12-24 21:57:24 JST]                  5-bit moduli     105        18        26880           295.38
+[2026-12-24 21:57:24 JST]                  6-bit moduli     108        20        27648          1215.30
+[2026-12-24 21:57:24 JST]                  8-bit moduli     160        24        40960         28807.03
+[2026-12-24 21:57:24 JST]   3-bit moduli, analog modulo      72         3        18432             0.01
+[2026-12-24 21:57:24 JST]   4-bit moduli, analog modulo      72         4        18432             0.01
+[2026-12-24 21:57:24 JST]   5-bit moduli, analog modulo     105         5        26880             0.04
+[2026-12-24 21:57:24 JST]   6-bit moduli, analog modulo     108         6        27648             0.07
+[2026-12-24 21:57:24 JST]   8-bit moduli, analog modulo     160         8        40960             0.44
+[2026-12-24 21:57:24 JST] done

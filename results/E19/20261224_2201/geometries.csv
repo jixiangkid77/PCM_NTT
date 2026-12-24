@@ -1,0 +1,4 @@
+cell_bits,dac_bits,adc_bits,exponents,alphabet,events,events_in_alphabet,distinct_values,values_outside,two_event_transforms,cancelled,rate,one_over_A
+2,1,10,25,50,48821,48821,46,0,129,6,0.0465,0.0200
+2,2,12,13,26,3955768,3949887,46,22,0,0,,0.0385
+4,4,16,7,14,8017501,2496375,397,385,0,0,,0.0714

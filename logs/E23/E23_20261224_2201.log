@@ -1,0 +1,7 @@
+[2026-12-24 22:01:58 JST] E23 run 20261224_2201: alphabet at the stage outputs
+[2026-12-24 22:01:59 JST] stages
+[2026-12-24 22:01:59 JST]   radix  adc_bits  from_t0  to_t0  sub_transforms  events  distinct_values  values_outside
+[2026-12-24 22:01:59 JST]     256        10       25    250            1200   20669               46               0
+[2026-12-24 22:01:59 JST]      16         6    1e+06  1e+10            1000    1688               45               0
+[2026-12-24 22:01:59 JST]       4         4    1e+12  1e+15             800       0                0               0
+[2026-12-24 22:01:59 JST] done

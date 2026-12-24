@@ -1,0 +1,72 @@
+[2026-12-24 21:57:24 JST] E5.1 run 20261224_2157: area and energy of the units and the checker
+[2026-12-24 21:57:32 JST] modmul_const_q7681c1: RTL and netlist PASS, {'unit': 'modmul_const', 'q': 7681, 'constant': 5653, 'accumulator_bits': '', 'area_um2': '3362.0', 'energy_pJ': '4.4598', 'without_idle_pJ': '3.1972'}
+[2026-12-24 21:57:39 JST] modmul_const_q7681c2: RTL and netlist PASS, {'unit': 'modmul_const', 'q': 7681, 'constant': 3449, 'accumulator_bits': '', 'area_um2': '3876.2', 'energy_pJ': '5.0693', 'without_idle_pJ': '3.8066'}
+[2026-12-24 21:57:46 JST] modmul_const_q7681c3: RTL and netlist PASS, {'unit': 'modmul_const', 'q': 7681, 'constant': 256, 'accumulator_bits': '', 'area_um2': '2801.4', 'energy_pJ': '3.9045', 'without_idle_pJ': '2.6828'}
+[2026-12-24 21:57:49 JST] modadd_q7681: RTL and netlist PASS, {'unit': 'modadd', 'q': 7681, 'constant': '', 'accumulator_bits': '', 'area_um2': '894.6', 'energy_pJ': '1.3657', 'without_idle_pJ': '0.7957'}
+[2026-12-24 21:58:04 JST] modmul_barrett_q7681: RTL and netlist PASS, {'unit': 'modmul_barrett', 'q': 7681, 'constant': '', 'accumulator_bits': '', 'area_um2': '10075.9', 'energy_pJ': '12.4970', 'without_idle_pJ': '9.6456'}
+[2026-12-24 21:58:09 JST] shift_accum_q7681: RTL and netlist PASS, {'unit': 'shift_accum', 'q': 7681, 'constant': '', 'accumulator_bits': 32, 'area_um2': '2925.3', 'energy_pJ': '2.9399', 'without_idle_pJ': '1.6366'}
+[2026-12-24 21:58:14 JST] shift_accum_horner_q7681: RTL and netlist PASS, {'unit': 'shift_accum_horner', 'q': 7681, 'constant': '', 'accumulator_bits': 32, 'area_um2': '1791.7', 'energy_pJ': '2.7394', 'without_idle_pJ': '1.4362'}
+[2026-12-24 21:58:18 JST] modadd_q3329: RTL and netlist PASS, {'unit': 'modadd', 'q': 3329, 'constant': '', 'accumulator_bits': '', 'area_um2': '835.8', 'energy_pJ': '1.2788', 'without_idle_pJ': '0.7495'}
+[2026-12-24 21:58:45 JST] modmul_barrett_q3329: RTL and netlist PASS, {'unit': 'modmul_barrett', 'q': 3329, 'constant': '', 'accumulator_bits': '', 'area_um2': '13362.8', 'energy_pJ': '16.5918', 'without_idle_pJ': '13.9427'}
+[2026-12-24 21:58:51 JST] shift_accum_q3329: RTL and netlist PASS, {'unit': 'shift_accum', 'q': 3329, 'constant': '', 'accumulator_bits': 32, 'area_um2': '2925.3', 'energy_pJ': '2.9399', 'without_idle_pJ': '1.6366'}
+[2026-12-24 21:58:55 JST] shift_accum_horner_q3329: RTL and netlist PASS, {'unit': 'shift_accum_horner', 'q': 3329, 'constant': '', 'accumulator_bits': 32, 'area_um2': '1791.7', 'energy_pJ': '2.7394', 'without_idle_pJ': '1.4362'}
+[2026-12-24 21:58:59 JST] shift_accum_horner_aw16: RTL and netlist PASS, {'unit': 'shift_accum_horner', 'q': 7681, 'constant': '', 'accumulator_bits': 16, 'area_um2': '824.5', 'energy_pJ': '1.2895', 'without_idle_pJ': '0.6379'}
+[2026-12-24 21:59:01 JST] shift_accum_horner_aw10: RTL and netlist PASS, {'unit': 'shift_accum_horner', 'q': 7681, 'constant': '', 'accumulator_bits': 10, 'area_um2': '515.5', 'energy_pJ': '0.7966', 'without_idle_pJ': '0.3894'}
+[2026-12-24 21:59:01 JST] units
+[2026-12-24 21:59:01 JST]                 unit     q  constant  accumulator_bits  area_um2  energy_pJ  without_idle_pJ
+[2026-12-24 21:59:01 JST]         modmul_const  7681      5653                      3362.0     4.4598           3.1972
+[2026-12-24 21:59:01 JST]         modmul_const  7681      3449                      3876.2     5.0693           3.8066
+[2026-12-24 21:59:01 JST]         modmul_const  7681       256                      2801.4     3.9045           2.6828
+[2026-12-24 21:59:01 JST]               modadd  7681                                 894.6     1.3657           0.7957
+[2026-12-24 21:59:01 JST]       modmul_barrett  7681                               10075.9    12.4970           9.6456
+[2026-12-24 21:59:01 JST]          shift_accum  7681                          32    2925.3     2.9399           1.6366
+[2026-12-24 21:59:01 JST]   shift_accum_horner  7681                          32    1791.7     2.7394           1.4362
+[2026-12-24 21:59:01 JST]               modadd  3329                                 835.8     1.2788           0.7495
+[2026-12-24 21:59:01 JST]       modmul_barrett  3329                               13362.8    16.5918          13.9427
+[2026-12-24 21:59:01 JST]          shift_accum  3329                          32    2925.3     2.9399           1.6366
+[2026-12-24 21:59:01 JST]   shift_accum_horner  3329                          32    1791.7     2.7394           1.4362
+[2026-12-24 21:59:01 JST]   shift_accum_horner  7681                          16     824.5     1.2895           0.6379
+[2026-12-24 21:59:01 JST]   shift_accum_horner  7681                          10     515.5     0.7966           0.3894
+[2026-12-24 21:59:01 JST] digital transform: 1024 modular multiplications and 2048 additions
+[2026-12-24 21:59:01 JST] checks
+[2026-12-24 21:59:01 JST]         energy  references  check_pJ  digital_transform_pJ   share
+[2026-12-24 21:59:01 JST]          total           1     353.5               15594.0  0.0227
+[2026-12-24 21:59:01 JST]          total           2    1844.3               15594.0  0.1183
+[2026-12-24 21:59:01 JST]          total           3    3490.5               15594.0  0.2238
+[2026-12-24 21:59:01 JST]          total      search     312.4               15594.0  0.0200
+[2026-12-24 21:59:01 JST]   without idle           1     206.4               11506.7  0.0179
+[2026-12-24 21:59:01 JST]   without idle           2    1228.0               11506.7  0.1067
+[2026-12-24 21:59:01 JST]   without idle           3    2405.1               11506.7  0.2090
+[2026-12-24 21:59:01 JST]   without idle      search     241.1               11506.7  0.0210
+[2026-12-24 21:59:02 JST] tb_collapse_generator: PASS
+[2026-12-24 21:59:02 JST] tb_locator: PASS
+[2026-12-24 21:59:02 JST] tb_repair: PASS
+[2026-12-24 21:59:03 JST] tb_protection_top: PASS
+[2026-12-24 21:59:48 JST] worst path 8.3466 ns, setup slack 1.5149 ns
+[2026-12-24 22:00:00 JST] clocks
+[2026-12-24 22:00:00 JST]   case  coordinate  clocks
+[2026-12-24 22:00:00 JST]      0                3885
+[2026-12-24 22:00:00 JST]      1           0    4022
+[2026-12-24 22:00:00 JST]      2           1    4023
+[2026-12-24 22:00:00 JST]      3          37    4059
+[2026-12-24 22:00:00 JST]      4         255    4277
+[2026-12-24 22:00:00 JST]      5          93    4115
+[2026-12-24 22:00:00 JST]      6         150    4172
+[2026-12-24 22:00:00 JST] areas
+[2026-12-24 22:00:00 JST]                     block  area_um2
+[2026-12-24 22:00:00 JST]                 scheduler   3189.31
+[2026-12-24 22:00:00 JST]        collapse_generator  15931.53
+[2026-12-24 22:00:00 JST]                   locator  19806.50
+[2026-12-24 22:00:00 JST]                    repair    578.05
+[2026-12-24 22:00:00 JST]   checker, hierarchy kept  39215.11
+[2026-12-24 22:00:00 JST]             checker, flat  37958.91
+[2026-12-24 22:00:00 JST] windows
+[2026-12-24 22:00:00 JST]    window  clocks  power_mW  energy_nJ
+[2026-12-24 22:00:00 JST]      idle    4100    2.2036           
+[2026-12-24 22:00:00 JST]     total    4023    2.4003      96.56
+[2026-12-24 22:00:00 JST]     clean    3885    2.3967      93.11
+[2026-12-24 22:00:00 JST]   locator     139    2.5090       3.49
+[2026-12-24 22:00:00 JST]   phase_a     772    2.3943      18.48
+[2026-12-24 22:00:00 JST]   phase_b    1543    2.3960      36.97
+[2026-12-24 22:00:00 JST]   phase_c    1543    2.4058      37.12
+[2026-12-24 22:00:00 JST] done

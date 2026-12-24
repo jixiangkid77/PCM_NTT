@@ -1,0 +1,218 @@
+
+10. Printing statistics.
+
+=== $paramod$22bc2a326b2a2d69ea8a018a41754c06d2357140\modmul_barrett ===
+
+   Number of wires:               1233
+   Number of wire bits:           1410
+   Number of public wires:          16
+   Number of public wire bits:     193
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1287
+     sky130_fd_sc_hd__a211oi_1       1
+     sky130_fd_sc_hd__a21boi_0       2
+     sky130_fd_sc_hd__a21o_1         4
+     sky130_fd_sc_hd__a21oi_1       51
+     sky130_fd_sc_hd__a22o_1         4
+     sky130_fd_sc_hd__a22oi_1       37
+     sky130_fd_sc_hd__a2bb2oi_1      2
+     sky130_fd_sc_hd__a31o_1         1
+     sky130_fd_sc_hd__a31oi_1       15
+     sky130_fd_sc_hd__a32o_1         1
+     sky130_fd_sc_hd__a41oi_1        1
+     sky130_fd_sc_hd__and2_0        54
+     sky130_fd_sc_hd__and3_1        17
+     sky130_fd_sc_hd__and3b_1        3
+     sky130_fd_sc_hd__and4_1        33
+     sky130_fd_sc_hd__and4b_1        1
+     sky130_fd_sc_hd__clkinv_1      22
+     sky130_fd_sc_hd__dfxtp_1       70
+     sky130_fd_sc_hd__lpflow_inputiso1p_1      5
+     sky130_fd_sc_hd__lpflow_isobufsrc_1     39
+     sky130_fd_sc_hd__maj3_1        92
+     sky130_fd_sc_hd__mux2i_1        1
+     sky130_fd_sc_hd__nand2_1      140
+     sky130_fd_sc_hd__nand2b_1      38
+     sky130_fd_sc_hd__nand3_1       39
+     sky130_fd_sc_hd__nand3b_1       1
+     sky130_fd_sc_hd__nand4_1       12
+     sky130_fd_sc_hd__nand4bb_1      1
+     sky130_fd_sc_hd__nor2_1       119
+     sky130_fd_sc_hd__nor2b_1       13
+     sky130_fd_sc_hd__nor3_1        13
+     sky130_fd_sc_hd__nor3b_1        2
+     sky130_fd_sc_hd__nor4b_1        1
+     sky130_fd_sc_hd__o211ai_1       1
+     sky130_fd_sc_hd__o21a_1        26
+     sky130_fd_sc_hd__o21ai_0       34
+     sky130_fd_sc_hd__o21bai_1       3
+     sky130_fd_sc_hd__o22ai_1        1
+     sky130_fd_sc_hd__o311ai_0       1
+     sky130_fd_sc_hd__o31a_1         1
+     sky130_fd_sc_hd__o31ai_1        9
+     sky130_fd_sc_hd__or3_1         11
+     sky130_fd_sc_hd__xnor2_1      189
+     sky130_fd_sc_hd__xnor3_1       19
+     sky130_fd_sc_hd__xor2_1       139
+     sky130_fd_sc_hd__xor3_1        18
+
+   Chip area for module '$paramod$22bc2a326b2a2d69ea8a018a41754c06d2357140\modmul_barrett': 10172.256000
+
+=== locator ===
+
+   Number of wires:               1177
+   Number of wire bits:           1376
+   Number of public wires:          24
+   Number of public wire bits:     174
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1308
+     $paramod$22bc2a326b2a2d69ea8a018a41754c06d2357140\modmul_barrett      1
+     sky130_fd_sc_hd__a211o_1        6
+     sky130_fd_sc_hd__a211oi_1       6
+     sky130_fd_sc_hd__a21boi_0      32
+     sky130_fd_sc_hd__a21o_1        21
+     sky130_fd_sc_hd__a21oi_1      176
+     sky130_fd_sc_hd__a221o_1        2
+     sky130_fd_sc_hd__a221oi_1       6
+     sky130_fd_sc_hd__a222oi_1      13
+     sky130_fd_sc_hd__a22o_1        16
+     sky130_fd_sc_hd__a22oi_1        8
+     sky130_fd_sc_hd__a2bb2oi_1      2
+     sky130_fd_sc_hd__a311o_1        3
+     sky130_fd_sc_hd__a311oi_1      14
+     sky130_fd_sc_hd__a31o_1         3
+     sky130_fd_sc_hd__a31oi_1       25
+     sky130_fd_sc_hd__a32o_1         3
+     sky130_fd_sc_hd__a32oi_1        6
+     sky130_fd_sc_hd__and2_0        14
+     sky130_fd_sc_hd__and3_1         3
+     sky130_fd_sc_hd__and4_1         1
+     sky130_fd_sc_hd__clkinv_1      22
+     sky130_fd_sc_hd__dfxtp_1      144
+     sky130_fd_sc_hd__lpflow_inputiso1p_1      3
+     sky130_fd_sc_hd__lpflow_isobufsrc_1     40
+     sky130_fd_sc_hd__mux2_1         1
+     sky130_fd_sc_hd__mux2i_1       35
+     sky130_fd_sc_hd__mux4_2         5
+     sky130_fd_sc_hd__nand2_1      166
+     sky130_fd_sc_hd__nand2b_1       9
+     sky130_fd_sc_hd__nand3_1       57
+     sky130_fd_sc_hd__nand3b_1       5
+     sky130_fd_sc_hd__nand4_1        9
+     sky130_fd_sc_hd__nand4b_1       1
+     sky130_fd_sc_hd__nor2_1        78
+     sky130_fd_sc_hd__nor3_1        46
+     sky130_fd_sc_hd__nor3b_1        3
+     sky130_fd_sc_hd__nor4_1        11
+     sky130_fd_sc_hd__nor4b_1        1
+     sky130_fd_sc_hd__o2111a_1       2
+     sky130_fd_sc_hd__o2111ai_1      2
+     sky130_fd_sc_hd__o211a_1        2
+     sky130_fd_sc_hd__o211ai_1      18
+     sky130_fd_sc_hd__o21a_1         2
+     sky130_fd_sc_hd__o21ai_0      196
+     sky130_fd_sc_hd__o21bai_1       1
+     sky130_fd_sc_hd__o221ai_1       3
+     sky130_fd_sc_hd__o22a_1         1
+     sky130_fd_sc_hd__o22ai_1       12
+     sky130_fd_sc_hd__o2bb2ai_1      1
+     sky130_fd_sc_hd__o311a_1        2
+     sky130_fd_sc_hd__o311ai_0      16
+     sky130_fd_sc_hd__o31a_1         1
+     sky130_fd_sc_hd__o31ai_1       18
+     sky130_fd_sc_hd__o32ai_1        2
+     sky130_fd_sc_hd__or3_1          5
+     sky130_fd_sc_hd__or4_1          1
+     sky130_fd_sc_hd__xnor2_1       15
+     sky130_fd_sc_hd__xor2_1        11
+
+   Area for cell type $paramod$22bc2a326b2a2d69ea8a018a41754c06d2357140\modmul_barrett is unknown!
+
+   Chip area for module '\locator': 9634.240000
+
+=== design hierarchy ===
+
+   locator                           1
+     $paramod$22bc2a326b2a2d69ea8a018a41754c06d2357140\modmul_barrett      1
+
+   Number of wires:               2410
+   Number of wire bits:           2786
+   Number of public wires:          40
+   Number of public wire bits:     367
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               2594
+     sky130_fd_sc_hd__a211o_1        6
+     sky130_fd_sc_hd__a211oi_1       7
+     sky130_fd_sc_hd__a21boi_0      34
+     sky130_fd_sc_hd__a21o_1        25
+     sky130_fd_sc_hd__a21oi_1      227
+     sky130_fd_sc_hd__a221o_1        2
+     sky130_fd_sc_hd__a221oi_1       6
+     sky130_fd_sc_hd__a222oi_1      13
+     sky130_fd_sc_hd__a22o_1        20
+     sky130_fd_sc_hd__a22oi_1       45
+     sky130_fd_sc_hd__a2bb2oi_1      4
+     sky130_fd_sc_hd__a311o_1        3
+     sky130_fd_sc_hd__a311oi_1      14
+     sky130_fd_sc_hd__a31o_1         4
+     sky130_fd_sc_hd__a31oi_1       40
+     sky130_fd_sc_hd__a32o_1         4
+     sky130_fd_sc_hd__a32oi_1        6
+     sky130_fd_sc_hd__a41oi_1        1
+     sky130_fd_sc_hd__and2_0        68
+     sky130_fd_sc_hd__and3_1        20
+     sky130_fd_sc_hd__and3b_1        3
+     sky130_fd_sc_hd__and4_1        34
+     sky130_fd_sc_hd__and4b_1        1
+     sky130_fd_sc_hd__clkinv_1      44
+     sky130_fd_sc_hd__dfxtp_1      214
+     sky130_fd_sc_hd__lpflow_inputiso1p_1      8
+     sky130_fd_sc_hd__lpflow_isobufsrc_1     79
+     sky130_fd_sc_hd__maj3_1        92
+     sky130_fd_sc_hd__mux2_1         1
+     sky130_fd_sc_hd__mux2i_1       36
+     sky130_fd_sc_hd__mux4_2         5
+     sky130_fd_sc_hd__nand2_1      306
+     sky130_fd_sc_hd__nand2b_1      47
+     sky130_fd_sc_hd__nand3_1       96
+     sky130_fd_sc_hd__nand3b_1       6
+     sky130_fd_sc_hd__nand4_1       21
+     sky130_fd_sc_hd__nand4b_1       1
+     sky130_fd_sc_hd__nand4bb_1      1
+     sky130_fd_sc_hd__nor2_1       197
+     sky130_fd_sc_hd__nor2b_1       13
+     sky130_fd_sc_hd__nor3_1        59
+     sky130_fd_sc_hd__nor3b_1        5
+     sky130_fd_sc_hd__nor4_1        11
+     sky130_fd_sc_hd__nor4b_1        2
+     sky130_fd_sc_hd__o2111a_1       2
+     sky130_fd_sc_hd__o2111ai_1      2
+     sky130_fd_sc_hd__o211a_1        2
+     sky130_fd_sc_hd__o211ai_1      19
+     sky130_fd_sc_hd__o21a_1        28
+     sky130_fd_sc_hd__o21ai_0      230
+     sky130_fd_sc_hd__o21bai_1       4
+     sky130_fd_sc_hd__o221ai_1       3
+     sky130_fd_sc_hd__o22a_1         1
+     sky130_fd_sc_hd__o22ai_1       13
+     sky130_fd_sc_hd__o2bb2ai_1      1
+     sky130_fd_sc_hd__o311a_1        2
+     sky130_fd_sc_hd__o311ai_0      17
+     sky130_fd_sc_hd__o31a_1         2
+     sky130_fd_sc_hd__o31ai_1       27
+     sky130_fd_sc_hd__o32ai_1        2
+     sky130_fd_sc_hd__or3_1         16
+     sky130_fd_sc_hd__or4_1          1
+     sky130_fd_sc_hd__xnor2_1      204
+     sky130_fd_sc_hd__xnor3_1       19
+     sky130_fd_sc_hd__xor2_1       150
+     sky130_fd_sc_hd__xor3_1        18
+
+   Chip area for top module '\locator': 19806.496000
+

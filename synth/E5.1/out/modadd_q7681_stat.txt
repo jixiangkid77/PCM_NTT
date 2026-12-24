@@ -1,0 +1,33 @@
+
+6. Printing statistics.
+
+=== modadd ===
+
+   Number of wires:                 93
+   Number of wire bits:            129
+   Number of public wires:           7
+   Number of public wire bits:      43
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                100
+     sky130_fd_sc_hd__a21oi_1        2
+     sky130_fd_sc_hd__and2_0         7
+     sky130_fd_sc_hd__and3b_1        1
+     sky130_fd_sc_hd__dfxtp_1       14
+     sky130_fd_sc_hd__lpflow_inputiso1p_1      2
+     sky130_fd_sc_hd__lpflow_isobufsrc_1      2
+     sky130_fd_sc_hd__maj3_1        10
+     sky130_fd_sc_hd__nand2_1        9
+     sky130_fd_sc_hd__nor2_1         8
+     sky130_fd_sc_hd__nor3_1         4
+     sky130_fd_sc_hd__nor4_1         1
+     sky130_fd_sc_hd__o21a_1         6
+     sky130_fd_sc_hd__o21ai_0        2
+     sky130_fd_sc_hd__o311a_1        1
+     sky130_fd_sc_hd__o41ai_1        1
+     sky130_fd_sc_hd__xnor2_1       18
+     sky130_fd_sc_hd__xor2_1        12
+
+   Chip area for module '\modadd': 894.608000
+

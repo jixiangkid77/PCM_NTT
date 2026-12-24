@@ -1,0 +1,9 @@
+[2026-12-24 22:01:57 JST] E21 run 20261224_2201: locator circuit against the algorithm
+[2026-12-24 22:01:57 JST] cases
+[2026-12-24 22:01:57 JST]     values  errors  cases  clean  corrected  rejected
+[2026-12-24 22:01:57 JST]   alphabet       1    200      0        200         0
+[2026-12-24 22:01:57 JST]   alphabet       2    200      4          0       196
+[2026-12-24 22:01:57 JST]    uniform       1    200      0        200         0
+[2026-12-24 22:01:57 JST]    uniform       2    200      0          1       199
+[2026-12-24 22:01:58 JST] 800 cases: 4 clean, 401 corrected, 395 rejected; PASS, the circuit and the model agree on every case
+[2026-12-24 22:01:58 JST] done

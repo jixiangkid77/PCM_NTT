@@ -1,0 +1,9 @@
+[2026-12-24 22:01:18 JST] E15 run 20261224_2201: all factorizations into radices
+[2026-12-24 22:01:18 JST] 128 factorizations; smallest converter term for 34 of them, largest / smallest = 16
+[2026-12-24 22:01:18 JST] best
+[2026-12-24 22:01:18 JST]   fJ_per_step           best  total  radix_256  radix_16  radix_4  radix_2
+[2026-12-24 22:01:18 JST]             1        16 x 16   0.40       1.53      0.40     0.71     1.53
+[2026-12-24 22:01:18 JST]             5      4 x 8 x 8   1.01       7.65      1.16     1.09     1.91
+[2026-12-24 22:01:18 JST]            20  4 x 4 x 4 x 4   2.53      30.59      4.03     2.53     3.35
+[2026-12-24 22:01:18 JST]            50  4 x 4 x 4 x 4   5.40      76.49      9.77     5.40     6.22
+[2026-12-24 22:01:18 JST] done

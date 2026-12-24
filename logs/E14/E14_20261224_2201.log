@@ -1,0 +1,7 @@
+[2026-12-24 22:01:18 JST] E14 run 20261224_2201: staged transform at t0
+[2026-12-24 22:01:18 JST] exactness
+[2026-12-24 22:01:18 JST]   radix  stages  adc_bits  wrong_coefficients
+[2026-12-24 22:01:18 JST]     256       1        10                   0
+[2026-12-24 22:01:18 JST]      16       2         6                   0
+[2026-12-24 22:01:18 JST]       4       4         4                   0
+[2026-12-24 22:01:18 JST] done

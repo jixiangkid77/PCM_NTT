@@ -1,0 +1,5 @@
+radix,stages,analog_macs,adc_bits,conversions,conversions_times_levels
+256,1,65536,10,23296,23855104
+16,2,8192,6,46592,2981888
+4,4,4096,4,93184,1490944
+2,8,4096,3,186368,1490944

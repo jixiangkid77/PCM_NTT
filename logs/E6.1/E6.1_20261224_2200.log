@@ -1,0 +1,6 @@
+[2026-12-24 22:00:06 JST] E6.1 run 20261224_2200: pairs that cancel
+[2026-12-24 22:00:12 JST] missed
+[2026-12-24 22:00:12 JST]               errors  trials  missed_by_r0  missed_by_r0_and_r1  rate_r0
+[2026-12-24 22:00:12 JST]            +1 and -1  200000        200000                    0   1.0000
+[2026-12-24 22:00:12 JST]   one to four of +-1  200000         43639                    1   0.2182
+[2026-12-24 22:00:12 JST] done

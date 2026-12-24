@@ -1,0 +1,14 @@
+unit,q,constant,accumulator_bits,area_um2,energy_pJ,without_idle_pJ
+modmul_const,7681,5653,,3362.0,4.4598,3.1972
+modmul_const,7681,3449,,3876.2,5.0693,3.8066
+modmul_const,7681,256,,2801.4,3.9045,2.6828
+modadd,7681,,,894.6,1.3657,0.7957
+modmul_barrett,7681,,,10075.9,12.4970,9.6456
+shift_accum,7681,,32,2925.3,2.9399,1.6366
+shift_accum_horner,7681,,32,1791.7,2.7394,1.4362
+modadd,3329,,,835.8,1.2788,0.7495
+modmul_barrett,3329,,,13362.8,16.5918,13.9427
+shift_accum,3329,,32,2925.3,2.9399,1.6366
+shift_accum_horner,3329,,32,1791.7,2.7394,1.4362
+shift_accum_horner,7681,,16,824.5,1.2895,0.6379
+shift_accum_horner,7681,,10,515.5,0.7966,0.3894

@@ -1,0 +1,79 @@
+# PCM_NTT
+
+Reproduction package for the study of **error detection for an exact number theoretic transform on a phase change memory crossbar**.
+
+A crossbar stores the transform matrix in 2-bit cells and takes the inputs bit by bit, so every converter decision that drift makes wrong adds one of 50 values, plus or minus a power of two mod q, to an output coefficient. The probability that such errors cancel in a checksum is therefore not 1/q. This repository holds the device model, the experiments on this error alphabet, and the register transfer implementation of a check with three collapsing references.
+
+Parameters unless stated otherwise: N = 256, q = 7681, 2 bits per cell, 1 bit per input digit, 10-bit converter, drift exponent N(0.06, 0.0015).
+
+## Repository layout
+
+Every experiment has an id (E0, E1, ..., E24), and each top-level directory holds one folder per id, so everything about an experiment is found under the same folder name.
+
+```
+PCM_NTT/
+├── experiments/<id>/    script
+├── results/<id>/<run>/  tables and configuration of the run
+├── logs/<id>/           log of the run (E10: outputs of the array simulator)
+├── rtl/<id>/            design files: E5.1 units and checker
+├── tb/<id>/             testbenches
+├── synth/<id>/          yosys and OpenSTA scripts; netlists and reports in out/
+└── src/pcm_ntt/         shared library: transform, crossbar, alphabet, traces, checker, stats, runs, report
+```
+
+`<run>` is the start time of the run (YYYYMMDD_HHMM, JST); a run never overwrites an earlier one. `config.json` holds the parameters and the SHA-256 of the code of the run.
+
+## Experiments
+
+| id | script | question | run |
+|---|---|---|---|
+| [E0](experiments/E0) | [`E0_collapse.py`](experiments/E0/E0_collapse.py) | does the all-one reference collapse for the cyclic and the negacyclic transform and for one half of the ML-KEM transform | `20261224_2156`: [tables](results/E0/20261224_2156), [log](logs/E0/E0_20261224_2156.log) |
+| [E1](experiments/E1) | [`E1_exactness_baseline.py`](experiments/E1/E1_exactness_baseline.py) | the bit-sliced crossbar model: exact at t0 with a 10-bit converter, wrong coefficients under drift | `20261224_2156`: [tables](results/E1/20261224_2156), [log](logs/E1/E1_20261224_2156.log) |
+| [E2](experiments/E2) | [`E2_adc_relaxation.py`](experiments/E2/E2_adc_relaxation.py) | wrong coefficients with fewer converter bits than exactness needs | `20261224_2156`: [tables](results/E2/20261224_2156), [log](logs/E2/E2_20261224_2156.log) |
+| [E3](experiments/E3) | [`E3_checksum_structure.py`](experiments/E3/E3_checksum_structure.py) | which checksum vectors collapse on the transform matrix, and the operations of the check | `20261224_2157`: [tables](results/E3/20261224_2157), [log](logs/E3/E3_20261224_2157.log) |
+| [E4](experiments/E4) | [`E4_converter_range.py`](experiments/E4/E4_converter_range.py) | converter range after removal of the predicted mean, and with smaller stages | `20261224_2157`: [tables](results/E4/20261224_2157), [log](logs/E4/E4_20261224_2157.log) |
+| [E5](experiments/E5) | [`E5_residue_channels.py`](experiments/E5/E5_residue_channels.py) | conversions of a residue number system in the array against bit slicing | `20261224_2157`: [tables](results/E5/20261224_2157), [log](logs/E5/E5_20261224_2157.log) |
+| [E5.1](experiments/E5.1) | [`E5_1_primitive_energy.py`](experiments/E5.1/E5_1_primitive_energy.py) | sky130 area and energy of the arithmetic units and of the checker built from them; RTL and netlists verified on vectors | `20261224_2157`: [tables](results/E5.1/20261224_2157), [log](logs/E5.1/E5.1_20261224_2157.log) |
+| [E6](experiments/E6) | [`E6_exactness_lifetime.py`](experiments/E6/E6_exactness_lifetime.py) | time until the first wrong transform, 40 device instances | `20261224_2200`: [tables](results/E6/20261224_2200), [log](logs/E6/E6_20261224_2200.log) |
+| [E6.1](experiments/E6.1) | [`E6_1_cancelling_pairs.py`](experiments/E6.1/E6_1_cancelling_pairs.py) | the all-one reference alone misses two errors that cancel | `20261224_2200`: [tables](results/E6.1/20261224_2200), [log](logs/E6.1/E6.1_20261224_2200.log) |
+| [E6.2](experiments/E6.2) | [`E6_2_three_references.py`](experiments/E6.2/E6_2_three_references.py) | correction of one error and rejection of several with two and with three references | `20261224_2200`: [tables](results/E6.2/20261224_2200), [log](logs/E6.2/E6.2_20261224_2200.log) |
+| [E6.3](experiments/E6.3) | [`E6_3_error_structure.py`](experiments/E6.3/E6_3_error_structure.py) | the values that drift adds to the outputs: signed powers of two mod q | `20261224_2200`: [tables](results/E6.3/20261224_2200), [log](logs/E6.3/E6.3_20261224_2200.log) |
+| [E6.4](experiments/E6.4) | [`E6_4_device_quantities.py`](experiments/E6.4/E6_4_device_quantities.py) | number, sign and value of the wrong converter decisions against time; input of E6.2, E7 and E20 | `20261224_2200`: [tables](results/E6.4/20261224_2200), [log](logs/E6.4/E6.4_20261224_2200.log) |
+| [E7](experiments/E7) | [`E7_alphabet_theory.py`](experiments/E7/E7_alphabet_theory.py) | probability that K contributions of the alphabet cancel: closed form, simulation, sixteen storage geometries | `20261224_2201`: [tables](results/E7/20261224_2201), [log](logs/E7/E7_20261224_2201.log) |
+| [E10](experiments/E10) | [`E10_extract.py`](experiments/E10/E10_extract.py) | area, latency and energy of the array for one transform, from the simulator NeuroSim | `20261224_2206`: [tables](results/E10/20261224_2206), [log](logs/E10/E10_20261224_2206.log) |
+| [E11](experiments/E11) | [`E11_admissible_vectors.py`](experiments/E11/E11_admissible_vectors.py) | a collapsing vector cannot check the inner stages of a butterfly network | `20261224_2244`: [tables](results/E11/20261224_2244), [log](logs/E11/E11_20261224_2244.log) |
+| [E12](experiments/E12) | [`E12_radix_tradeoff.py`](experiments/E12/E12_radix_tradeoff.py) | converter energy and checking energy against the radix | `20261224_2201`: [tables](results/E12/20261224_2201), [log](logs/E12/E12_20261224_2201.log) |
+| [E13](experiments/E13) | [`E13_alphabet_after_stages.py`](experiments/E13/E13_alphabet_after_stages.py) | an alphabet error on an inner stage spreads over the multiplicative group at the output | `20261224_2201`: [tables](results/E13/20261224_2201), [log](logs/E13/E13_20261224_2201.log) |
+| [E14](experiments/E14) | [`E14_staged_crossbar.py`](experiments/E14/E14_staged_crossbar.py) | the transform in stages of radix 256, 16 and 4 on the crossbar model, exact at t0 | `20261224_2201`: [tables](results/E14/20261224_2201), [log](logs/E14/E14_20261224_2201.log) |
+| [E15](experiments/E15) | [`E15_radix_space.py`](experiments/E15/E15_radix_space.py) | converter and twiddle energy of all 128 factorizations of N into radices | `20261224_2201`: [tables](results/E15/20261224_2201), [log](logs/E15/E15_20261224_2201.log) |
+| [E16](experiments/E16) | [`E16_staged_error_structure.py`](experiments/E16/E16_staged_error_structure.py) | values of the output errors of a single-stage and a radix-4 transform | `20261224_2201`: [tables](results/E16/20261224_2201), [log](logs/E16/E16_20261224_2201.log) |
+| [E17](experiments/E17) | [`E17_lifetime_by_radix.py`](experiments/E17/E17_lifetime_by_radix.py) | wrong transforms against time for radix 256, 16 and 4 | `20261224_2201`: [tables](results/E17/20261224_2201), [log](logs/E17/E17_20261224_2201.log) |
+| [E18](experiments/E18) | [`E18_radix4_lifetime.py`](experiments/E18/E18_radix4_lifetime.py) | the radix-4 row of E17 with 40 instances | `20261224_2202`: [tables](results/E18/20261224_2202), [log](logs/E18/E18_20261224_2202.log) |
+| [E19](experiments/E19) | [`E19_alphabet_across_geometries.py`](experiments/E19/E19_alphabet_across_geometries.py) | alphabet and cancellation of two events at three storage geometries | `20261224_2201`: [tables](results/E19/20261224_2201), [log](logs/E19/E19_20261224_2201.log) |
+| [E20](experiments/E20) | [`E20_miss_probability_of_counts.py`](experiments/E20/E20_miss_probability_of_counts.py) | miss probability with the measured number of events and with a Poisson number of the same mean | `20261224_2201`: [tables](results/E20/20261224_2201), [log](logs/E20/E20_20261224_2201.log) |
+| [E21](experiments/E21) | [`E21_rtl_model_comparison.py`](experiments/E21/E21_rtl_model_comparison.py) | the locator circuit against the decision of the algorithm, 800 cases | `20261224_2201`: [tables](results/E21/20261224_2201), [log](logs/E21/E21_20261224_2201.log) |
+| [E22](experiments/E22) | [`E22_clock_gating.py`](experiments/E22/E22_clock_gating.py) | does automatic clock gating change the area of the units and of the checker | `20261224_2206`: [tables](results/E22/20261224_2206), [log](logs/E22/E22_20261224_2206.log) |
+| [E23](experiments/E23) | [`E23_alphabet_at_stage_outputs.py`](experiments/E23/E23_alphabet_at_stage_outputs.py) | the alphabet at the output of a stage, for arrays of 256, 16 and 4 rows | `20261224_2201`: [tables](results/E23/20261224_2201), [log](logs/E23/E23_20261224_2201.log) |
+| [E24](experiments/E24) | [`E24_drift_distributions.py`](experiments/E24/E24_drift_distributions.py) | the alphabet under four distributions of the drift exponent | `20261224_2201`: [tables](results/E24/20261224_2201), [log](logs/E24/E24_20261224_2201.log) |
+
+## Reproducing
+
+```bash
+pip install -r requirements.txt
+python experiments/E1/E1_exactness_baseline.py
+python experiments/E6.4/E6_4_device_quantities.py      # before E6.2, E7 and E20, which read its last run
+```
+
+Every other script runs the same way, without arguments, from the top directory of the repository. E17 takes one minute, E18 six, the others less than one, except E5.1 with two.
+
+E5.1, E21 and E22 need Icarus Verilog, E5.1 and E22 yosys, E5.1 OpenSTA, with the library files named in [`synth/README.md`](synth/README.md). E22 needs a yosys version with the pass `clockgate`, given by `--yosys`. E10 writes the input of NeuroSim (`E10_make_layer.py`) and reads its output (`E10_extract.py`); the settings are in [`E10_settings.md`](experiments/E10/E10_settings.md).
+
+Seeds are fixed, so every table is reproduced exactly.
+
+## Scope
+
+The analog side is a device model and an array simulator; no fabricated array is measured. Digital figures are for sky130 at the typical corner before place and route.
+
+## License
+
+MIT, see [`LICENSE`](LICENSE).

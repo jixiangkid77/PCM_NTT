@@ -1,0 +1,6 @@
+[2026-12-24 22:01:18 JST] E16 run 20261224_2201: output errors of a staged transform
+[2026-12-24 22:01:25 JST] values
+[2026-12-24 22:01:25 JST]   radix  transforms  wrong_transforms  wrong_coefficients  distinct_values  in_alphabet
+[2026-12-24 22:01:25 JST]     256          24                16                 167               49       0.8922
+[2026-12-24 22:01:25 JST]       4          24                 0                   0                0             
+[2026-12-24 22:01:25 JST] done

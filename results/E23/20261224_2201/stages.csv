@@ -1,0 +1,4 @@
+radix,adc_bits,from_t0,to_t0,sub_transforms,events,distinct_values,values_outside
+256,10,25,250,1200,20669,46,0
+16,6,1e+06,1e+10,1000,1688,45,0
+4,4,1e+12,1e+15,800,0,0,0

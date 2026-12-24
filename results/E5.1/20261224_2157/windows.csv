@@ -1,0 +1,8 @@
+window,clocks,power_mW,energy_nJ
+idle,4100,2.2036,
+total,4023,2.4003,96.56
+clean,3885,2.3967,93.11
+locator,139,2.5090,3.49
+phase_a,772,2.3943,18.48
+phase_b,1543,2.3960,36.97
+phase_c,1543,2.4058,37.12

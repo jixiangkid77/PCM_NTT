@@ -1,0 +1,11 @@
+time_t0,wrong_coefficients,checksum_nonzero
+1e+00,0,False
+1e+01,0,False
+1e+02,7,True
+1e+03,161,True
+1e+04,244,True
+1e+05,255,True
+1e+06,256,True
+1e+07,256,True
+1e+08,256,True
+1e+10,256,True

@@ -1,0 +1,7 @@
+[2026-12-24 21:56:49 JST] E0 run 20261224_2156: collapse of the all-one reference
+[2026-12-24 21:56:49 JST] collapse
+[2026-12-24 21:56:49 JST]     transform  points     q  nonzero_entries  position  value  collapses
+[2026-12-24 21:56:49 JST]        cyclic     256  7681                1         0    256       True
+[2026-12-24 21:56:49 JST]    negacyclic     256  7681                1         0    256       True
+[2026-12-24 21:56:49 JST]   ML-KEM half     128  3329                1         0    128       True
+[2026-12-24 21:56:49 JST] done

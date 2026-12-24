@@ -1,0 +1,8 @@
+read_liberty -lib synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_verilog -sv -DQ_MODULUS=7681 -DQ_WIDTH=13 -DACC_W=16 -DPART_W=3 rtl/E5.1/shift_accum_horner.v
+synth -top shift_accum_horner
+dfflibmap -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+abc -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+clean
+tee -o synth/E5.1/out/shift_accum_horner_aw16_stat.txt stat -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+write_verilog -noattr synth/E5.1/out/shift_accum_horner_aw16.v

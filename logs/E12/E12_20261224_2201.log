@@ -1,0 +1,9 @@
+[2026-12-24 22:01:18 JST] E12 run 20261224_2201: radix, converter and check
+[2026-12-24 22:01:18 JST] digital transform 15594.5 pJ, collapsing check 353.6 pJ, general check 6748.2 pJ
+[2026-12-24 22:01:18 JST] radix
+[2026-12-24 22:01:18 JST]   radix  stages  adc_bits  conversions  check_pJ  total_at_1_fJ  total_at_5_fJ  total_at_20_fJ  total_at_50_fJ
+[2026-12-24 22:01:18 JST]     256       1        10        23296     353.6           1.55           7.67           30.62           76.51
+[2026-12-24 22:01:18 JST]      16       2         6        46592    6748.2           0.62           1.39            4.26            9.99
+[2026-12-24 22:01:18 JST]       4       4         4        93184    6748.2           0.53           0.91            2.34            5.21
+[2026-12-24 22:01:18 JST]       2       8         3       186368    6748.2           0.53           0.91            2.34            5.21
+[2026-12-24 22:01:18 JST] done

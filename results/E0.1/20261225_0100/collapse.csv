@@ -1,0 +1,31 @@
+check,q,points,r,nonzero_entries,position,constant,input_used
+cyclic,7681,256,0,1,0,256,0
+cyclic,7681,256,1,1,1,256,1
+cyclic,7681,256,2,1,2,256,2
+negacyclic,7681,256,0,1,0,256,0
+negacyclic,7681,256,1,1,1,256,1
+negacyclic,7681,256,2,1,2,256,2
+"ML-KEM, even half",3329,128,0,1,0,128,0
+"ML-KEM, even half",3329,128,1,1,1,128,2
+"ML-KEM, even half",3329,128,2,1,2,128,4
+"ML-KEM, odd half",3329,128,0,1,0,128,1
+"ML-KEM, odd half",3329,128,1,1,1,128,3
+"ML-KEM, odd half",3329,128,2,1,2,128,5
+ML-DSA,8380417,256,0,1,0,256,0
+ML-DSA,8380417,256,1,1,1,256,1
+ML-DSA,8380417,256,2,1,2,256,2
+"cyclic, inverse",7681,256,0,1,0,1,0
+"cyclic, inverse",7681,256,1,1,1,1,1
+"cyclic, inverse",7681,256,2,1,2,1,2
+"negacyclic, inverse",7681,256,0,1,0,1,0
+"negacyclic, inverse",7681,256,1,1,1,1,1
+"negacyclic, inverse",7681,256,2,1,2,1,2
+"ML-KEM, even half, inverse",3329,128,0,1,0,1,0
+"ML-KEM, even half, inverse",3329,128,1,1,64,1,128
+"ML-KEM, even half, inverse",3329,128,2,1,32,1,64
+"ML-KEM, odd half, inverse",3329,128,0,1,0,1,1
+"ML-KEM, odd half, inverse",3329,128,1,1,64,1,129
+"ML-KEM, odd half, inverse",3329,128,2,1,32,1,65
+"ML-DSA, inverse",8380417,256,0,1,0,1,0
+"ML-DSA, inverse",8380417,256,1,1,128,1,128
+"ML-DSA, inverse",8380417,256,2,1,64,1,64

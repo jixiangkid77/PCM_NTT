@@ -1,0 +1,11 @@
+check,ratios_r1_output_order,ratios_r1_natural_order,ratios_r2_output_order,ratios_r2_natural_order,all_outputs_read_once,distinct_locators,wrong_against_the_algorithm
+cyclic,1,1,1,1,True,256,0
+negacyclic,1,1,1,1,True,256,0
+"ML-KEM, even half",7,1,7,1,True,128,0
+"ML-KEM, odd half",7,1,7,1,True,128,0
+ML-DSA,8,1,8,1,True,256,0
+"cyclic, inverse",1,1,1,1,True,256,0
+"negacyclic, inverse",1,1,1,1,True,256,0
+"ML-KEM, even half, inverse",1,1,1,1,True,128,0
+"ML-KEM, odd half, inverse",1,1,1,1,True,128,0
+"ML-DSA, inverse",1,1,1,1,True,256,0

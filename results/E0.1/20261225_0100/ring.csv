@@ -1,0 +1,5 @@
+transform,products,wrong_outputs
+cyclic,20,0
+negacyclic,20,0
+ML-KEM,20,0
+ML-DSA,20,0

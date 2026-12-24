@@ -1,0 +1,293 @@
+E0.1 independent check of 20261225_0100
+A. plan and files
+  parameters of the run against the plan                                                        7 values,       0 differ  PASS
+  2-bit cells, 1-bit digits, three references                                                   3 values,       0 differ  PASS
+  SHA-256 of the plan against config.json                                                       1 values,       0 differ  PASS
+  SHA-256 of the other files of the run (0 not in this tree)                                   13 values,       0 differ  PASS
+B. points, matrices and algorithms
+  moduli 7681, 3329, 8380417 are prime                                                          3 values,       0 differ  PASS
+  orders of w, psi (q = 7681), 17 (q = 3329), 1753 (q = 8380417); psi^2 = w                     5 values,       0 differ  PASS
+  FIPS 203 zetas[0..15] and points 0..15 against Appendix A                                    32 values,       0 differ  PASS
+  FIPS 204 zetas[1..15] against Appendix B                                                     15 values,       0 differ  PASS
+  factors 3303 and 8347681 of Algorithms 10 and 42 are 1/128 and 1/256                          2 values,       0 differ  PASS
+  cyclic: natural order reads the outputs at k                                                256 values,       0 differ  PASS
+  cyclic: Horner with w^-r gives n h^r x_r, one error the locator w^-k                        800 values,       0 differ  PASS
+  cyclic: algorithm against the matrix form, 256 unit vectors                               65536 values,       0 differ  PASS
+  cyclic: algorithm against the matrix form, 200 inputs                                     51200 values,       0 differ  PASS
+  negacyclic: natural order reads the outputs at k                                            256 values,       0 differ  PASS
+  negacyclic: Horner with w^-r gives n h^r x_r, one error the locator w^-k                    800 values,       0 differ  PASS
+  negacyclic: algorithm against the matrix form, 256 unit vectors                           65536 values,       0 differ  PASS
+  negacyclic: algorithm against the matrix form, 200 inputs                                 51200 values,       0 differ  PASS
+  ML-KEM, even half: natural order reads the outputs at 2 br7(k) + half                       128 values,       0 differ  PASS
+  ML-KEM, even half: Horner with w^-r gives n h^r x_r, one error the locator w^-k             800 values,       0 differ  PASS
+  ML-KEM, even half: algorithm against the matrix form, 256 unit vectors                    32768 values,       0 differ  PASS
+  ML-KEM, even half: algorithm against the matrix form, 200 inputs                          25600 values,       0 differ  PASS
+  ML-KEM, odd half: natural order reads the outputs at 2 br7(k) + half                        128 values,       0 differ  PASS
+  ML-KEM, odd half: Horner with w^-r gives n h^r x_r, one error the locator w^-k              800 values,       0 differ  PASS
+  ML-KEM, odd half: algorithm against the matrix form, 256 unit vectors                     32768 values,       0 differ  PASS
+  ML-KEM, odd half: algorithm against the matrix form, 200 inputs                           25600 values,       0 differ  PASS
+  ML-DSA: natural order reads the outputs at br8(k)                                           256 values,       0 differ  PASS
+  ML-DSA: Horner with w^-r gives n h^r x_r, one error the locator w^-k                        800 values,       0 differ  PASS
+  ML-DSA: algorithm against the matrix form, 256 unit vectors                               65536 values,       0 differ  PASS
+  ML-DSA: algorithm against the matrix form, 200 inputs                                     51200 values,       0 differ  PASS
+  cyclic, inverse: W^-1 W = I                                                               65536 values,       0 differ  PASS
+  cyclic, inverse: algorithm against the matrix form, 256 unit vectors                      65536 values,       0 differ  PASS
+  cyclic, inverse: algorithm against the matrix form, 200 inputs                            51200 values,       0 differ  PASS
+  negacyclic, inverse: W^-1 W = I                                                           65536 values,       0 differ  PASS
+  negacyclic, inverse: algorithm against the matrix form, 256 unit vectors                  65536 values,       0 differ  PASS
+  negacyclic, inverse: algorithm against the matrix form, 200 inputs                        51200 values,       0 differ  PASS
+  ML-KEM, even half, inverse: W^-1 W = I                                                    16384 values,       0 differ  PASS
+  ML-KEM, even half, inverse: algorithm against the matrix form, 256 unit vectors           32768 values,       0 differ  PASS
+  ML-KEM, even half, inverse: algorithm against the matrix form, 200 inputs                 25600 values,       0 differ  PASS
+  ML-KEM, odd half, inverse: W^-1 W = I                                                     16384 values,       0 differ  PASS
+  ML-KEM, odd half, inverse: algorithm against the matrix form, 256 unit vectors            32768 values,       0 differ  PASS
+  ML-KEM, odd half, inverse: algorithm against the matrix form, 200 inputs                  25600 values,       0 differ  PASS
+  ML-DSA, inverse: W^-1 W = I                                                               65536 values,       0 differ  PASS
+  ML-DSA, inverse: algorithm against the matrix form, 256 unit vectors                      65536 values,       0 differ  PASS
+  ML-DSA, inverse: algorithm against the matrix form, 200 inputs                            51200 values,       0 differ  PASS
+  cyclic: collapse and orders rows for the other 127 roots                                   4064 values,       0 differ  PASS
+  negacyclic: collapse and orders rows for the other 255 roots                               8160 values,       0 differ  PASS
+    negacyclic inverse, s0 = 0 over the 256 choices of psi: 5120 to 5120 (1 values); 5120 for psi = 4055
+  ring cyclic: inverse of the product in the transform domain against f g                    5120 values,       0 differ  PASS
+  ring negacyclic: inverse of the product in the transform domain against f g                5120 values,       0 differ  PASS
+  ring ML-KEM: inverse of the product in the transform domain against f g                    5120 values,       0 differ  PASS
+  ring ML-DSA: inverse of the product in the transform domain against f g                    5120 values,       0 differ  PASS
+C. decision
+    q = 7681: 13 bits, 7 slices of 2 bits and 13 digits of 1 bit, exponents 2s + d = 0..24 (25 distinct), half order of 2 1920: 50 values +-2^(2s+d)
+  alphabet of q = 7681: 2 x 25 distinct nonzero values                                         50 values,       0 differ  PASS
+    q = 3329: 12 bits, 6 slices of 2 bits and 12 digits of 1 bit, exponents 2s + d = 0..21 (22 distinct), half order of 2 832: 44 values +-2^(2s+d)
+  alphabet of q = 3329: 2 x 22 distinct nonzero values                                         44 values,       0 differ  PASS
+    q = 8380417: 23 bits, 12 slices of 2 bits and 23 digits of 1 bit, exponents 2s + d = 0..44 (45 distinct), half order of 2 2095104: 90 values +-2^(2s+d)
+  alphabet of q = 8380417: 2 x 45 distinct nonzero values                                      90 values,       0 differ  PASS
+  cyclic: values of the single errors distinct at every output                                256 values,       0 differ  PASS
+  cyclic: pairs of outputs with equal locators                                              32640 values,       0 differ  PASS
+  cyclic: alphabet pairs with a b = 0, outputs with z = 0                                    2756 values,       0 differ  PASS
+  cyclic: singular 3 x 3 systems over all triples of outputs                              2763520 values,       0 differ  PASS
+  cyclic: z_i = rho^i                                                                         256 values,       0 differ  PASS
+  cyclic: s0 = 0, by the distance of the outputs and over every pair                            1 values,       0 differ  PASS
+  cyclic: value pairs with a + b = 0 are the pairs a, -a                                     2500 values,       0 differ  PASS
+  negacyclic: values of the single errors distinct at every output                            256 values,       0 differ  PASS
+  negacyclic: pairs of outputs with equal locators                                          32640 values,       0 differ  PASS
+  negacyclic: alphabet pairs with a b = 0, outputs with z = 0                                2756 values,       0 differ  PASS
+  negacyclic: singular 3 x 3 systems over all triples of outputs                          2763520 values,       0 differ  PASS
+  negacyclic: z_i = rho^i                                                                     256 values,       0 differ  PASS
+  negacyclic: s0 = 0, by the distance of the outputs and over every pair                        1 values,       0 differ  PASS
+  negacyclic: value pairs with a + b = 0 are the pairs a, -a                                 2500 values,       0 differ  PASS
+  ML-KEM, even half: values of the single errors distinct at every output                     128 values,       0 differ  PASS
+  ML-KEM, even half: pairs of outputs with equal locators                                    8128 values,       0 differ  PASS
+  ML-KEM, even half: alphabet pairs with a b = 0, outputs with z = 0                         2064 values,       0 differ  PASS
+  ML-KEM, even half: singular 3 x 3 systems over all triples of outputs                    341376 values,       0 differ  PASS
+  ML-KEM, even half: z_i = rho^i                                                              128 values,       0 differ  PASS
+  ML-KEM, even half: s0 = 0, by the distance of the outputs and over every pair                 1 values,       0 differ  PASS
+  ML-KEM, even half: value pairs with a + b = 0 are the pairs a, -a                          1936 values,       0 differ  PASS
+  ML-KEM, odd half: values of the single errors distinct at every output                      128 values,       0 differ  PASS
+  ML-KEM, odd half: pairs of outputs with equal locators                                     8128 values,       0 differ  PASS
+  ML-KEM, odd half: alphabet pairs with a b = 0, outputs with z = 0                          2064 values,       0 differ  PASS
+  ML-KEM, odd half: singular 3 x 3 systems over all triples of outputs                     341376 values,       0 differ  PASS
+  ML-KEM, odd half: z_i = rho^i                                                               128 values,       0 differ  PASS
+  ML-KEM, odd half: s0 = 0, by the distance of the outputs and over every pair                  1 values,       0 differ  PASS
+  ML-KEM, odd half: value pairs with a + b = 0 are the pairs a, -a                           1936 values,       0 differ  PASS
+  ML-DSA: values of the single errors distinct at every output                                256 values,       0 differ  PASS
+  ML-DSA: pairs of outputs with equal locators                                              32640 values,       0 differ  PASS
+  ML-DSA: alphabet pairs with a b = 0, outputs with z = 0                                    8356 values,       0 differ  PASS
+  ML-DSA: singular 3 x 3 systems over all triples of outputs                              2763520 values,       0 differ  PASS
+  ML-DSA: z_i = rho^i                                                                         256 values,       0 differ  PASS
+  ML-DSA: s0 = 0, by the distance of the outputs and over every pair                            1 values,       0 differ  PASS
+  ML-DSA: value pairs with a + b = 0 are the pairs a, -a                                     8100 values,       0 differ  PASS
+  cyclic, inverse: values of the single errors distinct at every output                       256 values,       0 differ  PASS
+  cyclic, inverse: pairs of outputs with equal locators                                     32640 values,       0 differ  PASS
+  cyclic, inverse: alphabet pairs with a b = 0, outputs with z = 0                           2756 values,       0 differ  PASS
+  cyclic, inverse: singular 3 x 3 systems over all triples of outputs                     2763520 values,       0 differ  PASS
+  cyclic, inverse: z_i = rho^i                                                                256 values,       0 differ  PASS
+  cyclic, inverse: s0 = 0, by the distance of the outputs and over every pair                   1 values,       0 differ  PASS
+  cyclic, inverse: value pairs with a + b = 0 are the pairs a, -a                            2500 values,       0 differ  PASS
+  negacyclic, inverse: values of the single errors distinct at every output                   256 values,       0 differ  PASS
+  negacyclic, inverse: pairs of outputs with equal locators                                 32640 values,       0 differ  PASS
+  negacyclic, inverse: alphabet pairs with a b = 0, outputs with z = 0                       2756 values,       0 differ  PASS
+  negacyclic, inverse: singular 3 x 3 systems over all triples of outputs                 2763520 values,       0 differ  PASS
+  negacyclic, inverse: z_i = rho^i                                                            256 values,       0 differ  PASS
+  negacyclic, inverse: s0 = 0, by the distance of the outputs and over every pair               1 values,       0 differ  PASS
+  ML-KEM, even half, inverse: values of the single errors distinct at every output            128 values,       0 differ  PASS
+  ML-KEM, even half, inverse: pairs of outputs with equal locators                           8128 values,       0 differ  PASS
+  ML-KEM, even half, inverse: alphabet pairs with a b = 0, outputs with z = 0                2064 values,       0 differ  PASS
+  ML-KEM, even half, inverse: singular 3 x 3 systems over all triples of outputs           341376 values,       0 differ  PASS
+  ML-KEM, even half, inverse: z_i = rho^i                                                     128 values,       0 differ  PASS
+  ML-KEM, even half, inverse: s0 = 0, by the distance of the outputs and over every pair          1 values,       0 differ  PASS
+  ML-KEM, odd half, inverse: values of the single errors distinct at every output             128 values,       0 differ  PASS
+  ML-KEM, odd half, inverse: pairs of outputs with equal locators                            8128 values,       0 differ  PASS
+  ML-KEM, odd half, inverse: alphabet pairs with a b = 0, outputs with z = 0                 2064 values,       0 differ  PASS
+  ML-KEM, odd half, inverse: singular 3 x 3 systems over all triples of outputs            341376 values,       0 differ  PASS
+  ML-KEM, odd half, inverse: z_i = rho^i                                                      128 values,       0 differ  PASS
+  ML-KEM, odd half, inverse: s0 = 0, by the distance of the outputs and over every pair          1 values,       0 differ  PASS
+  ML-DSA, inverse: values of the single errors distinct at every output                       256 values,       0 differ  PASS
+  ML-DSA, inverse: pairs of outputs with equal locators                                     32640 values,       0 differ  PASS
+  ML-DSA, inverse: alphabet pairs with a b = 0, outputs with z = 0                           8356 values,       0 differ  PASS
+  ML-DSA, inverse: singular 3 x 3 systems over all triples of outputs                     2763520 values,       0 differ  PASS
+  ML-DSA, inverse: z_i = rho^i                                                                256 values,       0 differ  PASS
+  ML-DSA, inverse: s0 = 0, by the distance of the outputs and over every pair                   1 values,       0 differ  PASS
+D. random inputs and errors of this script, through the algorithms
+  cyclic: Horner gives h^r s_r, and w^-k and s0 repair the one error                         4000 values,       0 differ  PASS
+  cyclic: signed, lazy and Montgomery representatives (R = 65536)                            2000 values,       0 differ  PASS
+  cyclic: no error clean, one random error repaired                                          4000 values,       0 differ  PASS
+  cyclic: random pairs, s0 s2 - s1^2 = a b z_i z_j (u_i - u_j)^2                             2000 values,       0 differ  PASS
+  cyclic: random pairs and pairs with s0 = 0 rejected                                        4000 values,       0 differ  PASS
+  cyclic: alphabet pairs, s0 = 0 exactly where a z_i + b z_j = 0, rejected                   4000 values,       0 differ  PASS
+  cyclic: random triples, clean                                                              2000 values,       0 differ  PASS
+  cyclic: triples taken as one error complete a silent quadruple                                0 values,       0 differ  PASS
+  cyclic: a wrong input is seen only at the inputs of the references                          768 values,       0 differ  PASS
+  negacyclic: Horner gives h^r s_r, and w^-k and s0 repair the one error                     4000 values,       0 differ  PASS
+  negacyclic: signed, lazy and Montgomery representatives (R = 65536)                        2000 values,       0 differ  PASS
+  negacyclic: no error clean, one random error repaired                                      4000 values,       0 differ  PASS
+  negacyclic: random pairs, s0 s2 - s1^2 = a b z_i z_j (u_i - u_j)^2                         2000 values,       0 differ  PASS
+  negacyclic: random pairs and pairs with s0 = 0 rejected                                    4000 values,       0 differ  PASS
+  negacyclic: alphabet pairs, s0 = 0 exactly where a z_i + b z_j = 0, rejected               4000 values,       0 differ  PASS
+  negacyclic: random triples, clean                                                          2000 values,       0 differ  PASS
+  negacyclic: triples taken as one error complete a silent quadruple                            0 values,       0 differ  PASS
+  negacyclic: a wrong input is seen only at the inputs of the references                      768 values,       0 differ  PASS
+  ML-KEM, even half: Horner gives h^r s_r, and w^-k and s0 repair the one error              4000 values,       0 differ  PASS
+  ML-KEM, even half: signed, lazy and Montgomery representatives (R = 65536)                 2000 values,       0 differ  PASS
+  ML-KEM, even half: no error clean, one random error repaired                               4000 values,       0 differ  PASS
+  ML-KEM, even half: random pairs, s0 s2 - s1^2 = a b z_i z_j (u_i - u_j)^2                  2000 values,       0 differ  PASS
+  ML-KEM, even half: random pairs and pairs with s0 = 0 rejected                             4000 values,       0 differ  PASS
+  ML-KEM, even half: alphabet pairs, s0 = 0 exactly where a z_i + b z_j = 0, rejected        4000 values,       0 differ  PASS
+  ML-KEM, even half: random triples, clean                                                   2000 values,       0 differ  PASS
+  ML-KEM, even half: triples taken as one error complete a silent quadruple                     0 values,       0 differ  PASS
+  ML-KEM, even half: a wrong input is seen only at the inputs of the references               768 values,       0 differ  PASS
+  ML-KEM, odd half: Horner gives h^r s_r, and w^-k and s0 repair the one error               4000 values,       0 differ  PASS
+  ML-KEM, odd half: signed, lazy and Montgomery representatives (R = 65536)                  2000 values,       0 differ  PASS
+  ML-KEM, odd half: no error clean, one random error repaired                                4000 values,       0 differ  PASS
+  ML-KEM, odd half: random pairs, s0 s2 - s1^2 = a b z_i z_j (u_i - u_j)^2                   2000 values,       0 differ  PASS
+  ML-KEM, odd half: random pairs and pairs with s0 = 0 rejected                              4000 values,       0 differ  PASS
+  ML-KEM, odd half: alphabet pairs, s0 = 0 exactly where a z_i + b z_j = 0, rejected         4000 values,       0 differ  PASS
+  ML-KEM, odd half: random triples, clean                                                    2000 values,       0 differ  PASS
+  ML-KEM, odd half: triples taken as one error complete a silent quadruple                      0 values,       0 differ  PASS
+  ML-KEM, odd half: a wrong input is seen only at the inputs of the references                768 values,       0 differ  PASS
+  ML-DSA: Horner gives h^r s_r, and w^-k and s0 repair the one error                         4000 values,       0 differ  PASS
+  ML-DSA: signed, lazy and Montgomery representatives (R = 4294967296)                       2000 values,       0 differ  PASS
+  ML-DSA: no error clean, one random error repaired                                          4000 values,       0 differ  PASS
+  ML-DSA: random pairs, s0 s2 - s1^2 = a b z_i z_j (u_i - u_j)^2                             2000 values,       0 differ  PASS
+  ML-DSA: random pairs and pairs with s0 = 0 rejected                                        4000 values,       0 differ  PASS
+  ML-DSA: alphabet pairs, s0 = 0 exactly where a z_i + b z_j = 0, rejected                   4000 values,       0 differ  PASS
+  ML-DSA: random triples, clean                                                              2000 values,       0 differ  PASS
+  ML-DSA: triples taken as one error complete a silent quadruple                                0 values,       0 differ  PASS
+  ML-DSA: a wrong input is seen only at the inputs of the references                          768 values,       0 differ  PASS
+  cyclic, inverse: signed, lazy and Montgomery representatives (R = 65536)                   2000 values,       0 differ  PASS
+  cyclic, inverse: no error clean, one random error repaired                                 4000 values,       0 differ  PASS
+  cyclic, inverse: random pairs, s0 s2 - s1^2 = a b z_i z_j (u_i - u_j)^2                    2000 values,       0 differ  PASS
+  cyclic, inverse: random pairs and pairs with s0 = 0 rejected                               4000 values,       0 differ  PASS
+  cyclic, inverse: alphabet pairs, s0 = 0 exactly where a z_i + b z_j = 0, rejected          4000 values,       0 differ  PASS
+  cyclic, inverse: random triples, clean                                                     2000 values,       0 differ  PASS
+  cyclic, inverse: triples taken as one error complete a silent quadruple                       0 values,       0 differ  PASS
+  cyclic, inverse: a wrong input is seen only at the inputs of the references                 768 values,       0 differ  PASS
+  negacyclic, inverse: signed, lazy and Montgomery representatives (R = 65536)               2000 values,       0 differ  PASS
+  negacyclic, inverse: no error clean, one random error repaired                             4000 values,       0 differ  PASS
+  negacyclic, inverse: random pairs, s0 s2 - s1^2 = a b z_i z_j (u_i - u_j)^2                2000 values,       0 differ  PASS
+  negacyclic, inverse: random pairs and pairs with s0 = 0 rejected                           4000 values,       0 differ  PASS
+  negacyclic, inverse: alphabet pairs, s0 = 0 exactly where a z_i + b z_j = 0, rejected       4000 values,       0 differ  PASS
+  negacyclic, inverse: random triples, clean                                                 2000 values,       0 differ  PASS
+  negacyclic, inverse: triples taken as one error complete a silent quadruple                   0 values,       0 differ  PASS
+  negacyclic, inverse: a wrong input is seen only at the inputs of the references             768 values,       0 differ  PASS
+  ML-KEM, even half, inverse: signed, lazy and Montgomery representatives (R = 65536)        2000 values,       0 differ  PASS
+  ML-KEM, even half, inverse: no error clean, one random error repaired                      4000 values,       0 differ  PASS
+  ML-KEM, even half, inverse: random pairs, s0 s2 - s1^2 = a b z_i z_j (u_i - u_j)^2         2000 values,       0 differ  PASS
+  ML-KEM, even half, inverse: random pairs and pairs with s0 = 0 rejected                    4000 values,       0 differ  PASS
+  ML-KEM, even half, inverse: alphabet pairs, s0 = 0 exactly where a z_i + b z_j = 0, rejected       4000 values,       0 differ  PASS
+  ML-KEM, even half, inverse: random triples, clean                                          2000 values,       0 differ  PASS
+  ML-KEM, even half, inverse: triples taken as one error complete a silent quadruple            0 values,       0 differ  PASS
+  ML-KEM, even half, inverse: a wrong input is seen only at the inputs of the references        768 values,       0 differ  PASS
+  ML-KEM, odd half, inverse: signed, lazy and Montgomery representatives (R = 65536)         2000 values,       0 differ  PASS
+  ML-KEM, odd half, inverse: no error clean, one random error repaired                       4000 values,       0 differ  PASS
+  ML-KEM, odd half, inverse: random pairs, s0 s2 - s1^2 = a b z_i z_j (u_i - u_j)^2          2000 values,       0 differ  PASS
+  ML-KEM, odd half, inverse: random pairs and pairs with s0 = 0 rejected                     4000 values,       0 differ  PASS
+  ML-KEM, odd half, inverse: alphabet pairs, s0 = 0 exactly where a z_i + b z_j = 0, rejected       4000 values,       0 differ  PASS
+  ML-KEM, odd half, inverse: random triples, clean                                           2000 values,       0 differ  PASS
+  ML-KEM, odd half, inverse: triples taken as one error complete a silent quadruple             0 values,       0 differ  PASS
+  ML-KEM, odd half, inverse: a wrong input is seen only at the inputs of the references        768 values,       0 differ  PASS
+  ML-DSA, inverse: signed, lazy and Montgomery representatives (R = 4294967296)              2000 values,       0 differ  PASS
+  ML-DSA, inverse: no error clean, one random error repaired                                 4000 values,       0 differ  PASS
+  ML-DSA, inverse: random pairs, s0 s2 - s1^2 = a b z_i z_j (u_i - u_j)^2                    2000 values,       0 differ  PASS
+  ML-DSA, inverse: random pairs and pairs with s0 = 0 rejected                               4000 values,       0 differ  PASS
+  ML-DSA, inverse: alphabet pairs, s0 = 0 exactly where a z_i + b z_j = 0, rejected          4000 values,       0 differ  PASS
+  ML-DSA, inverse: random triples, clean                                                     2000 values,       0 differ  PASS
+  ML-DSA, inverse: triples taken as one error complete a silent quadruple                       0 values,       0 differ  PASS
+  ML-DSA, inverse: a wrong input is seen only at the inputs of the references                 768 values,       0 differ  PASS
+    random triples taken as one error: 0 (cyclic), 0 (negacyclic), 0 (ML-KEM, even half), 0 (ML-KEM, odd half), 0 (ML-DSA), 0 (cyclic, inverse), 0 (negacyclic, inverse), 0 (ML-KEM, even half, inverse), 0 (ML-KEM, odd half, inverse), 0 (ML-DSA, inverse) of 2000
+E. three and four errors
+  cyclic: solver counts symmetric in the other two outputs                                 131072 values,       0 differ  PASS
+  cyclic: my decoder on every pattern of 24 triples with output 0                              48 values,       0 differ  PASS
+  cyclic: counts with output 0 give whole totals                                                2 values,       0 differ  PASS
+  negacyclic: solver counts symmetric in the other two outputs                             131072 values,       0 differ  PASS
+  negacyclic: my decoder on every pattern of 24 triples with output 0                          48 values,       0 differ  PASS
+  negacyclic: counts with output 0 give whole totals                                            2 values,       0 differ  PASS
+  ML-KEM, even half: solver counts symmetric in the other two outputs                       32768 values,       0 differ  PASS
+  ML-KEM, even half: my decoder on every pattern of 8001 triples with output 0              16002 values,       0 differ  PASS
+  ML-KEM, even half: counts with output 0 give whole totals                                     2 values,       0 differ  PASS
+  ML-KEM, odd half: solver counts symmetric in the other two outputs                        32768 values,       0 differ  PASS
+  ML-KEM, odd half: my decoder on every pattern of 24 triples with output 0                    48 values,       0 differ  PASS
+  ML-KEM, odd half: counts with output 0 give whole totals                                      2 values,       0 differ  PASS
+  ML-DSA: solver counts symmetric in the other two outputs                                 131072 values,       0 differ  PASS
+  ML-DSA: my decoder on every pattern of 12 triples with output 0                              24 values,       0 differ  PASS
+  ML-DSA: counts with output 0 give whole totals                                                2 values,       0 differ  PASS
+  cyclic, inverse: solver counts symmetric in the other two outputs                        131072 values,       0 differ  PASS
+  cyclic, inverse: my decoder on every pattern of 24 triples with output 0                     48 values,       0 differ  PASS
+  cyclic, inverse: counts with output 0 give whole totals                                       2 values,       0 differ  PASS
+  negacyclic, inverse: solver counts symmetric in the other two outputs                    131072 values,       0 differ  PASS
+  negacyclic, inverse: my decoder on every pattern of 24 triples with output 0                 48 values,       0 differ  PASS
+  negacyclic, inverse: counts with output 0 give whole totals                                   2 values,       0 differ  PASS
+  ML-KEM, even half, inverse: solver counts symmetric in the other two outputs              32768 values,       0 differ  PASS
+  ML-KEM, even half, inverse: my decoder on every pattern of 8001 triples with output 0      16002 values,       0 differ  PASS
+  ML-KEM, even half, inverse: counts with output 0 give whole totals                            2 values,       0 differ  PASS
+  ML-KEM, odd half, inverse: solver counts symmetric in the other two outputs               32768 values,       0 differ  PASS
+  ML-KEM, odd half, inverse: my decoder on every pattern of 24 triples with output 0           48 values,       0 differ  PASS
+  ML-KEM, odd half, inverse: counts with output 0 give whole totals                             2 values,       0 differ  PASS
+  ML-DSA, inverse: solver counts symmetric in the other two outputs                        131072 values,       0 differ  PASS
+  ML-DSA, inverse: my decoder on every pattern of 12 triples with output 0                     24 values,       0 differ  PASS
+  ML-DSA, inverse: counts with output 0 give whole totals                                       2 values,       0 differ  PASS
+  ML-KEM, even half: totals with output 82 in place of output 0                                 2 values,       0 differ  PASS
+  negacyclic, inverse: totals with output 202 in place of output 0                              2 values,       0 differ  PASS
+  ML-KEM, even half, inverse: totals with output 48 in place of output 0                        2 values,       0 differ  PASS
+  halves of ML-KEM, cyclic and negacyclic forward, cyclic inverse and forward                   8 values,       0 differ  PASS
+  ML-KEM, even half: value pairs at (113, 121) taken as one error with some value at 27          1 values,       0 differ  PASS
+  ML-KEM, even half, inverse: value pairs at (91, 20) taken as one error with some value at 54          1 values,       0 differ  PASS
+F. tables of the run
+  collapse.csv repeated                                                                       248 values,       0 differ  PASS
+  collapse table in the log against collapse.csv                                              248 values,       0 differ  PASS
+  orders.csv repeated                                                                          88 values,       0 differ  PASS
+  orders table in the log against orders.csv                                                   88 values,       0 differ  PASS
+  decision.csv repeated                                                                        99 values,       0 differ  PASS
+  decision table in the log against decision.csv                                               99 values,       0 differ  PASS
+  end_to_end.csv repeated                                                                      77 values,       0 differ  PASS
+  end_to_end table in the log against end_to_end.csv                                           77 values,       0 differ  PASS
+  ring.csv repeated                                                                            15 values,       0 differ  PASS
+  ring table in the log against ring.csv                                                       15 values,       0 differ  PASS
+  limits.csv repeated                                                                          80 values,       0 differ  PASS
+  limits table in the log against limits.csv                                                   80 values,       0 differ  PASS
+G. Record of the protocol (R4)
+  Record, run, start and end from the log                                                       1 values,       0 differ  PASS
+  Record, tables and log of the run                                                             1 values,       0 differ  PASS
+  Record, gates                                                                                 1 values,       0 differ  PASS
+  Record, G1, forward                                                                           1 values,       0 differ  PASS
+  Record, G1, inverse                                                                           1 values,       0 differ  PASS
+  Record, G2                                                                                    1 values,       0 differ  PASS
+  Record, G3, G4                                                                                1 values,       0 differ  PASS
+  Record, G5, single errors                                                                     1 values,       0 differ  PASS
+  Record, G5, pairs                                                                             1 values,       0 differ  PASS
+  Record, G5, s0 = 0                                                                            1 values,       0 differ  PASS
+  Record, G5, end to end                                                                        1 values,       0 differ  PASS
+  Record, limits, forward                                                                       1 values,       0 differ  PASS
+  Record, limits, inverses                                                                      1 values,       0 differ  PASS
+  numbers of the Record not traced by an item above                                            65 values,       0 differ  PASS
+H. statements of the protocol
+  protocol, roots modulo 7681                                                                   1 values,       0 differ  PASS
+  protocol, roots of ML-KEM                                                                     1 values,       0 differ  PASS
+  protocol, values of any kind                                                                  1 values,       0 differ  PASS
+  protocol, alphabet                                                                            1 values,       0 differ  PASS
+I. gates
+  gate names in config.json and in the log                                                      5 values,       0 differ  PASS
+  G1: this check, config.json, log                                                              3 values,       0 differ  PASS
+  G2: this check, config.json, log                                                              3 values,       0 differ  PASS
+  G3: this check, config.json, log                                                              3 values,       0 differ  PASS
+  G4: this check, config.json, log                                                              3 values,       0 differ  PASS
+  G5: this check, config.json, log                                                              3 values,       0 differ  PASS
+276 items, 0 failed
+R3 independent check: PASS

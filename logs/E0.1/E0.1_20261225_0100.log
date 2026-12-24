@@ -1,0 +1,100 @@
+[2026-12-25 01:00:20 JST] E0.1 run 20261225_0100: three references for the transforms of the standards, forward and inverse
+[2026-12-25 01:00:44 JST] cyclic done
+[2026-12-25 01:01:08 JST] negacyclic done
+[2026-12-25 01:01:13 JST] ML-KEM, even half done
+[2026-12-25 01:01:17 JST] ML-KEM, odd half done
+[2026-12-25 01:03:19 JST] ML-DSA done
+[2026-12-25 01:03:43 JST] cyclic, inverse done
+[2026-12-25 01:04:11 JST] negacyclic, inverse done
+[2026-12-25 01:04:15 JST] ML-KEM, even half, inverse done
+[2026-12-25 01:04:20 JST] ML-KEM, odd half, inverse done
+[2026-12-25 01:06:21 JST] ML-DSA, inverse done
+[2026-12-25 01:06:49 JST] collapse
+[2026-12-25 01:06:49 JST]                        check        q  points  r  nonzero_entries  position  constant  input_used
+[2026-12-25 01:06:49 JST]                       cyclic     7681     256  0                1         0       256           0
+[2026-12-25 01:06:49 JST]                       cyclic     7681     256  1                1         1       256           1
+[2026-12-25 01:06:49 JST]                       cyclic     7681     256  2                1         2       256           2
+[2026-12-25 01:06:49 JST]                   negacyclic     7681     256  0                1         0       256           0
+[2026-12-25 01:06:49 JST]                   negacyclic     7681     256  1                1         1       256           1
+[2026-12-25 01:06:49 JST]                   negacyclic     7681     256  2                1         2       256           2
+[2026-12-25 01:06:49 JST]            ML-KEM, even half     3329     128  0                1         0       128           0
+[2026-12-25 01:06:49 JST]            ML-KEM, even half     3329     128  1                1         1       128           2
+[2026-12-25 01:06:49 JST]            ML-KEM, even half     3329     128  2                1         2       128           4
+[2026-12-25 01:06:49 JST]             ML-KEM, odd half     3329     128  0                1         0       128           1
+[2026-12-25 01:06:49 JST]             ML-KEM, odd half     3329     128  1                1         1       128           3
+[2026-12-25 01:06:49 JST]             ML-KEM, odd half     3329     128  2                1         2       128           5
+[2026-12-25 01:06:49 JST]                       ML-DSA  8380417     256  0                1         0       256           0
+[2026-12-25 01:06:49 JST]                       ML-DSA  8380417     256  1                1         1       256           1
+[2026-12-25 01:06:49 JST]                       ML-DSA  8380417     256  2                1         2       256           2
+[2026-12-25 01:06:49 JST]              cyclic, inverse     7681     256  0                1         0         1           0
+[2026-12-25 01:06:49 JST]              cyclic, inverse     7681     256  1                1         1         1           1
+[2026-12-25 01:06:49 JST]              cyclic, inverse     7681     256  2                1         2         1           2
+[2026-12-25 01:06:49 JST]          negacyclic, inverse     7681     256  0                1         0         1           0
+[2026-12-25 01:06:49 JST]          negacyclic, inverse     7681     256  1                1         1         1           1
+[2026-12-25 01:06:49 JST]          negacyclic, inverse     7681     256  2                1         2         1           2
+[2026-12-25 01:06:49 JST]   ML-KEM, even half, inverse     3329     128  0                1         0         1           0
+[2026-12-25 01:06:49 JST]   ML-KEM, even half, inverse     3329     128  1                1        64         1         128
+[2026-12-25 01:06:49 JST]   ML-KEM, even half, inverse     3329     128  2                1        32         1          64
+[2026-12-25 01:06:49 JST]    ML-KEM, odd half, inverse     3329     128  0                1         0         1           1
+[2026-12-25 01:06:49 JST]    ML-KEM, odd half, inverse     3329     128  1                1        64         1         129
+[2026-12-25 01:06:49 JST]    ML-KEM, odd half, inverse     3329     128  2                1        32         1          65
+[2026-12-25 01:06:49 JST]              ML-DSA, inverse  8380417     256  0                1         0         1           0
+[2026-12-25 01:06:49 JST]              ML-DSA, inverse  8380417     256  1                1       128         1         128
+[2026-12-25 01:06:49 JST]              ML-DSA, inverse  8380417     256  2                1        64         1          64
+[2026-12-25 01:06:49 JST] orders
+[2026-12-25 01:06:49 JST]                        check  ratios_r1_output_order  ratios_r1_natural_order  ratios_r2_output_order  ratios_r2_natural_order  all_outputs_read_once  distinct_locators  wrong_against_the_algorithm
+[2026-12-25 01:06:49 JST]                       cyclic                       1                        1                       1                        1                   True                256                            0
+[2026-12-25 01:06:49 JST]                   negacyclic                       1                        1                       1                        1                   True                256                            0
+[2026-12-25 01:06:49 JST]            ML-KEM, even half                       7                        1                       7                        1                   True                128                            0
+[2026-12-25 01:06:49 JST]             ML-KEM, odd half                       7                        1                       7                        1                   True                128                            0
+[2026-12-25 01:06:49 JST]                       ML-DSA                       8                        1                       8                        1                   True                256                            0
+[2026-12-25 01:06:49 JST]              cyclic, inverse                       1                        1                       1                        1                   True                256                            0
+[2026-12-25 01:06:49 JST]          negacyclic, inverse                       1                        1                       1                        1                   True                256                            0
+[2026-12-25 01:06:49 JST]   ML-KEM, even half, inverse                       1                        1                       1                        1                   True                128                            0
+[2026-12-25 01:06:49 JST]    ML-KEM, odd half, inverse                       1                        1                       1                        1                   True                128                            0
+[2026-12-25 01:06:49 JST]              ML-DSA, inverse                       1                        1                       1                        1                   True                256                            0
+[2026-12-25 01:06:49 JST] decision
+[2026-12-25 01:06:49 JST]                        check  alphabet  single_errors  values_per_output  repaired      pairs  s0_equal_0  undetected  taken_as_single
+[2026-12-25 01:06:49 JST]                       cyclic        50        1966080               7680   1966080   81600000     1632000           0                0
+[2026-12-25 01:06:49 JST]                   negacyclic        50        1966080               7680   1966080   81600000     1632000           0                0
+[2026-12-25 01:06:49 JST]            ML-KEM, even half        44         425984               3328    425984   15735808      357632           0                0
+[2026-12-25 01:06:49 JST]             ML-KEM, odd half        44         425984               3328    425984   15735808      357632           0                0
+[2026-12-25 01:06:49 JST]                       ML-DSA        90        1071616               4186   1071616  264384000     2937600           0                0
+[2026-12-25 01:06:49 JST]              cyclic, inverse        50        1966080               7680   1966080   81600000     1632000           0                0
+[2026-12-25 01:06:49 JST]          negacyclic, inverse        50        1966080               7680   1966080   81600000        5120           0                0
+[2026-12-25 01:06:49 JST]   ML-KEM, even half, inverse        44         425984               3328    425984   15735808        2304           0                0
+[2026-12-25 01:06:49 JST]    ML-KEM, odd half, inverse        44         425984               3328    425984   15735808        2304           0                0
+[2026-12-25 01:06:49 JST]              ML-DSA, inverse        90        1071616               4186   1071616  264384000           0           0                0
+[2026-12-25 01:06:49 JST] end_to_end
+[2026-12-25 01:06:49 JST]                        check  inputs  clean  single_repaired  pair_rejected  horner_equal  horner_single_repaired
+[2026-12-25 01:06:49 JST]                       cyclic     200    200              200            200           200                     200
+[2026-12-25 01:06:49 JST]                   negacyclic     200    200              200            200           200                     200
+[2026-12-25 01:06:49 JST]            ML-KEM, even half     200    200              200            200           200                     200
+[2026-12-25 01:06:49 JST]             ML-KEM, odd half     200    200              200            200           200                     200
+[2026-12-25 01:06:49 JST]                       ML-DSA     200    200              200            200           200                     200
+[2026-12-25 01:06:49 JST]              cyclic, inverse     200    200              200            200                                      
+[2026-12-25 01:06:49 JST]          negacyclic, inverse     200    200              200            200                                      
+[2026-12-25 01:06:49 JST]   ML-KEM, even half, inverse     200    200              200            200                                      
+[2026-12-25 01:06:49 JST]    ML-KEM, odd half, inverse     200    200              200            200                                      
+[2026-12-25 01:06:49 JST]              ML-DSA, inverse     200    200              200            200                                      
+[2026-12-25 01:06:49 JST] ring
+[2026-12-25 01:06:49 JST]    transform  products  wrong_outputs
+[2026-12-25 01:06:49 JST]       cyclic        20              0
+[2026-12-25 01:06:49 JST]   negacyclic        20              0
+[2026-12-25 01:06:49 JST]       ML-KEM        20              0
+[2026-12-25 01:06:49 JST]       ML-DSA        20              0
+[2026-12-25 01:06:49 JST] limits
+[2026-12-25 01:06:49 JST]                   transforms  positions  alphabet        triples  taken_as_single         quadruples  silent  share_for_any_values  share_taken_as_single  share_silent
+[2026-12-25 01:06:49 JST]           cyclic, negacyclic        256        50   345440000000          1604608   1092454000000000   39936            4.2894e-06             4.6451e-06    3.6556e-11
+[2026-12-25 01:06:49 JST]            ML-KEM, each half        128        44    29079773184           313600     39984688128000    1152            1.1286e-05             1.0784e-05    2.8811e-11
+[2026-12-25 01:06:49 JST]                       ML-DSA        256        90  2014606080000                0  11468145110400000       0            3.6024e-12             0.0000e+00    0.0000e+00
+[2026-12-25 01:06:49 JST]              cyclic, inverse        256        50   345440000000          1604608   1092454000000000   39936            4.2894e-06             4.6451e-06    3.6556e-11
+[2026-12-25 01:06:49 JST]          negacyclic, inverse        256        50   345440000000          1288704   1092454000000000    1024            4.2894e-06             3.7306e-06    9.3734e-13
+[2026-12-25 01:06:49 JST]   ML-KEM, each half, inverse        128        44    29079773184           375040     39984688128000       0            1.1286e-05             1.2897e-05    0.0000e+00
+[2026-12-25 01:06:49 JST]              ML-DSA, inverse        256        90  2014606080000                0  11468145110400000       0            3.6024e-12             0.0000e+00    0.0000e+00
+[2026-12-25 01:06:49 JST] G1_one_nonzero_entry: PASS
+[2026-12-25 01:06:49 JST] G2_matrix_equals_algorithm_and_ring: PASS
+[2026-12-25 01:06:49 JST] G3_locators_distinct: PASS
+[2026-12-25 01:06:49 JST] G4_one_ratio_in_natural_order: PASS
+[2026-12-25 01:06:49 JST] G5_singles_repaired_pairs_rejected: PASS
+[2026-12-25 01:06:49 JST] done

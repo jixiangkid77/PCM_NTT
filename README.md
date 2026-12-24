@@ -12,14 +12,14 @@ Every experiment has an id (E0, E1, ..., E24), and each top-level directory hold
 
 ```
 PCM_NTT/
-├── experiments/<id>/    script; from E21.1 on also the plan (*_config.py) and the protocol with its record
+├── experiments/<id>/    script; where there is a plan (*_config.py), also the protocol with its record
 │   └── independent/     independent check, written from the protocol alone
 ├── results/<id>/<run>/  tables and configuration of the run
 ├── logs/<id>/           log of the run (E10: outputs of the array simulator)
 ├── rtl/<id>/            design files: E5.1 units and checker, E21.1 checker with the full zero test
 ├── tb/<id>/             testbenches
 ├── synth/<id>/          yosys and OpenSTA scripts; netlists and reports in out/
-└── src/pcm_ntt/         shared library: transform, crossbar, alphabet, traces, checker, stats, runs, report
+└── src/pcm_ntt/         shared library: transform, crossbar, alphabet, traces, checker, events, decoders, devices, stats, runs, report
 ```
 
 `<run>` is the start time of the run (YYYYMMDD_HHMM, JST); a run never overwrites an earlier one. `config.json` holds the parameters and the SHA-256 of the code of the run. Records of single transforms (`.npz`) are attached to the releases of this repository.
@@ -29,6 +29,7 @@ PCM_NTT/
 | id | script | question | run |
 |---|---|---|---|
 | [E0](experiments/E0) | [`E0_collapse.py`](experiments/E0/E0_collapse.py) | does the all-one reference collapse for the cyclic and the negacyclic transform and for one half of the ML-KEM transform | `20261224_2156`: [tables](results/E0/20261224_2156), [log](logs/E0/E0_20261224_2156.log) |
+| [E0.1](experiments/E0.1) | [`E0_1_references.py`](experiments/E0.1/E0_1_references.py) | three references for the cyclic, negacyclic, ML-KEM and ML-DSA transforms and their inverses: collapse, order of the weights, every single error and pair, end to end on the algorithms of the standards, exact limits of three and four errors | `20261225_0100`: [tables](results/E0.1/20261225_0100), [log](logs/E0.1/E0.1_20261225_0100.log) |
 | [E1](experiments/E1) | [`E1_exactness_baseline.py`](experiments/E1/E1_exactness_baseline.py) | the bit-sliced crossbar model: exact at t0 with a 10-bit converter, wrong coefficients under drift | `20261224_2156`: [tables](results/E1/20261224_2156), [log](logs/E1/E1_20261224_2156.log) |
 | [E2](experiments/E2) | [`E2_adc_relaxation.py`](experiments/E2/E2_adc_relaxation.py) | wrong coefficients with fewer converter bits than exactness needs | `20261224_2156`: [tables](results/E2/20261224_2156), [log](logs/E2/E2_20261224_2156.log) |
 | [E3](experiments/E3) | [`E3_checksum_structure.py`](experiments/E3/E3_checksum_structure.py) | which checksum vectors collapse on the transform matrix, and the operations of the check | `20261224_2157`: [tables](results/E3/20261224_2157), [log](logs/E3/E3_20261224_2157.log) |
@@ -64,6 +65,8 @@ PCM_NTT/
 pip install -r requirements.txt
 python experiments/E1/E1_exactness_baseline.py
 python experiments/E6.4/E6_4_device_quantities.py      # before E6.2, E7 and E20, which read its last run
+python experiments/E0.1/E0_1_references.py               # 7 minutes
+python experiments/E0.1/independent/e0_1_check.py --run results/E0.1/<run>
 python experiments/E21.1/E21_1_decision_rule.py        # 50 minutes on two cores; --smoke for a short run
 python experiments/E21.1/independent/e21_1_check.py --run results/E21.1/<run>
 ```

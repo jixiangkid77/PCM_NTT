@@ -1,0 +1,11 @@
+check,inputs,clean,single_repaired,pair_rejected,horner_equal,horner_single_repaired
+cyclic,200,200,200,200,200,200
+negacyclic,200,200,200,200,200,200
+"ML-KEM, even half",200,200,200,200,200,200
+"ML-KEM, odd half",200,200,200,200,200,200
+ML-DSA,200,200,200,200,200,200
+"cyclic, inverse",200,200,200,200,,
+"negacyclic, inverse",200,200,200,200,,
+"ML-KEM, even half, inverse",200,200,200,200,,
+"ML-KEM, odd half, inverse",200,200,200,200,,
+"ML-DSA, inverse",200,200,200,200,,

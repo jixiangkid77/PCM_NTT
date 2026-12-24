@@ -1,10 +1,12 @@
 """Probability of a wrong converter decision, and of a zero sum, from the device alone.
 
 For one instance and one time the residual of row i, slice s and input digit d is
-R = sum_j D_ij x_j with the cell deviations D and the input bits x_j. The bits of a uniform
-input are independent, so P(R > 1/2) is the tail of a sum of independent terms
-(Lugannani-Rice formula, `tail`). Decisions are then combined as independent but not
-identically distributed variables (`zero_sum`).
+R = sum_j D_ij x_j with the cell deviations D and the input bits x_j. The inputs are
+independent of each other, and so are the low bits of one input uniform on [0, q); the top bits
+are not (for q = 7681, digits 9 to 12), since the input stops at q - 1. I treat every bit as
+independent, so P(R > 1/2) is the tail of a sum of independent terms (Lugannani-Rice formula,
+`tail`). Decisions are then combined as independent but not identically distributed variables
+(`zero_sum`).
 """
 import math
 
@@ -60,6 +62,8 @@ def zero_sum(up, down, cell_bits, q, L=128):
 
     S = sum over the exponents e of n_e 2^e with n_e the number of positive minus negative
     events at 2^e. The law of n_e is a product of three-point laws, evaluated on L roots of unity.
+    P(e = 0): a row is right without events or with one positive and one negative event at the
+    same exponent; more events that cancel in one row are left out.
     """
     N, S, Kx = up.shape
     e = np.add.outer(cell_bits * np.arange(S), np.arange(Kx))

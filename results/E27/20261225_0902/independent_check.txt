@@ -1,0 +1,63 @@
+E27 independent check of run 20261225_0902 (full instances: 0,128,255, all transforms with 2,3 wrong coefficients, sample per instance and time: 32, seed 2727; 385 s)
+ok   setup: q = 7681 prime, w = 5685 of order 256, 256 distinct z_i, |A| = 50, A or A + A: 876 nonzero values and 0; 2 has order 3840, -1 = 2^1920, every z_i a power of 2, the exponents of A mod 1920 are 0 to 24
+ok   plan and config.json: plan, config.json and the protocol agree on N, q, seeds, instances, times, batch, pair sample, weight classes; bootstrap seed 2702
+ok   records: 6291456 transforms (256 instances x 6 times x 4096 inputs = 6291456) with time, instance, weight, the flag 'every wrong value in A', s0 and 7 outcomes, in the order instance, time, input; outcome codes in 0..5
+ok   by_weight.csv recounted: 42 rows: outputs, the 6 outcomes, accepted wrong, my outputs at risk and my Clopper-Pearson limits over them (blank where none is at risk) equal to my recount (expected numbers below)
+ok   by_time.csv recounted: 42 rows equal to my recount: shares, my bootstrap of the share (4000 replicates of 256 instances drawn with default_rng(2702).integers, percentiles 2.5 and 97.5), my outputs at risk, my Clopper-Pearson limits of accepted wrong over them (blank where none) and of wrong among corrected (expected numbers below)
+ok   gain.csv recounted: 36 rows: difference of repaired shares, rule k minus rule 0, and my bootstrap of it over the same replicates of instances
+ok   G1 rule 0 = rule all of E21.1: against results/E21.1/20261224_2311: by weight True (6 classes, all outcomes), by time True (transforms, wrong outputs, repaired, rejected, silent, wrong repair, accepted, and the totals)
+ok   intervals against E21.1: my Clopper-Pearson limits for rule 0 equal the 5-digit limits of rule all of E21.1 at every time
+ok   decoders: every single error: 1966080 errors (256 positions x 7680 values): rules 0, 2-6 repair all; rule 1 repairs the 224256 with values in A or A + A and rejects the other 1741824; corrections reproduce the syndromes
+ok   decoders: pairs with values in A: 100000 random pairs: rules 0, 1, 3 reject all, rules 4, 5, 6 repair all; rule 2 repairs 99710 and rejects 290 (checked against ambiguity below)
+ok   decoders: pairs of any value: 100000 random pairs: rule 4 repairs all, rule 5 repairs the 6 in A and rejects the rest, rule 6 repairs the 1319 in A or A + A and rejects the rest, rules 0, 1, 3 reject all; rule 2 repairs 6, wrongly 19
+ok   decoders: triples, values A: 3000 random triples: never silent, never repaired, rule 3 rejects all; wrong repairs by rule 0: 0, 1: 0, 2: 2, 3: 0, 4: 4, 5: 0, 6: 0
+ok   decoders: triples, values any: 3000 random triples: never silent, never repaired, rule 3 rejects all; wrong repairs by rule 0: 0, 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0
+ok   known before the run (other random samples): my samples of 3000: rule 2 repairs 2990 of 3000 pairs in A (protocol 2994), wrongly 2 triples (5); rule 4 4 (4); rule 5 0 (0); compatible
+ok   transforms rebuilt: weights: 667132 transforms rebuilt (73728 of 3 whole instances, all 554983 with 2,3 wrong coefficients, marked accepted wrong, single rejected by rule 1 or pair repaired by rule 5 and rejected by rule 2, and 32 at random per instance and time): weights equal to the records
+ok   transforms rebuilt: outcomes: my decoders give the recorded outcome of all 7 rules on every rebuilt transform
+ok   records s0: the recorded s0 equals my s0 = sum of the errors mod q on all 667132 rebuilt transforms; 0 for every output without wrong coefficients, nonzero for every one with one
+ok   records in_A: the flag 'every wrong value in A' equals mine on all 667132 rebuilt transforms, among them 546939 of the 546939 with two or three wrong coefficients (274084 and 163308 flagged); over all records it equals 'rule 5 repairs' at two wrong coefficients, implies 'rule 1 repairs' at one, and holds for every output without wrong coefficients
+ok   accepted wrong outputs rebuilt: every accepted wrong output of every rule rebuilt and decoded the same: rule 0: 17, rule 1: 2, rule 2: 985, rule 3: 0, rule 4: 1849, rule 5: 0, rule 6: 26
+ok   rules 0 and 3 by search over positions: on the rebuilt transforms, one error is accepted exactly where one position explains the syndromes (16090 with 3, 16073 with 4 references)
+ok   rule 1: rejected single errors: all 5564 single errors rejected by rule 1 rebuilt: none has its value in A or A + A, each coefficient carries 3 or more events; the 10509 rebuilt ones it repairs have values in the set; of 10498 rebuilt coefficients with 1 or 2 events 10498 have values in A or A + A
+ok   one event gives a value of A: 10043 rebuilt single errors from one event: values in A for 10043
+ok   weight 2 rebuilt: reasons: all 35 two-error outputs repaired wrongly by rule 2 rebuilt, none with both values in A, each repaired by rule 4 and repaired or rejected by rule 5; of 326813 rebuilt two-error outputs rule 5 repairs those with both values in A and rejects the 52729 others, rule 6 likewise with A or A + A (9180 rejected)
+ok   rule 4 by search over pairs of positions: 3123 rebuilt transforms (1849 wrong repairs): Peterson finds a pair exactly where one of the 32 640 pairs of positions explains the four syndromes, the same pair
+ok   rule 2 by exhaustive search: on 816889 syndromes that reach the pair search (constructed and rebuilt), rule 2 corrects exactly where one of the 81600000 pairs with values in A gives the three syndromes, and that pair
+ok   rule 5 against rule 2: every output rule 2 repairs rule 5 repairs; rule 5 repairs 722 more, the 722 outputs with two wrong coefficients that it repairs and rule 2 rejects; all rebuilt: both values in A and another pair with values in A has the same three syndromes for exactly these
+ok   ambiguous pairs, by sorting syndromes: 81600000 pairs (C(256, 2) x 50^2); 239616 share their three syndromes with another pair (2.9365e-03; pairs.csv 239616), 81360384 distinct syndromes of the others; baselines 1.7726e-04 (uniform) and 2.4952e-03 (uniform given s0, 877 values)
+ok   zero_patterns.csv: my enumeration from the null vectors of the 2 731 135 Vandermonde systems: 624 patterns on 34 sets of coordinates, s0 = s1 = s2 = 0 and s3 != 0 for each; the csv has 624 rows, the same
+ok   ambiguous pairs, from the zero patterns: 39936 distinct patterns after the 256 shifts (624 x 256 / 4), 239616 pairs from their three splits, 239616 distinct, the same set as by sorting: True
+ok   every ambiguous pair decoded: rule 2 rejects 239616 of 239616; with a fourth reference rule 5 repairs 239616
+ok   random sample of pairs decoded: my sample of 100000: rule 2 repairs all 99710 that are not ambiguous and rejects the 290 ambiguous ones
+ok   pairs.csv: patterns, ambiguous, share, both baselines (C(254, 2) x 50^2 / q^3 = 1.7726e-04 and C(254, 2) sum m_v^2 / (q^2 sum m_v) = 2.4952e-03), values of s0 and ambiguous rejected equal to mine; its sample of 100000 holds 99687 pairs that are not ambiguous, all repaired (their own draw; binomially 99706 +- 17 expected, z = -1.13)
+ok   log pairs: the pairs line and the count of zero-syndrome patterns in the log equal pairs.csv and my enumeration
+ok   five_patterns.csv: 172061505 sets (C(255, 4)); 10732160 with every ratio u_m / u_0 a power of 2, smallest arc of their exponents mod 1920 26 against the span 24 of A; trying every factor in A directly: 0 patterns of five values of A; the csv gives ['172061505', '10732160', '0', '26', '24']
+ok   log five coordinates: the five-coordinate line of the log equals my enumeration
+ok   Definitions: conventions of the expected numbers: the Definitions state the two conventions my expected numbers use: a nonzero allowed value for one error given s0, and rule 2's pairs averaged over all pairs of coordinates, in total and by s0
+ok   known before the run (earlier runs): my values give the protocol's statements: the ambiguous pairs (239 616); (none with values in A, smallest arc 26); over all other pairs (2.5347e-3)
+ok   by_weight expected numbers: both expected numbers over the outputs at risk of every rule and class: matching corrections (singles at N or N - k coordinates, pairs at C(N, 2) or C(N - k, 2)) x allowed values / q^R, and given the recorded s0 / q^(R - 1) (rule 2: pairs with values in A that are not ambiguous, by their s0, from my enumeration)
+ok   by_time expected numbers: both expected numbers over the outputs at risk of every rule and time
+ok   at_risk.csv recounted: 7 rows: my outputs at risk (3409430, 3409430, 3462159, 3189304, 3409430, 3246122, 3409430), accepted wrong inside and outside them, my Clopper-Pearson limits, both expected numbers and chances 1 - exp(-expected)
+ok   rule 2 against the baseline given s0: observed minus expected given s0, in standard deviations of a Poisson count, at 2, 3, 4-9 and 10+ wrong coefficients: -0.23, -2.21, -1.19, +0.65
+ok   log tables: by_weight (42 rows), by_time (42), at_risk (7) and gain (36) of the log equal to my recount
+ok   gate G1_rule_0_equals_E21_1: mine PASS, config.json True, log PASS
+ok   gate G2_no_false_alarm_single_errors_repaired: mine PASS, config.json True, log PASS
+ok   gate G3_pairs_in_A_repaired_unless_ambiguous: mine PASS, config.json True, log PASS
+ok   gate G4_peterson_repairs_two: mine PASS, config.json True, log PASS
+ok   gate G5_no_five_values_of_A_with_zero_syndromes: mine PASS, config.json True, log PASS
+ok   gate G6_nothing_accepted_wrongly_outside_the_outputs_at_risk: mine PASS, config.json True, log PASS
+ok   gates listed: config.json and the log list exactly the gates I evaluate (6)
+ok   Record run: 3 statements traced
+ok   Record G1: 1 statements traced
+ok   Record G2 and G4: 3 statements traced
+ok   Record G3: 4 statements traced
+ok   Record G5: 2 statements traced
+ok   Record G6: 1 statements traced
+ok   Record accepted wrong: 11 statements traced
+ok   Record table: 10 statements traced
+ok   Record by time: 3 statements traced
+ok   Record wrong among corrected: 4 statements traced
+ok   Record: every number traced: 226 numbers, all inside traced statements (rule 1: fewest events in a rejected coefficient 3; at 25 t0 0 wrong outputs with three or more wrong coefficients)
+ok   Record R3 and R4: the line names this check and its output and says PASS, which every other item supports
+R3 independent check: PASS

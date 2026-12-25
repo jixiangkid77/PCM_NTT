@@ -63,6 +63,7 @@ PCM_NTT/
 | [E23](experiments/E23) | [`E23_alphabet_at_stage_outputs.py`](experiments/E23/E23_alphabet_at_stage_outputs.py) | the alphabet at the output of a stage, for arrays of 256, 16 and 4 rows | `20261224_2201`: [tables](results/E23/20261224_2201), [log](logs/E23/E23_20261224_2201.log) |
 | [E24](experiments/E24) | [`E24_drift_distributions.py`](experiments/E24/E24_drift_distributions.py) | the alphabet under four distributions of the drift exponent | `20261224_2201`: [tables](results/E24/20261224_2201), [log](logs/E24/E24_20261224_2201.log) |
 | [E25](experiments/E25) | [`E25_measured_devices.py`](experiments/E25/E25_measured_devices.py) | the events and the check with device statistics fitted to measurements (two HERMES fits and an earlier PCM model, as in aihwkit 1.2.0): four converter calibrations, arrays of 4 to 256 rows, 1- and 2-bit cells, up to a year; miss probability of s0 and verdicts of three references where events are few | `20261225_0414`: [tables](results/E25/20261225_0414), [log](logs/E25/E25_20261225_0414.log) |
+| [E27](experiments/E27) | [`E27_alphabet_decoding.py`](experiments/E27/E27_alphabet_decoding.py) | decoding with the alphabet and a fourth reference: seven rules on the 6.3 million transforms of E21.1, every pair of errors with values in A, and every set of five coordinates | `20261225_0902`: [tables](results/E27/20261225_0902), [log](logs/E27/E27_20261225_0902.log) |
 
 ## Reproducing
 
@@ -70,6 +71,8 @@ PCM_NTT/
 pip install -r requirements.txt
 python experiments/E1/E1_exactness_baseline.py
 python experiments/E6.4/E6_4_device_quantities.py      # before E6.2, E7 and E20, which read its last run
+python experiments/E27/E27_alphabet_decoding.py         # 45 minutes on two cores; --smoke for a short run
+python experiments/E27/independent/e27_check.py --run results/E27/<run>
 python experiments/E25/E25_measured_devices.py          # 25 minutes on two cores; --smoke for a short run
 python experiments/E25/independent/e25_check.py --run results/E25/<run>
 python experiments/E19.1/E19_1_outside_the_alphabet.py   # 35 minutes on two cores; --smoke for a short run

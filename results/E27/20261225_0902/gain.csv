@@ -1,0 +1,37 @@
+rule,tau,gain_in_repaired_share,lo,hi
+"3 references, one error in A or A + A",25,-0.0009,-0.0020,0.0000
+"3 references, one error in A or A + A",40,-0.0054,-0.0107,-0.0017
+"3 references, one error in A or A + A",63,-0.0046,-0.0062,-0.0033
+"3 references, one error in A or A + A",100,-0.0001,-0.0002,-0.0001
+"3 references, one error in A or A + A",160,0.0000,0.0000,0.0000
+"3 references, one error in A or A + A",250,0.0000,0.0000,0.0000
+"3 references, two errors in A",25,0.0081,0.0064,0.0097
+"3 references, two errors in A",40,0.1087,0.1029,0.1147
+"3 references, two errors in A",63,0.2639,0.2570,0.2705
+"3 references, two errors in A",100,0.0148,0.0129,0.0168
+"3 references, two errors in A",160,0.0000,0.0000,0.0000
+"3 references, two errors in A",250,0.0000,0.0000,0.0000
+"4 references, one error",25,0.0000,0.0000,0.0000
+"4 references, one error",40,0.0000,0.0000,0.0000
+"4 references, one error",63,0.0000,0.0000,0.0000
+"4 references, one error",100,0.0000,0.0000,0.0000
+"4 references, one error",160,0.0000,0.0000,0.0000
+"4 references, one error",250,0.0000,0.0000,0.0000
+"4 references, two errors",25,0.0084,0.0067,0.0100
+"4 references, two errors",40,0.1212,0.1131,0.1292
+"4 references, two errors",63,0.3159,0.3122,0.3194
+"4 references, two errors",100,0.0195,0.0173,0.0218
+"4 references, two errors",160,0.0000,0.0000,0.0000
+"4 references, two errors",250,0.0000,0.0000,0.0000
+"4 references, two errors in A",25,0.0081,0.0064,0.0097
+"4 references, two errors in A",40,0.1091,0.1032,0.1151
+"4 references, two errors in A",63,0.2646,0.2577,0.2712
+"4 references, two errors in A",100,0.0149,0.0129,0.0169
+"4 references, two errors in A",160,0.0000,0.0000,0.0000
+"4 references, two errors in A",250,0.0000,0.0000,0.0000
+"4 references, two errors in A or A + A",25,0.0084,0.0066,0.0099
+"4 references, two errors in A or A + A",40,0.1194,0.1121,0.1265
+"4 references, two errors in A or A + A",63,0.3071,0.3022,0.3116
+"4 references, two errors in A or A + A",100,0.0185,0.0163,0.0208
+"4 references, two errors in A or A + A",160,0.0000,0.0000,0.0000
+"4 references, two errors in A or A + A",250,0.0000,0.0000,0.0000

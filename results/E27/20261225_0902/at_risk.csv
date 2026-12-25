@@ -1,0 +1,8 @@
+rule,outputs_at_risk,accepted_wrong,accepted_outside_risk,accepted_lo,accepted_hi,expected_for_uniform_syndromes,chance_of_one_or_more_uniform,expected_given_s0,chance_of_one_or_more_given_s0
+"3 references, one error",3409430,17,0,2.90e-06,7.98e-06,14.8,1,14.8,1
+"3 references, one error in A or A + A",3409430,2,0,7.10e-08,2.12e-06,1.69,0.815,2.4,0.909
+"3 references, two errors in A",3462159,985,0,2.67e-04,3.03e-04,636,1,1.03e+03,1
+"4 references, one error",3189304,0,0,0.00e+00,9.39e-07,0.0018,0.0018,0.0018,0.0018
+"4 references, two errors",3409430,1849,0,5.18e-04,5.68e-04,1.88e+03,1,1.88e+03,1
+"4 references, two errors in A",3246122,0,0,0.00e+00,9.23e-07,0.0779,0.0749,0.104,0.0987
+"4 references, two errors in A or A + A",3409430,26,0,4.98e-06,1.12e-05,24.5,1,27.2,1

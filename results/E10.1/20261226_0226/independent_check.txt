@@ -1,0 +1,219 @@
+E10.1 independent check of run 20261226_0226
+PASS  0 tables: 17 cases in the order of the protocol
+PASS  0 config.json: cases, cells, settings, seed, inputs, commit, arrays and runs as in the protocol
+PASS  0 SHA-256 of config.json: 15 SHA-256 as the files: the two of E10.1 and src/pcm_ntt
+PASS  1 NeuroSim checkout: at 388f421204cd
+PASS  1 supply of the technology: 130 nm technology, vdd 1.3 V
+PASS  1 access transistor of the cell: 130 nm LP: 1.54, 1.3 V, 300.70 uA/um; 0.20 and 0.25 in constant.h; width 1.02 F at 40 kOhm, 0.424 F at 96.62 kOhm, 6.83 F at 6 kOhm
+PASS  1 untouched NeuroSim sources: 17 copies, every file but Chip.cpp, HTree.cpp, Param.cpp, ProcessingUnit.cpp, SubArray.cpp, Tile.cpp as in the checkout
+PASS  1 case 00 Param.cpp: 15 settings written, 7 kept as the protocol says, nothing else changed, line ends kept
+PASS  1 case 00 ProcessingUnit.cpp: one line at 256 prints subArray->usedArea in um^2, nothing else changed
+PASS  1 case 00 SubArray.cpp: six quotients made real, nothing else changed, line ends kept
+PASS  1 case 00 HTree.cpp: clock of the run in its one place, nothing else changed, line ends kept
+PASS  1 case 00 Chip.cpp: six duplication lines set to 1, nothing else changed, line ends kept
+PASS  1 case 00 Tile.cpp: sums inside the test, adder tree only over several elements, nothing else changed, line ends kept
+PASS  1 case 01 Param.cpp: 15 settings written, 7 kept as the protocol says, nothing else changed, line ends kept
+PASS  1 case 01 ProcessingUnit.cpp: one line at 256 prints subArray->usedArea in um^2, nothing else changed
+PASS  1 case 01 SubArray.cpp: six quotients made real, nothing else changed, line ends kept
+PASS  1 case 01 HTree.cpp: clock of the run in its one place, nothing else changed, line ends kept
+PASS  1 case 01 Chip.cpp: untouched
+PASS  1 case 01 Tile.cpp: untouched
+PASS  1 case 02 Param.cpp: 15 settings written, 7 kept as the protocol says, nothing else changed, line ends kept
+PASS  1 case 02 ProcessingUnit.cpp: one line at 256 prints subArray->usedArea in um^2, nothing else changed
+PASS  1 case 02 SubArray.cpp: six quotients made real, nothing else changed, line ends kept
+PASS  1 case 02 HTree.cpp: clock of the run in its one place, nothing else changed, line ends kept
+PASS  1 case 02 Chip.cpp: six duplication lines set to 1, nothing else changed, line ends kept
+PASS  1 case 02 Tile.cpp: sums inside the test, adder tree only over several elements, nothing else changed, line ends kept
+PASS  1 case 03 Param.cpp: 15 settings written, 7 kept as the protocol says, nothing else changed, line ends kept
+PASS  1 case 03 ProcessingUnit.cpp: one line at 256 prints subArray->usedArea in um^2, nothing else changed
+PASS  1 case 03 SubArray.cpp: six quotients made real, nothing else changed, line ends kept
+PASS  1 case 03 HTree.cpp: clock of the run in its one place, nothing else changed, line ends kept
+PASS  1 case 03 Chip.cpp: six duplication lines set to 1, nothing else changed, line ends kept
+PASS  1 case 03 Tile.cpp: sums inside the test, adder tree only over several elements, nothing else changed, line ends kept
+PASS  1 case 04 Param.cpp: 15 settings written, 7 kept as the protocol says, nothing else changed, line ends kept
+PASS  1 case 04 ProcessingUnit.cpp: one line at 256 prints subArray->usedArea in um^2, nothing else changed
+PASS  1 case 04 SubArray.cpp: six quotients made real, nothing else changed, line ends kept
+PASS  1 case 04 HTree.cpp: clock of the run in its one place, nothing else changed, line ends kept
+PASS  1 case 04 Chip.cpp: six duplication lines set to 1, nothing else changed, line ends kept
+PASS  1 case 04 Tile.cpp: sums inside the test, adder tree only over several elements, nothing else changed, line ends kept
+PASS  1 case 05 Param.cpp: 15 settings written, 7 kept as the protocol says, nothing else changed, line ends kept
+PASS  1 case 05 ProcessingUnit.cpp: one line at 256 prints subArray->usedArea in um^2, nothing else changed
+PASS  1 case 05 SubArray.cpp: six quotients made real, nothing else changed, line ends kept
+PASS  1 case 05 HTree.cpp: clock of the run in its one place, nothing else changed, line ends kept
+PASS  1 case 05 Chip.cpp: six duplication lines set to 1, nothing else changed, line ends kept
+PASS  1 case 05 Tile.cpp: sums inside the test, adder tree only over several elements, nothing else changed, line ends kept
+PASS  1 case 06 Param.cpp: 15 settings written, 7 kept as the protocol says, nothing else changed, line ends kept
+PASS  1 case 06 ProcessingUnit.cpp: one line at 256 prints subArray->usedArea in um^2, nothing else changed
+PASS  1 case 06 SubArray.cpp: six quotients made real, nothing else changed, line ends kept
+PASS  1 case 06 HTree.cpp: clock of the run in its one place, nothing else changed, line ends kept
+PASS  1 case 06 Chip.cpp: six duplication lines set to 1, nothing else changed, line ends kept
+PASS  1 case 06 Tile.cpp: sums inside the test, adder tree only over several elements, nothing else changed, line ends kept
+PASS  1 case 07 Param.cpp: 15 settings written, 7 kept as the protocol says, nothing else changed, line ends kept
+PASS  1 case 07 ProcessingUnit.cpp: one line at 256 prints subArray->usedArea in um^2, nothing else changed
+PASS  1 case 07 SubArray.cpp: six quotients made real, nothing else changed, line ends kept
+PASS  1 case 07 HTree.cpp: clock of the run in its one place, nothing else changed, line ends kept
+PASS  1 case 07 Chip.cpp: six duplication lines set to 1, nothing else changed, line ends kept
+PASS  1 case 07 Tile.cpp: sums inside the test, adder tree only over several elements, nothing else changed, line ends kept
+PASS  1 case 08 Param.cpp: 15 settings written, 7 kept as the protocol says, nothing else changed, line ends kept
+PASS  1 case 08 ProcessingUnit.cpp: one line at 256 prints subArray->usedArea in um^2, nothing else changed
+PASS  1 case 08 SubArray.cpp: six quotients made real, nothing else changed, line ends kept
+PASS  1 case 08 HTree.cpp: clock of the run in its one place, nothing else changed, line ends kept
+PASS  1 case 08 Chip.cpp: six duplication lines set to 1, nothing else changed, line ends kept
+PASS  1 case 08 Tile.cpp: sums inside the test, adder tree only over several elements, nothing else changed, line ends kept
+PASS  1 case 09 Param.cpp: 15 settings written, 7 kept as the protocol says, nothing else changed, line ends kept
+PASS  1 case 09 ProcessingUnit.cpp: one line at 256 prints subArray->usedArea in um^2, nothing else changed
+PASS  1 case 09 SubArray.cpp: six quotients made real, nothing else changed, line ends kept
+PASS  1 case 09 HTree.cpp: clock of the run in its one place, nothing else changed, line ends kept
+PASS  1 case 09 Chip.cpp: six duplication lines set to 1, nothing else changed, line ends kept
+PASS  1 case 09 Tile.cpp: sums inside the test, adder tree only over several elements, nothing else changed, line ends kept
+PASS  1 case 10 Param.cpp: 15 settings written, 7 kept as the protocol says, nothing else changed, line ends kept
+PASS  1 case 10 ProcessingUnit.cpp: one line at 256 prints subArray->usedArea in um^2, nothing else changed
+PASS  1 case 10 SubArray.cpp: six quotients made real, nothing else changed, line ends kept
+PASS  1 case 10 HTree.cpp: clock of the run in its one place, nothing else changed, line ends kept
+PASS  1 case 10 Chip.cpp: six duplication lines set to 1, nothing else changed, line ends kept
+PASS  1 case 10 Tile.cpp: sums inside the test, adder tree only over several elements, nothing else changed, line ends kept
+PASS  1 case 11 Param.cpp: 15 settings written, 7 kept as the protocol says, nothing else changed, line ends kept
+PASS  1 case 11 ProcessingUnit.cpp: one line at 256 prints subArray->usedArea in um^2, nothing else changed
+PASS  1 case 11 SubArray.cpp: six quotients made real, nothing else changed, line ends kept
+PASS  1 case 11 HTree.cpp: clock of the run in its one place, nothing else changed, line ends kept
+PASS  1 case 11 Chip.cpp: six duplication lines set to 1, nothing else changed, line ends kept
+PASS  1 case 11 Tile.cpp: sums inside the test, adder tree only over several elements, nothing else changed, line ends kept
+PASS  1 case 12 Param.cpp: 15 settings written, 7 kept as the protocol says, nothing else changed, line ends kept
+PASS  1 case 12 ProcessingUnit.cpp: one line at 256 prints subArray->usedArea in um^2, nothing else changed
+PASS  1 case 12 SubArray.cpp: six quotients made real, nothing else changed, line ends kept
+PASS  1 case 12 HTree.cpp: clock of the run in its one place, nothing else changed, line ends kept
+PASS  1 case 12 Chip.cpp: six duplication lines set to 1, nothing else changed, line ends kept
+PASS  1 case 12 Tile.cpp: sums inside the test, adder tree only over several elements, nothing else changed, line ends kept
+PASS  1 case 13 Param.cpp: 15 settings written, 7 kept as the protocol says, nothing else changed, line ends kept
+PASS  1 case 13 ProcessingUnit.cpp: one line at 256 prints subArray->usedArea in um^2, nothing else changed
+PASS  1 case 13 SubArray.cpp: six quotients made real, nothing else changed, line ends kept
+PASS  1 case 13 HTree.cpp: clock of the run in its one place, nothing else changed, line ends kept
+PASS  1 case 13 Chip.cpp: six duplication lines set to 1, nothing else changed, line ends kept
+PASS  1 case 13 Tile.cpp: sums inside the test, adder tree only over several elements, nothing else changed, line ends kept
+PASS  1 case 14 Param.cpp: 15 settings written, 7 kept as the protocol says, nothing else changed, line ends kept
+PASS  1 case 14 ProcessingUnit.cpp: one line at 256 prints subArray->usedArea in um^2, nothing else changed
+PASS  1 case 14 SubArray.cpp: six quotients made real, nothing else changed, line ends kept
+PASS  1 case 14 HTree.cpp: clock of the run in its one place, nothing else changed, line ends kept
+PASS  1 case 14 Chip.cpp: six duplication lines set to 1, nothing else changed, line ends kept
+PASS  1 case 14 Tile.cpp: sums inside the test, adder tree only over several elements, nothing else changed, line ends kept
+PASS  1 case 15 Param.cpp: 15 settings written, 7 kept as the protocol says, nothing else changed, line ends kept
+PASS  1 case 15 ProcessingUnit.cpp: one line at 256 prints subArray->usedArea in um^2, nothing else changed
+PASS  1 case 15 SubArray.cpp: six quotients made real, nothing else changed, line ends kept
+PASS  1 case 15 HTree.cpp: clock of the run in its one place, nothing else changed, line ends kept
+PASS  1 case 15 Chip.cpp: six duplication lines set to 1, nothing else changed, line ends kept
+PASS  1 case 15 Tile.cpp: sums inside the test, adder tree only over several elements, nothing else changed, line ends kept
+PASS  1 case 16 Param.cpp: 15 settings written, 7 kept as the protocol says, nothing else changed, line ends kept
+PASS  1 case 16 ProcessingUnit.cpp: one line at 256 prints subArray->usedArea in um^2, nothing else changed
+PASS  1 case 16 SubArray.cpp: six quotients made real, nothing else changed, line ends kept
+PASS  1 case 16 HTree.cpp: clock of the run in its one place, nothing else changed, line ends kept
+PASS  1 case 16 Chip.cpp: six duplication lines set to 1, nothing else changed, line ends kept
+PASS  1 case 16 Tile.cpp: sums inside the test, adder tree only over several elements, nothing else changed, line ends kept
+PASS  2 case 00 NetWork.csv: one layer of 256 inputs and 256 outputs
+PASS  2 case 00 weight.csv: 256 x 256 residues mod 7681 exact, row j = input, column i = output; largest rounding offset 2e-06
+PASS  2 case 01 NetWork.csv: one layer of 256 inputs and 256 outputs
+PASS  2 case 01 weight.csv: 256 x 256 residues mod 7681 exact, row j = input, column i = output; largest rounding offset 2e-06
+PASS  2 case 02 NetWork.csv: one layer of 256 inputs and 256 outputs
+PASS  2 case 02 weight.csv: 256 x 256 residues mod 7681 exact, row j = input, column i = output; largest rounding offset 2e-06
+PASS  2 case 03 NetWork.csv: one layer of 256 inputs and 256 outputs
+PASS  2 case 03 weight.csv: 256 x 256 residues mod 7681 exact, row j = input, column i = output; largest rounding offset 2e-06
+PASS  2 case 04 NetWork.csv: one layer of 256 inputs and 256 outputs
+PASS  2 case 04 weight.csv: 256 x 256 residues mod 7681 exact, row j = input, column i = output; largest rounding offset 2e-06
+PASS  2 case 05 NetWork.csv: one layer of 256 inputs and 256 outputs
+PASS  2 case 05 weight.csv: 256 x 256 residues mod 7681 exact, row j = input, column i = output; largest rounding offset 2e-06
+PASS  2 case 06 NetWork.csv: one layer of 128 inputs and 128 outputs
+PASS  2 case 06 weight.csv: 128 x 128 residues mod 3329 exact, row j = input, column i = output; largest rounding offset 1e-06
+PASS  2 case 07 NetWork.csv: one layer of 128 inputs and 128 outputs
+PASS  2 case 07 weight.csv: 128 x 128 residues mod 3329 exact, row j = input, column i = output; largest rounding offset 1e-06
+PASS  2 case 08 NetWork.csv: one layer of 128 inputs and 128 outputs
+PASS  2 case 08 weight.csv: 128 x 128 residues mod 3329 exact, row j = input, column i = output; largest rounding offset 1e-06
+PASS  2 case 09 NetWork.csv: one layer of 128 inputs and 128 outputs
+PASS  2 case 09 weight.csv: 128 x 128 residues mod 3329 exact, row j = input, column i = output; largest rounding offset 1e-06
+PASS  2 case 10 NetWork.csv: one layer of 256 inputs and 256 outputs
+PASS  2 case 10 weight.csv: 256 x 256 residues mod 8380417 exact, row j = input, column i = output; largest rounding offset 0.0021
+PASS  2 case 11 NetWork.csv: one layer of 256 inputs and 256 outputs
+PASS  2 case 11 weight.csv: 256 x 256 residues mod 8380417 exact, row j = input, column i = output; largest rounding offset 0.0021
+PASS  2 case 12 NetWork.csv: one layer of 256 inputs and 256 outputs
+PASS  2 case 12 weight.csv: 256 x 256 residues mod 8380417 exact, row j = input, column i = output; largest rounding offset 0.0021
+PASS  2 case 13 NetWork.csv: one layer of 256 inputs and 256 outputs
+PASS  2 case 13 weight.csv: 256 x 256 residues mod 8380417 exact, row j = input, column i = output; largest rounding offset 0.0021
+PASS  2 case 14 NetWork.csv: one layer of 16 inputs and 16 outputs
+PASS  2 case 14 weight.csv: 16 x 16 residues mod 7681 exact, row j = input, column i = output; largest rounding offset 2e-06
+PASS  2 case 15 NetWork.csv: one layer of 4 inputs and 4 outputs
+PASS  2 case 15 weight.csv: 4 x 4 residues mod 7681 exact, row j = input, column i = output; largest rounding offset 1.5e-06
+PASS  2 case 16 NetWork.csv: one layer of 256 inputs and 256 outputs
+PASS  2 case 16 weight.csv: 256 x 256 residues mod 8380417 exact, row j = input, column i = output; largest rounding offset 0.0021
+PASS  3 case 00 inputs: 8 x 256 residues, uniform; values 7 to 7673, 16 equal bins [127, 115, 135, 117, 137, 122, 124, 119, 122, 136, 138, 134, 147, 128, 129, 118]; chi2 9.8 on 15 df, p 0.833; 8 of 8 from seeds (1010, 0, k)
+PASS  3 case 01 inputs: 8 x 256 residues, uniform; values 7 to 7673, 16 equal bins [127, 115, 135, 117, 137, 122, 124, 119, 122, 136, 138, 134, 147, 128, 129, 118]; chi2 9.8 on 15 df, p 0.833; 8 of 8 from seeds (1010, 0, k)
+PASS  3 case 02 inputs: 8 x 256 residues, uniform; values 7 to 7673, 16 equal bins [127, 115, 135, 117, 137, 122, 124, 119, 122, 136, 138, 134, 147, 128, 129, 118]; chi2 9.8 on 15 df, p 0.833; 8 of 8 from seeds (1010, 0, k)
+PASS  3 case 03 inputs: 8 x 256 residues, uniform; values 7 to 7673, 16 equal bins [127, 115, 135, 117, 137, 122, 124, 119, 122, 136, 138, 134, 147, 128, 129, 118]; chi2 9.8 on 15 df, p 0.833; 8 of 8 from seeds (1010, 0, k)
+PASS  3 case 04 inputs: 8 x 256 residues, CBD(2); counts -2:138 -1:532 0:764 1:487 2:127; chi2 2.8 on 4 df, p 0.59; 8 of 8 from seeds (1010, 4, k)
+PASS  3 case 05 inputs: 8 x 256 sign split of 2 digits, CBD(2); counts -2:108 -1:481 0:785 1:539 2:135; chi2 7.2 on 4 df, p 0.126; 8 of 8 from seeds (1010, 5, k)
+PASS  3 case 06 inputs: 8 x 128 residues, uniform; values 2 to 3326, 16 equal bins [54, 60, 55, 62, 68, 59, 69, 54, 83, 72, 57, 68, 61, 65, 64, 73]; chi2 14.9 on 15 df, p 0.458; 8 of 8 from seeds (1010, 6, k)
+PASS  3 case 07 inputs: 8 x 128 residues, CBD(2); counts -2:59 -1:237 0:406 1:255 2:67; chi2 3.2 on 4 df, p 0.524; 8 of 8 from seeds (1010, 7, k)
+PASS  3 case 08 inputs: 8 x 128 sign split of 2 digits, CBD(2); counts -2:71 -1:255 0:397 1:232 2:69; chi2 3.9 on 4 df, p 0.427; 8 of 8 from seeds (1010, 8, k)
+PASS  3 case 09 inputs: 8 x 128 sign split of 2 digits, CBD(3); counts -3:18 -2:108 -1:234 0:303 1:256 2:93 3:12; chi2 5.0 on 6 df, p 0.548; 8 of 8 from seeds (1010, 9, k)
+PASS  3 case 10 inputs: 8 x 256 residues, uniform; values 3264 to 8378471, 16 equal bins [123, 152, 126, 110, 106, 124, 159, 132, 122, 131, 140, 151, 109, 111, 131, 121]; chi2 29.9 on 15 df, p 0.0121; 8 of 8 from seeds (1010, 10, k)
+PASS  3 case 11 inputs: 8 x 256 sign split of 2 digits, uniform(2); counts -2:408 -1:413 0:399 1:412 2:416; chi2 0.4 on 4 df, p 0.981; 8 of 8 from seeds (1010, 11, k)
+PASS  3 case 12 inputs: 8 x 256 sign split of 3 digits, uniform(4); counts -4:195 -3:225 -2:228 -1:246 0:235 1:236 2:219 3:223 4:241; chi2 7.9 on 8 df, p 0.439; 8 of 8 from seeds (1010, 12, k)
+PASS  3 case 13 inputs: 8 x 256 sign split of 18 digits, uniform(2^17); values -130981 to 131046, 16 equal bins [134, 119, 119, 151, 129, 128, 137, 125, 141, 111, 124, 114, 128, 125, 129, 134]; chi2 12.0 on 15 df, p 0.68; 8 of 8 from seeds (1010, 13, k)
+PASS  3 case 14 inputs: 8 x 16 residues, uniform; values 8 to 7543, 8 equal bins [24, 15, 10, 17, 22, 14, 16, 10]; chi2 11.1 on 7 df, p 0.134; 8 of 8 from seeds (1010, 14, k)
+PASS  3 case 15 inputs: 8 x 4 residues, uniform; values 542 to 7651, 2 equal bins [17, 15]; chi2 0.1 on 1 df, p 0.724; 8 of 8 from seeds (1010, 15, k)
+PASS  3 case 16 inputs: 8 x 256 residues, uniform(2); counts -2:443 -1:416 0:381 1:410 2:398; chi2 5.1 on 4 df, p 0.272; 8 of 8 from seeds (1010, 16, k)
+PASS  3 inputs shared by key: cases [[0, 1, 2, 3]] take the same 8 vectors
+PASS  4 errors in the logs: 18 logs, no line with an error
+PASS  4 case 00 log: 8 runs, the same but for the energies
+PASS  4 case 01 log: 8 runs, the same but for the energies
+PASS  4 case 02 log: 8 runs, the same but for the energies
+PASS  4 case 03 log: 8 runs, the same but for the energies
+PASS  4 case 04 log: 8 runs, the same but for the energies
+PASS  4 case 05 log: 8 runs, the same but for the energies
+PASS  4 case 06 log: 8 runs, the same but for the energies
+PASS  4 case 07 log: 8 runs, the same but for the energies
+PASS  4 case 08 log: 8 runs, the same but for the energies
+PASS  4 case 09 log: 8 runs, the same but for the energies
+PASS  4 case 10 log: 8 runs, the same but for the energies
+PASS  4 case 11 log: 8 runs, the same but for the energies
+PASS  4 case 12 log: 8 runs, the same but for the energies
+PASS  4 case 13 log: 8 runs, the same but for the energies
+PASS  4 case 14 log: 8 runs, the same but for the energies
+PASS  4 case 15 log: 8 runs, the same but for the energies
+PASS  4 case 16 log: 8 runs, the same but for the energies
+PASS  4 array.csv case 00: 44 columns from the 8 runs; 1 copy(ies), 7 of 64 subarrays, 23296 conversions
+PASS  4 array.csv case 01: 44 columns from the 8 runs; 8 copy(ies), 56 of 64 subarrays, 23296 conversions
+PASS  4 array.csv case 02: 44 columns from the 8 runs; 1 copy(ies), 7 of 64 subarrays, 23296 conversions
+PASS  4 array.csv case 03: 44 columns from the 8 runs; 1 copy(ies), 7 of 64 subarrays, 23296 conversions
+PASS  4 array.csv case 04: 44 columns from the 8 runs; 1 copy(ies), 7 of 64 subarrays, 23296 conversions
+PASS  4 array.csv case 05: 44 columns from the 8 runs; 1 copy(ies), 7 of 64 subarrays, 7168 conversions
+PASS  4 array.csv case 06: 44 columns from the 8 runs; 1 copy(ies), 6 of 64 subarrays, 9216 conversions
+PASS  4 array.csv case 07: 44 columns from the 8 runs; 1 copy(ies), 6 of 64 subarrays, 9216 conversions
+PASS  4 array.csv case 08: 44 columns from the 8 runs; 1 copy(ies), 6 of 64 subarrays, 3072 conversions
+PASS  4 array.csv case 09: 44 columns from the 8 runs; 1 copy(ies), 6 of 64 subarrays, 3072 conversions
+PASS  4 array.csv case 10: 44 columns from the 8 runs; 1 copy(ies), 12 of 128 subarrays, 70656 conversions
+PASS  4 array.csv case 11: 44 columns from the 8 runs; 1 copy(ies), 12 of 128 subarrays, 12288 conversions
+PASS  4 array.csv case 12: 44 columns from the 8 runs; 1 copy(ies), 12 of 128 subarrays, 18432 conversions
+PASS  4 array.csv case 13: 44 columns from the 8 runs; 1 copy(ies), 12 of 128 subarrays, 110592 conversions
+PASS  4 array.csv case 14: 44 columns from the 8 runs; 1 copy(ies), 13 of 128 subarrays, 2704 conversions
+PASS  4 array.csv case 15: 44 columns from the 8 runs; 1 copy(ies), 4 of 16 subarrays, 676 conversions
+PASS  4 array.csv case 16: 44 columns from the 8 runs; 1 copy(ies), 12 of 128 subarrays, 70656 conversions
+PASS  4 per_transform.csv case 00: 1 array(s) x 1 run(s), from the unrounded log values
+PASS  4 per_transform.csv case 01: 1 array(s) x 1 run(s), from the unrounded log values
+PASS  4 per_transform.csv case 02: 1 array(s) x 1 run(s), from the unrounded log values
+PASS  4 per_transform.csv case 03: 1 array(s) x 1 run(s), from the unrounded log values
+PASS  4 per_transform.csv case 04: 1 array(s) x 1 run(s), from the unrounded log values
+PASS  4 per_transform.csv case 05: 1 array(s) x 1 run(s), from the unrounded log values
+PASS  4 per_transform.csv case 06: 1 array(s) x 2 run(s), from the unrounded log values
+PASS  4 per_transform.csv case 07: 1 array(s) x 2 run(s), from the unrounded log values
+PASS  4 per_transform.csv case 08: 1 array(s) x 2 run(s), from the unrounded log values
+PASS  4 per_transform.csv case 09: 1 array(s) x 2 run(s), from the unrounded log values
+PASS  4 per_transform.csv case 10: 1 array(s) x 1 run(s), from the unrounded log values
+PASS  4 per_transform.csv case 11: 1 array(s) x 1 run(s), from the unrounded log values
+PASS  4 per_transform.csv case 12: 1 array(s) x 1 run(s), from the unrounded log values
+PASS  4 per_transform.csv case 13: 1 array(s) x 1 run(s), from the unrounded log values
+PASS  4 per_transform.csv case 14: 2 array(s) x 16 run(s), from the unrounded log values
+PASS  4 per_transform.csv case 15: 4 array(s) x 64 run(s), from the unrounded log values
+PASS  4 per_transform.csv case 16: 1 array(s) x 1 run(s), from the unrounded log values
+PASS  4 G1 one copy takes the energy of the copies: energy and its three parts printed alike for all 8 inputs, mean 222.28 nJ
+PASS  4 converter time per digit: the same in every group of equal subarrays and cells (13 cases)
+PASS  4 run log: weight bits and digits given to NeuroSim as the protocol fixes them, summaries as in array.csv, G1 PASS recorded
+PASS  5 Record numbers: 277 of 277 traced: 247 in the tables or logs, from the sources named: 1.54 (Technology.cpp), 1.3 V (Technology.cpp), 300.7 (Technology.cpp), 0.2 (SubArray.cpp), 1039.38 nJ (results/E10/20261224_2206/array.csv), 940.9 nJ (results/E10/20261224_2206/array.csv), 1039.38 nJ (results/E10/20261224_2206/array.csv), 1 µW (SarADC.cpp), 8.4483 (SarADC.cpp), 65.243 (SarADC.cpp), 1.3 V (Technology.cpp), 1.8 V (sky130_fd_sc_hd__tt_025C_1v80.lib), 1.8 (sky130_fd_sc_hd__tt_025C_1v80.lib), 1.3 (Technology.cpp), 1.8 V (sky130_fd_sc_hd__tt_025C_1v80.lib), 250 (src/pcm_ntt/devices.py), 512 ns (src/pcm_ntt/devices.py), computed: 2.4 times (96.62/40), 6.7 times (40/6), 1.02 (1.54 x 1.3 V / (300.7 µA/µm x 0.13 µm) x 0.2 / 10 kΩ), 7 % (7.652 against 7.181), 3.7 times (86528/23296), 7.4 times (173056/23296), 1.647 pJ ((8.4483 x 10 + 65.243) uW x 11 ns), 0.645 pJ ((8.4483 x 5 + 65.243) uW x 6 ns), 0.362 pJ ((8.4483 x 3 + 65.243) uW x 4 ns), 32 times (1024/32), 128 times (1024/8), (1.8/1.3)^2 = 1.92, 1.92 (computed above)
+TOTAL  217 PASS, 0 FAIL

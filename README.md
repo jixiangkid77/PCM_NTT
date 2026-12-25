@@ -45,7 +45,8 @@ PCM_NTT/
 | [E6.5](experiments/E6.5) | [`E6_5_event_dependence.py`](experiments/E6.5/E6_5_event_dependence.py) | dependence of the events of complete transforms and its effect on the miss probability: pairs by position and sign, pairs that can cancel, laws from one mass, from the device and by digit, counts and mass by time | `20261225_0010`: [tables](results/E6.5/20261225_0010), [log](logs/E6.5/E6.5_20261225_0010.log) |
 | [E7](experiments/E7) | [`E7_alphabet_theory.py`](experiments/E7/E7_alphabet_theory.py) | probability that K contributions of the alphabet cancel: closed form, simulation, sixteen storage geometries | `20261224_2201`: [tables](results/E7/20261224_2201), [log](logs/E7/E7_20261224_2201.log) |
 | [E7.1](experiments/E7.1) | [`E7_1_convergence.py`](experiments/E7.1/E7_1_convergence.py) | when the miss probability reaches 1/q, for sixteen storage geometries, four moduli and the measured mass; exact and simulated wrong repairs of three and more wrong coefficients, with and without a test of the value | `20261225_0205`: [tables](results/E7.1/20261225_0205), [log](logs/E7.1/E7.1_20261225_0205.log) |
-| [E10](experiments/E10) | [`E10_extract.py`](experiments/E10/E10_extract.py) | area, latency and energy of the array for one transform, from the simulator NeuroSim | `20261224_2206`: [tables](results/E10/20261224_2206), [log](logs/E10/E10_20261224_2206.log) |
+| [E10](experiments/E10) | [`E10_extract.py`](experiments/E10/E10_extract.py) | area, latency and energy of the array for one transform, from the simulator NeuroSim, with the copies of the matrix that its floorplan places (E10.1 gives one copy) | `20261224_2206`: [tables](results/E10/20261224_2206), [log](logs/E10/E10_20261224_2206.log) |
+| [E10.1](experiments/E10.1) | [`E10_1_array.py`](experiments/E10.1/E10_1_array.py) | the array of one transform in NeuroSim with one copy of the matrix and the cells of the device models: the transforms of ML-KEM and ML-DSA, inputs as residues and in a sign split, the stages of E29; NeuroSim corrected in three files | `20261226_0226`: [tables](results/E10.1/20261226_0226), [log](logs/E10.1/E10.1_20261226_0226.log) |
 | [E11](experiments/E11) | [`E11_admissible_vectors.py`](experiments/E11/E11_admissible_vectors.py) | a collapsing vector cannot check the inner stages of a butterfly network | `20261224_2244`: [tables](results/E11/20261224_2244), [log](logs/E11/E11_20261224_2244.log) |
 | [E12](experiments/E12) | [`E12_radix_tradeoff.py`](experiments/E12/E12_radix_tradeoff.py) | converter energy and checking energy against the radix | `20261224_2201`: [tables](results/E12/20261224_2201), [log](logs/E12/E12_20261224_2201.log) |
 | [E13](experiments/E13) | [`E13_alphabet_after_stages.py`](experiments/E13/E13_alphabet_after_stages.py) | an alphabet error on an inner stage spreads over the multiplicative group at the output | `20261224_2201`: [tables](results/E13/20261224_2201), [log](logs/E13/E13_20261224_2201.log) |
@@ -72,6 +73,8 @@ PCM_NTT/
 pip install -r requirements.txt
 python experiments/E1/E1_exactness_baseline.py
 python experiments/E6.4/E6_4_device_quantities.py      # before E6.2, E7 and E20, which read its last run
+python experiments/E10.1/E10_1_array.py --neurosim <checkout of DNN_NeuroSim_V1.3>   # half an hour on two cores
+python experiments/E10.1/independent/e10_1_check.py --run results/E10.1/<run> --neurosim <checkout>   # reads build/E10.1 of that run
 python experiments/E26/E26_hardware.py                  # an hour on two cores, with the tools below; --smoke for a short run
 python experiments/E26/independent/e26_check.py --run results/E26/<run>
 python experiments/E27/E27_alphabet_decoding.py         # 45 minutes on two cores; --smoke for a short run
@@ -93,6 +96,8 @@ python experiments/E21.1/independent/e21_1_check.py --run results/E21.1/<run>
 Every other script runs the same way, without arguments, from the top directory of the repository. E17 takes one minute, E18 six, the others less than one, except E5.1 with two.
 
 E5.1, E21 and E22 need Icarus Verilog, E5.1 and E22 yosys, E5.1 OpenSTA, with the library files named in [`synth/README.md`](synth/README.md); E21.1 all three; E26 all three. E22 needs a yosys version with the pass `clockgate`, given by `--yosys`. E10 writes the input of NeuroSim (`E10_make_layer.py`) and reads its output (`E10_extract.py`); the settings are in [`E10_settings.md`](experiments/E10/E10_settings.md).
+
+E10.1 needs a checkout of [DNN_NeuroSim_V1.3](https://github.com/neurosim/DNN_NeuroSim_V1.3) at the commit its protocol names, which the script copies, edits and builds with its makefile; the short excerpts of NeuroSim's source in `experiments/E10.1/E10_1_array.py` that locate the edits remain under NeuroSim's license (Creative Commons Attribution-NonCommercial 4.0). The script also corrects NeuroSim on the paths these cases take in three files, `Tile.cpp`, `SubArray.cpp` and `HTree.cpp` (see the protocol). Its independent check reads the copies that a run leaves in `build/E10.1/` and the library file `synth/sky130_fd_sc_hd__tt_025C_1v80.lib` (see `synth/README.md`).
 
 Seeds are fixed, so every table is reproduced exactly.
 

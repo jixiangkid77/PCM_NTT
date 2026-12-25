@@ -1,0 +1,704 @@
+======== input 0 ========
+------------------------------ FloorPlan --------------------------------
+
+Tile and PE size are optimized to maximize memory utilization ( = memory mapped by synapse / total memory on chip)
+
+Desired Conventional Mapped Tile Storage Size: 2048x2048
+Desired Conventional PE Storage Size: 1024x1024
+User-defined SubArray Size: 256x256
+
+----------------- # of tile used for each layer -----------------
+layer1: 1
+
+----------------- Speed-up of each layer ------------------
+layer1: 1
+
+----------------- Utilization of each layer ------------------
+layer1: 0.109375
+Memory Utilization of Whole Chip: 10.9375 % 
+
+---------------------------- FloorPlan Done ------------------------------
+
+
+
+Area of one subarray with its periphery: 786975um^2
+-------------------------------------- Hardware Performance --------------------------------------
+-------------------- Estimation of Layer 1 ----------------------
+Area of one subarray with its periphery: 786975um^2
+layer1's readLatency is: 7204.14ns
+layer1's readDynamicEnergy is: 54648.5pJ
+layer1's leakagePower is: 254.31uW
+layer1's leakageEnergy is: 0pJ
+layer1's buffer latency is: 5352.85ns
+layer1's buffer readDynamicEnergy is: 2422.14pJ
+layer1's ic latency is: 306.784ns
+layer1's ic readDynamicEnergy is: 9657.6pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+----------- ADC (or S/As and precharger for SRAM) readLatency is : 677.041ns
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readLatency is : 846.301ns
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readLatency is : 5680.79ns
+----------- ADC (or S/As and precharger for SRAM) readDynamicEnergy is : 19223.7pJ
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readDynamicEnergy is : 14596.2pJ
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readDynamicEnergy is : 20828.6pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+------------------------------ Summary --------------------------------
+
+ChipArea : 5.59854e+07um^2
+Chip total CIM array : 3.40242e+06um^2
+Total IC Area on chip (Global and Tile/PE local): 421665um^2
+Total ADC (or S/As and precharger for SRAM) Area on chip : 1.55849e+07um^2
+Total Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) on chip : 8.14608e+06um^2
+Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, pooling and activation units) : 2.84303e+07um^2
+
+Chip clock period is: 21.1575ns
+Chip layer-by-layer readLatency (per image) is: 7204.14ns
+Chip total readDynamicEnergy is: 54648.5pJ
+Chip total leakage Energy is: 0pJ
+Chip total leakage Power is: 254.31uW
+Chip buffer readLatency is: 5352.85ns
+Chip buffer readDynamicEnergy is: 2422.14pJ
+Chip ic readLatency is: 306.784ns
+Chip ic readDynamicEnergy is: 9657.6pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+----------- ADC (or S/As and precharger for SRAM) readLatency is : 677.041ns
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readLatency is : 846.301ns
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readLatency is : 5680.79ns
+----------- ADC (or S/As and precharger for SRAM) readDynamicEnergy is : 19223.7pJ
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readDynamicEnergy is : 14596.2pJ
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readDynamicEnergy is : 20828.6pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+
+----------------------------- Performance -------------------------------
+Energy Efficiency TOPS/W (Layer-by-Layer Process): 1.96595
+Throughput TOPS (Layer-by-Layer Process): 0.018194
+Throughput FPS (Layer-by-Layer Process): 138809
+Compute efficiency TOPS/mm^2 (Layer-by-Layer Process): 0.000324978
+-------------------------------------- Hardware Performance Done --------------------------------------
+
+------------------------------ Simulation Performance --------------------------------
+Total Run-time of NeuroSim: 0 seconds
+------------------------------ Simulation Performance --------------------------------
+======== input 1 ========
+------------------------------ FloorPlan --------------------------------
+
+Tile and PE size are optimized to maximize memory utilization ( = memory mapped by synapse / total memory on chip)
+
+Desired Conventional Mapped Tile Storage Size: 2048x2048
+Desired Conventional PE Storage Size: 1024x1024
+User-defined SubArray Size: 256x256
+
+----------------- # of tile used for each layer -----------------
+layer1: 1
+
+----------------- Speed-up of each layer ------------------
+layer1: 1
+
+----------------- Utilization of each layer ------------------
+layer1: 0.109375
+Memory Utilization of Whole Chip: 10.9375 % 
+
+---------------------------- FloorPlan Done ------------------------------
+
+
+
+Area of one subarray with its periphery: 786975um^2
+-------------------------------------- Hardware Performance --------------------------------------
+-------------------- Estimation of Layer 1 ----------------------
+Area of one subarray with its periphery: 786975um^2
+layer1's readLatency is: 7204.14ns
+layer1's readDynamicEnergy is: 54766.4pJ
+layer1's leakagePower is: 254.31uW
+layer1's leakageEnergy is: 0pJ
+layer1's buffer latency is: 5352.85ns
+layer1's buffer readDynamicEnergy is: 2422.14pJ
+layer1's ic latency is: 306.784ns
+layer1's ic readDynamicEnergy is: 9657.6pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+----------- ADC (or S/As and precharger for SRAM) readLatency is : 677.041ns
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readLatency is : 846.301ns
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readLatency is : 5680.79ns
+----------- ADC (or S/As and precharger for SRAM) readDynamicEnergy is : 19336pJ
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readDynamicEnergy is : 14596.2pJ
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readDynamicEnergy is : 20834.1pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+------------------------------ Summary --------------------------------
+
+ChipArea : 5.59854e+07um^2
+Chip total CIM array : 3.40242e+06um^2
+Total IC Area on chip (Global and Tile/PE local): 421665um^2
+Total ADC (or S/As and precharger for SRAM) Area on chip : 1.55849e+07um^2
+Total Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) on chip : 8.14608e+06um^2
+Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, pooling and activation units) : 2.84303e+07um^2
+
+Chip clock period is: 21.1575ns
+Chip layer-by-layer readLatency (per image) is: 7204.14ns
+Chip total readDynamicEnergy is: 54766.4pJ
+Chip total leakage Energy is: 0pJ
+Chip total leakage Power is: 254.31uW
+Chip buffer readLatency is: 5352.85ns
+Chip buffer readDynamicEnergy is: 2422.14pJ
+Chip ic readLatency is: 306.784ns
+Chip ic readDynamicEnergy is: 9657.6pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+----------- ADC (or S/As and precharger for SRAM) readLatency is : 677.041ns
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readLatency is : 846.301ns
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readLatency is : 5680.79ns
+----------- ADC (or S/As and precharger for SRAM) readDynamicEnergy is : 19336pJ
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readDynamicEnergy is : 14596.2pJ
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readDynamicEnergy is : 20834.1pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+
+----------------------------- Performance -------------------------------
+Energy Efficiency TOPS/W (Layer-by-Layer Process): 1.96171
+Throughput TOPS (Layer-by-Layer Process): 0.018194
+Throughput FPS (Layer-by-Layer Process): 138809
+Compute efficiency TOPS/mm^2 (Layer-by-Layer Process): 0.000324978
+-------------------------------------- Hardware Performance Done --------------------------------------
+
+------------------------------ Simulation Performance --------------------------------
+Total Run-time of NeuroSim: 0 seconds
+------------------------------ Simulation Performance --------------------------------
+======== input 2 ========
+------------------------------ FloorPlan --------------------------------
+
+Tile and PE size are optimized to maximize memory utilization ( = memory mapped by synapse / total memory on chip)
+
+Desired Conventional Mapped Tile Storage Size: 2048x2048
+Desired Conventional PE Storage Size: 1024x1024
+User-defined SubArray Size: 256x256
+
+----------------- # of tile used for each layer -----------------
+layer1: 1
+
+----------------- Speed-up of each layer ------------------
+layer1: 1
+
+----------------- Utilization of each layer ------------------
+layer1: 0.109375
+Memory Utilization of Whole Chip: 10.9375 % 
+
+---------------------------- FloorPlan Done ------------------------------
+
+
+
+Area of one subarray with its periphery: 786975um^2
+-------------------------------------- Hardware Performance --------------------------------------
+-------------------- Estimation of Layer 1 ----------------------
+Area of one subarray with its periphery: 786975um^2
+layer1's readLatency is: 7204.14ns
+layer1's readDynamicEnergy is: 54858.9pJ
+layer1's leakagePower is: 254.31uW
+layer1's leakageEnergy is: 0pJ
+layer1's buffer latency is: 5352.85ns
+layer1's buffer readDynamicEnergy is: 2422.14pJ
+layer1's ic latency is: 306.784ns
+layer1's ic readDynamicEnergy is: 9657.6pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+----------- ADC (or S/As and precharger for SRAM) readLatency is : 677.041ns
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readLatency is : 846.301ns
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readLatency is : 5680.79ns
+----------- ADC (or S/As and precharger for SRAM) readDynamicEnergy is : 19422.9pJ
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readDynamicEnergy is : 14596.2pJ
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readDynamicEnergy is : 20839.7pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+------------------------------ Summary --------------------------------
+
+ChipArea : 5.59854e+07um^2
+Chip total CIM array : 3.40242e+06um^2
+Total IC Area on chip (Global and Tile/PE local): 421665um^2
+Total ADC (or S/As and precharger for SRAM) Area on chip : 1.55849e+07um^2
+Total Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) on chip : 8.14608e+06um^2
+Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, pooling and activation units) : 2.84303e+07um^2
+
+Chip clock period is: 21.1575ns
+Chip layer-by-layer readLatency (per image) is: 7204.14ns
+Chip total readDynamicEnergy is: 54858.9pJ
+Chip total leakage Energy is: 0pJ
+Chip total leakage Power is: 254.31uW
+Chip buffer readLatency is: 5352.85ns
+Chip buffer readDynamicEnergy is: 2422.14pJ
+Chip ic readLatency is: 306.784ns
+Chip ic readDynamicEnergy is: 9657.6pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+----------- ADC (or S/As and precharger for SRAM) readLatency is : 677.041ns
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readLatency is : 846.301ns
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readLatency is : 5680.79ns
+----------- ADC (or S/As and precharger for SRAM) readDynamicEnergy is : 19422.9pJ
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readDynamicEnergy is : 14596.2pJ
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readDynamicEnergy is : 20839.7pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+
+----------------------------- Performance -------------------------------
+Energy Efficiency TOPS/W (Layer-by-Layer Process): 1.95841
+Throughput TOPS (Layer-by-Layer Process): 0.018194
+Throughput FPS (Layer-by-Layer Process): 138809
+Compute efficiency TOPS/mm^2 (Layer-by-Layer Process): 0.000324978
+-------------------------------------- Hardware Performance Done --------------------------------------
+
+------------------------------ Simulation Performance --------------------------------
+Total Run-time of NeuroSim: 0 seconds
+------------------------------ Simulation Performance --------------------------------
+======== input 3 ========
+------------------------------ FloorPlan --------------------------------
+
+Tile and PE size are optimized to maximize memory utilization ( = memory mapped by synapse / total memory on chip)
+
+Desired Conventional Mapped Tile Storage Size: 2048x2048
+Desired Conventional PE Storage Size: 1024x1024
+User-defined SubArray Size: 256x256
+
+----------------- # of tile used for each layer -----------------
+layer1: 1
+
+----------------- Speed-up of each layer ------------------
+layer1: 1
+
+----------------- Utilization of each layer ------------------
+layer1: 0.109375
+Memory Utilization of Whole Chip: 10.9375 % 
+
+---------------------------- FloorPlan Done ------------------------------
+
+
+
+Area of one subarray with its periphery: 786975um^2
+-------------------------------------- Hardware Performance --------------------------------------
+-------------------- Estimation of Layer 1 ----------------------
+Area of one subarray with its periphery: 786975um^2
+layer1's readLatency is: 7204.14ns
+layer1's readDynamicEnergy is: 55142.4pJ
+layer1's leakagePower is: 254.31uW
+layer1's leakageEnergy is: 0pJ
+layer1's buffer latency is: 5352.85ns
+layer1's buffer readDynamicEnergy is: 2422.14pJ
+layer1's ic latency is: 306.784ns
+layer1's ic readDynamicEnergy is: 9657.6pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+----------- ADC (or S/As and precharger for SRAM) readLatency is : 677.041ns
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readLatency is : 846.301ns
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readLatency is : 5680.79ns
+----------- ADC (or S/As and precharger for SRAM) readDynamicEnergy is : 19689.9pJ
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readDynamicEnergy is : 14596.2pJ
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readDynamicEnergy is : 20856.3pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+------------------------------ Summary --------------------------------
+
+ChipArea : 5.59854e+07um^2
+Chip total CIM array : 3.40242e+06um^2
+Total IC Area on chip (Global and Tile/PE local): 421665um^2
+Total ADC (or S/As and precharger for SRAM) Area on chip : 1.55849e+07um^2
+Total Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) on chip : 8.14608e+06um^2
+Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, pooling and activation units) : 2.84303e+07um^2
+
+Chip clock period is: 21.1575ns
+Chip layer-by-layer readLatency (per image) is: 7204.14ns
+Chip total readDynamicEnergy is: 55142.4pJ
+Chip total leakage Energy is: 0pJ
+Chip total leakage Power is: 254.31uW
+Chip buffer readLatency is: 5352.85ns
+Chip buffer readDynamicEnergy is: 2422.14pJ
+Chip ic readLatency is: 306.784ns
+Chip ic readDynamicEnergy is: 9657.6pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+----------- ADC (or S/As and precharger for SRAM) readLatency is : 677.041ns
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readLatency is : 846.301ns
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readLatency is : 5680.79ns
+----------- ADC (or S/As and precharger for SRAM) readDynamicEnergy is : 19689.9pJ
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readDynamicEnergy is : 14596.2pJ
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readDynamicEnergy is : 20856.3pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+
+----------------------------- Performance -------------------------------
+Energy Efficiency TOPS/W (Layer-by-Layer Process): 1.94834
+Throughput TOPS (Layer-by-Layer Process): 0.018194
+Throughput FPS (Layer-by-Layer Process): 138809
+Compute efficiency TOPS/mm^2 (Layer-by-Layer Process): 0.000324978
+-------------------------------------- Hardware Performance Done --------------------------------------
+
+------------------------------ Simulation Performance --------------------------------
+Total Run-time of NeuroSim: 0 seconds
+------------------------------ Simulation Performance --------------------------------
+======== input 4 ========
+------------------------------ FloorPlan --------------------------------
+
+Tile and PE size are optimized to maximize memory utilization ( = memory mapped by synapse / total memory on chip)
+
+Desired Conventional Mapped Tile Storage Size: 2048x2048
+Desired Conventional PE Storage Size: 1024x1024
+User-defined SubArray Size: 256x256
+
+----------------- # of tile used for each layer -----------------
+layer1: 1
+
+----------------- Speed-up of each layer ------------------
+layer1: 1
+
+----------------- Utilization of each layer ------------------
+layer1: 0.109375
+Memory Utilization of Whole Chip: 10.9375 % 
+
+---------------------------- FloorPlan Done ------------------------------
+
+
+
+Area of one subarray with its periphery: 786975um^2
+-------------------------------------- Hardware Performance --------------------------------------
+-------------------- Estimation of Layer 1 ----------------------
+Area of one subarray with its periphery: 786975um^2
+layer1's readLatency is: 7204.14ns
+layer1's readDynamicEnergy is: 55031.2pJ
+layer1's leakagePower is: 254.31uW
+layer1's leakageEnergy is: 0pJ
+layer1's buffer latency is: 5352.85ns
+layer1's buffer readDynamicEnergy is: 2422.14pJ
+layer1's ic latency is: 306.784ns
+layer1's ic readDynamicEnergy is: 9657.6pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+----------- ADC (or S/As and precharger for SRAM) readLatency is : 677.041ns
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readLatency is : 846.301ns
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readLatency is : 5680.79ns
+----------- ADC (or S/As and precharger for SRAM) readDynamicEnergy is : 19584.2pJ
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readDynamicEnergy is : 14596.2pJ
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readDynamicEnergy is : 20850.7pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+------------------------------ Summary --------------------------------
+
+ChipArea : 5.59854e+07um^2
+Chip total CIM array : 3.40242e+06um^2
+Total IC Area on chip (Global and Tile/PE local): 421665um^2
+Total ADC (or S/As and precharger for SRAM) Area on chip : 1.55849e+07um^2
+Total Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) on chip : 8.14608e+06um^2
+Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, pooling and activation units) : 2.84303e+07um^2
+
+Chip clock period is: 21.1575ns
+Chip layer-by-layer readLatency (per image) is: 7204.14ns
+Chip total readDynamicEnergy is: 55031.2pJ
+Chip total leakage Energy is: 0pJ
+Chip total leakage Power is: 254.31uW
+Chip buffer readLatency is: 5352.85ns
+Chip buffer readDynamicEnergy is: 2422.14pJ
+Chip ic readLatency is: 306.784ns
+Chip ic readDynamicEnergy is: 9657.6pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+----------- ADC (or S/As and precharger for SRAM) readLatency is : 677.041ns
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readLatency is : 846.301ns
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readLatency is : 5680.79ns
+----------- ADC (or S/As and precharger for SRAM) readDynamicEnergy is : 19584.2pJ
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readDynamicEnergy is : 14596.2pJ
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readDynamicEnergy is : 20850.7pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+
+----------------------------- Performance -------------------------------
+Energy Efficiency TOPS/W (Layer-by-Layer Process): 1.95228
+Throughput TOPS (Layer-by-Layer Process): 0.018194
+Throughput FPS (Layer-by-Layer Process): 138809
+Compute efficiency TOPS/mm^2 (Layer-by-Layer Process): 0.000324978
+-------------------------------------- Hardware Performance Done --------------------------------------
+
+------------------------------ Simulation Performance --------------------------------
+Total Run-time of NeuroSim: 0 seconds
+------------------------------ Simulation Performance --------------------------------
+======== input 5 ========
+------------------------------ FloorPlan --------------------------------
+
+Tile and PE size are optimized to maximize memory utilization ( = memory mapped by synapse / total memory on chip)
+
+Desired Conventional Mapped Tile Storage Size: 2048x2048
+Desired Conventional PE Storage Size: 1024x1024
+User-defined SubArray Size: 256x256
+
+----------------- # of tile used for each layer -----------------
+layer1: 1
+
+----------------- Speed-up of each layer ------------------
+layer1: 1
+
+----------------- Utilization of each layer ------------------
+layer1: 0.109375
+Memory Utilization of Whole Chip: 10.9375 % 
+
+---------------------------- FloorPlan Done ------------------------------
+
+
+
+Area of one subarray with its periphery: 786975um^2
+-------------------------------------- Hardware Performance --------------------------------------
+-------------------- Estimation of Layer 1 ----------------------
+Area of one subarray with its periphery: 786975um^2
+layer1's readLatency is: 7204.14ns
+layer1's readDynamicEnergy is: 54404.4pJ
+layer1's leakagePower is: 254.31uW
+layer1's leakageEnergy is: 0pJ
+layer1's buffer latency is: 5352.85ns
+layer1's buffer readDynamicEnergy is: 2422.14pJ
+layer1's ic latency is: 306.784ns
+layer1's ic readDynamicEnergy is: 9657.6pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+----------- ADC (or S/As and precharger for SRAM) readLatency is : 677.041ns
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readLatency is : 846.301ns
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readLatency is : 5680.79ns
+----------- ADC (or S/As and precharger for SRAM) readDynamicEnergy is : 18993.4pJ
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readDynamicEnergy is : 14596.2pJ
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readDynamicEnergy is : 20814.8pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+------------------------------ Summary --------------------------------
+
+ChipArea : 5.59854e+07um^2
+Chip total CIM array : 3.40242e+06um^2
+Total IC Area on chip (Global and Tile/PE local): 421665um^2
+Total ADC (or S/As and precharger for SRAM) Area on chip : 1.55849e+07um^2
+Total Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) on chip : 8.14608e+06um^2
+Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, pooling and activation units) : 2.84303e+07um^2
+
+Chip clock period is: 21.1575ns
+Chip layer-by-layer readLatency (per image) is: 7204.14ns
+Chip total readDynamicEnergy is: 54404.4pJ
+Chip total leakage Energy is: 0pJ
+Chip total leakage Power is: 254.31uW
+Chip buffer readLatency is: 5352.85ns
+Chip buffer readDynamicEnergy is: 2422.14pJ
+Chip ic readLatency is: 306.784ns
+Chip ic readDynamicEnergy is: 9657.6pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+----------- ADC (or S/As and precharger for SRAM) readLatency is : 677.041ns
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readLatency is : 846.301ns
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readLatency is : 5680.79ns
+----------- ADC (or S/As and precharger for SRAM) readDynamicEnergy is : 18993.4pJ
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readDynamicEnergy is : 14596.2pJ
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readDynamicEnergy is : 20814.8pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+
+----------------------------- Performance -------------------------------
+Energy Efficiency TOPS/W (Layer-by-Layer Process): 1.97477
+Throughput TOPS (Layer-by-Layer Process): 0.018194
+Throughput FPS (Layer-by-Layer Process): 138809
+Compute efficiency TOPS/mm^2 (Layer-by-Layer Process): 0.000324978
+-------------------------------------- Hardware Performance Done --------------------------------------
+
+------------------------------ Simulation Performance --------------------------------
+Total Run-time of NeuroSim: 0 seconds
+------------------------------ Simulation Performance --------------------------------
+======== input 6 ========
+------------------------------ FloorPlan --------------------------------
+
+Tile and PE size are optimized to maximize memory utilization ( = memory mapped by synapse / total memory on chip)
+
+Desired Conventional Mapped Tile Storage Size: 2048x2048
+Desired Conventional PE Storage Size: 1024x1024
+User-defined SubArray Size: 256x256
+
+----------------- # of tile used for each layer -----------------
+layer1: 1
+
+----------------- Speed-up of each layer ------------------
+layer1: 1
+
+----------------- Utilization of each layer ------------------
+layer1: 0.109375
+Memory Utilization of Whole Chip: 10.9375 % 
+
+---------------------------- FloorPlan Done ------------------------------
+
+
+
+Area of one subarray with its periphery: 786975um^2
+-------------------------------------- Hardware Performance --------------------------------------
+-------------------- Estimation of Layer 1 ----------------------
+Area of one subarray with its periphery: 786975um^2
+layer1's readLatency is: 7204.14ns
+layer1's readDynamicEnergy is: 55036.3pJ
+layer1's leakagePower is: 254.31uW
+layer1's leakageEnergy is: 0pJ
+layer1's buffer latency is: 5352.85ns
+layer1's buffer readDynamicEnergy is: 2422.14pJ
+layer1's ic latency is: 306.784ns
+layer1's ic readDynamicEnergy is: 9657.6pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+----------- ADC (or S/As and precharger for SRAM) readLatency is : 677.041ns
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readLatency is : 846.301ns
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readLatency is : 5680.79ns
+----------- ADC (or S/As and precharger for SRAM) readDynamicEnergy is : 19592.1pJ
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readDynamicEnergy is : 14596.2pJ
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readDynamicEnergy is : 20848pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+------------------------------ Summary --------------------------------
+
+ChipArea : 5.59854e+07um^2
+Chip total CIM array : 3.40242e+06um^2
+Total IC Area on chip (Global and Tile/PE local): 421665um^2
+Total ADC (or S/As and precharger for SRAM) Area on chip : 1.55849e+07um^2
+Total Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) on chip : 8.14608e+06um^2
+Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, pooling and activation units) : 2.84303e+07um^2
+
+Chip clock period is: 21.1575ns
+Chip layer-by-layer readLatency (per image) is: 7204.14ns
+Chip total readDynamicEnergy is: 55036.3pJ
+Chip total leakage Energy is: 0pJ
+Chip total leakage Power is: 254.31uW
+Chip buffer readLatency is: 5352.85ns
+Chip buffer readDynamicEnergy is: 2422.14pJ
+Chip ic readLatency is: 306.784ns
+Chip ic readDynamicEnergy is: 9657.6pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+----------- ADC (or S/As and precharger for SRAM) readLatency is : 677.041ns
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readLatency is : 846.301ns
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readLatency is : 5680.79ns
+----------- ADC (or S/As and precharger for SRAM) readDynamicEnergy is : 19592.1pJ
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readDynamicEnergy is : 14596.2pJ
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readDynamicEnergy is : 20848pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+
+----------------------------- Performance -------------------------------
+Energy Efficiency TOPS/W (Layer-by-Layer Process): 1.9521
+Throughput TOPS (Layer-by-Layer Process): 0.018194
+Throughput FPS (Layer-by-Layer Process): 138809
+Compute efficiency TOPS/mm^2 (Layer-by-Layer Process): 0.000324978
+-------------------------------------- Hardware Performance Done --------------------------------------
+
+------------------------------ Simulation Performance --------------------------------
+Total Run-time of NeuroSim: 0 seconds
+------------------------------ Simulation Performance --------------------------------
+======== input 7 ========
+------------------------------ FloorPlan --------------------------------
+
+Tile and PE size are optimized to maximize memory utilization ( = memory mapped by synapse / total memory on chip)
+
+Desired Conventional Mapped Tile Storage Size: 2048x2048
+Desired Conventional PE Storage Size: 1024x1024
+User-defined SubArray Size: 256x256
+
+----------------- # of tile used for each layer -----------------
+layer1: 1
+
+----------------- Speed-up of each layer ------------------
+layer1: 1
+
+----------------- Utilization of each layer ------------------
+layer1: 0.109375
+Memory Utilization of Whole Chip: 10.9375 % 
+
+---------------------------- FloorPlan Done ------------------------------
+
+
+
+Area of one subarray with its periphery: 786975um^2
+-------------------------------------- Hardware Performance --------------------------------------
+-------------------- Estimation of Layer 1 ----------------------
+Area of one subarray with its periphery: 786975um^2
+layer1's readLatency is: 7204.14ns
+layer1's readDynamicEnergy is: 54935.3pJ
+layer1's leakagePower is: 254.31uW
+layer1's leakageEnergy is: 0pJ
+layer1's buffer latency is: 5352.85ns
+layer1's buffer readDynamicEnergy is: 2422.14pJ
+layer1's ic latency is: 306.784ns
+layer1's ic readDynamicEnergy is: 9657.6pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+----------- ADC (or S/As and precharger for SRAM) readLatency is : 677.041ns
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readLatency is : 846.301ns
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readLatency is : 5680.79ns
+----------- ADC (or S/As and precharger for SRAM) readDynamicEnergy is : 19496.6pJ
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readDynamicEnergy is : 14596.2pJ
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readDynamicEnergy is : 20842.4pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+------------------------------ Summary --------------------------------
+
+ChipArea : 5.59854e+07um^2
+Chip total CIM array : 3.40242e+06um^2
+Total IC Area on chip (Global and Tile/PE local): 421665um^2
+Total ADC (or S/As and precharger for SRAM) Area on chip : 1.55849e+07um^2
+Total Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) on chip : 8.14608e+06um^2
+Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, pooling and activation units) : 2.84303e+07um^2
+
+Chip clock period is: 21.1575ns
+Chip layer-by-layer readLatency (per image) is: 7204.14ns
+Chip total readDynamicEnergy is: 54935.3pJ
+Chip total leakage Energy is: 0pJ
+Chip total leakage Power is: 254.31uW
+Chip buffer readLatency is: 5352.85ns
+Chip buffer readDynamicEnergy is: 2422.14pJ
+Chip ic readLatency is: 306.784ns
+Chip ic readDynamicEnergy is: 9657.6pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+----------- ADC (or S/As and precharger for SRAM) readLatency is : 677.041ns
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readLatency is : 846.301ns
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readLatency is : 5680.79ns
+----------- ADC (or S/As and precharger for SRAM) readDynamicEnergy is : 19496.6pJ
+----------- Accumulation Circuits (subarray level: adders, shiftAdds; PE/Tile/Global level: accumulation units) readDynamicEnergy is : 14596.2pJ
+----------- Other Peripheries (e.g. decoders, mux, switchmatrix, buffers, IC, pooling and activation units) readDynamicEnergy is : 20842.4pJ
+
+************************ Breakdown of Latency and Dynamic Energy *************************
+
+
+----------------------------- Performance -------------------------------
+Energy Efficiency TOPS/W (Layer-by-Layer Process): 1.95568
+Throughput TOPS (Layer-by-Layer Process): 0.018194
+Throughput FPS (Layer-by-Layer Process): 138809
+Compute efficiency TOPS/mm^2 (Layer-by-Layer Process): 0.000324978
+-------------------------------------- Hardware Performance Done --------------------------------------
+
+------------------------------ Simulation Performance --------------------------------
+Total Run-time of NeuroSim: 0 seconds
+------------------------------ Simulation Performance --------------------------------

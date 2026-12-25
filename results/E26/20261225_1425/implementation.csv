@@ -1,0 +1,7 @@
+design,build,area_um2,cells,flip_flops,clock_gates,power_intent_cells,setup_slack_ns,hold_slack_ns,worst_path_ns,setup_slack_with_io_ns,hold_slack_with_io_ns,max_transition_violations,max_capacitance_violations,clock_pin_net_pF,clock_pin_net_mW,setup_slack_slow_corner_ns,clock_needed_slow_corner_ns,max_transition_violations_slow_corner,max_capacitance_violations_slow_corner
+checker3,gated,37330.8032,5149,302,2,0,1.5829,0.4161,8.2848,1.5829,0.2273,0,0,0.0083,0.002689,-7.4086,17.4086,0,0
+checker3,ungated,37489.7056,5218,302,0,0,1.5,0.4127,8.4296,1.5,0.21,0,0,0.54195,0.17559,-7.3543,17.3543,8,0
+checker4,gated,70132.2624,10088,615,2,0,1.6863,0.4001,8.1861,1.0087,0.2234,0,0,0.0083,0.002689,-8.7931,18.7931,22,2
+checker4,ungated,70800.4032,10167,615,0,0,1.3392,0.4174,8.5286,1.0636,0.3187,0,0,1.10362,0.357573,-8.4088,18.4088,15,2
+ntt,gated,114491.056,9762,3635,258,0,3.8439,0.4126,6.0857,3.8439,0.1755,0,0,1.07109,0.347033,-2.9319,12.9319,0,0
+ntt,ungated,141426.8896,17111,3635,0,0,3.7684,0.3989,6.1119,3.7684,0.3047,0,0,6.52306,2.113471,-2.9722,12.9722,0,0

@@ -1,0 +1,4915 @@
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 0 wrong, clean
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 1 wrong, corrected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 2 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 3 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 4-9 wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, 10+ wrong, rejected
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+transforms, wrong with s0 = 0
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+one wrong coefficient
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s1 = 0, s2 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 = s2 = 0, s1 nonzero
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+s0 s2 = s1^2, t no coordinate
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes
+uniform syndromes

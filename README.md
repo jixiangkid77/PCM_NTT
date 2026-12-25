@@ -16,7 +16,7 @@ PCM_NTT/
 │   └── independent/     independent check, written from the protocol alone
 ├── results/<id>/<run>/  tables and configuration of the run
 ├── logs/<id>/           log of the run (E10: outputs of the array simulator)
-├── rtl/<id>/            design files: E5.1 units and checker, E21.1 checker with the full zero test
+├── rtl/<id>/            design files: E5.1 units and checker, E21.1 checker with the full zero test, E26 checkers in one pass and the digital transform
 ├── tb/<id>/             testbenches
 ├── synth/<id>/          yosys and OpenSTA scripts; netlists and reports in out/
 ├── third_party/         unmodified files of another project that an experiment compares with (E25: aihwkit 1.2.0)
@@ -63,6 +63,7 @@ PCM_NTT/
 | [E23](experiments/E23) | [`E23_alphabet_at_stage_outputs.py`](experiments/E23/E23_alphabet_at_stage_outputs.py) | the alphabet at the output of a stage, for arrays of 256, 16 and 4 rows | `20261224_2201`: [tables](results/E23/20261224_2201), [log](logs/E23/E23_20261224_2201.log) |
 | [E24](experiments/E24) | [`E24_drift_distributions.py`](experiments/E24/E24_drift_distributions.py) | the alphabet under four distributions of the drift exponent | `20261224_2201`: [tables](results/E24/20261224_2201), [log](logs/E24/E24_20261224_2201.log) |
 | [E25](experiments/E25) | [`E25_measured_devices.py`](experiments/E25/E25_measured_devices.py) | the events and the check with device statistics fitted to measurements (two HERMES fits and an earlier PCM model, as in aihwkit 1.2.0): four converter calibrations, arrays of 4 to 256 rows, 1- and 2-bit cells, up to a year; miss probability of s0 and verdicts of three references where events are few | `20261225_0414`: [tables](results/E25/20261225_0414), [log](logs/E25/E25_20261225_0414.log) |
+| [E26](experiments/E26) | [`E26_hardware.py`](experiments/E26/E26_hardware.py) | the check in one pass beside the array, with three and with four references, and a digital radix-2 transform built the same way: RTL, netlists, timing at two corners and energy per transform, with and without clock gates | `20261225_1425`: [tables](results/E26/20261225_1425), [log](logs/E26/E26_20261225_1425.log) |
 | [E27](experiments/E27) | [`E27_alphabet_decoding.py`](experiments/E27/E27_alphabet_decoding.py) | decoding with the alphabet and a fourth reference: seven rules on the 6.3 million transforms of E21.1, every pair of errors with values in A, and every set of five coordinates | `20261225_0902`: [tables](results/E27/20261225_0902), [log](logs/E27/E27_20261225_0902.log) |
 
 ## Reproducing
@@ -71,6 +72,8 @@ PCM_NTT/
 pip install -r requirements.txt
 python experiments/E1/E1_exactness_baseline.py
 python experiments/E6.4/E6_4_device_quantities.py      # before E6.2, E7 and E20, which read its last run
+python experiments/E26/E26_hardware.py                  # an hour on two cores, with the tools below; --smoke for a short run
+python experiments/E26/independent/e26_check.py --run results/E26/<run>
 python experiments/E27/E27_alphabet_decoding.py         # 45 minutes on two cores; --smoke for a short run
 python experiments/E27/independent/e27_check.py --run results/E27/<run>
 python experiments/E25/E25_measured_devices.py          # 25 minutes on two cores; --smoke for a short run
@@ -89,7 +92,7 @@ python experiments/E21.1/independent/e21_1_check.py --run results/E21.1/<run>
 
 Every other script runs the same way, without arguments, from the top directory of the repository. E17 takes one minute, E18 six, the others less than one, except E5.1 with two.
 
-E5.1, E21 and E22 need Icarus Verilog, E5.1 and E22 yosys, E5.1 OpenSTA, with the library files named in [`synth/README.md`](synth/README.md); E21.1 all three. E22 needs a yosys version with the pass `clockgate`, given by `--yosys`. E10 writes the input of NeuroSim (`E10_make_layer.py`) and reads its output (`E10_extract.py`); the settings are in [`E10_settings.md`](experiments/E10/E10_settings.md).
+E5.1, E21 and E22 need Icarus Verilog, E5.1 and E22 yosys, E5.1 OpenSTA, with the library files named in [`synth/README.md`](synth/README.md); E21.1 all three; E26 all three. E22 needs a yosys version with the pass `clockgate`, given by `--yosys`. E10 writes the input of NeuroSim (`E10_make_layer.py`) and reads its output (`E10_extract.py`); the settings are in [`E10_settings.md`](experiments/E10/E10_settings.md).
 
 Seeds are fixed, so every table is reproduced exactly.
 

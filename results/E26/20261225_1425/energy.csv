@@ -1,0 +1,41 @@
+design,build,window,transforms,cycles,power_mW,sequential_mW,combinational_mW,clock_mW,clock_pin_net_mW,energy_nJ,energy_per_transform_nJ
+checker3,gated,"no error, slow",8,6248,0.663099,0.11201,0.534117,0.016976,0.002689,41.5985,5.1998
+checker3,gated,"no error, fast",8,2056,2.003061,0.33954,1.622892,0.040634,0.002689,41.2382,5.1548
+checker3,gated,"one wrong coefficient, slow",8,6248,1.150616,0.462745,0.620162,0.067708,0.002689,72.0585,9.0073
+checker3,gated,"one wrong coefficient, fast",8,2328,3.075988,1.239421,1.664167,0.1724,0.002689,71.6716,8.959
+checker3,gated,"a pair that cancels in s0, slow",8,6248,0.66304,0.111981,0.534085,0.016976,0.002689,41.5947,5.1993
+checker3,gated,"a pair that does not cancel, slow",8,6248,0.67276,0.119185,0.53562,0.017956,0.002689,42.202,5.2753
+checker3,gated,"three wrong coefficients, values in A, slow",8,6248,0.674294,0.119371,0.536967,0.017956,0.002689,42.2979,5.2872
+checker3,gated,idle,0,1000,0.005316,2e-06,1.2e-05,0.005303,0.002689,0.0801,
+checker3,ungated,"no error, slow",8,6248,1.80114,1.267845,0.533291,0.0,0.17559,123.5061,15.4383
+checker3,ungated,"no error, fast",8,2056,2.966185,1.345766,1.620415,0.0,0.17559,64.5949,8.0744
+checker3,ungated,"one wrong coefficient, slow",8,6248,1.902321,1.281182,0.621138,0.0,0.17559,129.8279,16.2285
+checker3,ungated,"one wrong coefficient, fast",8,2328,3.03454,1.36797,1.666572,0.0,0.17559,74.7318,9.3415
+checker3,ungated,"a pair that cancels in s0, slow",8,6248,1.801104,1.267812,0.533289,0.0,0.17559,123.5038,15.438
+checker3,ungated,"a pair that does not cancel, slow",8,6248,1.803169,1.268529,0.534637,0.0,0.17559,123.6329,15.4541
+checker3,ungated,"three wrong coefficients, values in A, slow",8,6248,1.804705,1.268699,0.536002,0.0,0.17559,123.7288,15.4661
+checker3,ungated,idle,0,1000,1.229631,1.22962,1.1e-05,0.0,0.17559,14.0522,
+checker4,gated,"no error, slow",8,6248,0.931668,0.150552,0.760662,0.020459,0.002689,58.3786,7.2973
+checker4,gated,"no error, fast",8,2056,2.819185,0.456439,2.311576,0.051186,0.002689,58.0177,7.2522
+checker4,gated,"one wrong coefficient, slow",8,6248,1.928145,0.927131,0.86702,0.133997,0.002689,120.6385,15.0798
+checker4,gated,"one wrong coefficient, fast",8,2356,5.100169,2.454033,2.300282,0.345874,0.002689,120.2233,15.0279
+checker4,gated,"a pair that cancels in s0, slow",8,6248,3.408899,1.769102,1.393112,0.246681,0.002689,213.156,26.6445
+checker4,gated,"two wrong coefficients, values in A, slow",8,6248,3.417047,1.769277,1.401082,0.246681,0.002689,213.6651,26.7081
+checker4,gated,"two wrong coefficients, values in A, fast",8,4256,5.003447,2.59257,2.051934,0.358946,0.002689,213.0611,26.6326
+checker4,gated,"two wrong coefficients of any value, slow",8,6248,3.407422,1.768812,1.391931,0.246681,0.002689,213.0637,26.633
+checker4,gated,"three wrong coefficients, values in A, slow",8,6248,2.927569,1.38801,1.34837,0.191193,0.002689,183.0825,22.8853
+checker4,gated,idle,0,1000,0.005329,5e-06,2.1e-05,0.005303,0.002689,0.0802,
+checker4,ungated,"no error, slow",8,6248,3.32711,2.556011,0.771105,0.0,0.357573,230.219,28.7774
+checker4,ungated,"no error, fast",8,2056,5.0043,2.661983,2.342343,0.0,0.357573,110.2401,13.78
+checker4,ungated,"one wrong coefficient, slow",8,6248,3.44801,2.571439,0.87658,0.0,0.357573,237.7728,29.7216
+checker4,ungated,"one wrong coefficient, fast",8,2356,5.007711,2.682828,2.324902,0.0,0.357573,126.4061,15.8008
+checker4,ungated,"a pair that cancels in s0, slow",8,6248,4.061949,2.658016,1.403943,0.0,0.357573,276.1317,34.5165
+checker4,ungated,"two wrong coefficients, values in A, slow",8,6248,4.070147,2.658016,1.412137,0.0,0.357573,276.6439,34.5805
+checker4,ungated,"two wrong coefficients, values in A, fast",8,4256,4.797431,2.729972,2.067462,0.0,0.357573,219.397,27.4246
+checker4,ungated,"two wrong coefficients of any value, slow",8,6248,4.061459,2.657766,1.403699,0.0,0.357573,276.1011,34.5126
+checker4,ungated,"three wrong coefficients, values in A, slow",8,6248,4.008127,2.648908,1.359228,0.0,0.357573,272.7689,34.0961
+checker4,ungated,idle,0,1000,2.504047,2.504026,2.1e-05,0.0,0.357573,28.6162,
+ntt,gated,transforms back to back,4,5144,4.717603,1.846242,2.006122,0.865262,0.347033,260.5249,65.1312
+ntt,gated,idle,0,1000,0.684066,2.9e-05,1.2e-05,0.684025,0.347033,10.311,
+ntt,ungated,transforms back to back,4,5144,17.40007,15.14854,2.251533,0.0,2.113471,1003.7765,250.9441
+ntt,ungated,idle,0,1000,14.80121,14.80076,0.000448,0.0,2.113471,169.1468,

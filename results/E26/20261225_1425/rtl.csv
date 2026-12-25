@@ -1,0 +1,229 @@
+design,build,model,test,cadence,vectors,count,clean,corrected,rejected,two_corrected,mismatches,latency_min,latency_max,cycles,cycles_waited
+checker3,gated,RTL,decision,,"transforms, 0 wrong, clean",300,300,0,0,0,0,2,2,,
+checker3,gated,RTL,decision,,"transforms, 1 wrong, corrected",300,0,300,0,0,0,138,387,,
+checker3,gated,RTL,decision,,"transforms, 2 wrong, rejected",300,0,0,300,0,0,2,7,,
+checker3,gated,RTL,decision,,"transforms, 3 wrong, rejected",300,0,0,300,0,0,7,7,,
+checker3,gated,RTL,decision,,"transforms, 4-9 wrong, rejected",300,0,0,300,0,0,7,7,,
+checker3,gated,RTL,decision,,"transforms, 10+ wrong, rejected",300,0,0,300,0,0,7,7,,
+checker3,gated,RTL,decision,,"transforms, wrong with s0 = 0",299,0,0,299,0,0,2,2,,
+checker3,gated,RTL,decision,,one wrong coefficient,1024,0,1024,0,0,0,133,388,,
+checker3,gated,RTL,decision,,"s0 = s1 = 0, s2 nonzero",256,0,0,256,0,0,2,2,,
+checker3,gated,RTL,decision,,"s0 = s2 = 0, s1 nonzero",256,0,0,256,0,0,2,2,,
+checker3,gated,RTL,decision,,"s0 s2 = s1^2, t no coordinate",256,0,0,256,0,0,388,388,,
+checker3,gated,RTL,decision,,uniform syndromes,1024,0,0,1024,0,0,7,7,,
+checker3,gated,RTL,stream,fast,"transforms, 0 wrong, clean",300,300,0,0,0,0,3,3,1343210,80047
+checker3,gated,RTL,stream,fast,"transforms, 1 wrong, corrected",300,0,300,0,0,0,139,498,1343210,80047
+checker3,gated,RTL,stream,fast,"transforms, 2 wrong, rejected",300,0,0,300,0,0,3,125,1343210,80047
+checker3,gated,RTL,stream,fast,"transforms, 3 wrong, rejected",300,0,0,300,0,0,8,8,1343210,80047
+checker3,gated,RTL,stream,fast,"transforms, 4-9 wrong, rejected",300,0,0,300,0,0,8,8,1343210,80047
+checker3,gated,RTL,stream,fast,"transforms, 10+ wrong, rejected",300,0,0,300,0,0,8,8,1343210,80047
+checker3,gated,RTL,stream,fast,"transforms, wrong with s0 = 0",299,0,0,299,0,0,3,3,1343210,80047
+checker3,gated,RTL,stream,fast,one wrong coefficient,1024,0,1024,0,0,0,134,519,1343210,80047
+checker3,gated,RTL,stream,fast,"s0 = s1 = 0, s2 nonzero",256,0,0,256,0,0,3,134,1343210,80047
+checker3,gated,RTL,stream,fast,"s0 = s2 = 0, s1 nonzero",256,0,0,256,0,0,3,3,1343210,80047
+checker3,gated,RTL,stream,fast,"s0 s2 = s1^2, t no coordinate",256,0,0,256,0,0,389,520,1343210,80047
+checker3,gated,RTL,stream,fast,uniform syndromes,1024,0,0,1024,0,0,8,139,1343210,80047
+checker3,gated,RTL,stream,slow,"crossbar model, wrong",512,0,192,320,0,0,8,383,449856,0
+checker3,gated,RTL,stream,slow,"crossbar model, right",64,64,0,0,0,0,3,3,449856,0
+checker3,gated,RTL,stream,fast,"crossbar model, wrong",512,0,192,320,0,0,8,492,155850,7815
+checker3,gated,RTL,stream,fast,"crossbar model, right",64,64,0,0,0,0,3,118,155850,7815
+checker3,ungated,RTL,decision,,"transforms, 0 wrong, clean",300,300,0,0,0,0,2,2,,
+checker3,ungated,RTL,decision,,"transforms, 1 wrong, corrected",300,0,300,0,0,0,138,387,,
+checker3,ungated,RTL,decision,,"transforms, 2 wrong, rejected",300,0,0,300,0,0,2,7,,
+checker3,ungated,RTL,decision,,"transforms, 3 wrong, rejected",300,0,0,300,0,0,7,7,,
+checker3,ungated,RTL,decision,,"transforms, 4-9 wrong, rejected",300,0,0,300,0,0,7,7,,
+checker3,ungated,RTL,decision,,"transforms, 10+ wrong, rejected",300,0,0,300,0,0,7,7,,
+checker3,ungated,RTL,decision,,"transforms, wrong with s0 = 0",299,0,0,299,0,0,2,2,,
+checker3,ungated,RTL,decision,,one wrong coefficient,1024,0,1024,0,0,0,133,388,,
+checker3,ungated,RTL,decision,,"s0 = s1 = 0, s2 nonzero",256,0,0,256,0,0,2,2,,
+checker3,ungated,RTL,decision,,"s0 = s2 = 0, s1 nonzero",256,0,0,256,0,0,2,2,,
+checker3,ungated,RTL,decision,,"s0 s2 = s1^2, t no coordinate",256,0,0,256,0,0,388,388,,
+checker3,ungated,RTL,decision,,uniform syndromes,1024,0,0,1024,0,0,7,7,,
+checker3,ungated,RTL,stream,fast,"transforms, 0 wrong, clean",300,300,0,0,0,0,3,3,1343210,80047
+checker3,ungated,RTL,stream,fast,"transforms, 1 wrong, corrected",300,0,300,0,0,0,139,498,1343210,80047
+checker3,ungated,RTL,stream,fast,"transforms, 2 wrong, rejected",300,0,0,300,0,0,3,125,1343210,80047
+checker3,ungated,RTL,stream,fast,"transforms, 3 wrong, rejected",300,0,0,300,0,0,8,8,1343210,80047
+checker3,ungated,RTL,stream,fast,"transforms, 4-9 wrong, rejected",300,0,0,300,0,0,8,8,1343210,80047
+checker3,ungated,RTL,stream,fast,"transforms, 10+ wrong, rejected",300,0,0,300,0,0,8,8,1343210,80047
+checker3,ungated,RTL,stream,fast,"transforms, wrong with s0 = 0",299,0,0,299,0,0,3,3,1343210,80047
+checker3,ungated,RTL,stream,fast,one wrong coefficient,1024,0,1024,0,0,0,134,519,1343210,80047
+checker3,ungated,RTL,stream,fast,"s0 = s1 = 0, s2 nonzero",256,0,0,256,0,0,3,134,1343210,80047
+checker3,ungated,RTL,stream,fast,"s0 = s2 = 0, s1 nonzero",256,0,0,256,0,0,3,3,1343210,80047
+checker3,ungated,RTL,stream,fast,"s0 s2 = s1^2, t no coordinate",256,0,0,256,0,0,389,520,1343210,80047
+checker3,ungated,RTL,stream,fast,uniform syndromes,1024,0,0,1024,0,0,8,139,1343210,80047
+checker3,ungated,RTL,stream,slow,"crossbar model, wrong",512,0,192,320,0,0,8,383,449856,0
+checker3,ungated,RTL,stream,slow,"crossbar model, right",64,64,0,0,0,0,3,3,449856,0
+checker3,ungated,RTL,stream,fast,"crossbar model, wrong",512,0,192,320,0,0,8,492,155850,7815
+checker3,ungated,RTL,stream,fast,"crossbar model, right",64,64,0,0,0,0,3,118,155850,7815
+checker4,gated,RTL,decision,,"transforms, 0 wrong, clean",300,300,0,0,0,0,2,2,,
+checker4,gated,RTL,decision,,"transforms, 1 wrong, corrected",300,0,300,0,0,0,145,394,,
+checker4,gated,RTL,decision,,"transforms, 2 wrong, corrected",300,0,300,0,300,0,532,532,,
+checker4,gated,RTL,decision,,"transforms, 2 wrong, rejected",300,0,0,300,0,0,532,532,,
+checker4,gated,RTL,decision,,"transforms, 3 wrong, rejected",300,0,0,300,0,0,402,402,,
+checker4,gated,RTL,decision,,"transforms, 4-9 wrong, rejected",300,0,0,300,0,0,402,402,,
+checker4,gated,RTL,decision,,"transforms, 10+ wrong, rejected",300,0,0,300,0,0,402,402,,
+checker4,gated,RTL,decision,,"transforms, wrong with s0 = 0",299,0,256,43,256,0,402,532,,
+checker4,gated,RTL,decision,,one wrong coefficient,1024,0,1024,0,0,0,140,395,,
+checker4,gated,RTL,decision,,"s0 = s1 = 0, s2 nonzero",256,0,0,256,0,0,14,14,,
+checker4,gated,RTL,decision,,"s0 = s2 = 0, s1 nonzero",256,0,0,256,0,0,402,532,,
+checker4,gated,RTL,decision,,"two wrong coefficients, values in A",512,0,512,0,512,0,532,532,,
+checker4,gated,RTL,decision,,two wrong coefficients that cancel in s0,512,0,512,0,512,0,532,532,,
+checker4,gated,RTL,decision,,two wrong coefficients of any value,512,0,0,512,0,0,532,532,,
+checker4,gated,RTL,decision,,"three wrong coefficients, values in A",512,0,0,512,0,0,402,402,,
+checker4,gated,RTL,decision,,"s0 s2 = s1^2, t no coordinate",256,0,0,256,0,0,395,395,,
+checker4,gated,RTL,decision,,"one error in s0 to s2, not in s3",256,0,0,256,0,0,14,14,,
+checker4,gated,RTL,decision,,"s0 = s1 = s2 = 0, s3 nonzero",256,0,0,256,0,0,14,14,,
+checker4,gated,RTL,decision,,a double root,256,0,0,256,0,0,402,402,,
+checker4,gated,RTL,decision,,uniform syndromes,1024,0,0,1024,0,0,402,402,,
+checker4,gated,RTL,stream,fast,"transforms, 0 wrong, clean",300,300,0,0,0,0,3,3,3243665,1179150
+checker4,gated,RTL,stream,fast,"transforms, 1 wrong, corrected",300,0,300,0,0,0,146,512,3243665,1179150
+checker4,gated,RTL,stream,fast,"transforms, 2 wrong, corrected",300,0,300,0,300,0,533,808,3243665,1179150
+checker4,gated,RTL,stream,fast,"transforms, 2 wrong, rejected",300,0,0,300,0,0,808,808,3243665,1179150
+checker4,gated,RTL,stream,fast,"transforms, 3 wrong, rejected",300,0,0,300,0,0,548,678,3243665,1179150
+checker4,gated,RTL,stream,fast,"transforms, 4-9 wrong, rejected",300,0,0,300,0,0,548,548,3243665,1179150
+checker4,gated,RTL,stream,fast,"transforms, 10+ wrong, rejected",300,0,0,300,0,0,548,548,3243665,1179150
+checker4,gated,RTL,stream,fast,"transforms, wrong with s0 = 0",299,0,256,43,256,0,548,808,3243665,1179150
+checker4,gated,RTL,stream,fast,one wrong coefficient,1024,0,1024,0,0,0,142,533,3243665,1179150
+checker4,gated,RTL,stream,fast,"s0 = s1 = 0, s2 nonzero",256,0,0,256,0,0,15,153,3243665,1179150
+checker4,gated,RTL,stream,fast,"s0 = s2 = 0, s1 nonzero",256,0,0,256,0,0,403,678,3243665,1179150
+checker4,gated,RTL,stream,fast,"two wrong coefficients, values in A",512,0,512,0,512,0,678,808,3243665,1179150
+checker4,gated,RTL,stream,fast,two wrong coefficients that cancel in s0,512,0,512,0,512,0,808,808,3243665,1179150
+checker4,gated,RTL,stream,fast,two wrong coefficients of any value,512,0,0,512,0,0,808,808,3243665,1179150
+checker4,gated,RTL,stream,fast,"three wrong coefficients, values in A",512,0,0,512,0,0,548,678,3243665,1179150
+checker4,gated,RTL,stream,fast,"s0 s2 = s1^2, t no coordinate",256,0,0,256,0,0,534,541,3243665,1179150
+checker4,gated,RTL,stream,fast,"one error in s0 to s2, not in s3",256,0,0,256,0,0,15,153,3243665,1179150
+checker4,gated,RTL,stream,fast,"s0 = s1 = s2 = 0, s3 nonzero",256,0,0,256,0,0,15,15,3243665,1179150
+checker4,gated,RTL,stream,fast,a double root,256,0,0,256,0,0,403,548,3243665,1179150
+checker4,gated,RTL,stream,fast,uniform syndromes,1024,0,0,1024,0,0,548,548,3243665,1179150
+checker4,gated,RTL,stream,slow,"crossbar model, wrong",512,0,221,291,29,0,145,533,449856,0
+checker4,gated,RTL,stream,slow,"crossbar model, right",64,64,0,0,0,0,3,3,449856,0
+checker4,gated,RTL,stream,fast,"crossbar model, wrong",512,0,221,291,29,0,146,808,207637,59602
+checker4,gated,RTL,stream,fast,"crossbar model, right",64,64,0,0,0,0,3,125,207637,59602
+checker4,ungated,RTL,decision,,"transforms, 0 wrong, clean",300,300,0,0,0,0,2,2,,
+checker4,ungated,RTL,decision,,"transforms, 1 wrong, corrected",300,0,300,0,0,0,145,394,,
+checker4,ungated,RTL,decision,,"transforms, 2 wrong, corrected",300,0,300,0,300,0,532,532,,
+checker4,ungated,RTL,decision,,"transforms, 2 wrong, rejected",300,0,0,300,0,0,532,532,,
+checker4,ungated,RTL,decision,,"transforms, 3 wrong, rejected",300,0,0,300,0,0,402,402,,
+checker4,ungated,RTL,decision,,"transforms, 4-9 wrong, rejected",300,0,0,300,0,0,402,402,,
+checker4,ungated,RTL,decision,,"transforms, 10+ wrong, rejected",300,0,0,300,0,0,402,402,,
+checker4,ungated,RTL,decision,,"transforms, wrong with s0 = 0",299,0,256,43,256,0,402,532,,
+checker4,ungated,RTL,decision,,one wrong coefficient,1024,0,1024,0,0,0,140,395,,
+checker4,ungated,RTL,decision,,"s0 = s1 = 0, s2 nonzero",256,0,0,256,0,0,14,14,,
+checker4,ungated,RTL,decision,,"s0 = s2 = 0, s1 nonzero",256,0,0,256,0,0,402,532,,
+checker4,ungated,RTL,decision,,"two wrong coefficients, values in A",512,0,512,0,512,0,532,532,,
+checker4,ungated,RTL,decision,,two wrong coefficients that cancel in s0,512,0,512,0,512,0,532,532,,
+checker4,ungated,RTL,decision,,two wrong coefficients of any value,512,0,0,512,0,0,532,532,,
+checker4,ungated,RTL,decision,,"three wrong coefficients, values in A",512,0,0,512,0,0,402,402,,
+checker4,ungated,RTL,decision,,"s0 s2 = s1^2, t no coordinate",256,0,0,256,0,0,395,395,,
+checker4,ungated,RTL,decision,,"one error in s0 to s2, not in s3",256,0,0,256,0,0,14,14,,
+checker4,ungated,RTL,decision,,"s0 = s1 = s2 = 0, s3 nonzero",256,0,0,256,0,0,14,14,,
+checker4,ungated,RTL,decision,,a double root,256,0,0,256,0,0,402,402,,
+checker4,ungated,RTL,decision,,uniform syndromes,1024,0,0,1024,0,0,402,402,,
+checker4,ungated,RTL,stream,fast,"transforms, 0 wrong, clean",300,300,0,0,0,0,3,3,3243665,1179150
+checker4,ungated,RTL,stream,fast,"transforms, 1 wrong, corrected",300,0,300,0,0,0,146,512,3243665,1179150
+checker4,ungated,RTL,stream,fast,"transforms, 2 wrong, corrected",300,0,300,0,300,0,533,808,3243665,1179150
+checker4,ungated,RTL,stream,fast,"transforms, 2 wrong, rejected",300,0,0,300,0,0,808,808,3243665,1179150
+checker4,ungated,RTL,stream,fast,"transforms, 3 wrong, rejected",300,0,0,300,0,0,548,678,3243665,1179150
+checker4,ungated,RTL,stream,fast,"transforms, 4-9 wrong, rejected",300,0,0,300,0,0,548,548,3243665,1179150
+checker4,ungated,RTL,stream,fast,"transforms, 10+ wrong, rejected",300,0,0,300,0,0,548,548,3243665,1179150
+checker4,ungated,RTL,stream,fast,"transforms, wrong with s0 = 0",299,0,256,43,256,0,548,808,3243665,1179150
+checker4,ungated,RTL,stream,fast,one wrong coefficient,1024,0,1024,0,0,0,142,533,3243665,1179150
+checker4,ungated,RTL,stream,fast,"s0 = s1 = 0, s2 nonzero",256,0,0,256,0,0,15,153,3243665,1179150
+checker4,ungated,RTL,stream,fast,"s0 = s2 = 0, s1 nonzero",256,0,0,256,0,0,403,678,3243665,1179150
+checker4,ungated,RTL,stream,fast,"two wrong coefficients, values in A",512,0,512,0,512,0,678,808,3243665,1179150
+checker4,ungated,RTL,stream,fast,two wrong coefficients that cancel in s0,512,0,512,0,512,0,808,808,3243665,1179150
+checker4,ungated,RTL,stream,fast,two wrong coefficients of any value,512,0,0,512,0,0,808,808,3243665,1179150
+checker4,ungated,RTL,stream,fast,"three wrong coefficients, values in A",512,0,0,512,0,0,548,678,3243665,1179150
+checker4,ungated,RTL,stream,fast,"s0 s2 = s1^2, t no coordinate",256,0,0,256,0,0,534,541,3243665,1179150
+checker4,ungated,RTL,stream,fast,"one error in s0 to s2, not in s3",256,0,0,256,0,0,15,153,3243665,1179150
+checker4,ungated,RTL,stream,fast,"s0 = s1 = s2 = 0, s3 nonzero",256,0,0,256,0,0,15,15,3243665,1179150
+checker4,ungated,RTL,stream,fast,a double root,256,0,0,256,0,0,403,548,3243665,1179150
+checker4,ungated,RTL,stream,fast,uniform syndromes,1024,0,0,1024,0,0,548,548,3243665,1179150
+checker4,ungated,RTL,stream,slow,"crossbar model, wrong",512,0,221,291,29,0,145,533,449856,0
+checker4,ungated,RTL,stream,slow,"crossbar model, right",64,64,0,0,0,0,3,3,449856,0
+checker4,ungated,RTL,stream,fast,"crossbar model, wrong",512,0,221,291,29,0,146,808,207637,59602
+checker4,ungated,RTL,stream,fast,"crossbar model, right",64,64,0,0,0,0,3,125,207637,59602
+ntt,gated,RTL,transform,,inputs,12,,,,,0,1286,1286,,
+ntt,ungated,RTL,transform,,inputs,12,,,,,0,1286,1286,,
+checker3,gated,netlist,stream,fast,"transforms, 0 wrong, clean",32,32,0,0,0,0,3,3,105004,6308
+checker3,gated,netlist,stream,fast,"transforms, 1 wrong, corrected",32,0,32,0,0,0,151,498,105004,6308
+checker3,gated,netlist,stream,fast,"transforms, 2 wrong, rejected",32,0,0,32,0,0,8,125,105004,6308
+checker3,gated,netlist,stream,fast,"transforms, 3 wrong, rejected",32,0,0,32,0,0,8,8,105004,6308
+checker3,gated,netlist,stream,fast,"transforms, 4-9 wrong, rejected",32,0,0,32,0,0,8,8,105004,6308
+checker3,gated,netlist,stream,fast,"transforms, 10+ wrong, rejected",32,0,0,32,0,0,8,8,105004,6308
+checker3,gated,netlist,stream,fast,"transforms, wrong with s0 = 0",32,0,0,32,0,0,3,3,105004,6308
+checker3,gated,netlist,stream,fast,one wrong coefficient,32,0,32,0,0,0,134,487,105004,6308
+checker3,gated,netlist,stream,fast,"s0 = s1 = 0, s2 nonzero",32,0,0,32,0,0,3,134,105004,6308
+checker3,gated,netlist,stream,fast,"s0 = s2 = 0, s1 nonzero",32,0,0,32,0,0,3,3,105004,6308
+checker3,gated,netlist,stream,fast,"s0 s2 = s1^2, t no coordinate",32,0,0,32,0,0,389,520,105004,6308
+checker3,gated,netlist,stream,fast,uniform syndromes,32,0,0,32,0,0,8,139,105004,6308
+checker3,gated,netlist,stream,slow,"crossbar model, wrong",48,0,19,29,0,0,8,373,49984,0
+checker3,gated,netlist,stream,slow,"crossbar model, right",16,16,0,0,0,0,3,3,49984,0
+checker3,gated,netlist,stream,fast,"crossbar model, wrong",48,0,19,29,0,0,8,482,17423,972
+checker3,gated,netlist,stream,fast,"crossbar model, right",16,16,0,0,0,0,3,118,17423,972
+checker3,ungated,netlist,stream,fast,"transforms, 0 wrong, clean",32,32,0,0,0,0,3,3,105004,6308
+checker3,ungated,netlist,stream,fast,"transforms, 1 wrong, corrected",32,0,32,0,0,0,151,498,105004,6308
+checker3,ungated,netlist,stream,fast,"transforms, 2 wrong, rejected",32,0,0,32,0,0,8,125,105004,6308
+checker3,ungated,netlist,stream,fast,"transforms, 3 wrong, rejected",32,0,0,32,0,0,8,8,105004,6308
+checker3,ungated,netlist,stream,fast,"transforms, 4-9 wrong, rejected",32,0,0,32,0,0,8,8,105004,6308
+checker3,ungated,netlist,stream,fast,"transforms, 10+ wrong, rejected",32,0,0,32,0,0,8,8,105004,6308
+checker3,ungated,netlist,stream,fast,"transforms, wrong with s0 = 0",32,0,0,32,0,0,3,3,105004,6308
+checker3,ungated,netlist,stream,fast,one wrong coefficient,32,0,32,0,0,0,134,487,105004,6308
+checker3,ungated,netlist,stream,fast,"s0 = s1 = 0, s2 nonzero",32,0,0,32,0,0,3,134,105004,6308
+checker3,ungated,netlist,stream,fast,"s0 = s2 = 0, s1 nonzero",32,0,0,32,0,0,3,3,105004,6308
+checker3,ungated,netlist,stream,fast,"s0 s2 = s1^2, t no coordinate",32,0,0,32,0,0,389,520,105004,6308
+checker3,ungated,netlist,stream,fast,uniform syndromes,32,0,0,32,0,0,8,139,105004,6308
+checker3,ungated,netlist,stream,slow,"crossbar model, wrong",48,0,19,29,0,0,8,373,49984,0
+checker3,ungated,netlist,stream,slow,"crossbar model, right",16,16,0,0,0,0,3,3,49984,0
+checker3,ungated,netlist,stream,fast,"crossbar model, wrong",48,0,19,29,0,0,8,482,17423,972
+checker3,ungated,netlist,stream,fast,"crossbar model, right",16,16,0,0,0,0,3,118,17423,972
+checker4,gated,netlist,stream,fast,"transforms, 0 wrong, clean",32,32,0,0,0,0,3,3,256024,90996
+checker4,gated,netlist,stream,fast,"transforms, 1 wrong, corrected",32,0,32,0,0,0,147,495,256024,90996
+checker4,gated,netlist,stream,fast,"transforms, 2 wrong, corrected",32,0,32,0,32,0,533,808,256024,90996
+checker4,gated,netlist,stream,fast,"transforms, 2 wrong, rejected",32,0,0,32,0,0,808,808,256024,90996
+checker4,gated,netlist,stream,fast,"transforms, 3 wrong, rejected",32,0,0,32,0,0,548,678,256024,90996
+checker4,gated,netlist,stream,fast,"transforms, 4-9 wrong, rejected",32,0,0,32,0,0,548,548,256024,90996
+checker4,gated,netlist,stream,fast,"transforms, 10+ wrong, rejected",32,0,0,32,0,0,548,548,256024,90996
+checker4,gated,netlist,stream,fast,"transforms, wrong with s0 = 0",32,0,25,7,25,0,678,808,256024,90996
+checker4,gated,netlist,stream,fast,one wrong coefficient,32,0,32,0,0,0,174,501,256024,90996
+checker4,gated,netlist,stream,fast,"s0 = s1 = 0, s2 nonzero",32,0,0,32,0,0,15,153,256024,90996
+checker4,gated,netlist,stream,fast,"s0 = s2 = 0, s1 nonzero",32,0,0,32,0,0,403,548,256024,90996
+checker4,gated,netlist,stream,fast,"two wrong coefficients, values in A",32,0,32,0,32,0,678,808,256024,90996
+checker4,gated,netlist,stream,fast,two wrong coefficients that cancel in s0,32,0,32,0,32,0,808,808,256024,90996
+checker4,gated,netlist,stream,fast,two wrong coefficients of any value,32,0,0,32,0,0,808,808,256024,90996
+checker4,gated,netlist,stream,fast,"three wrong coefficients, values in A",32,0,0,32,0,0,548,678,256024,90996
+checker4,gated,netlist,stream,fast,"s0 s2 = s1^2, t no coordinate",32,0,0,32,0,0,534,541,256024,90996
+checker4,gated,netlist,stream,fast,"one error in s0 to s2, not in s3",32,0,0,32,0,0,15,153,256024,90996
+checker4,gated,netlist,stream,fast,"s0 = s1 = s2 = 0, s3 nonzero",32,0,0,32,0,0,15,15,256024,90996
+checker4,gated,netlist,stream,fast,a double root,32,0,0,32,0,0,403,548,256024,90996
+checker4,gated,netlist,stream,fast,uniform syndromes,32,0,0,32,0,0,548,548,256024,90996
+checker4,gated,netlist,stream,slow,"crossbar model, wrong",48,0,24,24,5,0,158,533,49984,0
+checker4,gated,netlist,stream,slow,"crossbar model, right",16,16,0,0,0,0,3,3,49984,0
+checker4,gated,netlist,stream,fast,"crossbar model, wrong",48,0,24,24,5,0,168,808,22355,5904
+checker4,gated,netlist,stream,fast,"crossbar model, right",16,16,0,0,0,0,3,125,22355,5904
+checker4,ungated,netlist,stream,fast,"transforms, 0 wrong, clean",32,32,0,0,0,0,3,3,256024,90996
+checker4,ungated,netlist,stream,fast,"transforms, 1 wrong, corrected",32,0,32,0,0,0,147,495,256024,90996
+checker4,ungated,netlist,stream,fast,"transforms, 2 wrong, corrected",32,0,32,0,32,0,533,808,256024,90996
+checker4,ungated,netlist,stream,fast,"transforms, 2 wrong, rejected",32,0,0,32,0,0,808,808,256024,90996
+checker4,ungated,netlist,stream,fast,"transforms, 3 wrong, rejected",32,0,0,32,0,0,548,678,256024,90996
+checker4,ungated,netlist,stream,fast,"transforms, 4-9 wrong, rejected",32,0,0,32,0,0,548,548,256024,90996
+checker4,ungated,netlist,stream,fast,"transforms, 10+ wrong, rejected",32,0,0,32,0,0,548,548,256024,90996
+checker4,ungated,netlist,stream,fast,"transforms, wrong with s0 = 0",32,0,25,7,25,0,678,808,256024,90996
+checker4,ungated,netlist,stream,fast,one wrong coefficient,32,0,32,0,0,0,174,501,256024,90996
+checker4,ungated,netlist,stream,fast,"s0 = s1 = 0, s2 nonzero",32,0,0,32,0,0,15,153,256024,90996
+checker4,ungated,netlist,stream,fast,"s0 = s2 = 0, s1 nonzero",32,0,0,32,0,0,403,548,256024,90996
+checker4,ungated,netlist,stream,fast,"two wrong coefficients, values in A",32,0,32,0,32,0,678,808,256024,90996
+checker4,ungated,netlist,stream,fast,two wrong coefficients that cancel in s0,32,0,32,0,32,0,808,808,256024,90996
+checker4,ungated,netlist,stream,fast,two wrong coefficients of any value,32,0,0,32,0,0,808,808,256024,90996
+checker4,ungated,netlist,stream,fast,"three wrong coefficients, values in A",32,0,0,32,0,0,548,678,256024,90996
+checker4,ungated,netlist,stream,fast,"s0 s2 = s1^2, t no coordinate",32,0,0,32,0,0,534,541,256024,90996
+checker4,ungated,netlist,stream,fast,"one error in s0 to s2, not in s3",32,0,0,32,0,0,15,153,256024,90996
+checker4,ungated,netlist,stream,fast,"s0 = s1 = s2 = 0, s3 nonzero",32,0,0,32,0,0,15,15,256024,90996
+checker4,ungated,netlist,stream,fast,a double root,32,0,0,32,0,0,403,548,256024,90996
+checker4,ungated,netlist,stream,fast,uniform syndromes,32,0,0,32,0,0,548,548,256024,90996
+checker4,ungated,netlist,stream,slow,"crossbar model, wrong",48,0,24,24,5,0,158,533,49984,0
+checker4,ungated,netlist,stream,slow,"crossbar model, right",16,16,0,0,0,0,3,3,49984,0
+checker4,ungated,netlist,stream,fast,"crossbar model, wrong",48,0,24,24,5,0,168,808,22355,5904
+checker4,ungated,netlist,stream,fast,"crossbar model, right",16,16,0,0,0,0,3,125,22355,5904
+ntt,gated,netlist,transform,,inputs,12,,,,,0,1286,1286,,
+ntt,ungated,netlist,transform,,inputs,12,,,,,0,1286,1286,,

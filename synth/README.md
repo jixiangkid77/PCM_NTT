@@ -5,10 +5,11 @@ The synthesis, timing and power steps use the open SkyWater 130 nm library sky13
 | from the PDK | to |
 |---|---|
 | `lib/sky130_fd_sc_hd__tt_025C_1v80.lib` | `synth/` |
+| `lib/sky130_fd_sc_hd__ss_100C_1v60.lib` (E26, setup at the slow corner) | `synth/` |
 | `verilog/primitives.v`, `verilog/sky130_fd_sc_hd.v` | `synth/cells/` |
 
-SHA-256 of the liberty file: `ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9`.
+SHA-256 of the liberty files: `ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9` (typical corner), `9b24f0db3967ac67b4cae1f74bb480fd47922d18d0ed577e3c121739b412c361` (slow corner).
 
 `synth/<experiment>/` holds the yosys and OpenSTA scripts, `synth/<experiment>/out/` the netlists and reports. Every script runs from the top directory of the repository.
 
-The netlists of `synth/E5.1/out/` and `synth/E21.1/out/` are those of yosys 0.33 and are reproduced by it byte for byte; other versions map differently (E22). E22 needs a version with the pass `clockgate`; the reports of `synth/E22/out/` are those of yosys 0.68.
+The netlists of `synth/E5.1/out/`, `synth/E21.1/out/` and `synth/E26/out/` are those of yosys 0.33 and are reproduced by it byte for byte, except the first line, naming the version, which the scripts leave out; other versions map differently (E22). E22 needs a version with the pass `clockgate`; the reports of `synth/E22/out/` are those of yosys 0.68.

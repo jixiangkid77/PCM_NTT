@@ -1,0 +1,282 @@
+E26 independent check of 20261225_1425
+  files of the run, the plan, the tables, the reports and the log                                267 values,       0 differ  PASS
+A. plan and tables (R0)
+  parameters of the run against the plan                                                          42 values,       0 differ  PASS
+  length, modulus and root                                                                         3 values,       0 differ  PASS
+  omega has order N: omega^N = 1, omega^(N/2) = q - 1                                              2 values,       0 differ  PASS
+  SHA-256 of the plan, the tables, the array of E10 and the tables and netlist of E21.1 against config.json         8 values,       0 differ  PASS
+  abc_constraints.txt: drive and load of the plan                                                  2 values,       0 differ  PASS
+  tab_inv.hex = omega^-i, i < N                                                                  256 values,       0 differ  PASS
+  tab_g.hex = omega^-2i, i < N                                                                   256 values,       0 differ  PASS
+  tab_tw.hex = omega^t, t < N/2                                                                  128 values,       0 differ  PASS
+  size of the alphabet {+-2^k mod q, k = 0..24}                                                    1 values,       0 differ  PASS
+B. decision unit on the syndromes
+  checker3: one set name per syndrome word                                                         1 values,       0 differ  PASS
+  checker3: syndromes below q                                                                  14745 values,       0 differ  PASS
+  checker3: sets of syndromes and their sizes against the plan                                    12 values,       0 differ  PASS
+  checker3: syndromes are of the kind that their set names                                      3891 values,       0 differ  PASS
+  decide_checker3_gated.txt: verdict, coordinates, values against my decoder                   29490 values,       0 differ  PASS
+  decide_checker3_gated.txt: unexpected lines                                                   4915 values,       0 differ  PASS
+  decide_checker3_ungated.txt: verdict, coordinates, values against my decoder                 29490 values,       0 differ  PASS
+  decide_checker3_ungated.txt: unexpected lines                                                 4915 values,       0 differ  PASS
+  checker3: both builds print the same lines, cycles included                                  19660 values,       0 differ  PASS
+  checker4: one set name per syndrome word                                                         1 values,       0 differ  PASS
+  checker4: syndromes below q                                                                  32124 values,       0 differ  PASS
+  checker4: sets of syndromes and their sizes against the plan                                    20 values,       0 differ  PASS
+  checker4: syndromes are of the kind that their set names                                      6495 values,       0 differ  PASS
+  decide_checker4_gated.txt: verdict, coordinates, values against my decoder                   48186 values,       0 differ  PASS
+  decide_checker4_gated.txt: unexpected lines                                                   8031 values,       0 differ  PASS
+  decide_checker4_ungated.txt: verdict, coordinates, values against my decoder                 48186 values,       0 differ  PASS
+  decide_checker4_ungated.txt: unexpected lines                                                 8031 values,       0 differ  PASS
+  checker4: both builds print the same lines, cycles included                                  56217 values,       0 differ  PASS
+C. whole checker on complete outputs
+  checker3_vectors: coefficients and inputs below q                                          1272985 values,       0 differ  PASS
+  checker3_vectors: sum z_i^r y_i - N x_r equals the syndrome words                            14745 values,       0 differ  PASS
+  checker3_netlist_sets.txt: 32 of each set, spread evenly                                       384 values,       0 differ  PASS
+  checker3_netlist_vectors: y and x of those outputs                                           99456 values,       0 differ  PASS
+  stream_vectors_checker3_rtl_gated.txt: transforms in order                                    4915 values,       0 differ  PASS
+  stream_vectors_checker3_rtl_gated.txt: verdict, coordinates, values against my decoder       29490 values,       0 differ  PASS
+  stream_vectors_checker3_rtl_gated.txt: unexpected lines, one T line                           4916 values,       0 differ  PASS
+  stream_vectors_checker3_rtl_ungated.txt: transforms in order                                  4915 values,       0 differ  PASS
+  stream_vectors_checker3_rtl_ungated.txt: verdict, coordinates, values against my decoder     29490 values,       0 differ  PASS
+  stream_vectors_checker3_rtl_ungated.txt: unexpected lines, one T line                         4916 values,       0 differ  PASS
+  stream_vectors_checker3, RTL: both builds print the same lines                               24577 values,       0 differ  PASS
+  stream_vectors_checker3_netlist_gated.txt: transforms in order                                 384 values,       0 differ  PASS
+  stream_vectors_checker3_netlist_gated.txt: verdict, coordinates, values against my decoder      2304 values,       0 differ  PASS
+  stream_vectors_checker3_netlist_gated.txt: unexpected lines, one T line                        385 values,       0 differ  PASS
+  stream_vectors_checker3_netlist_ungated.txt: transforms in order                               384 values,       0 differ  PASS
+  stream_vectors_checker3_netlist_ungated.txt: verdict, coordinates, values against my decoder      2304 values,       0 differ  PASS
+  stream_vectors_checker3_netlist_ungated.txt: unexpected lines, one T line                      385 values,       0 differ  PASS
+  stream_vectors_checker3, netlist: both builds print the same lines                            1922 values,       0 differ  PASS
+  checker3_drift: outputs of the crossbar                                                          1 values,       0 differ  PASS
+  checker3_netlist_drift: y and x of 48 wrong and 16 right outputs, spread evenly              16576 values,       0 differ  PASS
+  stream_drift_checker3_rtl_gated_slow.txt: transforms in order                                  576 values,       0 differ  PASS
+  stream_drift_checker3_rtl_gated_slow.txt: verdict, coordinates, values against my decoder      3456 values,       0 differ  PASS
+  stream_drift_checker3_rtl_gated_slow.txt: unexpected lines, one T line                         577 values,       0 differ  PASS
+  stream_drift_checker3_rtl_gated_slow.txt: 781 cycles per transform, none waited                  2 values,       0 differ  PASS
+  stream_drift_checker3_rtl_ungated_slow.txt: transforms in order                                576 values,       0 differ  PASS
+  stream_drift_checker3_rtl_ungated_slow.txt: verdict, coordinates, values against my decoder      3456 values,       0 differ  PASS
+  stream_drift_checker3_rtl_ungated_slow.txt: unexpected lines, one T line                       577 values,       0 differ  PASS
+  stream_drift_checker3_rtl_ungated_slow.txt: 781 cycles per transform, none waited                2 values,       0 differ  PASS
+  stream_drift_checker3, RTL, slow: both builds print the same lines                            2882 values,       0 differ  PASS
+  stream_drift_checker3_netlist_gated_slow.txt: transforms in order                               64 values,       0 differ  PASS
+  stream_drift_checker3_netlist_gated_slow.txt: verdict, coordinates, values against my decoder       384 values,       0 differ  PASS
+  stream_drift_checker3_netlist_gated_slow.txt: unexpected lines, one T line                      65 values,       0 differ  PASS
+  stream_drift_checker3_netlist_gated_slow.txt: 781 cycles per transform, none waited              2 values,       0 differ  PASS
+  stream_drift_checker3_netlist_ungated_slow.txt: transforms in order                             64 values,       0 differ  PASS
+  stream_drift_checker3_netlist_ungated_slow.txt: verdict, coordinates, values against my decoder       384 values,       0 differ  PASS
+  stream_drift_checker3_netlist_ungated_slow.txt: unexpected lines, one T line                    65 values,       0 differ  PASS
+  stream_drift_checker3_netlist_ungated_slow.txt: 781 cycles per transform, none waited            2 values,       0 differ  PASS
+  stream_drift_checker3, netlist, slow: both builds print the same lines                         322 values,       0 differ  PASS
+  stream_drift_checker3_rtl_gated_fast.txt: transforms in order                                  576 values,       0 differ  PASS
+  stream_drift_checker3_rtl_gated_fast.txt: verdict, coordinates, values against my decoder      3456 values,       0 differ  PASS
+  stream_drift_checker3_rtl_gated_fast.txt: unexpected lines, one T line                         577 values,       0 differ  PASS
+  stream_drift_checker3_rtl_ungated_fast.txt: transforms in order                                576 values,       0 differ  PASS
+  stream_drift_checker3_rtl_ungated_fast.txt: verdict, coordinates, values against my decoder      3456 values,       0 differ  PASS
+  stream_drift_checker3_rtl_ungated_fast.txt: unexpected lines, one T line                       577 values,       0 differ  PASS
+  stream_drift_checker3, RTL, fast: both builds print the same lines                            2882 values,       0 differ  PASS
+  stream_drift_checker3_netlist_gated_fast.txt: transforms in order                               64 values,       0 differ  PASS
+  stream_drift_checker3_netlist_gated_fast.txt: verdict, coordinates, values against my decoder       384 values,       0 differ  PASS
+  stream_drift_checker3_netlist_gated_fast.txt: unexpected lines, one T line                      65 values,       0 differ  PASS
+  stream_drift_checker3_netlist_ungated_fast.txt: transforms in order                             64 values,       0 differ  PASS
+  stream_drift_checker3_netlist_ungated_fast.txt: verdict, coordinates, values against my decoder       384 values,       0 differ  PASS
+  stream_drift_checker3_netlist_ungated_fast.txt: unexpected lines, one T line                    65 values,       0 differ  PASS
+  stream_drift_checker3, netlist, fast: both builds print the same lines                         322 values,       0 differ  PASS
+  stream_drift_checker3, slow: netlists give the latencies of the RTL                            128 values,       0 differ  PASS
+  checker3: by design at most 389 cycles (the longest decision and one), and no verdict later at the cadence of the array         2 values,       0 differ  PASS
+  stream_drift_checker3: both cadences give the same verdicts                                   7680 values,       0 differ  PASS
+  checker4_vectors: coefficients and inputs below q                                          2088060 values,       0 differ  PASS
+  checker4_vectors: sum z_i^r y_i - N x_r equals the syndrome words                            32124 values,       0 differ  PASS
+  checker4_netlist_sets.txt: 32 of each set, spread evenly                                       640 values,       0 differ  PASS
+  checker4_netlist_vectors: y and x of those outputs                                          166400 values,       0 differ  PASS
+  stream_vectors_checker4_rtl_gated.txt: transforms in order                                    8031 values,       0 differ  PASS
+  stream_vectors_checker4_rtl_gated.txt: verdict, coordinates, values against my decoder       48186 values,       0 differ  PASS
+  stream_vectors_checker4_rtl_gated.txt: unexpected lines, one T line                           8032 values,       0 differ  PASS
+  stream_vectors_checker4_rtl_ungated.txt: transforms in order                                  8031 values,       0 differ  PASS
+  stream_vectors_checker4_rtl_ungated.txt: verdict, coordinates, values against my decoder     48186 values,       0 differ  PASS
+  stream_vectors_checker4_rtl_ungated.txt: unexpected lines, one T line                         8032 values,       0 differ  PASS
+  stream_vectors_checker4, RTL: both builds print the same lines                               64250 values,       0 differ  PASS
+  stream_vectors_checker4_netlist_gated.txt: transforms in order                                 640 values,       0 differ  PASS
+  stream_vectors_checker4_netlist_gated.txt: verdict, coordinates, values against my decoder      3840 values,       0 differ  PASS
+  stream_vectors_checker4_netlist_gated.txt: unexpected lines, one T line                        641 values,       0 differ  PASS
+  stream_vectors_checker4_netlist_ungated.txt: transforms in order                               640 values,       0 differ  PASS
+  stream_vectors_checker4_netlist_ungated.txt: verdict, coordinates, values against my decoder      3840 values,       0 differ  PASS
+  stream_vectors_checker4_netlist_ungated.txt: unexpected lines, one T line                      641 values,       0 differ  PASS
+  stream_vectors_checker4, netlist: both builds print the same lines                            5122 values,       0 differ  PASS
+  checker4_drift: outputs of the crossbar                                                          1 values,       0 differ  PASS
+  checker4_netlist_drift: y and x of 48 wrong and 16 right outputs, spread evenly              16640 values,       0 differ  PASS
+  stream_drift_checker4_rtl_gated_slow.txt: transforms in order                                  576 values,       0 differ  PASS
+  stream_drift_checker4_rtl_gated_slow.txt: verdict, coordinates, values against my decoder      3456 values,       0 differ  PASS
+  stream_drift_checker4_rtl_gated_slow.txt: unexpected lines, one T line                         577 values,       0 differ  PASS
+  stream_drift_checker4_rtl_gated_slow.txt: 781 cycles per transform, none waited                  2 values,       0 differ  PASS
+  stream_drift_checker4_rtl_ungated_slow.txt: transforms in order                                576 values,       0 differ  PASS
+  stream_drift_checker4_rtl_ungated_slow.txt: verdict, coordinates, values against my decoder      3456 values,       0 differ  PASS
+  stream_drift_checker4_rtl_ungated_slow.txt: unexpected lines, one T line                       577 values,       0 differ  PASS
+  stream_drift_checker4_rtl_ungated_slow.txt: 781 cycles per transform, none waited                2 values,       0 differ  PASS
+  stream_drift_checker4, RTL, slow: both builds print the same lines                            4610 values,       0 differ  PASS
+  stream_drift_checker4_netlist_gated_slow.txt: transforms in order                               64 values,       0 differ  PASS
+  stream_drift_checker4_netlist_gated_slow.txt: verdict, coordinates, values against my decoder       384 values,       0 differ  PASS
+  stream_drift_checker4_netlist_gated_slow.txt: unexpected lines, one T line                      65 values,       0 differ  PASS
+  stream_drift_checker4_netlist_gated_slow.txt: 781 cycles per transform, none waited              2 values,       0 differ  PASS
+  stream_drift_checker4_netlist_ungated_slow.txt: transforms in order                             64 values,       0 differ  PASS
+  stream_drift_checker4_netlist_ungated_slow.txt: verdict, coordinates, values against my decoder       384 values,       0 differ  PASS
+  stream_drift_checker4_netlist_ungated_slow.txt: unexpected lines, one T line                    65 values,       0 differ  PASS
+  stream_drift_checker4_netlist_ungated_slow.txt: 781 cycles per transform, none waited            2 values,       0 differ  PASS
+  stream_drift_checker4, netlist, slow: both builds print the same lines                         514 values,       0 differ  PASS
+  stream_drift_checker4_rtl_gated_fast.txt: transforms in order                                  576 values,       0 differ  PASS
+  stream_drift_checker4_rtl_gated_fast.txt: verdict, coordinates, values against my decoder      3456 values,       0 differ  PASS
+  stream_drift_checker4_rtl_gated_fast.txt: unexpected lines, one T line                         577 values,       0 differ  PASS
+  stream_drift_checker4_rtl_ungated_fast.txt: transforms in order                                576 values,       0 differ  PASS
+  stream_drift_checker4_rtl_ungated_fast.txt: verdict, coordinates, values against my decoder      3456 values,       0 differ  PASS
+  stream_drift_checker4_rtl_ungated_fast.txt: unexpected lines, one T line                       577 values,       0 differ  PASS
+  stream_drift_checker4, RTL, fast: both builds print the same lines                            4610 values,       0 differ  PASS
+  stream_drift_checker4_netlist_gated_fast.txt: transforms in order                               64 values,       0 differ  PASS
+  stream_drift_checker4_netlist_gated_fast.txt: verdict, coordinates, values against my decoder       384 values,       0 differ  PASS
+  stream_drift_checker4_netlist_gated_fast.txt: unexpected lines, one T line                      65 values,       0 differ  PASS
+  stream_drift_checker4_netlist_ungated_fast.txt: transforms in order                             64 values,       0 differ  PASS
+  stream_drift_checker4_netlist_ungated_fast.txt: verdict, coordinates, values against my decoder       384 values,       0 differ  PASS
+  stream_drift_checker4_netlist_ungated_fast.txt: unexpected lines, one T line                    65 values,       0 differ  PASS
+  stream_drift_checker4, netlist, fast: both builds print the same lines                         514 values,       0 differ  PASS
+  stream_drift_checker4, slow: netlists give the latencies of the RTL                            128 values,       0 differ  PASS
+  checker4: by design at most 533 cycles (the longest decision and one), and no verdict later at the cadence of the array         2 values,       0 differ  PASS
+  stream_drift_checker4: both cadences give the same verdicts                                   7680 values,       0 differ  PASS
+  rtl.csv, test decision: rows, counts, mismatches, latencies, cycles                           1024 values,       0 differ  PASS
+  rtl.csv, test stream: rows, counts, mismatches, latencies, cycles                             2560 values,       0 differ  PASS
+D. outputs of the crossbar
+  records/crossbar_outputs.npz: shapes of e and x                                                  4 values,       0 differ  PASS
+  first 512 outputs wrong, then 64 right                                                         576 values,       0 differ  PASS
+  errors and inputs below q                                                                   294912 values,       0 differ  PASS
+  checker3_drift_y.hex = W x + e mod q                                                        147456 values,       0 differ  PASS
+  checker3_drift_x.hex = x_0 .. x_2                                                             1728 values,       0 differ  PASS
+  checker3: syndromes of e equal those of the complete outputs                                  1728 values,       0 differ  PASS
+  checker3: my decoder gives the outcomes of every simulation                                      8 values,       0 differ  PASS
+  checker4_drift_y.hex = W x + e mod q                                                        147456 values,       0 differ  PASS
+  checker4_drift_x.hex = x_0 .. x_3                                                             2304 values,       0 differ  PASS
+  checker4: syndromes of e equal those of the complete outputs                                  2304 values,       0 differ  PASS
+  checker4: my decoder gives the outcomes of every simulation                                      8 values,       0 differ  PASS
+  outcomes.csv from the simulations and the true errors                                          160 values,       0 differ  PASS
+E. digital transform
+  inputs: cases of the plan                                                                        1 values,       0 differ  PASS
+  inputs below q                                                                                3072 values,       0 differ  PASS
+  inputs: a unit vector, then all q - 1                                                            3 values,       0 differ  PASS
+  ntt_rtl_gated.txt: cases in order, outputs and latencies                                        24 values,       0 differ  PASS
+  ntt_rtl_gated.txt: outputs against W x mod q                                                  3072 values,       0 differ  PASS
+  ntt_rtl_gated.txt: unexpected lines, one W line                                                 13 values,       0 differ  PASS
+  ntt_rtl_gated.txt: latency 128 + 8 x 128 + 5 + 1 + 128 cycles                                   12 values,       0 differ  PASS
+  ntt_rtl_ungated.txt: cases in order, outputs and latencies                                      24 values,       0 differ  PASS
+  ntt_rtl_ungated.txt: outputs against W x mod q                                                3072 values,       0 differ  PASS
+  ntt_rtl_ungated.txt: unexpected lines, one W line                                               13 values,       0 differ  PASS
+  ntt_rtl_ungated.txt: latency 128 + 8 x 128 + 5 + 1 + 128 cycles                                 12 values,       0 differ  PASS
+  ntt_netlist_gated.txt: cases in order, outputs and latencies                                    24 values,       0 differ  PASS
+  ntt_netlist_gated.txt: outputs against W x mod q                                              3072 values,       0 differ  PASS
+  ntt_netlist_gated.txt: unexpected lines, one W line                                             13 values,       0 differ  PASS
+  ntt_netlist_gated.txt: latency 128 + 8 x 128 + 5 + 1 + 128 cycles                               12 values,       0 differ  PASS
+  ntt_netlist_ungated.txt: cases in order, outputs and latencies                                  24 values,       0 differ  PASS
+  ntt_netlist_ungated.txt: outputs against W x mod q                                            3072 values,       0 differ  PASS
+  ntt_netlist_ungated.txt: unexpected lines, one W line                                           13 values,       0 differ  PASS
+  ntt_netlist_ungated.txt: latency 128 + 8 x 128 + 5 + 1 + 128 cycles                             12 values,       0 differ  PASS
+  rtl.csv, test transform: rows, count, mismatches, latencies                                     64 values,       0 differ  PASS
+  rtl.csv: no other rows                                                                           1 values,       0 differ  PASS
+F. implementation
+  checker3 gated: cells, flip-flops, clock gates, power-intent cells of the netlist                4 values,       0 differ  PASS
+  checker3 ungated: cells, flip-flops, clock gates, power-intent cells of the netlist              4 values,       0 differ  PASS
+  checker4 gated: cells, flip-flops, clock gates, power-intent cells of the netlist                4 values,       0 differ  PASS
+  checker4 ungated: cells, flip-flops, clock gates, power-intent cells of the netlist              4 values,       0 differ  PASS
+  ntt gated: cells, flip-flops, clock gates, power-intent cells of the netlist                     4 values,       0 differ  PASS
+  ntt ungated: cells, flip-flops, clock gates, power-intent cells of the netlist                   4 values,       0 differ  PASS
+  implementation.csv against the statistics and timing reports                                   108 values,       0 differ  PASS  (violations of the limits: none)
+  implementation.csv: clock net from the input pin (pF, mW = C V^2 f) as printed                  12 values,       0 differ  PASS
+  the clock pin drives the clock gates, or without them every flip-flop                            6 values,       0 differ  PASS
+  rows of implementation.csv                                                                       1 values,       0 differ  PASS
+  clock gates as the Designs section counts them                                                   6 values,       0 differ  PASS
+  both builds have the same flip-flops                                                             3 values,       0 differ  PASS
+  mapping library: left out the 36 power-intent and probe cells and the clk* cells, and nothing else (log)         3 values,       0 differ  PASS
+  no netlist takes a cell that the mapping leaves out                                             82 values,       0 differ  PASS
+  gated transform: the storage words, one buffer per bit and group of 16 words, each to 16 flip-flops         4 values,       0 differ  PASS
+  setup slack > 0 and hold slack >= 0, six netlists, also with inputs and outputs                 24 values,       0 differ  PASS  (smallest setup 1.3392 and 1.0087 ns, hold 0.3989 and 0.1755 ns)
+  synthesis scripts: macros of the build, hashed sources, abc with a delay target of the clock and the constraints        98 values,       0 differ  PASS
+  timing scripts: typical and slow corner, every input but clk with a delay and the drive of inv_2, outputs with 17.6 fF       216 values,       0 differ  PASS
+  the reset is an input of every netlist, so it is timed with the other inputs                     6 values,       0 differ  PASS
+  power scripts: the netlist and the activity of each window                                     240 values,       0 differ  PASS
+  clock net of the checker of E21.1: its netlist at the typical corner                             5 values,       0 differ  PASS
+G. energy and comparison
+  energy.csv: the windows of the protocol                                                        120 values,       0 differ  PASS
+  energy.csv: power, sequential, combinational, clock against the reports (mW)                   160 values,       0 differ  PASS  (largest deviation 5e-07)
+  power reports: the groups add up to the total within 5e-5 of it                                 40 values,       0 differ  PASS  (largest 5.90e-06 of the total)
+  energy.csv: clock net from the input pin, as in implementation.csv (mW)                         40 values,       0 differ  PASS  (largest deviation 4.4e-07)
+  energy.csv: energy = (power + clock net) x window x clock (nJ)                                  40 values,       0 differ  PASS  (largest deviation 7.2e-05)
+  energy.csv: energy per transform = energy / transforms (nJ)                                     34 values,       0 differ  PASS  (largest deviation 4.9e-05)
+  energy.csv: transforms and window of the simulations; idle as the plan                         160 values,       0 differ  PASS
+  windows of the checkers: verdicts against my decoder (netlists)                               1596 values,       0 differ  PASS
+  windows: unexpected lines                                                                       40 values,       0 differ  PASS
+  window of the digital transform: outputs against W x mod q, 1286 cycles each                  2048 values,       0 differ  PASS
+  activity inputs: transforms of their kind; single errors at 16, ..., 240 on the decisions of a window, at the cadence of the array and back to back       142 values,       0 differ  PASS
+  activity input of the digital transform: inputs below q                                          2 values,       0 differ  PASS
+  clock net of the checker of E21.1: its loads are the flip-flops of its netlist and of its table         2 values,       0 differ  PASS
+  by_weight.csv of E21.1, rule all: the classes of the plan                                        6 values,       0 differ  PASS
+  comparison.csv: parts and builds                                                                80 values,       0 differ  PASS
+  comparison.csv: cycles, energy and the two shares                                              160 values,       0 differ  PASS  (largest deviation 0.036)
+H. log
+  rtl.csv equals its lines in the log                                                           3648 values,       0 differ  PASS
+  outcomes.csv equals its lines in the log                                                       160 values,       0 differ  PASS
+  implementation.csv equals its lines in the log                                                 120 values,       0 differ  PASS
+  energy.csv equals its lines in the log                                                         480 values,       0 differ  PASS
+  comparison.csv equals its lines in the log                                                     240 values,       0 differ  PASS
+  log: transforms of the crossbar, instances x times x batch                                       1 values,       0 differ  PASS
+  log: vectors and outputs of the crossbar of each checker, RTL and netlist                        8 values,       0 differ  PASS
+  log: R0 line of the tables                                                                       2 values,       0 differ  PASS
+gates
+  G1_verdicts_equal_the_decision                                                                   3 values,       0 differ  PASS  (this check PASS, log PASS, config.json True; 0 lines differ in 29 files)
+  G2_transform_equals_the_matrix                                                                   3 values,       0 differ  PASS  (this check PASS, log PASS, config.json True; 0 outputs differ in 5 files)
+  G3_timing_met                                                                                    3 values,       0 differ  PASS  (this check PASS, log PASS, config.json True)
+  G4_check_keeps_pace_with_the_array                                                               3 values,       0 differ  PASS  (this check PASS, log PASS, config.json True; longest latency at the slow cadence 533 < 781 cycles, waited ['0'])
+I. Record (R4)
+  Record, sentence: R0, the tables and the batch of the crossbar as the log shows                  3 values,       0 differ  PASS  (log: True, True)
+  Record: run, its first and last line of the log, G1 to G4                                        6 values,       0 differ  PASS
+  Record: syndromes of each checker, each a complete output                                        2 values,       0 differ  PASS
+  Record: wrong transforms (log), those with s0 = 0, all taken (below the plan's limit)            3 values,       0 differ  PASS
+  Record: crossbar outputs; the part of the netlists                                               4 values,       0 differ  PASS
+  Record: G1: no mismatch; outputs back to back and at the cadence of the array                    4 values,       0 differ  PASS
+  Record, sentence: G1 holds for the verdicts of every activity window                             1 values,       0 differ  PASS  (0 values differ)
+  Record: G2: inputs and cycles of the digital transform                                           2 values,       0 differ  PASS
+  Record: G3: setup and hold slack, where they are smallest and largest                           11 values,       0 differ  PASS
+  Record, sentence: at the typical corner no pin of any netlist over a transition or capacitance limit         1 values,       0 differ  PASS  (0 pins over a limit)
+  Record: slow corner: the clocks the netlists need, and their pins over the limits               10 values,       0 differ  PASS
+  Record, sentence: slow corner: no other netlist has a pin over a limit                           1 values,       0 differ  PASS  (0 other pins over a limit)
+  Record, sentence: at the cadence of the array no output waits                                    1 values,       0 differ  PASS  (cycles waited [0])
+  Record: G4: the latest verdict at the cadence of the array, against its period                   3 values,       0 differ  PASS
+  Record: G4: back to back, the decisions that make the next transform wait                        3 values,       0 differ  PASS
+  Record: slow corner: the checkers against the array at the clock they need there                 9 values,       0 differ  PASS
+  Record, sentence: slow corner: three references keep pace; four fall behind after two errors and catch up only on shorter decisions         1 values,       0 differ  PASS  (three references 6772 ns, four 10017 ns after two errors and 7574 ns after the longest other decision (403 cycles), against 7811 ns)
+  Record: cycles of a decision by verdict                                                         12 values,       0 differ  PASS
+  Record: circuits: checker3 gated (areas to 100 um^2)                                             5 values,       0 differ  PASS
+  Record: circuits: checker3 ungated (areas to 100 um^2)                                           5 values,       0 differ  PASS
+  Record: circuits: checker4 gated (areas to 100 um^2)                                             5 values,       0 differ  PASS
+  Record: circuits: checker4 ungated (areas to 100 um^2)                                           5 values,       0 differ  PASS
+  Record: circuits: ntt gated (areas to 100 um^2)                                                  4 values,       0 differ  PASS
+  Record: circuits: ntt ungated (areas to 100 um^2)                                                4 values,       0 differ  PASS
+  Record: area of the digital transform with and without clock gates; its write buffers            3 values,       0 differ  PASS
+  Record, sentence: the clock gates of the storage words take the place of the multiplexers that hold the words (at least one more cell per storage bit without them)         1 values,       0 differ  PASS  (7349 more cells without clock gates for 3328 storage bits)
+  Record: energy table: its windows, its columns                                                   3 values,       0 differ  PASS
+  Record: energy table: no error                                                                   2 values,       0 differ  PASS
+  Record: energy table: one wrong coefficient                                                      2 values,       0 differ  PASS
+  Record: energy table: a pair that cancels in s0                                                  2 values,       0 differ  PASS
+  Record: energy table: a pair that does not cancel                                                2 values,       0 differ  PASS
+  Record: energy table: three wrong coefficients, values in A                                      2 values,       0 differ  PASS
+  Record: energy table: two wrong coefficients, values in A                                        2 values,       0 differ  PASS
+  Record: energy table: two wrong coefficients of any value                                        2 values,       0 differ  PASS
+  Record: energy table: the outputs of E21.1                                                       2 values,       0 differ  PASS
+  Record: shares of the array, recomputed from comparison.csv                                      7 values,       0 differ  PASS
+  Record: shares of the gated digital transform, recomputed from comparison.csv                    7 values,       0 differ  PASS
+  Record: the digital transform: storage and power back to back                                    6 values,       0 differ  PASS
+  Record: the array against the digital transform (the area ratio to tens)                         6 values,       0 differ  PASS
+  Record: the checker of E21.1 with and without its clock net, and the checker with three references without gates         4 values,       0 differ  PASS
+  Record: without clock gates, per transform without error                                         6 values,       0 differ  PASS
+  Record: at rest after reset, and the clock net from the input pin                               13 values,       0 differ  PASS
+  Record, sentence: at rest the gated digital transform draws its power in its clock gates         1 values,       0 differ  PASS  (clock 99.9940% of the power)
+  Record: outcomes of the crossbar outputs in RTL                                                  8 values,       0 differ  PASS
+  Record: outcomes of the crossbar outputs in the netlists                                         7 values,       0 differ  PASS
+  Record: records of the crossbar outputs                                                          1 values,       0 differ  PASS
+  Record: every number is checked by an item                                                     173 values,       0 differ  PASS
+  Record: the line on R3 and R4 states the result of this check                                    1 values,       0 differ  PASS
+R3 and R4 independent check: PASS (270 items, 0 failed)

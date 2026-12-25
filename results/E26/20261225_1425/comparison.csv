@@ -1,0 +1,41 @@
+part,build,cycles_per_transform,energy_per_transform_nJ,share_of_array,share_of_digital_transform
+array (E10),,781.1,1039.38,1.0,15.95825
+"checker of E21.1, no error",ungated,3885,105.4418,0.101447,0.42018
+"checker3, no error, slow",gated,781.0,5.1998,0.005003,0.079836
+"checker3, no error, fast",gated,257.0,5.1548,0.004959,0.079145
+"checker3, one wrong coefficient, slow",gated,781.0,9.0073,0.008666,0.138295
+"checker3, one wrong coefficient, fast",gated,291.0,8.959,0.00862,0.137553
+"checker3, a pair that cancels in s0, slow",gated,781.0,5.1993,0.005002,0.079828
+"checker3, a pair that does not cancel, slow",gated,781.0,5.2753,0.005075,0.080995
+"checker3, three wrong coefficients, values in A, slow",gated,781.0,5.2872,0.005087,0.081178
+"checker3, the outputs of E21.1, slow",gated,781.0,5.5839,0.005372,0.085733
+"checker4, no error, slow",gated,781.0,7.2973,0.007021,0.11204
+"checker4, no error, fast",gated,257.0,7.2522,0.006977,0.111348
+"checker4, one wrong coefficient, slow",gated,781.0,15.0798,0.014508,0.23153
+"checker4, one wrong coefficient, fast",gated,294.5,15.0279,0.014459,0.230733
+"checker4, a pair that cancels in s0, slow",gated,781.0,26.6445,0.025635,0.40909
+"checker4, two wrong coefficients, values in A, slow",gated,781.0,26.7081,0.025696,0.410066
+"checker4, two wrong coefficients, values in A, fast",gated,532.0,26.6326,0.025624,0.408907
+"checker4, two wrong coefficients of any value, slow",gated,781.0,26.633,0.025624,0.408913
+"checker4, three wrong coefficients, values in A, slow",gated,781.0,22.8853,0.022018,0.351372
+"checker4, the outputs of E21.1, slow",gated,781.0,17.4333,0.016773,0.267664
+digital transform,gated,1286.0,65.1312,0.062664,1.0
+"checker3, no error, slow",ungated,781.0,15.4383,0.014853,0.061521
+"checker3, no error, fast",ungated,257.0,8.0744,0.007768,0.032176
+"checker3, one wrong coefficient, slow",ungated,781.0,16.2285,0.015614,0.06467
+"checker3, one wrong coefficient, fast",ungated,291.0,9.3415,0.008988,0.037225
+"checker3, a pair that cancels in s0, slow",ungated,781.0,15.438,0.014853,0.06152
+"checker3, a pair that does not cancel, slow",ungated,781.0,15.4541,0.014869,0.061584
+"checker3, three wrong coefficients, values in A, slow",ungated,781.0,15.4661,0.01488,0.061632
+"checker3, the outputs of E21.1, slow",ungated,781.0,15.5233,0.014935,0.06186
+"checker4, no error, slow",ungated,781.0,28.7774,0.027687,0.114677
+"checker4, no error, fast",ungated,257.0,13.78,0.013258,0.054913
+"checker4, one wrong coefficient, slow",ungated,781.0,29.7216,0.028596,0.118439
+"checker4, one wrong coefficient, fast",ungated,294.5,15.8008,0.015202,0.062965
+"checker4, a pair that cancels in s0, slow",ungated,781.0,34.5165,0.033209,0.137547
+"checker4, two wrong coefficients, values in A, slow",ungated,781.0,34.5805,0.03327,0.137802
+"checker4, two wrong coefficients, values in A, fast",ungated,532.0,27.4246,0.026386,0.109286
+"checker4, two wrong coefficients of any value, slow",ungated,781.0,34.5126,0.033205,0.137531
+"checker4, three wrong coefficients, values in A, slow",ungated,781.0,34.0961,0.032804,0.135871
+"checker4, the outputs of E21.1, slow",ungated,781.0,32.0437,0.03083,0.127693
+digital transform,ungated,1286.0,250.9441,0.241436,1.0

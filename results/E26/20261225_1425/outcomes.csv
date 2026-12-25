@@ -1,0 +1,17 @@
+design,build,model,cadence,correct_output,repaired,rejected,silent,wrong_repair,false_alarm
+checker3,gated,RTL,slow,64,192,320,0,0,0
+checker3,gated,RTL,fast,64,192,320,0,0,0
+checker3,ungated,RTL,slow,64,192,320,0,0,0
+checker3,ungated,RTL,fast,64,192,320,0,0,0
+checker4,gated,RTL,slow,64,221,291,0,0,0
+checker4,gated,RTL,fast,64,221,291,0,0,0
+checker4,ungated,RTL,slow,64,221,291,0,0,0
+checker4,ungated,RTL,fast,64,221,291,0,0,0
+checker3,gated,netlist,slow,16,19,29,0,0,0
+checker3,gated,netlist,fast,16,19,29,0,0,0
+checker3,ungated,netlist,slow,16,19,29,0,0,0
+checker3,ungated,netlist,fast,16,19,29,0,0,0
+checker4,gated,netlist,slow,16,24,24,0,0,0
+checker4,gated,netlist,fast,16,24,24,0,0,0
+checker4,ungated,netlist,slow,16,24,24,0,0,0
+checker4,ungated,netlist,fast,16,24,24,0,0,0

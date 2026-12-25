@@ -1,0 +1,723 @@
+Startpoint: x1[6] (input port clocked by clk)
+Endpoint: _19118_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ input external delay
+   0.0978    0.0978 ^ x1[6] (in)
+   0.4325    0.5303 v _13627_/X (sky130_fd_sc_hd__xnor3_1)
+   0.3745    0.9049 v _13628_/X (sky130_fd_sc_hd__maj3_1)
+   0.3870    1.2919 v _13631_/X (sky130_fd_sc_hd__maj3_1)
+   0.3661    1.6580 v _13633_/X (sky130_fd_sc_hd__maj3_1)
+   0.1883    1.8462 v _13645_/X (sky130_fd_sc_hd__xor2_1)
+   0.3712    2.2174 v _13650_/X (sky130_fd_sc_hd__maj3_1)
+   0.3932    2.6106 v _13651_/X (sky130_fd_sc_hd__maj3_1)
+   0.3933    3.0039 v _13652_/X (sky130_fd_sc_hd__maj3_1)
+   0.3932    3.3971 v _13653_/X (sky130_fd_sc_hd__maj3_1)
+   0.3933    3.7904 v _13654_/X (sky130_fd_sc_hd__maj3_1)
+   0.4107    4.2011 v _13655_/X (sky130_fd_sc_hd__maj3_1)
+   0.1229    4.3240 ^ _13657_/Y (sky130_fd_sc_hd__nand4_1)
+   0.0883    4.4123 v _13659_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.1116    4.5239 ^ _13660_/Y (sky130_fd_sc_hd__nor2_1)
+   0.2163    4.7402 ^ _13678_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.5161    5.2563 v _13959_/X (sky130_fd_sc_hd__xnor3_1)
+   0.5091    5.7654 ^ _13994_/X (sky130_fd_sc_hd__xor3_1)
+   0.3277    6.0931 v _14024_/X (sky130_fd_sc_hd__xnor3_1)
+   0.1818    6.2748 v _14025_/X (sky130_fd_sc_hd__a21o_1)
+   0.1348    6.4097 v _14046_/Y (sky130_fd_sc_hd__nand2b_1)
+   0.2023    6.6120 v _14047_/X (sky130_fd_sc_hd__buf_1)
+   0.2517    6.8637 ^ _14050_/X (sky130_fd_sc_hd__xor2_1)
+   0.0805    6.9441 v _14064_/Y (sky130_fd_sc_hd__nor2b_1)
+   0.1769    7.1210 v _14069_/X (sky130_fd_sc_hd__o21a_1)
+   0.2330    7.3539 ^ _14087_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.1218    7.4758 v _14103_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.2452    7.7210 ^ _14120_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.1286    7.8496 v _14140_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.1952    8.0448 ^ _14161_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.1280    8.1728 v _14177_/Y (sky130_fd_sc_hd__o31ai_1)
+   0.1761    8.3488 v _14199_/X (sky130_fd_sc_hd__a21o_1)
+   0.1347    8.4835 ^ _14202_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.0954    8.5789 v _14203_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.1740    8.7529 v _14204_/X (sky130_fd_sc_hd__a21o_1)
+   0.1130    8.8659 ^ _14205_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.0000    8.8659 ^ _19118_/D (sky130_fd_sc_hd__dfxtp_1)
+             8.8659   data arrival time
+
+  10.0000   10.0000   clock clk (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+            10.0000 ^ _19118_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.0704    9.9296   library setup time
+             9.9296   data required time
+-------------------------------------------------------------
+             9.9296   data required time
+            -8.8659   data arrival time
+-------------------------------------------------------------
+             1.0636   slack (MET)
+
+
+Startpoint: y_valid (input port clocked by clk)
+Endpoint: _19093_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 v input external delay
+   0.0068    0.0068 v y_valid (in)
+   0.0619    0.0687 ^ _11888_/Y (sky130_fd_sc_hd__inv_1)
+   0.0840    0.1527 v _11892_/Y (sky130_fd_sc_hd__nor2_1)
+   0.0615    0.2142 ^ _13236_/Y (sky130_fd_sc_hd__nand2_1)
+   0.0457    0.2600 v _13256_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.0000    0.2600 v _19093_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.2600   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _19093_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.0587   -0.0587   library hold time
+            -0.0587   data required time
+-------------------------------------------------------------
+            -0.0587   data required time
+            -0.2600   data arrival time
+-------------------------------------------------------------
+             0.3187   slack (MET)
+
+
+worst slack max 1.0636
+worst slack min 0.3187
+Net clk
+ Pin capacitance: 1.05288-1.15436
+ Wire capacitance: 0.00000
+ Total capacitance: 1.05288-1.15436
+ Number of drivers: 1
+ Number of loads: 615
+ Number of pins: 616
+
+Driver pins
+ clk input port
+
+Load pins
+ _19056_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19057_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19058_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19059_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19060_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19061_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19062_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19063_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19064_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19065_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19066_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19067_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19068_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19069_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19070_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19071_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19072_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19073_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19074_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19075_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19076_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19077_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19078_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19079_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19080_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19081_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19082_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19083_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19084_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19085_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19086_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19087_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19088_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19089_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19090_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19091_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19092_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19093_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19094_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19095_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19096_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19097_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19098_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19099_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19100_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19101_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19102_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19103_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19104_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19105_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19106_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19107_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19108_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19109_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19110_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19111_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19112_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19113_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19114_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19115_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19116_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19117_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19118_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19119_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19120_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19121_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19122_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19123_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19124_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19125_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19126_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19127_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19128_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19129_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19130_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19131_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19132_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19133_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19134_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19135_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19136_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19137_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19138_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19139_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19140_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19141_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19142_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19143_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19144_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19145_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19146_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19147_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19148_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19149_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19150_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19151_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19152_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19153_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19154_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19155_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19156_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19157_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19158_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19159_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19160_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19161_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19162_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19163_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19164_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19165_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19166_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19167_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19168_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19169_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19170_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19171_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19172_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19173_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19174_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19175_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19176_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19177_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19178_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19179_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19180_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19181_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19182_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19183_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19184_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19185_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19186_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19187_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19188_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19189_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19190_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19191_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19192_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19193_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19194_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19195_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19196_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19197_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19198_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19199_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19200_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19201_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19202_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19203_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19204_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19205_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19206_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19207_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19208_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19209_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19210_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19211_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19212_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19213_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19214_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19215_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19216_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19217_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19218_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19219_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19220_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19221_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19222_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19223_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19224_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19225_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19226_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19227_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19228_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19229_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19230_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19231_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19232_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19233_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19234_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19235_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19236_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19237_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19238_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19239_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19240_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19241_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19242_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19243_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19244_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19245_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19246_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19247_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19248_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19249_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19250_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19251_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19252_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19253_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19254_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19255_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19256_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19257_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19258_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19259_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19260_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19261_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19262_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19263_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19264_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19265_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19266_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19267_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19268_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19269_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19270_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19271_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19272_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19273_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19274_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19275_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19276_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19277_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19278_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19279_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19280_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19281_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19282_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19283_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19284_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19285_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19286_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19287_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19288_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19289_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19290_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19291_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19292_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19293_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19294_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19295_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19296_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19297_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19298_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19299_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19300_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19301_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19302_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19303_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19304_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19305_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19306_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19307_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19308_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19309_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19310_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19311_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19312_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19313_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19314_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19315_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19316_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19317_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19318_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19319_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19320_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19321_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19322_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19323_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19324_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19325_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19326_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19327_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19328_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19329_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19330_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19331_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19332_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19333_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19334_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19335_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19336_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19337_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19338_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19339_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19340_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19341_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19342_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19343_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19344_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19345_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19346_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19347_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19348_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19349_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19350_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19351_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19352_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19353_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19354_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19355_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19356_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19357_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19358_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19359_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19360_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19361_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19362_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19363_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19364_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19365_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19366_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19367_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19368_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19369_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19370_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19371_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19372_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19373_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19374_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19375_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19376_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19377_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19378_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19379_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19380_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19381_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19382_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19383_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19384_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19385_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19386_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19387_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19388_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19389_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19390_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19391_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19392_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19393_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19394_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19395_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19396_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19397_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19398_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19399_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19400_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19401_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19402_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19403_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19404_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19405_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19406_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19407_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19408_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19409_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19410_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19411_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19412_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19413_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19414_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19415_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19416_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19417_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19418_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19419_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19420_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19421_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19422_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19423_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19424_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19425_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19426_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19427_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19428_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19429_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19430_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19431_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19432_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19433_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19434_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19435_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19436_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19437_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19438_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19439_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19440_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19441_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19442_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19443_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19444_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19445_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19446_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19447_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19448_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19449_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19450_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19451_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19452_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19453_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19454_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19455_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19456_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19457_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19458_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19459_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19460_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19461_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19462_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19463_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19464_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19465_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19466_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19467_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19468_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19469_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19470_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19471_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19472_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19473_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19474_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19475_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19476_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19477_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19478_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19479_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19480_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19481_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19482_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19483_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19484_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19485_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19486_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19487_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19488_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19489_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19490_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19491_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19492_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19493_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19494_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19495_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19496_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19497_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19498_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19499_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19500_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19501_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19502_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19503_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19504_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19505_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19506_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19507_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19508_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19509_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19510_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19511_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19512_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19513_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19514_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19515_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19516_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19517_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19518_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19519_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19520_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19521_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19522_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19523_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19524_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19525_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19526_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19527_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19528_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19529_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19530_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19531_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19532_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19533_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19534_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19535_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19536_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19537_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19538_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19539_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19540_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19541_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19542_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19543_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19544_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19545_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19546_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19547_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19548_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19549_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19550_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19551_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19552_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19553_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19554_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19555_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19556_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19557_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19558_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19559_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19560_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19561_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19562_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19563_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19564_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19565_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19566_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19567_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19568_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19569_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19570_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19571_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19572_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19573_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19574_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19575_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19576_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19577_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19578_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19579_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19580_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19581_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19582_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19583_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19584_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19585_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19586_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19587_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19588_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19589_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19590_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19591_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19592_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19593_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19594_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19595_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19596_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19597_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19598_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19599_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19600_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19601_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19602_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19603_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19604_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19605_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19606_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19607_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19608_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19609_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19610_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19611_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19612_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19613_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19614_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19615_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19616_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19617_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19618_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19619_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19620_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19621_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19622_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19623_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19624_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19625_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19626_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19627_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19628_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19629_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19630_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19631_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19632_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19633_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19634_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19635_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19636_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19637_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19638_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19639_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19640_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19641_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19642_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19643_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19644_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19645_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19646_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19647_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19648_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19649_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19650_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19651_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19652_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19653_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19654_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19655_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19656_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19657_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19658_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19659_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19660_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19661_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19662_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19663_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19664_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19665_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19666_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19667_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19668_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19669_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _19670_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+

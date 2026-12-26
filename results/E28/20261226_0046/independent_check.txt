@@ -1,0 +1,82 @@
+      independent check of E28, run 20261226_0046; parts [1, 2, 3, 4, 5, 6]
+PASS  1.1 config: transforms: {'7681': [7681, 256], 'ML-KEM': [3329, 128], 'ML-DSA': [8380417, 256]}
+PASS  1.2 config: laws and presentations: 11 laws, ['residue', 'sign split']
+PASS  1.3 config: 2-bit cells, 1-bit digits
+PASS  1.4 config: log grid of 19 times from 25 to 100 000 t0, about five per decade: 19 times, 5.00 per decade, ratio 1.562 to 1.600
+PASS  1.5 config: pilot seed 28999, 256 inputs, mean K from 0.01 to 200
+PASS  1.6 config: instances and inputs per time: {'7681': 64, 'ML-KEM': 64, 'ML-DSA': 32}, {'7681': 2048, 'ML-KEM': 2048, 'ML-DSA': 1024}
+PASS  1.7 config: device seeds 28000 + 1000 t + k, input seed 281, bootstrap seed 282, G1 on 4 inputs: FIRST_SEED 28000, INPUT_SEED 281, BOOT_SEED 282, R0_INPUTS 4
+PASS  1.8 hashes of the files named in config.json: 15 files
+PASS  1.9 the log names the files and hashes of config.json: E28_20261226_0046.log: 15 hashes
+PASS  2.1 ML-KEM: g_i = 17^(2 br7(i)+1) mod 3329 equals FIPS 203 Algorithm 9 (both halves): 306 inputs, 0 differ; order of 17 = 256; 128 distinct points
+PASS  2.2 ML-DSA: g_i = 1753^(2 br8(i)+1) mod 8380417 equals FIPS 204 Algorithm 41: 82 inputs, 0 differ; order of 1753 = 512; 256 distinct points
+PASS  2.3 7681: y_i = sum_j w^(ij) x_j with w = 5685 (E1, E0.1): order of w = 256; inverse n^-1 w^(-ij) exact: True; cyclic convolution theorem on 10 pairs: True
+PASS  2.4 references c_r[i] = g_i^(-r): 7681: c_r W = 256 e_r for r = 0..3; ML-KEM: c_r W = 128 e_r for r = 0..3; ML-DSA: c_r W = 256 e_r for r = 0..3
+PASS  2.5 slices, bits and converter (7, 6, 12 slices; 13, 12, 23 bits; converters of 10, 9, 10 bits): 7681: 13 bits, 7 slices, converter 10 bits (largest column sum 464, bound 768); ML-KEM: 12 bits, 6 slices, converter 9 bits (largest column sum 219, bound 384); ML-DSA: 23 bits, 12 slices, converter 10 bits (largest column sum 443, bound 768)
+PASS  2.6 alphabet of every case (residue: all digits; sign split: the b digits of the law): 7681 uniform residue 13 digits |A| 50; 7681 uniform sign split 12 digits |A| 48; 7681 CBD(2) residue 13 digits |A| 50; 7681 CBD(2) sign split 2 digits |A| 28; 7681 CBD(3) residue 13 digits |A| 50; 7681 CBD(3) sign split 2 digits |A| 28; ML-KEM uniform residue 12 digits |A| 44; ML-KEM uniform sign split 11 digits |A| 42; ML-KEM CBD(2) residue 12 digits |A| 44; ML-KEM CBD(2) sign split 2 digits |A| 24; ML-KEM CBD(3) residue 12 digits |A| 44; ML-KEM CBD(3) sign split 2 digits |A| 24; ML-DSA uniform residue 23 digits |A| 90; ML-DSA uniform sign split 22 digits |A| 88; ML-DSA uniform(2) residue 23 digits |A| 90; ML-DSA uniform(2) sign split 2 digits |A| 48; ML-DSA uniform(4) residue 23 digits |A| 90; ML-DSA uniform(4) sign split 3 digits |A| 50; ML-DSA uniform(2^17) residue 23 digits |A| 90; ML-DSA uniform(2^17) sign split 18 digits |A| 80; ML-DSA uniform(2^19) residue 23 digits |A| 90; ML-DSA uniform(2^19) sign split 20 digits |A| 84
+PASS  2.8 the bits of small negative inputs and the sums of the equal digits, as in the Why: 7681: q - 1 bits 9-12, q - 2 bits 0-8,10-12, q - 3 bits 1-8,10-12; the sum over bits 10-12 lies in A + A and not in A on 7 of 7 slices; ML-KEM: q - 1 bits 8,10-11, q - 2 bits 0-7,10-11, q - 3 bits 1-7,10-11; the sum over bits 10-11 lies in A + A and not in A on 6 of 6 slices; ML-DSA: q - 1 bits 13-22, q - 2 bits 0-12,14-22, q - 4 bits 0,2-12,14-22; the sum over bits 14-22 lies in A + A and not in A on 12 of 12 slices
+PASS  2.7 single errors of the records against the alphabet of their case: 1879600 outputs with one wrong coefficient; not at a point 0; flags disagree 0 (A), 0 (A or A + A); 32 of them have a value in A or A + A of the residue alphabet but not of their sign split, and are marked by the narrower one
+PASS  3.1 times of every case: mean K of the pilot from 0.01 to 200 and one time below: 22 cases; pilot.csv, by_time.csv and the records agree with the rule
+PASS  3.2 the pilot rebuilt from its seeds (device 28999, inputs default_rng((28999, t))) at the times that decide the rule and two more: 120 case-times, 120 equal to the three digits of pilot.csv
+PASS  4.1 my simulation: slicing, reference side, converter range, one-level events in A, decoders against the true errors: 131328 rebuilt outputs; my outcome from (weight, in A, syndromes) equals the outcome from the true error for every rule
+PASS  4.2 outputs rebuilt one by one from the seeds of the protocol equal the records: 131328 outputs (95072 with events): every case at instance 0 and the last instance at three of its times (the first 256 inputs, 128 for ML-DSA, and all inputs of instance 0 at the middle time), and every output of instance 1 of 7681 CBD(2) sign split, ML-KEM CBD(2) sign split, ML-DSA uniform(2) sign split; fields K, weight, in A, in A or A + A, s0 to s3 and the outcome of each rule; 0 differ
+PASS  4.3 events, events over one level and outside A and events by digit of every instance and time rebuilt in full equal the records: 65 instance-times (instance 0 at the middle one of the three times of every case, and the whole instances above)
+PASS  4.4 the comparison tells devices apart: the inputs of instance 0 through the device of the last instance: outputs with events equal to the records 7681 uniform residue 100 t0: 0 of 2048; ML-KEM uniform residue 630 t0: 0 of 2048; ML-DSA uniform residue 63 t0: 0 of 1024
+      7681 CBD(2) residue at 160 t0 (instance 0, 256 inputs): events at digits [0, 9, 10, 11, 12], 0 of 130 at digits 1 to 8; 28 of 65 wrong coefficients outside A
+      7681 CBD(2) residue at 400 t0 (instance 0, 2048 inputs): events at digits [0, 1, 9, 10, 11, 12], 5 of 9026 at digits 1 to 8; 1730 of 4434 wrong coefficients outside A
+      7681 CBD(2) residue at 2500 t0 (instance 0, 256 inputs): events at digits [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], 49 of 14523 at digits 1 to 8; 2382 of 6620 wrong coefficients outside A
+PASS  5.1 records: one record per instance, time and input; weight <= K; syndromes are residues: 22 cases, 23134208 outputs
+PASS  5.2 records: events per instance and time are the sums of K and of the events by digit; outside A <= over one level <= events: events, over_one_level, outside_A, events_by_digit in instance-major order; events by digit over the digits of the residue, zero beyond the digits of a sign split
+PASS  5.3 events_by_digit.csv recounted from the records (events, and by digit over both passes): 235 case-times, column 'events_by_digit'; 0 differ
+PASS  5.4 every output decoded again by my decoders: the outcome of each rule equals the records: 23134208 outputs x 7 rules
+PASS  5.5 rule 2: my value-pair search equals the search over the second coordinate of the protocol: 44000 outputs, 0 differ
+PASS  5.6 recounted from the records: conversions and counts (wrong outputs, silent per reference, accepted wrong per rule): 3341 cells of by_time.csv and pooled.csv; 0 differ
+PASS  5.7 recounted from the records: mean K, wrong share, mean weight, shares in A and in A or A + A: 1285 cells of by_time.csv and pooled.csv; 0 differ
+PASS  5.8 recounted from the records: misses of each reference alone times q: 1028 cells of by_time.csv and pooled.csv; 0 differ
+PASS  5.9 recounted from the records: repaired shares of every rule: 1799 cells of by_time.csv and pooled.csv; 0 differ
+PASS  5.10 recounted from the records: shares of events over one level and outside A: 514 cells of by_time.csv and pooled.csv; 0 differ
+PASS  5.11 bootstrap intervals of the misses times q (4000 replicates over instances; each end within my 1.25 % to 3.75 % or 96.25 % to 98.75 % quantiles, my own seed): 0 intervals outside
+PASS  5.12 the same intervals with the bootstrap seed 282 of the protocol: 670 intervals with misses, 670 equal to the printed digits
+PASS  5.13 counts of 0: lo 0 and hi the one-sided 95 % upper limit (1 - 0.05^(1/m)) q, m the wrong outputs: 358 intervals, 358 equal to the printed digits
+PASS  5.14 G1 from the tables and records: mine holds, config.json True; converter_level.csv: 4 inputs per time, none differs
+PASS  5.15 G2 from the tables and records: mine holds, config.json True
+PASS  5.16 G3 from the tables and records: mine holds, config.json True
+PASS  5.17 G4 from the tables and records: mine holds, config.json True
+PASS  5.18 the records are the instance files of partial/, joined in instance order: 1088 files, every field equal
+PASS  5.19 the log holds the tables of the run folder, cell by cell, four gates PASS, and ends with done: E28_20261226_0046.log, 5 tables (pilot, converter_level, by_time, pooled, events_by_digit)
+PASS  6.1 Record: run and hours: log from 00:46 to 06:38
+PASS  6.2 Record: cases, times and rows: by_time.csv: 22 cases, 5 to 17 times, 235 rows
+PASS  6.3 Record: G1 to G4: converter_level.csv: 22 cases, 0 differ; log: 4 gates PASS
+PASS  6.4 Record: G2 in words: records: 1879600 outputs with one wrong coefficient, rule 1 rejects 6494, 6494 with the value outside A and A + A
+PASS  6.5 Record: G3 in words: 0 silent wrong outputs
+PASS  6.6 Record: G4 in words: records: 554052 such outputs, 0 repaired wrongly by rule 5
+PASS  6.7 Record: digits, 7681 uniform residues: 7681 uniform residue 63: 0.0872 0.0885 0.0873 0.0873 0.0874 0.0873 0.0888 0.0871 0.0874 0.0533 0.0528 0.0525 0.0529
+PASS  6.8 Record: digits, 7681 CBD(2) residues: 7681 CBD(2) residue 250: 0.2376 0.0002 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0542 0.2360 0.2360 0.2360; digits 1 to 8 together 0.00023
+PASS  6.9 Record: digits, ML-KEM CBD(2) residues: ML-KEM CBD(2) residue 2500: 0.3049 0.0009 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0856 0.0000 0.3043 0.3043
+PASS  6.10 Record: digits, ML-DSA uniform(2) residues: ML-DSA uniform(2) residue 63: 0.0906 0.0911 0.0001 0.0001 0.0001 0.0001 0.0001 0.0001 0.0001 0.0001 0.0001 0.0001 0.0001 0.0002 0.0908 0.0908 0.0908 0.0908 0.0908 0.0908 0.0908 0.0908 0.0908
+PASS  6.11 Record: digits, sign splits: 7681 CBD(2) sign split 630: digit 0 0.99994; ML-DSA uniform(2) sign split 630: 0.5005, 0.4995
+PASS  6.12 Record: the digit rows are at the times of the table: each digit statement is checked at the time of its case in the table
+PASS  6.13 Record: no event outside A: records: 0 events outside A
+PASS  6.14 Record: events over one level: rows with events over one level in ['7681 CBD(2) sign split', '7681 CBD(3) sign split'], largest 1.59e-06
+PASS  6.15 Record: caption of the table: table rows: mean K 1.015 to 3.153, wrong shares 0.2376 to 0.9280
+PASS  6.16 Record: the table at the first time with a mean K of 1 or more: 22 rows for 22 cases; times from the exact means of the records, cells against by_time.csv, accepted wrong against pooled.csv
+PASS  6.17 Record: s0 alone, 7681 and ML-KEM: table rows; ML-KEM 33.8 to 103; the probe as in Known before
+PASS  6.18 Record: s0 alone at equal shares of wrong outputs: 7681: wrong 0.2269 and 0.2315: 24.5 against 60; wrong 0.7653 to 0.8816: 69.6, 115, 249
+PASS  6.19 Record: s0 alone as shares of the wrong outputs: silent s0 over wrong at the table times: 7681 0.906 to 3.245 %, ML-KEM 1.016 to 3.103 %, ML-DSA 0.270 to 0.796 % (2.26e+04 to 6.67e+04 times q)
+PASS  6.20 Record: ML-DSA uniform(2) residues at 100 t0: ML-DSA uniform(2) residue: 0.2376 wrong at 63; at 100: 0.7274, 4.57e+04 (3.85e+04 to 5.33e+04)
+PASS  6.21 Record: s1 to s3, 7681 and ML-KEM: 7681 and ML-KEM at the table times: at most 3.84; silent 3 to 79; wrong 50706 to 109960
+PASS  6.22 Record: s1 to s3, ML-DSA: ML-DSA: silent 0 to 6 of 7786 to 30410, 0 to 1.73e+03 times q
+PASS  6.23 Record: s2 against s1 and s3: s2 above s1 and s3 in 17 of 22: 12 of 12 (7681, ML-KEM), 5 of 10 (ML-DSA)
+PASS  6.24 Record: the rules as in E27: definitions of E27
+PASS  6.25 Record: accepted wrong outputs of the rules: pooled.csv: rule 0 2 to 15; rule 1 at most 4; rule 3 0; rules 2, 4, 6 for 7681 and ML-KEM 166 to 829, 330 to 823, 2 to 30; ML-DSA 1765263 wrong outputs, none accepted
+PASS  6.26 Record: rule 5 accepts none: records: 12412723 outputs with three or more wrong coefficients, 554052 of them three in A; rule 5 accepts 0; limit 2.41e-07
+PASS  6.27 Record: repaired shares at the table times: table times: rule 5 0.4013 to 0.9119, rule 0 0.1939 to 0.8487
+PASS  6.28 Record: values of CBD residues: CBD residues at the table times: in A 0.4354 to 0.5395, in A or A + A 0.9979 to 0.9996
+PASS  6.29 Record: rule 6 against rule 5, CBD residues: 7681 CBD(2) residue 250: 0.8752 against 0.7048; rule 6 above rule 5 in every CBD residue: True, with more accepted wrong over the times: True
+PASS  6.30 Record: rule 6 against rule 5, sign splits: sign splits at the table times: small laws in A 0.9636 to 0.9945; rule 6 above rule 5, from by_time.csv: 0.00160 to 0.00970 and 0.03570 to 0.05060 (fits)
+PASS  6.31 Record: conversions: pooled.csv, and two halves of ML-KEM twice one half
+PASS  6.32 Record: times: first times with a mean K of 1 or more, from the records; conversions from pooled.csv
+PASS  6.33 Record: every number belongs to a statement traced above: 55 statements and table rows
+PASS  6.34 Record: R0, R3 and R4 PASS on this run: every item above PASS
+total: 76 PASS, 0 FAIL of 76 items
+R3 independent check: PASS

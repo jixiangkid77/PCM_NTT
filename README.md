@@ -67,6 +67,7 @@ PCM_NTT/
 | [E26](experiments/E26) | [`E26_hardware.py`](experiments/E26/E26_hardware.py) | the check in one pass beside the array, with three and with four references, and a digital radix-2 transform built the same way: RTL, netlists, timing at two corners and energy per transform, with and without clock gates | `20261225_1425`: [tables](results/E26/20261225_1425), [log](logs/E26/E26_20261225_1425.log) |
 | [E27](experiments/E27) | [`E27_alphabet_decoding.py`](experiments/E27/E27_alphabet_decoding.py) | decoding with the alphabet and a fourth reference: seven rules on the 6.3 million transforms of E21.1, every pair of errors with values in A, and every set of five coordinates | `20261225_0902`: [tables](results/E27/20261225_0902), [log](logs/E27/E27_20261225_0902.log) |
 | [E27.1](experiments/E27.1) | [`E27_1_exact_counts.py`](experiments/E27.1/E27_1_exact_counts.py) | which errors with values in the alphabet the check can mistake, counted exactly: patterns of four and five values with zero syndromes for the transforms of ML-KEM and ML-DSA and their inverses, stages of 8 to 128 points, other moduli and wider alphabets; the wrong repairs of the small arrays of E25 against baselines that keep the values of the errors | `20261226_0315`: [tables](results/E27.1/20261226_0315), [log](logs/E27.1/E27.1_20261226_0315.log) |
+| [E28](experiments/E28) | [`E28_input_laws.py`](experiments/E28/E28_input_laws.py) | the events and the check with the input laws of ML-KEM and ML-DSA (centred binomial and uniform coefficients), inputs as residues and in a sign split: digits of the events, values in the alphabet, miss probability of each reference alone, the seven rules of E27 | `20261226_0046`: [tables](results/E28/20261226_0046), [log](logs/E28/E28_20261226_0046.log) |
 
 ## Reproducing
 
@@ -74,6 +75,7 @@ PCM_NTT/
 pip install -r requirements.txt
 python experiments/E1/E1_exactness_baseline.py
 python experiments/E6.4/E6_4_device_quantities.py      # before E6.2, E7 and E20, which read its last run
+python experiments/E28/E28_input_laws.py                # about six hours on two cores; --smoke for a short run
 python experiments/E10.1/E10_1_array.py --neurosim <checkout of DNN_NeuroSim_V1.3>   # half an hour on two cores
 python experiments/E10.1/independent/e10_1_check.py --run results/E10.1/<run> --neurosim <checkout>   # reads build/E10.1 of that run
 python experiments/E27.1/E27_1_exact_counts.py           # one to two hours on two cores; --smoke for a short run

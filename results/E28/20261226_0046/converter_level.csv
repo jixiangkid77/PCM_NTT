@@ -1,0 +1,23 @@
+transform,law,representation,inputs_compared,differ
+7681,uniform,residue,32,0
+7681,uniform,sign split,40,0
+7681,CBD(2),residue,48,0
+7681,CBD(2),sign split,68,0
+7681,CBD(3),residue,52,0
+7681,CBD(3),sign split,64,0
+ML-KEM,uniform,residue,52,0
+ML-KEM,uniform,sign split,56,0
+ML-KEM,CBD(2),residue,56,0
+ML-KEM,CBD(2),sign split,52,0
+ML-KEM,CBD(3),residue,56,0
+ML-KEM,CBD(3),sign split,52,0
+ML-DSA,uniform,residue,20,0
+ML-DSA,uniform,sign split,32,0
+ML-DSA,uniform(2),residue,28,0
+ML-DSA,uniform(2),sign split,52,0
+ML-DSA,uniform(4),residue,24,0
+ML-DSA,uniform(4),sign split,52,0
+ML-DSA,uniform(2^17),residue,20,0
+ML-DSA,uniform(2^17),sign split,32,0
+ML-DSA,uniform(2^19),residue,20,0
+ML-DSA,uniform(2^19),sign split,32,0

@@ -1,0 +1,107 @@
+{
+  "config": {
+    "BATCH": {
+      "7681": 2048,
+      "ML-KEM": 2048,
+      "ML-DSA": 1024
+    },
+    "BOOT_SEED": 282,
+    "CELL_BITS": 2,
+    "DAC_BITS": 1,
+    "FIRST_SEED": 28000,
+    "GRID": [
+      25,
+      40,
+      63,
+      100,
+      160,
+      250,
+      400,
+      630,
+      1000,
+      1600,
+      2500,
+      4000,
+      6300,
+      10000,
+      16000,
+      25000,
+      40000,
+      63000,
+      100000
+    ],
+    "INPUT_SEED": 281,
+    "INSTANCES": {
+      "7681": 64,
+      "ML-KEM": 64,
+      "ML-DSA": 32
+    },
+    "LAWS": {
+      "7681": [
+        "uniform",
+        "CBD(2)",
+        "CBD(3)"
+      ],
+      "ML-KEM": [
+        "uniform",
+        "CBD(2)",
+        "CBD(3)"
+      ],
+      "ML-DSA": [
+        "uniform",
+        "uniform(2)",
+        "uniform(4)",
+        "uniform(2^17)",
+        "uniform(2^19)"
+      ]
+    },
+    "PILOT_INPUTS": 256,
+    "PILOT_RANGE": [
+      0.01,
+      200
+    ],
+    "PILOT_SEED": 28999,
+    "R0_INPUTS": 4,
+    "REPRESENTATIONS": [
+      "residue",
+      "sign split"
+    ],
+    "TRANSFORMS": {
+      "7681": [
+        7681,
+        256
+      ],
+      "ML-KEM": [
+        3329,
+        128
+      ],
+      "ML-DSA": [
+        8380417,
+        256
+      ]
+    }
+  },
+  "files": {
+    "experiments/E28/E28_config.py": "5f0c0fd2f9dc6f53dd32b7ab812efa24ad5a1cf2155c0e4f62c2d52d97ab58ec",
+    "experiments/E28/E28_input_laws.py": "9d62762a5fb438102ad7306e42c3df5522c1ff68a366875012000a46b6857846",
+    "src/pcm_ntt/__init__.py": "f1feb4aec5f521835a4885c44179528dc4c7195ad34c5f36967c95ef222551f9",
+    "src/pcm_ntt/alphabet.py": "5a33130e2e9d7e16d2a6c3686ec9c77d8c3c6d9d7507e1f032784acc93416359",
+    "src/pcm_ntt/checker.py": "74b0c17d3d81cc1920cc2dc22fb506abd3ede741c05ea703f9cf4f7d7f368010",
+    "src/pcm_ntt/codewords.py": "46df69e3c4b0689cb4074af0f610dfcf28af3e1b3b3f7d0627b74a867bc09464",
+    "src/pcm_ntt/crossbar.py": "5e49c27bb5f09cbd9280da5eccbee043ec37f60588064f337d785e7f5692b154",
+    "src/pcm_ntt/decoders.py": "ecd7297f33ca4c091e153f716c1254c4849d7ad849780b13da82a1f2e6a11afb",
+    "src/pcm_ntt/devices.py": "a881c3c840664a4dd7401da3af423ff5f2a2f1e8735715c69e07c17347882a43",
+    "src/pcm_ntt/events.py": "268eaae394771d8fa5518f4c43dc658fa9bed08295ea03d97a40557b2bcc5227",
+    "src/pcm_ntt/report.py": "5f58d3dbee98012d4c17681bf0a295e22ab99a7633568127253f291cc8180d56",
+    "src/pcm_ntt/runs.py": "d4260d7b72a810e4133a1df661067e569ad499be441e2bce326c20e038912462",
+    "src/pcm_ntt/stats.py": "52e4a4f192afd02a6706e9257f60155945da71691e1917469f0331d5ef14dd06",
+    "src/pcm_ntt/traces.py": "00e32b5fe40da51c542658b5a712135e2503fea5e87045e31b8fce1e16d59a0e",
+    "src/pcm_ntt/transform.py": "abd6037de1362183457c0ae8cec2b189bebd1cacc9114786106d2469ea09225c"
+  },
+  "gates": {
+    "G1_trace_model_equals_converter_level": true,
+    "G2_no_false_alarm_single_errors_repaired": true,
+    "G3_no_wrong_output_clean": true,
+    "G4_rule_5_never_wrong_on_three_in_A": true
+  }
+}

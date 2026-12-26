@@ -1,0 +1,127 @@
+{
+  "config": {
+    "A_BATCH": 1024,
+    "A_CELL_BITS": 2,
+    "A_INSTANCES": 64,
+    "A_SEED": 30000,
+    "A_TAUS": [
+      25,
+      40,
+      63,
+      100,
+      160
+    ],
+    "B_BATCH": 2048,
+    "B_CALIBRATIONS": [
+      "two-point, population",
+      "two-point, per line"
+    ],
+    "B_CELL_BITS": 1,
+    "B_DEVICES": [
+      "hermes1",
+      "hermes2",
+      "pcmlike"
+    ],
+    "B_INSTANCES": 64,
+    "B_ROWS": 16,
+    "B_SEED": 3000,
+    "CONSTANTS": [
+      "smallest A",
+      "best A"
+    ],
+    "COPY": 5000,
+    "FACTOR": 21,
+    "FAMILIES": {
+      "AN per output, detection only": [
+        [
+          1
+        ],
+        false,
+        false,
+        true
+      ],
+      "AN per output": [
+        [
+          1
+        ],
+        false,
+        false,
+        false
+      ],
+      "AN per output, pairs of a slice": [
+        [
+          1
+        ],
+        false,
+        true,
+        false
+      ],
+      "ABN per output": [
+        [
+          3,
+          5,
+          7
+        ],
+        false,
+        false,
+        false
+      ],
+      "AN per digit": [
+        [
+          1
+        ],
+        true,
+        false,
+        false
+      ],
+      "ABN per digit": [
+        [
+          3,
+          5,
+          7
+        ],
+        true,
+        false,
+        false
+      ]
+    },
+    "INPUT_SEED": 301,
+    "N": 256,
+    "Q": 7681,
+    "RESIDUES": [
+      3,
+      15
+    ],
+    "SOLVE": 2
+  },
+  "files": {
+    "experiments/E30/E30_config.py": "a9cd5ff8b53d56e3be19780e9e04a30ddad5c5dcf61e8e526889fc774dfcf3ee",
+    "experiments/E30/E30_codes_and_checks.py": "ac847ae78a51993dba218afb82c967f237abb895b8b913875ab0a7d86fae4b6f",
+    "experiments/E25/E25_config.py": "924c4e8216df5fa7e097f3089efea8d7c17e473131849a87ac23efd7ad39b9c9",
+    "experiments/E25/E25_measured_devices.py": "a4f5ae56f94476231aeea8d81d50553fa1a95a27e06dc4e8ccbdd4bd793ec954",
+    "src/pcm_ntt/__init__.py": "f1feb4aec5f521835a4885c44179528dc4c7195ad34c5f36967c95ef222551f9",
+    "src/pcm_ntt/alphabet.py": "5a33130e2e9d7e16d2a6c3686ec9c77d8c3c6d9d7507e1f032784acc93416359",
+    "src/pcm_ntt/checker.py": "74b0c17d3d81cc1920cc2dc22fb506abd3ede741c05ea703f9cf4f7d7f368010",
+    "src/pcm_ntt/codewords.py": "46df69e3c4b0689cb4074af0f610dfcf28af3e1b3b3f7d0627b74a867bc09464",
+    "src/pcm_ntt/crossbar.py": "5e49c27bb5f09cbd9280da5eccbee043ec37f60588064f337d785e7f5692b154",
+    "src/pcm_ntt/decoders.py": "ecd7297f33ca4c091e153f716c1254c4849d7ad849780b13da82a1f2e6a11afb",
+    "src/pcm_ntt/devices.py": "a881c3c840664a4dd7401da3af423ff5f2a2f1e8735715c69e07c17347882a43",
+    "src/pcm_ntt/events.py": "268eaae394771d8fa5518f4c43dc658fa9bed08295ea03d97a40557b2bcc5227",
+    "src/pcm_ntt/report.py": "5f58d3dbee98012d4c17681bf0a295e22ab99a7633568127253f291cc8180d56",
+    "src/pcm_ntt/runs.py": "d4260d7b72a810e4133a1df661067e569ad499be441e2bce326c20e038912462",
+    "src/pcm_ntt/stats.py": "52e4a4f192afd02a6706e9257f60155945da71691e1917469f0331d5ef14dd06",
+    "src/pcm_ntt/traces.py": "00e32b5fe40da51c542658b5a712135e2503fea5e87045e31b8fce1e16d59a0e",
+    "src/pcm_ntt/transform.py": "abd6037de1362183457c0ae8cec2b189bebd1cacc9114786106d2469ea09225c"
+  },
+  "energies_of": {
+    "E10.1": "20261226_0226",
+    "E26.1": "20261226_1439"
+  },
+  "gates": {
+    "G1_four_references_deliver_nothing_wrong": true,
+    "G2_codes_repair_the_patterns_they_name": true,
+    "G3_every_code_alone_delivers_wrong_products": true,
+    "G4_none_after_four_references": true,
+    "G5_none_after_solving": true
+  }
+}

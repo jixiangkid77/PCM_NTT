@@ -72,6 +72,7 @@ PCM_NTT/
 | [E28](experiments/E28) | [`E28_input_laws.py`](experiments/E28/E28_input_laws.py) | the events and the check with the input laws of ML-KEM and ML-DSA (centred binomial and uniform coefficients), inputs as residues and in a sign split: digits of the events, values in the alphabet, miss probability of each reference alone, the seven rules of E27 | `20261226_0046`: [tables](results/E28/20261226_0046), [log](logs/E28/E28_20261226_0046.log) |
 | [E29](experiments/E29) | [`E29_staged_system.py`](experiments/E29/E29_staged_system.py) | the whole transform in stages of 16 and of 4 points on small arrays with the fitted devices of E25, every sub-transform checked and repaired or recomputed: wrong transforms without a check, with one reference, with three and with four references | `20261225_2249`: [tables](results/E29/20261225_2249), [log](logs/E29/E29_20261225_2249.log) |
 | [E29.1](experiments/E29.1) | [`E29_1_wrong_repairs.py`](experiments/E29.1/E29_1_wrong_repairs.py) | the wrong repairs of three references in the stages of E29, sorted by the number and the values of the wrong coefficients, against errors of any values, the exact share of triples in the alphabet and random positions | `20261226_0903`: [tables](results/E29.1/20261226_0903), [log](logs/E29.1/E29.1_20261226_0903.log) |
+| [E30](experiments/E30) | [`E30_codes_and_checks.py`](experiments/E30/E30_codes_and_checks.py) | checks across the outputs, arithmetic codes on every output, residue slices and a second computation on the same devices and inputs: right products, flagged ones and wrong ones that pass, the codes and the references together, and the energy of each | `20261227_0013`: [tables](results/E30/20261227_0013), [log](logs/E30/E30_20261227_0013.log) |
 
 ## Reproducing
 
@@ -79,6 +80,8 @@ PCM_NTT/
 pip install -r requirements.txt
 python experiments/E1/E1_exactness_baseline.py
 python experiments/E6.4/E6_4_device_quantities.py      # before E6.2, E7 and E20, which read its last run
+python experiments/E30/E30_codes_and_checks.py            # one to two hours on two cores, after E10.1 and E26.1; --smoke for a short run
+python experiments/E30/independent/e30_check.py --run results/E30/<run>
 python experiments/E28/E28_input_laws.py                # about six hours on two cores; --smoke for a short run
 python experiments/E29/E29_staged_system.py             # about seven hours on two cores; --smoke for a short run
 python experiments/E29.1/E29_1_wrong_repairs.py       # half an hour on two cores, after E29; --smoke for a short run

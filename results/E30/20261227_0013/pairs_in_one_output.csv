@@ -1,0 +1,49 @@
+part,code,A,B,slices,pair,pairs,repaired,flagged,left_wrong,left_wrong_share
+A,"AN per output, detection only, smallest A",3,1,8,"one slice, one sign",1248,0,576,672,0.5385
+A,"AN per output, detection only, smallest A",3,1,8,other,20176,394,10136,9646,0.4781
+A,"AN per output, detection only, best A",7,1,8,"one slice, one sign",1248,0,1248,0,0.0000
+A,"AN per output, detection only, best A",7,1,8,other,20176,394,16674,3108,0.1540
+A,"AN per output, smallest A",67,1,10,"one slice, one sign",1560,0,98,1462,0.9372
+A,"AN per output, smallest A",67,1,10,other,31980,2392,2058,27530,0.8609
+A,"AN per output, best A",135,1,10,"one slice, one sign",1560,0,1300,260,0.1667
+A,"AN per output, best A",135,1,10,other,31980,2392,21280,8308,0.2598
+A,"AN per output, pairs of a slice, smallest A",2455,1,13,"one slice, one sign",2028,2028,0,0,0.0000
+A,"AN per output, pairs of a slice, smallest A",2455,1,13,other,54756,21406,23242,10108,0.1846
+A,"AN per output, pairs of a slice, best A",7841,1,13,"one slice, one sign",2028,2028,0,0,0.0000
+A,"AN per output, pairs of a slice, best A",7841,1,13,other,54756,21406,33350,0,0.0000
+A,"ABN per output, smallest A",67,3,11,"one slice, one sign",1716,0,1408,308,0.1795
+A,"ABN per output, smallest A",67,3,11,other,38896,2704,28422,7770,0.1998
+A,"ABN per output, best A",175,3,11,"one slice, one sign",1716,0,1716,0,0.0000
+A,"ABN per output, best A",175,3,11,other,38896,2704,35442,750,0.0193
+A,"AN per digit, smallest A",19,1,9,"one slice, one sign",1404,1404,0,0,0.0000
+A,"AN per digit, smallest A",19,1,9,other,25740,23868,0,1872,0.0727
+A,"AN per digit, best A",27,1,9,"one slice, one sign",1404,1404,0,0,0.0000
+A,"AN per digit, best A",27,1,9,other,25740,23868,936,936,0.0364
+A,"ABN per digit, smallest A",23,3,10,"one slice, one sign",1560,1560,0,0,0.0000
+A,"ABN per digit, smallest A",23,3,10,other,31980,29640,1716,624,0.0195
+A,"ABN per digit, best A",23,5,10,"one slice, one sign",1560,1560,0,0,0.0000
+A,"ABN per digit, best A",23,5,10,other,31980,29640,2340,0,0.0000
+B,"AN per output, detection only, smallest A",3,1,15,"one slice, one sign",2340,0,1080,1260,0.5385
+B,"AN per output, detection only, smallest A",3,1,15,other,73320,1612,36750,34958,0.4768
+B,"AN per output, detection only, best A",3,1,15,"one slice, one sign",2340,0,1080,1260,0.5385
+B,"AN per output, detection only, best A",3,1,15,other,73320,1612,36750,34958,0.4768
+B,"AN per output, smallest A",67,1,19,"one slice, one sign",2964,0,188,2776,0.9366
+B,"AN per output, smallest A",67,1,19,other,118560,9412,7612,101536,0.8564
+B,"AN per output, best A",67,1,19,"one slice, one sign",2964,0,188,2776,0.9366
+B,"AN per output, best A",67,1,19,other,118560,9412,7612,101536,0.8564
+B,"AN per output, pairs of a slice, smallest A",2455,1,25,"one slice, one sign",3900,3900,0,0,0.0000
+B,"AN per output, pairs of a slice, smallest A",2455,1,25,other,206700,87338,80806,38556,0.1865
+B,"AN per output, pairs of a slice, best A",3719,1,25,"one slice, one sign",3900,3900,0,0,0.0000
+B,"AN per output, pairs of a slice, best A",3719,1,25,other,206700,87338,113252,6110,0.0296
+B,"ABN per output, smallest A",67,3,21,"one slice, one sign",3276,0,2688,588,0.1795
+B,"ABN per output, smallest A",67,3,21,other,145236,10712,106112,28412,0.1956
+B,"ABN per output, best A",79,3,21,"one slice, one sign",3276,0,3120,156,0.0476
+B,"ABN per output, best A",79,3,21,other,145236,10712,116102,18422,0.1268
+B,"AN per digit, smallest A",47,1,19,"one slice, one sign",2964,2964,0,0,0.0000
+B,"AN per digit, smallest A",47,1,19,other,118560,110136,1716,6708,0.0566
+B,"AN per digit, best A",67,1,19,"one slice, one sign",2964,2964,0,0,0.0000
+B,"AN per digit, best A",67,1,19,other,118560,110136,3978,4446,0.0375
+B,"ABN per digit, smallest A",47,3,21,"one slice, one sign",3276,3276,0,0,0.0000
+B,"ABN per digit, smallest A",47,3,21,other,145236,134836,8450,1950,0.0134
+B,"ABN per digit, best A",79,3,21,"one slice, one sign",3276,3276,0,0,0.0000
+B,"ABN per digit, best A",79,3,21,other,145236,134836,9854,546,0.0038

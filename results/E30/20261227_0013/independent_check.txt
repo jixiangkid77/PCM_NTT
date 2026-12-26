@@ -1,0 +1,179 @@
+E30 independent check of 20261227_0013
+(rebuilt: 8 of the 64 instances of part A and 64 of 64 for every device and calibration of part B, at every time and under every scheme)
+A. the run and its files
+  config.json against the plan of the protocol                                                           16 values,      0 differ  PASS
+  SHA-256 of the files of the run outside the experiment                                                 15 values,      0 differ  PASS
+  the runs whose energies are used                                                                        2 values,      0 differ  PASS
+  the log names the run and ends with 'done'                                                              1 values,      0 differ  PASS
+  shapes of the records                                                                                  35 values,      0 differ  PASS
+  records: the outcomes, and the verdicts, of a scheme sum to the products of an instance and time   176960 values,      0 differ  PASS
+B. the codes
+  constants.csv: every entry (12 rows)                                                                  144 values,      0 differ  PASS
+      part A, AN per output, pairs of a slice: 2 constants (A, B) leave the same smallest shares wrong, [(7841, 1), (8627, 1)]; the smallest A B decides
+  pairs_in_one_output.csv: every entry (48 rows)                                                        528 values,      0 differ  PASS
+  G2: every pattern of every table repaired, every single wrong decision flagged by a code without one     4140 values,      0 differ  PASS
+C. part A: 8 instances rebuilt at every time (numbers 0, 9, 18, 27, 36, 45, 54, 63)
+  part A: outcomes of the 7 checks and second computations                                             1120 values,      0 differ  PASS
+  part A: outcomes of the 2 residue slices                                                              320 values,      0 differ  PASS
+  part A: outcomes of the 12 codes                                                                     1920 values,      0 differ  PASS
+  part A: outcomes of the 14 behind four references                                                    2240 values,      0 differ  PASS
+  part A: outcomes of the 14 behind four references that solve flagged outputs                         2240 values,      0 differ  PASS
+  part A: events of the 15 arrays                                                                       600 values,      0 differ  PASS
+  part A: events of output 0                                                                            600 values,      0 differ  PASS
+  part A: verdicts of the 30 schemes with references by kind                                           4800 values,      0 differ  PASS
+  part A: outputs left wrong without a flag by their events, the 12 codes                              1920 values,      0 differ  PASS
+  part A: the same, the 2 residue slices, events of the plain slices                                    320 values,      0 differ  PASS
+  part A: wrong products that a second computation lets pass, their events by two routes                  1 values,      0 differ  PASS
+D. part B: 384 instances rebuilt at every time (numbers 0 to 63 of every device and calibration)
+  part B: outcomes of the 7 checks and second computations                                            53760 values,      0 differ  PASS
+  part B: outcomes of the 2 residue slices                                                            15360 values,      0 differ  PASS
+  part B: outcomes of the 12 codes                                                                    92160 values,      0 differ  PASS
+  part B: outcomes of the 14 behind four references                                                  107520 values,      0 differ  PASS
+  part B: outcomes of the 14 behind four references that solve flagged outputs                       107520 values,      0 differ  PASS
+  part B: events of the 15 arrays                                                                     28800 values,      0 differ  PASS
+  part B: events of output 0                                                                          28800 values,      0 differ  PASS
+  part B: verdicts of the 30 schemes with references by kind                                         230400 values,      0 differ  PASS
+  part B: outputs left wrong without a flag by their events, the 12 codes                             92160 values,      0 differ  PASS
+  part B: the same, the 2 residue slices, events of the plain slices                                  15360 values,      0 differ  PASS
+  part B: wrong products that a second computation lets pass, their events by two routes                124 values,      0 differ  PASS
+E. the tables from the records
+  outcomes.csv: every entry (1715 rows)                                                               27440 values,      0 differ  PASS
+  pooled.csv: every entry (343 rows)                                                                   4459 values,      0 differ  PASS
+  events_per_product.csv: every entry (35 rows)                                                         665 values,      0 differ  PASS
+  share_of_output_0.csv: every entry (35 rows)                                                          665 values,      0 differ  PASS
+  outputs_left_wrong.csv: every entry (98 rows)                                                         882 values,      0 differ  PASS
+F. the cost
+  cost.csv: every entry (98 rows)                                                                      1176 values,      0 differ  PASS
+  energy_with_recomputation.csv: every entry (245 rows)                                                1715 values,      0 differ  PASS
+G. the gates and the log
+  G1: mine, config.json and the log agree                                                                 1 values,      0 differ  PASS
+      mine True, config.json True, log PASS
+  G2: mine, config.json and the log agree                                                                 1 values,      0 differ  PASS
+      mine True, config.json True, log PASS
+  G3: mine, config.json and the log agree                                                                 1 values,      0 differ  PASS
+      mine True, config.json True, log PASS
+  G4: mine, config.json and the log agree                                                                 1 values,      0 differ  PASS
+      mine True, config.json True, log PASS
+  G5: mine, config.json and the log agree                                                                 1 values,      0 differ  PASS
+      mine True, config.json True, log PASS
+  the tables of the log against the csv files, line by line                                            2629 values,      0 differ  PASS
+H. the plan sections of the protocol
+  plan: (327 680 products)                                                                                1 values,      0 differ  PASS
+  plan: (3 932 160 products)                                                                              1 values,      0 differ  PASS
+  plan: (7 slices in part A, 13 in part B)                                                                1 values,      0 differ  PASS
+  plan: m = 3 (one slice in part A, two in part B) and m = 15 (two and four)                              1 values,      0 differ  PASS
+  plan: exact products of 34 bits                                                                         1 values,      0 differ  PASS
+  plan: (one copy, uniform residues, 222.28 nJ)                                                           1 values,      0 differ  PASS
+  plan: 9.542 pJ per conversion with 7 slices, 9.875 pJ with the 12 of ML-DSA                             1 values,      0 differ  PASS
+  plan: 4.34e-6 with uniform syndromes                                                                    1 values,      0 differ  PASS
+  plan: 21 is the smallest factor for which no value of A times it lies in A or is a sum of two values of A        1 values,      0 differ  PASS
+  plan: which wrong outputs the four references behind a code never accept wrongly                        1 values,      0 differ  PASS
+      7000 products with one or two flagged outputs and up to four flagged or wrong ones: 0 accepted wrongly
+      without a flagged output accepted wrongly: errors (output, value) [(135, 3001), (73, 6183), (11, 5155)]
+  plan: three references: accepted 3.70, one repair 7.51, rejected 3.79 nJ; four: accepted 5.14, one repair 12.92, two 24.54, rejected 20.72 nJ        1 values,      0 differ  PASS
+  plan: the digital transform for every flagged product (64.23 nJ)                                        1 values,      0 differ  PASS
+  plan: about 1 in q^2 = 5.9e7 with two flagged outputs                                                   1 values,      0 differ  PASS
+I. the Record (R4)
+  Record, table of the constants: every line as my values give it                                        12 values,      0 differ  PASS
+  Record, table of part A, every scheme alone: every line as my values give it                           21 values,      0 differ  PASS
+  Record, table of part A, the two together: every line as my values give it                              8 values,      0 differ  PASS
+  Record, table of part B: every line as my values give it                                               19 values,      0 differ  PASS
+  Record, table of the energy: every line as my values give it                                            5 values,      0 differ  PASS
+  Record: its tables have these lines and five headers, no other                                          1 values,      0 differ  PASS
+  Record: Run `20261227_0013` (00:13 to 01:55 JST)                                                        1 values,      0 differ  PASS
+  Record: Energies from E10.1 `20261226_0226` and E26.1 `20261226_1439`. G1 to G5 PASS.                   1 values,      0 differ  PASS
+  Record: (`outcomes.csv`; 65 536 products at each time)                                                  1 values,      0 differ  PASS
+  Record: four references deliver no wrong product, in part A (200 974 of the 327 680 produ...            1 values,      0 differ  PASS
+  Record: every code alone delivers wrong products                                                        1 values,      0 differ  PASS
+  Record: A = 67 gives 62 of its 66 residues other than 0 to the table                                    1 values,      0 differ  PASS
+  Record: The best A of the same cost lowers the share delivered wrong at 63 t0 from 0.260 ...            1 values,      0 differ  PASS
+  Record: Two codes leave no pair of wrong decisions wrong: A = 7841, whose table also name...            1 values,      0 differ  PASS
+  Record: The outputs these two leave wrong, 22 165 and 45, all hold three events or more                 1 values,      0 differ  PASS
+  Record: The second is the strongest code here: no wrong product up to 100 t0 and 28 of 65...            1 values,      0 differ  PASS
+  Record: The residue slices mod 15 let 14 wrong products of part A through and repair none               1 values,      0 differ  PASS
+  Record: AN delivers more right products than four references in part A from 40 t0 on (0.9...            1 values,      0 differ  PASS
+  Record: ABN with the best A delivers more only at 100 and 160 t0 of part A and in none of...            1 values,      0 differ  PASS
+  Record: behind every scheme that looks at one output alone the four references deliver no...            1 values,      0 differ  PASS
+  Record: With one or two flagged outputs solved for (G5)                                                 1 values,      0 differ  PASS
+  Record: No scheme with four references behind it delivers a wrong product in either part                1 values,      0 differ  PASS
+  Record: At 160 t0, where the plain array makes 26.24 wrong decisions per product and none...            1 values,      0 differ  PASS
+  Record: gains little or loses: 0.7215 (mod 3), 0.6652 (mod 15) and 0.4318 (A = 7) at 63 t...            1 values,      0 differ  PASS
+  Record: (131 072 sub-transforms for each device, calibration and time)                                  1 values,      0 differ  PASS
+  Record: for the 19 cases in which four references deliver at least 1 in 1000 right; the o...            1 values,      0 differ  PASS
+  Record: Part B needs 6 more slices for AN per digit (46.2 % more conversions) and 8 for A...            1 values,      0 differ  PASS
+  Record: the arrays of the codes make more wrong decisions than the plain one, 3.16 to 15....            1 values,      0 differ  PASS
+  Record: At 25 t0 output 0 has 0.5825 of all wrong decisions of the array with A = 67 and ...            1 values,      0 differ  PASS
+  Record: it doubles the conversions, flags more products than are wrong (either run may be...            1 values,      0 differ  PASS
+  Record: With the inputs times 21 no wrong product passes in part A and 4 in part B, each ...            1 values,      0 differ  PASS
+  Record: 645 and 3484 wrong products pass; two references let none pass                                  1 values,      0 differ  PASS
+  Record: the references alone are the cheapest up to 63 t0                                               1 values,      0 differ  PASS
+  Record: at 100 and 160 t0 three references and AN per digit with four lie within 3 % of e...            1 values,      0 differ  PASS
+  Record: where a flagged product costs more than 176 nJ at 63 t0, 50 nJ at 100 t0 and 54 n...            1 values,      0 differ  PASS
+  Record: (122, 66 and 72 nJ against three)                                                               1 values,      0 differ  PASS
+  Record: every number outside these lines and sentences is one of the plan                               2 values,      0 differ  PASS
+      2 numbers: ['256', '16']
+J. planted errors, in copies
+  planted: records: a wrong product of the AN code as repaired, the sums unchanged                        1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section C
+  planted: records: a repair of the four references as flagged, the sums unchanged                        1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section D
+  planted: records: a product of the residue slices mod 3 with solved outputs as flagged, the sums unchanged        1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section C
+  planted: records: a product of the second run on inputs times 21 as wrong, the sums unchanged           1 values,      0 differ  PASS
+      2 items fail that did not, or with other differences, in section D, E
+  planted: records: a pair of one slice and sign left wrong as another pair                               1 values,      0 differ  PASS
+      2 items fail that did not, or with other differences, in section C, E
+  planted: records: an accepted product counted as two repairs                                            1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section C
+  planted: records: one event more in output 0                                                            1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section D
+  planted: constants.csv: the best A of the ABN code with B = 3 for the one with B = 5                    1 values,      0 differ  PASS
+      2 items fail that did not, or with other differences, in section B, G
+  planted: pairs_in_one_output.csv: one pair more left wrong                                              1 values,      0 differ  PASS
+      2 items fail that did not, or with other differences, in section B, G
+  planted: outcomes.csv: last figure of a bootstrap limit                                                 1 values,      0 differ  PASS
+      2 items fail that did not, or with other differences, in section E, G
+  planted: pooled.csv: last figure of an exact limit                                                      1 values,      0 differ  PASS
+      2 items fail that did not, or with other differences, in section E, G
+  planted: events_per_product.csv: last figure of one entry                                               1 values,      0 differ  PASS
+      2 items fail that did not, or with other differences, in section E, G
+  planted: share_of_output_0.csv: last figure of one entry                                                1 values,      0 differ  PASS
+      2 items fail that did not, or with other differences, in section E, G
+  planted: energy_with_recomputation.csv: every verdict as one without an error                           1 values,      0 differ  PASS
+      2 items fail that did not, or with other differences, in section F, G
+  planted: cost.csv: the verdict of four references without the buffer                                    1 values,      0 differ  PASS
+      2 items fail that did not, or with other differences, in section F, G
+  planted: energy_with_recomputation.csv: last figure of a total                                          1 values,      0 differ  PASS
+      2 items fail that did not, or with other differences, in section F, G
+  planted: log: G5 as FAIL                                                                                1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section G
+  planted: log: G4 as FAIL                                                                                1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section G
+  planted: Record: a constant of its table                                                                1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section I
+  planted: Record: a share of the table of part A                                                         1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section I
+  planted: Record: a share of the two together                                                            1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section I
+  planted: Record: a share of the table of part B                                                         1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section I
+  planted: Record: an energy of its table                                                                 1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section I
+  planted: Record: the outputs left wrong in a sentence                                                   1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section I
+  planted: Record: the wrong products of the best code of part B                                          1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section I
+  planted: Record: the share of output 0                                                                  1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section I
+  planted: Record: the price of a flagged product                                                         1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section I
+  planted: one entry of the table of the AN code (best A) off by A                                        1 values,      0 differ  PASS
+      mine [0, 200, 613, 211] / the records [0, 213, 613, 198]
+  planted: one weight of the fourth reference off by one                                                  1 values,      0 differ  PASS
+      mine [0, 0, 1024, 0] / the records [238, 620, 166, 0]
+  planted: the places of flagged outputs off by one where two are solved                                  1 values,      0 differ  PASS
+      mine [0, 594, 430, 0] / the records [0, 890, 134, 0]
+  planted: the residue slices mod 3 with their columns off by one                                         1 values,      0 differ  PASS
+      mine [0, 0, 1024, 0] / the records [238, 0, 785, 1]
+  Record: the line on R3 and R4 says PASS on every item, as every other item of this check does           1 values,      0 differ  PASS
+TOTAL  126 PASS, 0 FAIL

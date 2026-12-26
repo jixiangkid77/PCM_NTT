@@ -1,0 +1,99 @@
+part,scheme,A,B,slices,conversions,extra_conversions,cells,array_nJ,extra_array_nJ,check_nJ,check_nJ_cell_delays
+A,no check,,,7,23296,0.0000,458752,222.28,0.00,,
+A,all-one checksum,,,7,23296,0.0000,458752,222.28,0.00,,
+A,"two references, detection only",,,7,23296,0.0000,458752,222.28,0.00,,
+A,three references,,,7,23296,0.0000,458752,222.28,0.00,10.39,13.73
+A,four references,,,7,23296,0.0000,458752,222.28,0.00,11.83,16.84
+A,"run twice, inputs times 21",,,7,46592,1.0000,458752,444.56,222.28,,
+A,a second copy of the array,,,7,46592,1.0000,917504,444.56,222.28,,
+A,residue slices mod 3,,,8,26624,0.1429,524288,254.03,31.75,,
+A,residue slices mod 15,,,9,29952,0.2857,589824,285.79,63.51,,
+A,"AN per output, detection only, smallest A",3,1,8,26624,0.1429,524288,254.03,31.75,,
+A,"AN per output, detection only, best A",7,1,8,26624,0.1429,524288,254.03,31.75,,
+A,"AN per output, smallest A",67,1,10,33280,0.4286,655360,317.54,95.26,,
+A,"AN per output, best A",135,1,10,33280,0.4286,655360,317.54,95.26,,
+A,"AN per output, pairs of a slice, smallest A",2455,1,13,43264,0.8571,851968,412.81,190.53,,
+A,"AN per output, pairs of a slice, best A",7841,1,13,43264,0.8571,851968,412.81,190.53,,
+A,"ABN per output, smallest A",67,3,11,36608,0.5714,720896,349.30,127.02,,
+A,"ABN per output, best A",175,3,11,36608,0.5714,720896,349.30,127.02,,
+A,"AN per digit, smallest A",19,1,9,29952,0.2857,589824,285.79,63.51,,
+A,"AN per digit, best A",27,1,9,29952,0.2857,589824,285.79,63.51,,
+A,"ABN per digit, smallest A",23,3,10,33280,0.4286,655360,317.54,95.26,,
+A,"ABN per digit, best A",23,5,10,33280,0.4286,655360,317.54,95.26,,
+A,"residue slices mod 3, then four references",,,8,26624,0.1429,524288,254.03,31.75,11.83,16.84
+A,"residue slices mod 3, then four references that solve flagged outputs",,,8,26624,0.1429,524288,254.03,31.75,11.83,16.84
+A,"residue slices mod 15, then four references",,,9,29952,0.2857,589824,285.79,63.51,11.83,16.84
+A,"residue slices mod 15, then four references that solve flagged outputs",,,9,29952,0.2857,589824,285.79,63.51,11.83,16.84
+A,"AN per output, detection only, smallest A, then four references",3,1,8,26624,0.1429,524288,254.03,31.75,11.83,16.84
+A,"AN per output, detection only, smallest A, then four references that solve flagged outputs",3,1,8,26624,0.1429,524288,254.03,31.75,11.83,16.84
+A,"AN per output, detection only, best A, then four references",7,1,8,26624,0.1429,524288,254.03,31.75,11.83,16.84
+A,"AN per output, detection only, best A, then four references that solve flagged outputs",7,1,8,26624,0.1429,524288,254.03,31.75,11.83,16.84
+A,"AN per output, smallest A, then four references",67,1,10,33280,0.4286,655360,317.54,95.26,11.83,16.84
+A,"AN per output, smallest A, then four references that solve flagged outputs",67,1,10,33280,0.4286,655360,317.54,95.26,11.83,16.84
+A,"AN per output, best A, then four references",135,1,10,33280,0.4286,655360,317.54,95.26,11.83,16.84
+A,"AN per output, best A, then four references that solve flagged outputs",135,1,10,33280,0.4286,655360,317.54,95.26,11.83,16.84
+A,"AN per output, pairs of a slice, smallest A, then four references",2455,1,13,43264,0.8571,851968,412.81,190.53,11.83,16.84
+A,"AN per output, pairs of a slice, smallest A, then four references that solve flagged outputs",2455,1,13,43264,0.8571,851968,412.81,190.53,11.83,16.84
+A,"AN per output, pairs of a slice, best A, then four references",7841,1,13,43264,0.8571,851968,412.81,190.53,11.83,16.84
+A,"AN per output, pairs of a slice, best A, then four references that solve flagged outputs",7841,1,13,43264,0.8571,851968,412.81,190.53,11.83,16.84
+A,"ABN per output, smallest A, then four references",67,3,11,36608,0.5714,720896,349.30,127.02,11.83,16.84
+A,"ABN per output, smallest A, then four references that solve flagged outputs",67,3,11,36608,0.5714,720896,349.30,127.02,11.83,16.84
+A,"ABN per output, best A, then four references",175,3,11,36608,0.5714,720896,349.30,127.02,11.83,16.84
+A,"ABN per output, best A, then four references that solve flagged outputs",175,3,11,36608,0.5714,720896,349.30,127.02,11.83,16.84
+A,"AN per digit, smallest A, then four references",19,1,9,29952,0.2857,589824,285.79,63.51,11.83,16.84
+A,"AN per digit, smallest A, then four references that solve flagged outputs",19,1,9,29952,0.2857,589824,285.79,63.51,11.83,16.84
+A,"AN per digit, best A, then four references",27,1,9,29952,0.2857,589824,285.79,63.51,11.83,16.84
+A,"AN per digit, best A, then four references that solve flagged outputs",27,1,9,29952,0.2857,589824,285.79,63.51,11.83,16.84
+A,"ABN per digit, smallest A, then four references",23,3,10,33280,0.4286,655360,317.54,95.26,11.83,16.84
+A,"ABN per digit, smallest A, then four references that solve flagged outputs",23,3,10,33280,0.4286,655360,317.54,95.26,11.83,16.84
+A,"ABN per digit, best A, then four references",23,5,10,33280,0.4286,655360,317.54,95.26,11.83,16.84
+A,"ABN per digit, best A, then four references that solve flagged outputs",23,5,10,33280,0.4286,655360,317.54,95.26,11.83,16.84
+B,no check,,,13,2704,0.0000,3328,,,,
+B,all-one checksum,,,13,2704,0.0000,3328,,,,
+B,"two references, detection only",,,13,2704,0.0000,3328,,,,
+B,three references,,,13,2704,0.0000,3328,,,,
+B,four references,,,13,2704,0.0000,3328,,,,
+B,"run twice, inputs times 21",,,13,5408,1.0000,3328,,,,
+B,a second copy of the array,,,13,5408,1.0000,6656,,,,
+B,residue slices mod 3,,,15,3120,0.1538,3840,,,,
+B,residue slices mod 15,,,17,3536,0.3077,4352,,,,
+B,"AN per output, detection only, smallest A",3,1,15,3120,0.1538,3840,,,,
+B,"AN per output, detection only, best A",3,1,15,3120,0.1538,3840,,,,
+B,"AN per output, smallest A",67,1,19,3952,0.4615,4864,,,,
+B,"AN per output, best A",67,1,19,3952,0.4615,4864,,,,
+B,"AN per output, pairs of a slice, smallest A",2455,1,25,5200,0.9231,6400,,,,
+B,"AN per output, pairs of a slice, best A",3719,1,25,5200,0.9231,6400,,,,
+B,"ABN per output, smallest A",67,3,21,4368,0.6154,5376,,,,
+B,"ABN per output, best A",79,3,21,4368,0.6154,5376,,,,
+B,"AN per digit, smallest A",47,1,19,3952,0.4615,4864,,,,
+B,"AN per digit, best A",67,1,19,3952,0.4615,4864,,,,
+B,"ABN per digit, smallest A",47,3,21,4368,0.6154,5376,,,,
+B,"ABN per digit, best A",79,3,21,4368,0.6154,5376,,,,
+B,"residue slices mod 3, then four references",,,15,3120,0.1538,3840,,,,
+B,"residue slices mod 3, then four references that solve flagged outputs",,,15,3120,0.1538,3840,,,,
+B,"residue slices mod 15, then four references",,,17,3536,0.3077,4352,,,,
+B,"residue slices mod 15, then four references that solve flagged outputs",,,17,3536,0.3077,4352,,,,
+B,"AN per output, detection only, smallest A, then four references",3,1,15,3120,0.1538,3840,,,,
+B,"AN per output, detection only, smallest A, then four references that solve flagged outputs",3,1,15,3120,0.1538,3840,,,,
+B,"AN per output, detection only, best A, then four references",3,1,15,3120,0.1538,3840,,,,
+B,"AN per output, detection only, best A, then four references that solve flagged outputs",3,1,15,3120,0.1538,3840,,,,
+B,"AN per output, smallest A, then four references",67,1,19,3952,0.4615,4864,,,,
+B,"AN per output, smallest A, then four references that solve flagged outputs",67,1,19,3952,0.4615,4864,,,,
+B,"AN per output, best A, then four references",67,1,19,3952,0.4615,4864,,,,
+B,"AN per output, best A, then four references that solve flagged outputs",67,1,19,3952,0.4615,4864,,,,
+B,"AN per output, pairs of a slice, smallest A, then four references",2455,1,25,5200,0.9231,6400,,,,
+B,"AN per output, pairs of a slice, smallest A, then four references that solve flagged outputs",2455,1,25,5200,0.9231,6400,,,,
+B,"AN per output, pairs of a slice, best A, then four references",3719,1,25,5200,0.9231,6400,,,,
+B,"AN per output, pairs of a slice, best A, then four references that solve flagged outputs",3719,1,25,5200,0.9231,6400,,,,
+B,"ABN per output, smallest A, then four references",67,3,21,4368,0.6154,5376,,,,
+B,"ABN per output, smallest A, then four references that solve flagged outputs",67,3,21,4368,0.6154,5376,,,,
+B,"ABN per output, best A, then four references",79,3,21,4368,0.6154,5376,,,,
+B,"ABN per output, best A, then four references that solve flagged outputs",79,3,21,4368,0.6154,5376,,,,
+B,"AN per digit, smallest A, then four references",47,1,19,3952,0.4615,4864,,,,
+B,"AN per digit, smallest A, then four references that solve flagged outputs",47,1,19,3952,0.4615,4864,,,,
+B,"AN per digit, best A, then four references",67,1,19,3952,0.4615,4864,,,,
+B,"AN per digit, best A, then four references that solve flagged outputs",67,1,19,3952,0.4615,4864,,,,
+B,"ABN per digit, smallest A, then four references",47,3,21,4368,0.6154,5376,,,,
+B,"ABN per digit, smallest A, then four references that solve flagged outputs",47,3,21,4368,0.6154,5376,,,,
+B,"ABN per digit, best A, then four references",79,3,21,4368,0.6154,5376,,,,
+B,"ABN per digit, best A, then four references that solve flagged outputs",79,3,21,4368,0.6154,5376,,,,

@@ -1,0 +1,99 @@
+design,simulation,window,period_cycles,count,cycles,power_mW,sequential_mW,combinational_mW,clock_mW,clock_pin_net_mW,energy_nJ,energy_each_nJ,mismatches,mismatches_rtl
+"checker3, 16 points",zero delay,no error,275,8,2200,0.103034,0.030631,0.063423,0.00898,0.002689,2.3259,0.29074,0,
+"checker3, 16 points",cell delays,no error,275,8,2200,0.173848,0.031593,0.133274,0.008981,0.002689,3.8838,0.48547,0,
+"checker3, 16 points",zero delay,one wrong coefficient,275,8,2200,0.82187,0.554179,0.183827,0.083865,0.002689,18.1403,2.26754,0,
+"checker3, 16 points",cell delays,one wrong coefficient,275,8,2200,0.967212,0.557655,0.325691,0.083865,0.002689,21.3378,2.66723,0,
+"checker3, 16 points",zero delay,a pair that cancels in s0,275,8,2200,0.102734,0.030764,0.06299,0.00898,0.002689,2.3193,0.28991,0,
+"checker3, 16 points",cell delays,a pair that cancels in s0,275,8,2200,0.172943,0.031718,0.132244,0.008981,0.002689,3.8639,0.48299,0,
+"checker3, 16 points",zero delay,"two wrong coefficients, values in A",275,8,2200,0.132264,0.050244,0.070347,0.011674,0.002689,2.969,0.37112,0,
+"checker3, 16 points",cell delays,"two wrong coefficients, values in A",275,8,2200,0.20838,0.051376,0.14533,0.011674,0.002689,4.6435,0.58044,0,
+"checker3, 16 points",zero delay,"three wrong coefficients, values in A",275,8,2200,0.133441,0.050328,0.071439,0.011674,0.002689,2.9949,0.37436,0,
+"checker3, 16 points",cell delays,"three wrong coefficients, values in A",275,8,2200,0.211042,0.051485,0.147882,0.011674,0.002689,4.7021,0.58776,0,
+"checker3, 16 points",zero delay,"eight wrong coefficients, values in A",275,8,2200,0.133185,0.050341,0.071171,0.011674,0.002689,2.9892,0.37365,0,
+"checker3, 16 points",cell delays,"eight wrong coefficients, values in A",275,8,2200,0.208832,0.051443,0.145715,0.011674,0.002689,4.6535,0.58169,0,
+"checker4, 16 points",zero delay,no error,275,8,2200,0.156724,0.049192,0.096248,0.011283,0.002689,3.5071,0.43839,0,
+"checker4, 16 points",cell delays,no error,275,8,2200,0.264687,0.050608,0.202796,0.011284,0.002689,5.8823,0.73529,0,
+"checker4, 16 points",zero delay,one wrong coefficient,275,8,2200,1.621053,1.176938,0.268981,0.175134,0.002689,35.7223,4.46529,0,
+"checker4, 16 points",cell delays,one wrong coefficient,275,8,2200,1.823908,1.181062,0.46771,0.175135,0.002689,40.1851,5.02314,0,
+"checker4, 16 points",zero delay,a pair that cancels in s0,300,8,2400,2.863695,2.107141,0.447432,0.309121,0.002689,68.7932,8.59915,0,
+"checker4, 16 points",cell delays,a pair that cancels in s0,300,8,2400,3.14602,2.113545,0.723351,0.309122,0.002689,75.569,9.44613,0,
+"checker4, 16 points",zero delay,"two wrong coefficients, values in A",300,8,2400,2.885027,2.109703,0.466203,0.309121,0.002689,69.3052,8.66315,0,
+"checker4, 16 points",cell delays,"two wrong coefficients, values in A",300,8,2400,3.183552,2.116426,0.758003,0.309122,0.002689,76.4698,9.55873,0,
+"checker4, 16 points",zero delay,"three wrong coefficients, values in A",275,8,2200,1.840077,1.297626,0.351606,0.190846,0.002689,40.5409,5.06761,0,
+"checker4, 16 points",cell delays,"three wrong coefficients, values in A",275,8,2200,2.08554,1.302419,0.592276,0.190847,0.002689,45.941,5.74263,0,
+"checker4, 16 points",zero delay,"eight wrong coefficients, values in A",275,8,2200,1.840856,1.298106,0.351905,0.190846,0.002689,40.558,5.06975,0,
+"checker4, 16 points",cell delays,"eight wrong coefficients, values in A",275,8,2200,2.083322,1.302922,0.589554,0.190847,0.002689,45.8922,5.73653,0,
+"detector3, 16 points",zero delay,no error,275,8,2200,0.088381,0.02008,0.060913,0.007387,0.002689,2.0035,0.25044,0,
+"detector3, 16 points",cell delays,no error,275,8,2200,0.154595,0.020947,0.126259,0.007388,0.002689,3.4602,0.43252,0,
+"detector3, 16 points",zero delay,one wrong coefficient,275,8,2200,0.088527,0.020097,0.061043,0.007387,0.002689,2.0068,0.25085,0,
+"detector3, 16 points",cell delays,one wrong coefficient,275,8,2200,0.154759,0.020977,0.126394,0.007388,0.002689,3.4639,0.43299,0,
+"detector3, 16 points",zero delay,a pair that cancels in s0,275,8,2200,0.087625,0.020028,0.060209,0.007387,0.002689,1.9869,0.24836,0,
+"detector3, 16 points",cell delays,a pair that cancels in s0,275,8,2200,0.152456,0.020875,0.124193,0.007388,0.002689,3.4132,0.42665,0,
+"detector3, 16 points",zero delay,"two wrong coefficients, values in A",275,8,2200,0.086935,0.019883,0.059665,0.007387,0.002689,1.9717,0.24646,0,
+"detector3, 16 points",cell delays,"two wrong coefficients, values in A",275,8,2200,0.151556,0.020741,0.123426,0.007388,0.002689,3.3934,0.42418,0,
+"detector3, 16 points",zero delay,"three wrong coefficients, values in A",275,8,2200,0.088041,0.020013,0.060641,0.007387,0.002689,1.9961,0.24951,0,
+"detector3, 16 points",cell delays,"three wrong coefficients, values in A",275,8,2200,0.154201,0.020894,0.125919,0.007388,0.002689,3.4516,0.43145,0,
+"detector3, 16 points",zero delay,"eight wrong coefficients, values in A",275,8,2200,0.087459,0.019887,0.060185,0.007387,0.002689,1.9833,0.24791,0,
+"detector3, 16 points",cell delays,"eight wrong coefficients, values in A",275,8,2200,0.153066,0.020762,0.124916,0.007388,0.002689,3.4266,0.42833,0,
+"detector4, 16 points",zero delay,no error,275,8,2200,0.12826,0.026215,0.094105,0.00794,0.002689,2.8809,0.36011,0,
+"detector4, 16 points",cell delays,no error,275,8,2200,0.239575,0.027622,0.204012,0.007941,0.002689,5.3298,0.66622,0,
+"detector4, 16 points",zero delay,one wrong coefficient,275,8,2200,0.127716,0.026098,0.093678,0.00794,0.002689,2.8689,0.35861,0,
+"detector4, 16 points",cell delays,one wrong coefficient,275,8,2200,0.241161,0.027533,0.205687,0.007941,0.002689,5.3647,0.67059,0,
+"detector4, 16 points",zero delay,a pair that cancels in s0,275,8,2200,0.12658,0.025995,0.092645,0.00794,0.002689,2.8439,0.35549,0,
+"detector4, 16 points",cell delays,a pair that cancels in s0,275,8,2200,0.23588,0.027369,0.20057,0.007941,0.002689,5.2485,0.65606,0,
+"detector4, 16 points",zero delay,"two wrong coefficients, values in A",275,8,2200,0.126469,0.025835,0.092694,0.00794,0.002689,2.8415,0.35519,0,
+"detector4, 16 points",cell delays,"two wrong coefficients, values in A",275,8,2200,0.237054,0.027231,0.201882,0.007941,0.002689,5.2744,0.6593,0,
+"detector4, 16 points",zero delay,"three wrong coefficients, values in A",275,8,2200,0.126354,0.025846,0.092568,0.00794,0.002689,2.839,0.35487,0,
+"detector4, 16 points",cell delays,"three wrong coefficients, values in A",275,8,2200,0.237157,0.027264,0.201952,0.007941,0.002689,5.2766,0.65958,0,
+"detector4, 16 points",zero delay,"eight wrong coefficients, values in A",275,8,2200,0.126722,0.026008,0.092775,0.00794,0.002689,2.8471,0.35589,0,
+"detector4, 16 points",cell delays,"eight wrong coefficients, values in A",275,8,2200,0.237389,0.027415,0.202033,0.007941,0.002689,5.2817,0.66021,0,
+"trial3, 16 points",zero delay,no error,275,8,2200,0.099971,0.028343,0.063004,0.008625,0.002689,2.2585,0.28231,0,
+"trial3, 16 points",cell delays,no error,275,8,2200,0.167333,0.029308,0.129399,0.008625,0.002689,3.7405,0.46756,0,
+"trial3, 16 points",zero delay,one wrong coefficient,275,8,2200,0.218942,0.092574,0.109759,0.01661,0.002689,4.8759,0.60949,0,
+"trial3, 16 points",cell delays,one wrong coefficient,275,8,2200,0.310765,0.094153,0.200001,0.016611,0.002689,6.896,0.862,0,
+"trial3, 16 points",zero delay,a pair that cancels in s0,275,8,2200,0.099891,0.02849,0.062777,0.008625,0.002689,2.2568,0.2821,0,
+"trial3, 16 points",cell delays,a pair that cancels in s0,275,8,2200,0.166039,0.029439,0.127974,0.008625,0.002689,3.712,0.464,0,
+"trial3, 16 points",zero delay,"two wrong coefficients, values in A",275,8,2200,0.130834,0.047384,0.072303,0.011146,0.002689,2.9375,0.36719,0,
+"trial3, 16 points",cell delays,"two wrong coefficients, values in A",275,8,2200,0.204324,0.048532,0.144645,0.011147,0.002689,4.5543,0.56929,0,
+"trial3, 16 points",zero delay,"three wrong coefficients, values in A",275,8,2200,0.13197,0.047471,0.073353,0.011146,0.002689,2.9625,0.37031,0,
+"trial3, 16 points",cell delays,"three wrong coefficients, values in A",275,8,2200,0.206388,0.048658,0.146583,0.011147,0.002689,4.5997,0.57496,0,
+"trial3, 16 points",zero delay,"eight wrong coefficients, values in A",275,8,2200,0.131754,0.047489,0.073119,0.011146,0.002689,2.9577,0.36971,0,
+"trial3, 16 points",cell delays,"eight wrong coefficients, values in A",275,8,2200,0.206187,0.048674,0.146366,0.011147,0.002689,4.5953,0.57441,0,
+"trial4, 16 points",zero delay,no error,275,8,2200,0.139417,0.035403,0.094751,0.009263,0.002689,3.1263,0.39079,0,
+"trial4, 16 points",cell delays,no error,275,8,2200,0.241918,0.036768,0.195886,0.009264,0.002689,5.3814,0.67268,0,
+"trial4, 16 points",zero delay,one wrong coefficient,275,8,2200,0.280727,0.110954,0.151086,0.018688,0.002689,6.2352,0.7794,0,
+"trial4, 16 points",cell delays,one wrong coefficient,275,8,2200,0.417843,0.11309,0.286065,0.018688,0.002689,9.2517,1.15646,0,
+"trial4, 16 points",zero delay,a pair that cancels in s0,275,8,2200,0.138612,0.035505,0.093845,0.009263,0.002689,3.1086,0.38858,0,
+"trial4, 16 points",cell delays,a pair that cancels in s0,275,8,2200,0.239744,0.036858,0.193621,0.009264,0.002689,5.3335,0.66669,0,
+"trial4, 16 points",zero delay,"two wrong coefficients, values in A",275,8,2200,0.181576,0.057095,0.112526,0.011956,0.002689,4.0538,0.50672,0,
+"trial4, 16 points",cell delays,"two wrong coefficients, values in A",275,8,2200,0.297116,0.058741,0.226418,0.011956,0.002689,6.5957,0.82446,0,
+"trial4, 16 points",zero delay,"three wrong coefficients, values in A",275,8,2200,0.181318,0.057004,0.112359,0.011956,0.002689,4.0482,0.50602,0,
+"trial4, 16 points",cell delays,"three wrong coefficients, values in A",275,8,2200,0.29762,0.058715,0.226948,0.011956,0.002689,6.6068,0.82585,0,
+"trial4, 16 points",zero delay,"eight wrong coefficients, values in A",275,8,2200,0.182165,0.057311,0.112898,0.011956,0.002689,4.0668,0.50835,0,
+"trial4, 16 points",cell delays,"eight wrong coefficients, values in A",275,8,2200,0.29867,0.058994,0.22772,0.011956,0.002689,6.6299,0.82874,0,
+"recomputation, 16 points",zero delay,one after the other,0,16,1104,2.140718,1.155012,0.76754,0.218166,0.001345,23.6484,1.47802,0,0
+"recomputation, 16 points",cell delays,one after the other,0,16,1104,2.391849,1.163406,1.009911,0.218533,0.001345,26.4209,1.65131,0,0
+"recomputation, 16 points",zero delay,one every 275 cycles,275,16,4400,0.538912,0.289824,0.192339,0.056749,0.001345,23.7713,1.48571,0,0
+"recomputation, 16 points",cell delays,one every 275 cycles,275,16,4400,0.601875,0.29193,0.253104,0.056841,0.001345,26.5417,1.65886,0,0
+"buffer, 16 words",zero delay,"0 repairs, 275 cycles",275,8,2200,0.039218,0.013486,0.013108,0.012624,0.005199,0.9772,0.12215,0,0
+"buffer, 16 words",cell delays,"0 repairs, 275 cycles",275,8,2200,0.047467,0.013501,0.021341,0.012625,0.005199,1.1586,0.14483,0,0
+"buffer, 16 words",zero delay,"1 repair, 275 cycles",275,8,2200,0.040165,0.013821,0.013662,0.012682,0.005199,0.998,0.12475,0,0
+"buffer, 16 words",cell delays,"1 repair, 275 cycles",275,8,2200,0.048415,0.013835,0.021898,0.012683,0.005199,1.1795,0.14744,0,0
+"buffer, 16 words",zero delay,"2 repairs, 275 cycles",275,8,2200,0.041264,0.014167,0.014358,0.012739,0.005199,1.0222,0.12777,0,0
+"buffer, 16 words",cell delays,"2 repairs, 275 cycles",275,8,2200,0.049135,0.014175,0.02222,0.01274,0.005199,1.1953,0.14941,0,0
+two buffers,zero delay,"0 repairs, 672 cycles",672,4,3063,0.87624,0.166476,0.343441,0.366321,0.010396,27.1577,6.78942,0,0
+two buffers,cell delays,"0 repairs, 672 cycles",672,4,3063,0.905088,0.16667,0.372014,0.366403,0.010396,28.0413,7.01032,0,0
+two buffers,zero delay,"2 repairs, 672 cycles",672,4,3063,0.879625,0.167411,0.345845,0.366368,0.010396,27.2613,6.81532,0,0
+two buffers,cell delays,"2 repairs, 672 cycles",672,4,3063,0.908028,0.167487,0.374091,0.36645,0.010396,28.1313,7.03282,0,0
+two buffers,zero delay,"0 repairs, 720 cycles",720,4,3207,0.838341,0.159735,0.328015,0.350589,0.010396,27.219,6.80475,0,0
+two buffers,cell delays,"0 repairs, 720 cycles",720,4,3207,0.865933,0.159921,0.355341,0.350667,0.010396,28.1039,7.02597,0,0
+subtraction of two passes,zero delay,"both passes, CBD(2)",720,8,5760,0.972077,0.189378,0.400949,0.38175,0.002689,56.1465,7.01831,0,0
+subtraction of two passes,cell delays,"both passes, CBD(2)",720,8,5760,1.038683,0.191002,0.465857,0.381822,0.002689,59.983,7.49787,0,0
+reduction of a stage output,zero delay,outputs of a stage,275,64,17600,0.057881,0.017849,0.033406,0.006626,0.003854,10.8654,0.16977,0,
+reduction of a stage output,cell delays,outputs of a stage,275,64,17600,0.079785,0.018248,0.054911,0.006626,0.003854,14.7205,0.23001,0,
+reduction of two passes,zero delay,"both passes, CBD(2)",720,8,5760,0.406451,0.122194,0.263068,0.021188,0.003854,23.6336,2.9542,0,
+reduction of two passes,cell delays,"both passes, CBD(2)",720,8,5760,0.509625,0.124547,0.36389,0.021188,0.003854,29.5764,3.69705,0,
+digital transform,zero delay,"transforms back to back, CBD(2) residues",,4,5144,4.472813,1.769908,1.837678,0.865262,0.347033,247.9329,61.98322,0,
+digital transform,cell delays,"transforms back to back, CBD(2) residues",,4,5144,5.512648,1.993176,2.653338,0.866155,0.347033,301.422,75.3555,0,
+digital transform,zero delay,"transforms back to back, CBD(3) residues",,4,5144,4.51889,1.78414,1.869529,0.865262,0.347033,250.3031,62.57578,0,
+digital transform,cell delays,"transforms back to back, CBD(3) residues",,4,5144,5.594453,2.014671,2.713646,0.866155,0.347033,305.63,76.4075,0,

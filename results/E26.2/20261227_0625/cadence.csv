@@ -1,0 +1,25 @@
+array,between_two_outputs_ns,design,corner,clock_ns,outputs_ns,cycles_after_the_outputs,longest_verdict_ns,verdict_in_time,read_out_ns,buffers_needed
+one copy,11140.0,checker3,typical,10.0000,2560,389,6460,True,9020,1
+one copy,11140.0,checker3,slow,17.4086,4457,389,11246,False,15703,2
+one copy,11140.0,checker4,typical,10.0000,2560,533,7900,True,10460,1
+one copy,11140.0,checker4,slow,18.7931,4811,533,14847,False,19658,2
+copies,6715.9,checker3,typical,10.0000,2560,389,6460,True,9020,2
+copies,6715.9,checker3,slow,17.4086,4457,389,11246,False,15703,3
+copies,6715.9,checker4,typical,10.0000,2560,533,7900,False,10460,2
+copies,6715.9,checker4,slow,18.7931,4811,533,14847,False,19658,3
+"sign split, CBD(2)",7204.1,checker3,typical,10.0000,2560,389,6460,True,9020,2
+"sign split, CBD(2)",7204.1,checker3,slow,17.4086,4457,389,11246,False,15703,3
+"sign split, CBD(2)",7204.1,checker4,typical,10.0000,2560,533,7900,False,10460,2
+"sign split, CBD(2)",7204.1,checker4,slow,18.7931,4811,533,14847,False,19658,3
+stage of 16 points,2749.1,"checker3, 16 points",typical,10.0000,160,226,2430,True,2590,1
+stage of 16 points,2749.1,"checker3, 16 points",slow,19.0891,305,226,4639,False,4944,2
+stage of 16 points,2749.1,"checker4, 16 points",typical,10.0000,160,370,3870,False,4030,2
+stage of 16 points,2749.1,"checker4, 16 points",slow,17.5952,282,370,6809,False,7091,3
+stage of 16 points,2749.1,"detector3, 16 points",typical,10.0000,160,79,960,True,1120,1
+stage of 16 points,2749.1,"detector3, 16 points",slow,17.9849,288,79,1727,True,2014,1
+stage of 16 points,2749.1,"detector4, 16 points",typical,10.0000,160,79,960,True,1120,1
+stage of 16 points,2749.1,"detector4, 16 points",slow,19.3497,310,79,1858,True,2167,1
+stage of 16 points,2749.1,"trial3, 16 points",typical,10.0000,160,106,1230,True,1390,1
+stage of 16 points,2749.1,"trial3, 16 points",slow,17.7341,284,106,2181,True,2465,1
+stage of 16 points,2749.1,"trial4, 16 points",typical,10.0000,160,108,1250,True,1410,1
+stage of 16 points,2749.1,"trial4, 16 points",slow,17.9520,287,108,2244,True,2531,1

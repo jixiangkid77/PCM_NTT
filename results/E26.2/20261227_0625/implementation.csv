@@ -1,0 +1,14 @@
+design,netlist,cell_area_um2,setup_slack_ns,hold_slack_ns,max_transition_violations,max_capacitance_violations,clock_pin_net_mW,setup_slack_slow_corner_ns,clock_needed_slow_corner_ns,max_transition_violations_slow_corner,max_capacitance_violations_slow_corner
+"checker3, 16 points",synth/E26.2/out/checker3_16_points.v,33358.2432,0.9329,0.3064,0,0,0.002689,-9.0891,19.0891,11,1
+"checker4, 16 points",synth/E26.2/out/checker4_16_points.v,59271.8464,1.5383,0.2954,0,0,0.002689,-7.5952,17.5952,33,3
+"detector3, 16 points",synth/E26.2/out/detector3_16_points.v,16275.6096,1.2767,0.2017,0,0,0.002689,-7.9849,17.9849,22,2
+"detector4, 16 points",synth/E26.2/out/detector4_16_points.v,23377.4208,0.8761,0.2155,0,0,0.002689,-9.3497,19.3497,30,3
+"trial3, 16 points",synth/E26.2/out/trial3_16_points.v,31656.6112,1.4716,0.3356,0,0,0.002689,-7.7341,17.7341,0,0
+"trial4, 16 points",synth/E26.2/out/trial4_16_points.v,39123.7728,1.3245,0.2583,0,0,0.002689,-7.952,17.952,32,3
+"recomputation, 16 points",synth/E26.2/out/recomputation_16_points.v,27503.8784,3.9111,0.2216,0,0,0.001345,-2.6491,12.6491,0,0
+"buffer, 16 words",synth/E26.2/out/buffer_16_words.v,7948.8736,4.8536,0.0448,0,0,0.005199,-0.5351,10.5351,0,0
+two buffers,synth/E26.2/out/two_buffers.v,190323.7856,3.2882,0.1627,0,0,0.010396,-3.3645,13.3645,0,0
+subtraction of two passes,synth/E26.2/out/subtraction_of_two_passes.v,94224.1184,4.1898,0.2798,0,0,0.002689,-1.4864,11.4864,0,0
+reduction of a stage output,synth/E26.1/out/reduce.v,,4.4835,0.0704,0,0,0.003854,-1.5499,11.5499,0,0
+reduction of two passes,synth/E26.1/out/reduce.v,,4.4835,0.0704,0,0,0.003854,-1.5499,11.5499,0,0
+digital transform,synth/E26/out/ntt_gated.v,,3.8439,0.1755,0,0,0.347033,-2.9319,12.9319,0,0

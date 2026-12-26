@@ -1,0 +1,96 @@
+Startpoint: _5827_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _5957_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _5827_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.2952    0.2952 ^ _5827_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.2306    0.5258 ^ _4051_/X (sky130_fd_sc_hd__buf_1)
+   0.1855    0.7112 ^ _4458_/X (sky130_fd_sc_hd__and2_1)
+   0.4245    1.1357 v _4461_/X (sky130_fd_sc_hd__xor3_1)
+   0.3859    1.5216 v _4469_/X (sky130_fd_sc_hd__maj3_1)
+   0.1746    1.6962 v _4479_/X (sky130_fd_sc_hd__xor2_1)
+   0.2144    1.9105 v _4480_/X (sky130_fd_sc_hd__and3_1)
+   0.5481    2.4586 v _4499_/X (sky130_fd_sc_hd__or4_1)
+   0.3748    2.8334 v _4528_/X (sky130_fd_sc_hd__maj3_1)
+   0.2153    3.0487 v _4556_/X (sky130_fd_sc_hd__o21a_1)
+   0.3517    3.4003 v _4592_/X (sky130_fd_sc_hd__maj3_1)
+   0.1989    3.5993 ^ _4633_/Y (sky130_fd_sc_hd__o21bai_1)
+   0.1086    3.7078 v _4675_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.2455    3.9533 ^ _4722_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.1238    4.0771 v _4779_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.2505    4.3276 ^ _4830_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.1238    4.4513 v _4884_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.2505    4.7018 ^ _4933_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.1283    4.8301 v _4978_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.2026    5.0327 ^ _5023_/Y (sky130_fd_sc_hd__o21bai_1)
+   0.1124    5.1451 v _5062_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.2295    5.3746 ^ _5094_/Y (sky130_fd_sc_hd__o21bai_1)
+   0.1559    5.5305 v _5145_/Y (sky130_fd_sc_hd__a31oi_1)
+   0.2618    5.7924 ^ _5180_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.1220    5.9143 v _5189_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.1048    6.0191 ^ _5190_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.0000    6.0191 ^ _5957_/D (sky130_fd_sc_hd__dfxtp_1)
+             6.0191   data arrival time
+
+  10.0000   10.0000   clock clk (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+            10.0000 ^ _5957_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.0698    9.9302   library setup time
+             9.9302   data required time
+-------------------------------------------------------------
+             9.9302   data required time
+            -6.0191   data arrival time
+-------------------------------------------------------------
+             3.9111   slack (MET)
+
+
+Startpoint: in_valid (input port clocked by clk)
+Endpoint: u_cg_ctl.u_icg (rising clock gating-check end-point clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ input external delay
+   0.0572    0.0572 ^ in_valid (in)
+   0.1043    0.1615 ^ _2652_/X (sky130_fd_sc_hd__or4_1)
+   0.0000    0.1615 ^ u_cg_ctl.u_icg/GATE (sky130_fd_sc_hd__dlclkp_1)
+             0.1615   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ u_cg_ctl.u_icg/CLK (sky130_fd_sc_hd__dlclkp_1)
+  -0.0600   -0.0600   library hold time
+            -0.0600   data required time
+-------------------------------------------------------------
+            -0.0600   data required time
+            -0.1615   data arrival time
+-------------------------------------------------------------
+             0.2216   slack (MET)
+
+
+worst slack max 3.9111
+worst slack min 0.2216
+Net clk
+ Pin capacitance: 0.00400-0.00430
+ Wire capacitance: 0.00000
+ Total capacitance: 0.00400-0.00430
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ clk input port
+
+Load pins
+ u_cg_ctl.u_icg/CLK input (sky130_fd_sc_hd__dlclkp_1) 0.00400-0.00430
+

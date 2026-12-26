@@ -1,0 +1,245 @@
+E26.2 independent check of 20261227_0625
+  files of the run, its scripts, netlists and reports, and the tables it reads                       503 values,       0 differ  PASS
+A. plan, sources, constants
+  config.json: sizes, cadences, clock, supply, numbers of vectors, laws, runs of the protocol         31 values,       0 differ  PASS
+  config.json: nothing else but the seeds of the vectors                                               6 values,       0 differ  PASS  (BUFFER_SEED, KIND_SEED, NTT_SEED, RECOMPUTE_SEED, SPLIT_SEED, VEC_SEED)
+  SHA-256 of every file that the run hashed, as it is now                                             60 values,       0 differ  PASS  (60 files)
+  the run hashed every source, testbench, netlist and table that it reads                             34 values,       0 differ  PASS
+  points16.v: q, 16 points, w^(-1), w^(-2), w^(-3) for w = omega^16 = 7154, a primitive 16th root of unity         9 values,       0 differ  PASS
+  R0: tab_inv16.hex                                                                                   16 values,       0 differ  PASS
+  R0: tab_g16.hex                                                                                     16 values,       0 differ  PASS
+  R0: tab_tw16.hex                                                                                     8 values,       0 differ  PASS
+  cadences: 275 cycles cover the 2749 ns between two sub-transforms (43 986 ns for 16), 672 the 6715.9 ns of the copies, 720 the 7204.1 ns of the sign split to 0.1 %, 789 = 256 outputs + the longest verdict of four references in E26 (533)         9 values,       0 differ  PASS
+B. the vectors of the windows and of the streams of decisions
+  rtl/: the inputs and the lines of every simulation of the protocol, no other                       181 values,       0 differ  PASS
+  A: {+-2^k mod q, k = 0 .. 24}, 50 values                                                             1 values,       0 differ  PASS
+  decisions_3: 16 + 800 + 8 x 512 outputs of 16 residues with 3 inputs, 232 of them for the netlists         5 values,       0 differ  PASS
+  decisions_3: the syndromes of every vector are those of an error of its set                       4912 values,       0 differ  PASS
+  decisions_3: the last 512 vectors carry the errors of wrong sub-transforms of the devices of E29, as I rebuild them      1536 values,       0 differ  PASS  (121 with one wrong coefficient, up to 16; cases without a wrong output in 4 x 512 inputs: pcmlike, per line, first read)
+  decisions_3: one wrong coefficient at every coordinate with every value of A, once each           1600 values,       0 differ  PASS
+  decisions_3: the netlists take different vectors of each set, 24 or all 16                         232 values,       0 differ  PASS
+  decisions_4: 16 + 800 + 8 x 512 outputs of 16 residues with 4 inputs, 232 of them for the netlists         5 values,       0 differ  PASS
+  decisions_4: the syndromes of every vector are those of an error of its set                       4912 values,       0 differ  PASS
+  decisions_4: the last 512 vectors carry the errors of wrong sub-transforms of the devices of E29, as I rebuild them      2048 values,       0 differ  PASS  (121 with one wrong coefficient, up to 16; cases without a wrong output in 4 x 512 inputs: pcmlike, per line, first read)
+  decisions_4: one wrong coefficient at every coordinate with every value of A, once each           1600 values,       0 differ  PASS
+  decisions_4: the netlists take different vectors of each set, 24 or all 16                         232 values,       0 differ  PASS
+  window_<R>_<k>: 1 + 8 + 1 sub-transforms of the kind; one wrong coefficient at 1, 3, .., 15 in turn, the 8 at 3, 5, .., 15, 1       120 values,       0 differ  PASS
+  recompute_0_x, recompute_275_x: the same 16 inputs of 16 residues                                  258 values,       0 differ  PASS
+  buffer_16_<k>, buffer_256_<k>: 8 and 4 transforms, k repairs in each at different coordinates, residues         5 values,       0 differ  PASS
+  split_s: the integer outputs W |x|+ and W |x|- of 8 transforms, |x|+ and |x|- at most 2 and never both nonzero      4096 values,       0 differ  PASS  (largest 2, both nonzero 0)
+  split_p, split_m: x at most 2 in each pass, never in both                                         2048 values,       0 differ  PASS
+  split_p, split_m: the outputs of split_s mod q                                                    4096 values,       0 differ  PASS
+  stage_s: the integer outputs F x of 64 sub-transforms of 16 residues                              1024 values,       0 differ  PASS
+  inputs of the digital transform and of the sign split: 4, 4 and 8 transforms, chi-square against their law below its 0.999 quantile      4096 values,       0 differ  PASS  (CBD(2), ntt_0_x: 0.41 of it, CBD(3), ntt_1_x: 0.17 of it, CBD(2), split_p - split_m: 0.29 of it)
+C. the lines of every simulation of the run against my model
+  checker3, 16 points: every line of every simulation (the decisions of rule all; 8 verdicts in every window), and its window     51996 values,       0 differ  PASS  (16 simulations)
+  checker3, 16 points: the lines of a window or stream equal in its simulations                        7 values,       0 differ  PASS
+  checker4, 16 points: every line of every simulation (the decisions of rule 5; 8 verdicts in every window), and its window     83152 values,       0 differ  PASS  (16 simulations)
+  checker4, 16 points: the lines of a window or stream equal in its simulations                        7 values,       0 differ  PASS
+  detector3, 16 points: every line of every simulation (clean where every syndrome is zero, else rejected; 8 verdicts in every window), and its window     51996 values,       0 differ  PASS  (16 simulations)
+  detector3, 16 points: the lines of a window or stream equal in its simulations                       7 values,       0 differ  PASS
+  detector4, 16 points: every line of every simulation (clean where every syndrome is zero, else rejected; 8 verdicts in every window), and its window     51996 values,       0 differ  PASS  (16 simulations)
+  detector4, 16 points: the lines of a window or stream equal in its simulations                       7 values,       0 differ  PASS
+  trial3, 16 points: every line of every simulation (one wrong coefficient repaired, any other error rejected; 8 verdicts in every window), and its window     51996 values,       0 differ  PASS  (16 simulations)
+  trial3, 16 points: the lines of a window or stream equal in its simulations                          7 values,       0 differ  PASS
+  trial4, 16 points: every line of every simulation (one wrong coefficient repaired, any other error rejected; 8 verdicts in every window), and its window     51996 values,       0 differ  PASS  (16 simulations)
+  trial4, 16 points: the lines of a window or stream equal in its simulations                          7 values,       0 differ  PASS
+  recomputation, 16 points: every line of every simulation (F x mod q), and its window              1542 values,       0 differ  PASS  (6 simulations)
+  recomputation, 16 points: the lines of a window or stream equal in its simulations                   4 values,       0 differ  PASS
+  buffer, 16 words: every line of every simulation (the words written less their repairs), and its window      1161 values,       0 differ  PASS  (9 simulations)
+  buffer, 16 words: the lines of a window or stream equal in its simulations                           6 values,       0 differ  PASS
+  two buffers: every line of every simulation (the words written less their repairs), and its window      9225 values,       0 differ  PASS  (9 simulations)
+  two buffers: the lines of a window or stream equal in its simulations                                6 values,       0 differ  PASS
+  subtraction of two passes: every line of every simulation (W x mod q of the signed x), and its window      6147 values,       0 differ  PASS  (3 simulations)
+  subtraction of two passes: the lines of a window or stream equal in its simulations                  2 values,       0 differ  PASS
+  reduction of a stage output: every line of every simulation (the inputs mod q), and its window      2050 values,       0 differ  PASS  (2 simulations)
+  reduction of a stage output: the lines of a window or stream equal in its simulations                1 values,       0 differ  PASS
+  reduction of two passes: every line of every simulation (the inputs mod q), and its window        8194 values,       0 differ  PASS  (2 simulations)
+  reduction of two passes: the lines of a window or stream equal in its simulations                    1 values,       0 differ  PASS
+  digital transform: every line of every simulation (W x mod q), and its window                     4100 values,       0 differ  PASS  (4 simulations)
+  digital transform: the lines of a window or stream equal in its simulations                          2 values,       0 differ  PASS
+D. decisions.csv from the lines
+  decisions.csv: every set in every simulation: verdicts, mismatches, cycles from the last coefficient to the verdict and to the longest rejection      2640 values,       0 differ  PASS
+  no verdict before the last coefficient                                                             240 values,       0 differ  PASS  (longest decision alone: checker3 149, checker4 293, detector3 2, detector4 2, trial3 29, trial4 31)
+E. netlists, implementation.csv and the scripts
+  checker3, 16 points: my mapping of its sources gives the netlist of the run, line for line       28313 values,       0 differ  PASS
+  checker4, 16 points: my mapping of its sources gives the netlist of the run, line for line       50745 values,       0 differ  PASS
+  detector3, 16 points: my mapping of its sources gives the netlist of the run, line for line      13841 values,       0 differ  PASS
+  detector4, 16 points: my mapping of its sources gives the netlist of the run, line for line      19734 values,       0 differ  PASS
+  trial3, 16 points: my mapping of its sources gives the netlist of the run, line for line         27111 values,       0 differ  PASS
+  trial4, 16 points: my mapping of its sources gives the netlist of the run, line for line         33360 values,       0 differ  PASS
+  recomputation, 16 points: my mapping of its sources gives the netlist of the run, line for line     21118 values,       0 differ  PASS
+  buffer, 16 words: my mapping of its sources gives the netlist of the run, line for line           4414 values,       0 differ  PASS
+  two buffers: my mapping of its sources gives the netlist of the run, line for line               91668 values,       0 differ  PASS
+  subtraction of two passes: my mapping of its sources gives the netlist of the run, line for line     45256 values,       0 differ  PASS
+  implementation.csv: one row for each of the 13 circuits                                             13 values,       0 differ  PASS
+  implementation.csv: netlist, area, slack, pins above the limits, clock net, slow corner, from the reports; no area for the two circuits taken as they are       143 values,       0 differ  PASS
+  my timing of every netlist (ports at the clock edge, both corners) against the reports             117 values,       0 differ  PASS  (largest deviation 0)
+  the reduction and the digital transform: the timing of E26.1                                        27 values,       0 differ  PASS
+  G3: setup and hold met, no pin above a transition or capacitance limit, at the typical corner        52 values,       0 differ  PASS  (least setup slack 0.8761 ns, least hold slack 0.0448 ns)
+  my delays: every cell of a netlist, every clock gate at zero delay from clock to gated clock        26 values,       0 differ  PASS  (63550 cells, 1087 clock gates)
+  timing scripts: library of the corner, 10 ns, every port at the clock edge, inv_2 at the inputs, 17.6 fF at the outputs; delays at the typical corner       364 values,       0 differ  PASS
+  power scripts: library, netlist, clock of 10 ns, the activity of the window                        588 values,       0 differ  PASS
+  mapping scripts: the sources of the circuit, the flow of E26                                        90 values,       0 differ  PASS
+F. energy.csv from the reports and the lines; my simulations
+  energy.csv: every window of the protocol in both simulations, in order                             294 values,       0 differ  PASS
+  energy.csv: total, sequential, combinational, clock power of the reports and the clock net from the input pin (mW)       490 values,       0 differ  PASS  (largest deviation 5e-07)
+  power reports: the groups add up to the total within 5e-5 of it                                     98 values,       0 differ  PASS  (largest 9.12e-06)
+  energy.csv: period, number of sub-transforms or transforms, cycles as printed, mismatches in the netlist and in RTL as I count them       490 values,       0 differ  PASS
+  energy.csv: energy = (power + clock net) x cycles x 10 ns, and over the number of sub-transforms or transforms (nJ)       196 values,       0 differ  PASS  (largest deviation 4.8e-05)
+  my simulations print the lines the run kept, line for line                                         124 values,       0 differ  PASS
+  my simulations: a window of every circuit in both simulations (the two buffers at zero delay)        26 values,       0 differ  PASS  (91 of 98 windows)
+  my power of these windows (total, sequential, combinational, clock) against energy.csv (mW)        364 values,       0 differ  PASS  (largest deviation 5e-07)
+  my energy of these windows against energy.csv (nJ)                                                  91 values,       0 differ  PASS  (largest deviation 1e-05)
+G. cadence.csv and system.csv
+  cadence.csv: begin, outputs, the longest verdict or a rejection with its recomputation (8 + 69 cycles), the last read of a buffer, against the time between two outputs, and the buffers it takes; both corners       264 values,       0 differ  PASS
+  G4: at the typical corner every check of 16 points but checker4 decides, and computes a rejected output again, before the next sub-transform is out         5 values,       0 differ  PASS  (checker3 2430 ns, checker4 3870 ns, detector3 960 ns, detector4 960 ns, trial3 1230 ns, trial4 1250 ns of 2749)
+  system.csv: 30 cases of E29, each in six ways                                                      900 values,       0 differ  PASS
+  system.csv: sub-transforms repaired and computed again, checks, buffers, recomputations with their waiting cycles, their sum, share of the array, reduction, digital transform, in both simulations      3240 values,       0 differ  PASS  (largest deviation 0.0045)
+  the power of the waiting recomputation, as the protocol names it (uW)                                2 values,       0 differ  PASS  (3.7330 / 3.6650)
+  system.csv: 225 products by a twiddle factor (E29) at the energy of the multiplier of E5.1 (nJ)       360 values,       0 differ  PASS  (largest deviation 0.00018)
+  E29: 225 products by a twiddle factor in a transform of radix 16                                     1 values,       0 differ  PASS
+H. log and gates
+  log: ends with done                                                                                  1 values,       0 differ  PASS
+  implementation.csv equals its lines in the log                                                     156 values,       0 differ  PASS  (13 rows)
+  energy.csv equals its lines in the log                                                            1470 values,       0 differ  PASS  (98 rows)
+  system.csv equals its lines in the log                                                            4500 values,       0 differ  PASS  (180 rows)
+  cadence.csv equals its lines in the log                                                            264 values,       0 differ  PASS  (24 rows)
+  log: 10288 decisions of each check, no mismatch                                                     18 values,       0 differ  PASS
+  G1_verdicts_equal_the_decisions: this check, the log and config.json                                 3 values,       0 differ  PASS
+  G2_outputs_equal_the_model: this check, the log and config.json                                      3 values,       0 differ  PASS
+  G3_timing_met_at_the_typical_corner: this check, the log and config.json                             3 values,       0 differ  PASS
+  G4_verdict_before_the_next_sub_transform: this check, the log and config.json                        3 values,       0 differ  PASS
+  R0_tables: this check, the log and config.json                                                       3 values,       0 differ  PASS
+  log and config.json: these five gates and no other                                                   5 values,       0 differ  PASS
+I. Record (R4)
+  Record: the run, the first and the last line of its log, the gates                                   6 values,       0 differ  PASS
+  Record, sentence: rtl/ keeps the inputs and the lines of RTL and netlists                            1 values,       0 differ  PASS
+  Record: circuits: the clock                                                                          1 values,       0 differ  PASS
+  Record: circuits, checker3, 16 points                                                                5 values,       0 differ  PASS
+  Record: circuits, checker4, 16 points                                                                5 values,       0 differ  PASS
+  Record: circuits, detector3, 16 points                                                               5 values,       0 differ  PASS
+  Record: circuits, detector4, 16 points                                                               5 values,       0 differ  PASS
+  Record: circuits, trial3, 16 points                                                                  5 values,       0 differ  PASS
+  Record: circuits, trial4, 16 points                                                                  5 values,       0 differ  PASS
+  Record: circuits, recomputation, 16 points                                                           5 values,       0 differ  PASS
+  Record: circuits, buffer, 16 words                                                                   5 values,       0 differ  PASS
+  Record: circuits, two buffers                                                                        5 values,       0 differ  PASS
+  Record: circuits, subtraction of two passes                                                          5 values,       0 differ  PASS
+  Record: circuits, reduction of a stage output                                                        5 values,       0 differ  PASS
+  Record: circuits, digital transform                                                                  5 values,       0 differ  PASS
+  Record: the areas of a check with a recomputation, and of the digital transform                      9 values,       0 differ  PASS
+  Record: the pins above the limits: none at the typical corner, those at the slow one                 3 values,       0 differ  PASS
+  Record: the decisions, their mismatches                                                              4 values,       0 differ  PASS
+  Record: the longest verdict of a decision that waits for no other                                    6 values,       0 differ  PASS
+  Record: one wrong coefficient, by trial and by division (three references)                           4 values,       0 differ  PASS
+  Record, sentence: the inverse takes 24 products of five cycles, most of a decision by division         1 values,       0 differ  PASS  (120 of 134 to 149 cycles)
+  Record: two repairs: a search over all places, the same number of cycles for each                    2 values,       0 differ  PASS
+  Record: the checks of 16 points                                                                      1 values,       0 differ  PASS
+  Record: a check, no error                                                                           12 values,       0 differ  PASS
+  Record: a check, one wrong coefficient                                                              12 values,       0 differ  PASS
+  Record: a check, a pair that cancels in s0                                                          12 values,       0 differ  PASS
+  Record: a check, two wrong coefficients, values in A                                                12 values,       0 differ  PASS
+  Record: a check, three wrong coefficients, values in A                                              12 values,       0 differ  PASS
+  Record: a check, eight wrong coefficients, values in A                                              12 values,       0 differ  PASS
+  Record: what a repair adds with three references, and the recomputation                              6 values,       0 differ  PASS
+  Record: at 16 points a repair by division costs more than the recomputation, one by trial less than a third of it, with three and with four references         2 values,       0 differ  PASS
+  Record: a repair and the digital transform at 256 points (E26.1)                                     7 values,       0 differ  PASS
+  Record: the other circuits, recomputation, 16 points, window 0                                       3 values,       0 differ  PASS
+  Record: the other circuits, recomputation, 16 points, window 1                                       4 values,       0 differ  PASS
+  Record: the other circuits, buffer, 16 words, window 0                                               3 values,       0 differ  PASS
+  Record: the other circuits, buffer, 16 words, window 1                                               4 values,       0 differ  PASS
+  Record: the other circuits, buffer, 16 words, window 2                                               4 values,       0 differ  PASS
+  Record: the other circuits, reduction of a stage output, window 0                                    3 values,       0 differ  PASS
+  Record: the other circuits, two buffers, window 0                                                    4 values,       0 differ  PASS
+  Record: the other circuits, two buffers, window 1                                                    3 values,       0 differ  PASS
+  Record: the other circuits, two buffers, window 2                                                    4 values,       0 differ  PASS
+  Record: the other circuits, subtraction of two passes, window 0                                      4 values,       0 differ  PASS
+  Record: the other circuits, reduction of two passes, window 0                                        4 values,       0 differ  PASS
+  Record: the other circuits, digital transform, window 0                                              3 values,       0 differ  PASS
+  Record: the other circuits, digital transform, window 1                                              3 values,       0 differ  PASS
+  Record: the head of the table: the sub-transforms, and three and four references                     7 values,       0 differ  PASS
+  Record: the protection, hermes1, per line, first read                                               13 values,       0 differ  PASS
+  Record: the protection, hermes2, population, first read                                             13 values,       0 differ  PASS
+  Record: the protection, hermes2, population, 1 h                                                    14 values,       0 differ  PASS
+  Record: the protection, hermes2, per line, first read                                               13 values,       0 differ  PASS
+  Record: the protection, hermes2, per line, 1 h                                                      14 values,       0 differ  PASS
+  Record: the protection, hermes2, per line, 1 day                                                    14 values,       0 differ  PASS
+  Record: the protection, hermes2, per line, 30 days                                                  14 values,       0 differ  PASS
+  Record: the protection, hermes2, per line, 1 year                                                   14 values,       0 differ  PASS
+  Record: the protection, pcmlike, population, first read                                             13 values,       0 differ  PASS
+  Record: the protection, pcmlike, population, 1 h                                                    14 values,       0 differ  PASS
+  Record: the protection, pcmlike, per line, first read                                               13 values,       0 differ  PASS
+  Record: the protection, pcmlike, per line, 1 h                                                      14 values,       0 differ  PASS
+  Record: the protection, pcmlike, per line, 1 day                                                    14 values,       0 differ  PASS
+  Record: the protection, pcmlike, per line, 30 days                                                  14 values,       0 differ  PASS
+  Record: the cases that are not in the table                                                          3 values,       0 differ  PASS
+  Record: the cheapest way: three references, with a repair by trial or without one                    7 values,       0 differ  PASS
+  Record, sentence: without a repair where nearly none or nearly all are wrong                         1 values,       0 differ  PASS  (wrong of 32: 0.001572, 0.3636, 0.5625, 31.69, 31.91, 31.91, 31.93, 31.99, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32)
+  Record: what the repair by trial saves at most                                                       2 values,       0 differ  PASS
+  Record: over all cases, three references: by trial, without a repair, by division                   13 values,       0 differ  PASS
+  Record: what four references cost more than three with a repair by trial                             4 values,       0 differ  PASS
+  Record: the wrong repairs of E29                                                                     2 values,       0 differ  PASS
+  Record: without a wrong repair: no repair with three references, or a trial with four                5 values,       0 differ  PASS
+  Record: what doing without the wrong repairs costs where a trial with three is the cheapest          4 values,       0 differ  PASS
+  Record: the whole transform in stages: its parts, the digital transform, the array over it          12 values,       0 differ  PASS
+  Record: the time of one transform through both stages (E10.1)                                        1 values,       0 differ  PASS
+  Record, sentence: the stages save neither energy nor time against the digital transform              1 values,       0 differ  PASS
+  Record: why the energy of the array is low: its conversions and its supply                           8 values,       0 differ  PASS
+  Record: the cells of the array: the least resistance of the three devices                            1 values,       0 differ  PASS
+  Record: small signed inputs: one array with a sign split against the digital transform              12 values,       0 differ  PASS
+  Record: small inputs change the digital transform little                                             2 values,       0 differ  PASS
+  Record, sentence: a stage multiplies half of the words by a twiddle factor and spreads them          1 values,       0 differ  PASS  (words within 64 of 0 after stages 1 to 8, CBD(2): 63 %, 36 %, 18 %, 9 %, 6 %, 4 %, 3 %, 3 %; uniform 1.7 %)
+  Record: not counted: the leakage of the arrays (E10.1), and the sign split with it                   4 values,       0 differ  PASS
+  Record: not counted: a buffer between the stages (E26.1); the windows of the two buffers             4 values,       0 differ  PASS
+  Record: the windows of the two buffers, their transforms and cycles                                  3 values,       0 differ  PASS
+  Record: cadence, one copy, checker3, typical                                                         5 values,       0 differ  PASS
+  Record: cadence, one copy, checker3, slow                                                            5 values,       0 differ  PASS
+  Record: cadence, one copy, checker4, typical                                                         5 values,       0 differ  PASS
+  Record: cadence, one copy, checker4, slow                                                            5 values,       0 differ  PASS
+  Record: cadence, copies, checker3, typical                                                           5 values,       0 differ  PASS
+  Record: cadence, copies, checker3, slow                                                              5 values,       0 differ  PASS
+  Record: cadence, copies, checker4, typical                                                           5 values,       0 differ  PASS
+  Record: cadence, copies, checker4, slow                                                              5 values,       0 differ  PASS
+  Record: cadence, sign split, CBD(2), checker3, typical                                               6 values,       0 differ  PASS
+  Record: cadence, sign split, CBD(2), checker3, slow                                                  6 values,       0 differ  PASS
+  Record: cadence, sign split, CBD(2), checker4, typical                                               6 values,       0 differ  PASS
+  Record: cadence, sign split, CBD(2), checker4, slow                                                  6 values,       0 differ  PASS
+  Record: cadence, stage of 16 points, checker3, typical                                               6 values,       0 differ  PASS
+  Record: cadence, stage of 16 points, checker3, slow                                                  6 values,       0 differ  PASS
+  Record: cadence, stage of 16 points, checker4, typical                                               6 values,       0 differ  PASS
+  Record: cadence, stage of 16 points, checker4, slow                                                  6 values,       0 differ  PASS
+  Record: cadence, stage of 16 points, detector3, typical                                              6 values,       0 differ  PASS
+  Record: cadence, stage of 16 points, detector3, slow                                                 6 values,       0 differ  PASS
+  Record: cadence, stage of 16 points, detector4, typical                                              6 values,       0 differ  PASS
+  Record: cadence, stage of 16 points, detector4, slow                                                 6 values,       0 differ  PASS
+  Record: cadence, stage of 16 points, trial3, typical                                                 6 values,       0 differ  PASS
+  Record: cadence, stage of 16 points, trial3, slow                                                    6 values,       0 differ  PASS
+  Record: cadence, stage of 16 points, trial4, typical                                                 6 values,       0 differ  PASS
+  Record: cadence, stage of 16 points, trial4, slow                                                    6 values,       0 differ  PASS
+  Record, sentence: typical corner: one buffer for one array, two with the copies and the sign split         1 values,       0 differ  PASS
+  Record: slow corner: no verdict of 256 points in time, two or three buffers                          3 values,       0 differ  PASS
+  Record: the stage: one buffer without a repair and with a repair by trial, at both corners           1 values,       0 differ  PASS
+  Record, sentence: a repair by division with three references needs two buffers at the slow corner         1 values,       0 differ  PASS
+  Record, sentence: with four references two at the typical and three at the slow corner               1 values,       0 differ  PASS
+  Record: four references with a repair by division: a rejected pair and its recomputation             2 values,       0 differ  PASS
+  Record: every number is checked by an item                                                         608 values,       0 differ  PASS
+  Record: the line on R3 and R4 says what this check finds                                             1 values,       0 differ  PASS  (0 items before this one fail)
+P. planted errors, one at a time, in copies in the work folder
+  planted a power of energy.csv (row 26, power_mW: 0.154595 made 0.154605): caught                     1 values,       0 differ  PASS  (by 4 items: energy.csv: total, sequential, combinational, clock power of; my power of these windows (total, sequential, combinational,; energy.csv equals its lines in the log)
+  planted a slack of implementation.csv (row 9, hold_slack_ns: 0.1627 made 0.1628): caught             1 values,       0 differ  PASS  (by 3 items: implementation.csv: netlist, area, slack, pins above the lim; implementation.csv equals its lines in the log; Record: the line on R3 and R4 says what this check finds)
+  planted a longest rejection of decisions.csv (row 219, cycles_to_rejection_max: 31 made 32): caught         1 values,       0 differ  PASS  (by 2 items: decisions.csv: every set in every simulation: verdicts, mism; Record: the line on R3 and R4 says what this check finds)
+  planted a protection of system.csv (row 124, protection_nJ: 22.812 made 22.814): caught              1 values,       0 differ  PASS  (by 3 items: system.csv: sub-transforms repaired and computed again, chec; system.csv equals its lines in the log; Record: the line on R3 and R4 says what this check finds)
+  planted a verdict of cadence.csv (row 14, longest_verdict_ns: 4639 made 4649): caught                1 values,       0 differ  PASS  (by 3 items: cadence.csv: begin, outputs, the longest verdict or a reject; cadence.csv equals its lines in the log; Record: the line on R3 and R4 says what this check finds)
+  planted a number of buffers of cadence.csv (row 16, buffers_needed: 3 made 2): caught                1 values,       0 differ  PASS  (by 3 items: cadence.csv: begin, outputs, the longest verdict or a reject; cadence.csv equals its lines in the log; Record: the line on R3 and R4 says what this check finds)
+  planted a coefficient of a window (line 71: 764 made 765): caught                                    1 values,       0 differ  PASS  (by 7 items: window_<R>_<k>: 1 + 8 + 1 sub-transforms of the kind; one wr; checker4, 16 points: every line of every simulation (the dec; energy.csv: period, number of sub-transforms or transforms, )
+  planted a repair of a buffer (line 1: repair value 2397 made 2398): caught                           1 values,       0 differ  PASS  (by 5 items: buffer, 16 words: every line of every simulation (the words ; energy.csv: period, number of sub-transforms or transforms, ; G2_outputs_equal_the_model: this check, the log and config.j)
+  planted an output of the second pass (line 901: 3929 made 3930): caught                              1 values,       0 differ  PASS  (by 9 items: split_s: the integer outputs W |x|+ and W |x|- of 8 transfor; split_p, split_m: x at most 2 in each pass, never in both; split_p, split_m: the outputs of split_s mod q)
+  planted a constant of the search (line 6: 5756 made 5757): caught                                    1 values,       0 differ  PASS  (by 4 items: R0: tab_g16.hex; R0_tables: this check, the log and config.json; Record: the run, the first and the last line of its log, the)
+  planted a coordinate that checker4 printed (decision 40: coordinate 3 made 4): caught                1 values,       0 differ  PASS  (by 9 items: checker4, 16 points: every line of every simulation (the dec; checker4, 16 points: the lines of a window or stream equal i; decisions.csv: every set in every simulation: verdicts, mism)
+  planted a coordinate that trial4 printed (decision 16: coordinate 0 made 1): caught                  1 values,       0 differ  PASS  (by 9 items: trial4, 16 points: every line of every simulation (one wrong; trial4, 16 points: the lines of a window or stream equal in ; decisions.csv: every set in every simulation: verdicts, mism)
+  planted a power report (total power 6.018750e-04 made 6.024769e-04): caught                          1 values,       0 differ  PASS  (by 4 items: energy.csv: total, sequential, combinational, clock power of; power reports: the groups add up to the total within 5e-5 of; energy.csv: energy = (power + clock net) x cycles x 10 ns, a)
+  planted a gate of a netlist (sky130_fd_sc_hd__xor2_1  made sky130_fd_sc_hd__or2_1 ): caught          1 values,       0 differ  PASS  (by 2 items: checker3, 16 points: my mapping of its sources gives the net; Record: the line on R3 and R4 says what this check finds)
+  the same gate in my simulation of the window with one wrong coefficient: caught                      1 values,       0 differ  PASS  (4 of 10 lines differ)
+  planted a number of the Record (saves at most 11.8 / 12.9 nJ made saves at most 11.9 / 12.9 nJ): caught         1 values,       0 differ  PASS  (by 2 items: Record: what the repair by trial saves at most; Record: the line on R3 and R4 says what this check finds)
+TOTAL  233 PASS, 0 FAIL

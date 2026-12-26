@@ -1,0 +1,59 @@
+
+8. Printing statistics.
+
+=== split_subtract ===
+
+   Number of wires:               4538
+   Number of wire bits:           7860
+   Number of public wires:        1556
+   Number of public wire bits:    4878
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               7061
+     sky130_fd_sc_hd__a211o_1        1
+     sky130_fd_sc_hd__a21boi_0       1
+     sky130_fd_sc_hd__a21o_1         1
+     sky130_fd_sc_hd__a21oi_1       35
+     sky130_fd_sc_hd__a221oi_1     166
+     sky130_fd_sc_hd__a222oi_1     318
+     sky130_fd_sc_hd__a22o_1       104
+     sky130_fd_sc_hd__a22oi_1      909
+     sky130_fd_sc_hd__a311oi_1       1
+     sky130_fd_sc_hd__a32o_1         1
+     sky130_fd_sc_hd__and2_0        13
+     sky130_fd_sc_hd__and2_1        12
+     sky130_fd_sc_hd__and3_1         9
+     sky130_fd_sc_hd__and4_1         2
+     sky130_fd_sc_hd__buf_1        413
+     sky130_fd_sc_hd__buf_4        208
+     sky130_fd_sc_hd__dfxtp_1     3342
+     sky130_fd_sc_hd__dlclkp_1     258
+     sky130_fd_sc_hd__inv_1         12
+     sky130_fd_sc_hd__maj3_1         1
+     sky130_fd_sc_hd__mux2i_1        1
+     sky130_fd_sc_hd__nand2_1      117
+     sky130_fd_sc_hd__nand2b_1       8
+     sky130_fd_sc_hd__nand3_1      151
+     sky130_fd_sc_hd__nand4_1      251
+     sky130_fd_sc_hd__nand4b_1       8
+     sky130_fd_sc_hd__nor2_1       267
+     sky130_fd_sc_hd__nor2b_1       13
+     sky130_fd_sc_hd__nor3_1        34
+     sky130_fd_sc_hd__nor4_1       322
+     sky130_fd_sc_hd__o211a_1        4
+     sky130_fd_sc_hd__o211ai_1       2
+     sky130_fd_sc_hd__o21a_1         1
+     sky130_fd_sc_hd__o21ai_0        9
+     sky130_fd_sc_hd__o21ai_1        1
+     sky130_fd_sc_hd__o21bai_1       4
+     sky130_fd_sc_hd__o22ai_1        4
+     sky130_fd_sc_hd__or2_2          5
+     sky130_fd_sc_hd__or3_1          2
+     sky130_fd_sc_hd__or4_1         10
+     sky130_fd_sc_hd__xnor2_1       31
+     sky130_fd_sc_hd__xnor3_1        1
+     sky130_fd_sc_hd__xor2_1         8
+
+   Chip area for module '\split_subtract': 94224.118400
+

@@ -1,0 +1,6 @@
+classes,sub_transforms_at_risk,wrong_repairs,expected_any_values,expected_positions,chance_any_values,chance_positions,expected_exact,chance_exact
+three_or_more,38212963,19,10.2087,17.5993,0.0088,0.4,,
+three,3017480,5,0.6651,6.4700,0.000626,0.773,,
+four,2966212,3,0.8043,2.3900,0.048,0.428,,
+five_or_more,32229271,11,8.7393,8.7393,0.264,0.264,,
+three_in_A,937814,5,0.2067,4.7500,2.65e-06,0.515,5.5733,0.654

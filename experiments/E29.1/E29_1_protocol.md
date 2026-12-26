@@ -1,0 +1,49 @@
+# E29.1 protocol: the sub-transforms that three references reject or repair wrongly in the stages of E29
+
+Plan: `experiments/E29.1/E29_1_config.py`; code: `experiments/E29.1/E29_1_wrong_repairs.py`; independent check: `experiments/E29.1/independent/e29_1_check.py`.
+
+## Why
+- In E29 (run `20261225_2249`) three references let 19 transforms through wrong, all with radix 16 and every one by a wrong repair, where four references let none through. Whether 19 is what the check should give depends on what it was given: how many of the rejected sub-transforms have three, four or more wrong coefficients, and whether their values lie in the alphabet A, where E27.1 counts more triples that three references take as one error than errors of any values give (26.96 times at 16 points). E29 records neither.
+
+## Definitions
+- **The run of E29 again**: radix 16 (2 stages of 16 sub-transforms of 16 points), the three devices, the two calibrations, 64 instances, the five times and 1024 transforms per instance and time of E29, under its scheme `3 references, repair or recompute` alone, with E29's code for the plan of the stages, the arrays, the inputs and the decision (`plan`, `schemes_of` of `E29_staged_system.py` and the generators of its protocol). A rejected sub-transform is recomputed and a repaired one corrected, as in E29, so the second stage sees what it saw there.
+- **Classes** of a wrong sub-transform with two or more wrong coefficients: two; three, with all values in A or not; four, with all values in A or not; five or more. A is the alphabet of 1-bit cells and 1-bit digits mod 7681 (50 values). A sub-transform is at risk when it has three or more wrong coefficients; one with two is always rejected (E21.1).
+- **Counted** per device, calibration and time: the wrong sub-transforms rejected and those repaired wrongly, by class.
+- **Wrong repairs one by one** (`wrong_repairs.csv`, in the order of device, calibration, instance, time, stage and sub-transform): device, calibration, time, instance, transform (column of the batch, from 0), stage (1 the first, 2 the second), sub-transform (from 0: in the first stage sub-transform b takes the inputs b, b + 16, ..., b + 240 of the transform, in the second sub-transform j gives the outputs j, j + 16, ..., j + 240), the number of wrong coefficients and the number of them with a value in A (`in_A`), their coordinates and values (written +-2^e for a value of A, otherwise as the residue from 0 to q - 1), the coordinate repaired and the value subtracted, the syndromes s0 to s3 (the fourth with the reference c_3[i] = w_16^(-3i)) and the verdict of rule 5 on the same error.
+- **Triples at 16 points** (`triples_16.csv`): every set of three coordinates of a sub-transform with three values of A that rule `all` takes as one error, by enumeration of the C(16, 3) x 50^3 patterns, with the coordinate repaired and the value subtracted, in the order of the sets of coordinates and then of the values. Their number over C(16, 3) x 50^3 is the exact share of a triple with values in A.
+- **Expectations** for the sub-transforms at risk (the rejected and the wrongly repaired ones of each class): **any values**, (n - 3)/(q - 1)^2 for three wrong coefficients and n (q - 1)/q^3 for four or more (n = 16; E0.1, E27.1); **exact**, the share above for the triples with values in A; **positions** (E27.1), for three and four wrong coefficients the values of each sub-transform kept, in the order of their coordinates, and put at coordinates drawn at random, 100 draws each, the wrong repairs of rule `all` averaged over the draws. The draws of instance k at the j-th time come from `default_rng((2911, d, c, k, j))` (d and c the places of device and calibration in E29's plan; d, c, k and j counted from 0): stage by stage, for the classes three in A, three other, four in A and four other in this order, the sub-transforms of a class by their sub-transform of the stage and, within one, by their column of the batch, taken in chunks of 10 000 with one call `rng.random((100 m, 16))` for a chunk of m, rows 100 c to 100 c + 99 for its c-th sub-transform; the i-th value, in the order of its coordinates, goes to the coordinate given by the i-th entry of the argsort of its row. For five or more wrong coefficients the chance for any values is taken, without draws. The chance of as many wrong repairs or more is that of a Poisson count with the expectation as its mean, taken as exact.
+- **Tables**: `instances.csv` by device, calibration, instance and time (rejected and wrongly repaired sub-transforms by class, `positions` by class (the draws repaired wrongly / 100; 0 for two and for five or more, which take no draws), wrong transforms); `classes.csv` by device, calibration and time, with `positions_<class>` per class (0 for two, the expectation for any values for five or more); `classes_total.csv` over all, by groups of classes (three or more, three, four, five or more, three in A), its expectations computed from the counts and the draws, not from the rounded entries of `classes.csv`; `wrong_repairs.csv`, with `triple_in_A` set where the wrong coefficients other than the coordinate repaired are three with values in A; `triples_16.csv`.
+
+## Predictions and gates
+- G1: the triples at 16 points are as many as E27.1 counts for the stage of 16 points (its last run).
+- G2: the wrong repairs per instance and time equal those of E29 run `20261225_2249`.
+- G3: the rejected wrong sub-transforms per instance and time equal those of that run.
+- G4: the wrong transforms per instance and time equal those of that run.
+- G5: every such triple of a wrong repair is a row of `triples_16.csv` with the same coordinate repaired.
+- Reported: the classes of the sub-transforms at risk, the wrong repairs by class against the three expectations, the wrong repairs one by one.
+- Scope: as E29. Radix 4 is left out: three references gave no wrong repair there, and its 4.46 million rejected sub-transforms (E29) would give at most 0.30 for errors of any values (n (q - 1)/q^3 with n = 4).
+
+## Known before the run
+- A run of this plan whose `classes_total.csv` summed the rounded entries of `classes.csv` for `positions` (17.5997 and 8.7397 where 17.5993 and 8.7393 are right) gave `classes.csv`, `wrong_repairs.csv` and `triples_16.csv` of this run byte for byte.
+
+## Checks
+- R3: an independent check, written from this protocol alone, rebuilds a sample of instances, recounts the classes and the wrong repairs, recomputes the triples at 16 points and the expectations.
+- R4: every number in the Record traces to a table or the log.
+
+## Record
+- Run `20261226_0903` (09:03 to 09:26 JST): `results/E29.1/20261226_0903/` (`instances.csv`, `classes.csv`, `classes_total.csv`, `wrong_repairs.csv`, `triples_16.csv`), log `logs/E29.1/E29.1_20261226_0903.log`. G1 to G5 PASS: 416 triples at 16 points, as E27.1 (run `20261226_0315`); the wrong repairs, the rejected wrong sub-transforms and the wrong transforms of every instance and time equal those of E29 run `20261225_2249`; the triples of the wrong repairs are rows of `triples_16.csv`.
+- **The sub-transforms the check was given** (radix 16, 1 966 080 transforms): 41 394 260 wrong sub-transforms rejected and 19 repaired wrongly. Of the rejected, 3 181 316 have two wrong coefficients, which three references never repair wrongly; 38 212 963 sub-transforms are at risk: 3 017 480 with three wrong coefficients (937 814 with all values in A), 2 966 212 with four (547 660 with all values in A) and 32 229 271 with five or more.
+- **The 19 wrong repairs** (`wrong_repairs.csv`) have 3 to 16 wrong coefficients: 5 have three, all with values in A; 3 have four; 11 have five or more. Nine come from the first stage and ten from the second; two come from one array (`pcmlike`, per line, instance 56, 30 days, stage 1), in two sub-transforms, at the same coordinates 1, 9 and 14 with values of opposite sign. The fourth reference fits one error in none of them: rule 5 rejects all 19.
+- **Against the baselines** (`classes_total.csv`; chance of as many or more):
+
+| wrong coefficients | at risk | found | any values | positions | exact, triples in A |
+|---|---|---|---|---|---|
+| three or more | 38 212 963 | 19 | 10.21 (0.0088) | 17.60 (0.40) | |
+| three | 3 017 480 | 5 | 0.6651 (0.000626) | 6.47 (0.773) | |
+| three, values in A | 937 814 | 5 | 0.2067 (2.65e-06) | 4.75 (0.515) | 5.573 (0.654) |
+| four | 2 966 212 | 3 | 0.8043 (0.048) | 2.39 (0.428) | |
+| five or more | 32 229 271 | 11 | 8.739 (0.264) | 8.739 (0.264) | |
+
+  The wrong repairs exceed what errors of any values give and agree with `positions`, which keeps the values of each sub-transform: the excess is the values. The chances take the wrong repairs as independent; the sub-transforms of an instance share its arrays, and two of the 19 come from one array. With 100 draws per sub-transform the baseline `positions` of three and four wrong coefficients rests on 886 draws repaired wrongly (standard error about 0.3 of its 8.86).
+- **One family of triples**: the 416 triples of `triples_16.csv` are the 16 shifts of one pattern, the values a, -2^12 a and a at the coordinates j, j + 5 and j + 8, taken as one error at j + 3. Eight of the 19 wrong repairs hold such a triple: the five with three wrong coefficients and the three with four, whose fourth wrong coefficient is at j + 3.
+- **R3** and **R4** (`experiments/E29.1/independent/e29_1_check.py`, written from this protocol alone; `independent_check.txt`): PASS on this run. The check enumerates the triples at 16 points by two routes, rebuilds the instances that hold the wrong repairs and others of every device and calibration end to end under three references with its own decoders, recounts the classes, the wrong repairs and the draws of `positions`, recomputes every expectation and chance, checks the gates against E29's records and E27.1, and traces every number of this Record.

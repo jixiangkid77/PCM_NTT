@@ -83,8 +83,8 @@ python experiments/E29/E29_staged_system.py             # about seven hours on t
 python experiments/E29.1/E29_1_wrong_repairs.py       # half an hour on two cores, after E29; --smoke for a short run
 python experiments/E10.1/E10_1_array.py --neurosim <checkout of DNN_NeuroSim_V1.3>   # half an hour on two cores
 python experiments/E10.1/independent/e10_1_check.py --run results/E10.1/<run> --neurosim <checkout>   # reads build/E10.1 of that run
-python experiments/E26.1/E26_1_cell_delays.py             # 70 minutes on two cores, with the tools below; R0 needs rtl/ of E26 run 20261225_1425 from its records; --smoke for a short run
-python experiments/E26.1/independent/e26_1_check.py --run results/E26.1/<run> --work <empty folder>   # needs the .hex files of rtl/ of that run from its records
+python experiments/E26.1/E26_1_cell_delays.py             # 70 minutes on two cores, with the tools below; --smoke for a short run
+python experiments/E26.1/independent/e26_1_check.py --run results/E26.1/<run> --work <empty folder>
 python experiments/E27.1/E27_1_exact_counts.py           # one to two hours on two cores; --smoke for a short run
 python experiments/E27.1/independent/e27_1_check.py --run results/E27.1/<run>
 python experiments/E26/E26_hardware.py                  # an hour on two cores, with the tools below; --smoke for a short run

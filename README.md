@@ -66,6 +66,7 @@ PCM_NTT/
 | [E25](experiments/E25) | [`E25_measured_devices.py`](experiments/E25/E25_measured_devices.py) | the events and the check with device statistics fitted to measurements (two HERMES fits and an earlier PCM model, as in aihwkit 1.2.0): four converter calibrations, arrays of 4 to 256 rows, 1- and 2-bit cells, up to a year; miss probability of s0 and verdicts of three references where events are few | `20261225_0414`: [tables](results/E25/20261225_0414), [log](logs/E25/E25_20261225_0414.log) |
 | [E26](experiments/E26) | [`E26_hardware.py`](experiments/E26/E26_hardware.py) | the check in one pass beside the array, with three and with four references, and a digital radix-2 transform built the same way: RTL, netlists, timing at two corners and energy per transform, with and without clock gates | `20261225_1425`: [tables](results/E26/20261225_1425), [log](logs/E26/E26_20261225_1425.log) |
 | [E27](experiments/E27) | [`E27_alphabet_decoding.py`](experiments/E27/E27_alphabet_decoding.py) | decoding with the alphabet and a fourth reference: seven rules on the 6.3 million transforms of E21.1, every pair of errors with values in A, and every set of five coordinates | `20261225_0902`: [tables](results/E27/20261225_0902), [log](logs/E27/E27_20261225_0902.log) |
+| [E27.1](experiments/E27.1) | [`E27_1_exact_counts.py`](experiments/E27.1/E27_1_exact_counts.py) | which errors with values in the alphabet the check can mistake, counted exactly: patterns of four and five values with zero syndromes for the transforms of ML-KEM and ML-DSA and their inverses, stages of 8 to 128 points, other moduli and wider alphabets; the wrong repairs of the small arrays of E25 against baselines that keep the values of the errors | `20261226_0315`: [tables](results/E27.1/20261226_0315), [log](logs/E27.1/E27.1_20261226_0315.log) |
 
 ## Reproducing
 
@@ -75,6 +76,8 @@ python experiments/E1/E1_exactness_baseline.py
 python experiments/E6.4/E6_4_device_quantities.py      # before E6.2, E7 and E20, which read its last run
 python experiments/E10.1/E10_1_array.py --neurosim <checkout of DNN_NeuroSim_V1.3>   # half an hour on two cores
 python experiments/E10.1/independent/e10_1_check.py --run results/E10.1/<run> --neurosim <checkout>   # reads build/E10.1 of that run
+python experiments/E27.1/E27_1_exact_counts.py           # one to two hours on two cores; --smoke for a short run
+python experiments/E27.1/independent/e27_1_check.py --run results/E27.1/<run>
 python experiments/E26/E26_hardware.py                  # an hour on two cores, with the tools below; --smoke for a short run
 python experiments/E26/independent/e26_check.py --run results/E26/<run>
 python experiments/E27/E27_alphabet_decoding.py         # 45 minutes on two cores; --smoke for a short run

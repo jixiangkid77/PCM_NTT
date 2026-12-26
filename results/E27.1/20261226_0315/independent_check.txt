@@ -1,0 +1,407 @@
+E27.1 independent check of 20261226_0315
+(moduli enumerated: 769, 3329, 10753, 12289, 23041; cases of E25 simulated: 8; my surrogates per output: 200; seed 27191)
+A. the run and its files
+  config.json against the numbers of the protocol (N, q, cells and digits, the moduli of the standards, mean K, stages, rows, spans, the bound of the moduli, random triples, new instances, surrogates)        15 values,      0 differ  PASS
+  SHA-256 of the files of the run that this check imports or reads (3 files of the experiment's own code not opened)        14 values,      0 differ  PASS
+  log of the run names the run and ends with 'done'                                                    1 values,      0 differ  PASS
+  inputs: limits.csv of E0.1 run 20261225_0100, records of E25 run 20261225_0414                       1 values,      0 differ  PASS
+B. counts of the zero patterns, by my own enumeration
+  rows of counts.csv: the 6 transforms, the stages [8, 16, 32, 64, 128], spans [25, 26, 27] at q = 7681 for the forward check and the negacyclic inverse, the 23 other primes below 32768 with 256 | q - 1 that are not left out        40 values,      0 differ  PASS
+      left out by my h_2 <= 2 span: [257]; q = 7681 is the row 'cyclic and negacyclic'; every check of the table has h_2 > 2 span: True
+  counts.csv, cyclic and negacyclic: 15 numbers                                                       15 values,      0 differ  PASS
+      mine/table: triples taken as one 1604608/1604608, silent quadruples 39936/39936, pairs in them 239616/239616, sets of five 172061505/172061505, ratios in H 10732160/10732160, patterns of five 0/0, smallest arc 26/26 (span 24, margin 2), share 4.6451e-06/4.6451e-06, ratio 1.083/1.083
+  counts.csv, cyclic and negacyclic: at_coordinates holds a set of the smallest arc                    1 values,      0 differ  PASS
+      the table's set [0, 24, 128, 182, 222] has the arc 26 with my w = 5685; my first such set [0, 24, 128, 182, 222]
+  counts.csv, cyclic, exponents to 25: 15 numbers                                                     15 values,      0 differ  PASS
+      mine/table: triples taken as one 1795072/1795072, silent quadruples 45312/45312, pairs in them 271872/271872, sets of five 172061505/172061505, ratios in H 10732160/10732160, patterns of five 0/0, smallest arc 26/26 (span 25, margin 1), share 4.6197e-06/4.6197e-06, ratio 1.077/1.077
+  counts.csv, cyclic, exponents to 25: at_coordinates holds a set of the smallest arc                  1 values,      0 differ  PASS
+      the table's set [0, 24, 128, 182, 222] has the arc 26 with my w = 5685; my first such set [0, 24, 128, 182, 222]
+  counts.csv, cyclic, exponents to 26: 15 numbers                                                     15 values,      0 differ  PASS
+      mine/table: triples taken as one 2003968/2003968, silent quadruples 52224/52224, pairs in them 313344/313344, sets of five 172061505/172061505, ratios in H 10732160/10732160, patterns of five 512/512, smallest arc 26/26 (span 26, margin 0), share 4.6052e-06/4.6052e-06, ratio 1.074/1.074
+  counts.csv, cyclic, exponents to 26: at_coordinates holds a set of the smallest arc                  1 values,      0 differ  PASS
+      the table's set [0, 24, 128, 182, 222] has the arc 26 with my w = 5685; my first such set [0, 24, 128, 182, 222]
+  counts.csv, cyclic, exponents to 27: 15 numbers                                                     15 values,      0 differ  PASS
+      mine/table: triples taken as one 2227200/2227200, silent quadruples 59136/59136, pairs in them 354816/354816, sets of five 172061505/172061505, ratios in H 10732160/10732160, patterns of five 1536/1536, smallest arc 26/26 (span 27, margin -1), share 4.5892e-06/4.5892e-06, ratio 1.070/1.070
+  counts.csv, cyclic, exponents to 27: at_coordinates holds a set of the smallest arc                  1 values,      0 differ  PASS
+      the table's set [0, 24, 128, 182, 222] has the arc 26 with my w = 5685; my first such set [0, 24, 128, 182, 222]
+  counts.csv, ML-KEM, each half: 15 numbers                                                           15 values,      0 differ  PASS
+      mine/table: triples taken as one 313600/313600, silent quadruples 1152/1152, pairs in them 6912/6912, sets of five 10334625/10334625, ratios in H 647080/647080, patterns of five 0/0, smallest arc 28/28 (span 21, margin 7), share 1.0784e-05/1.0784e-05, ratio 0.956/0.956
+  counts.csv, ML-KEM, each half: at_coordinates holds a set of the smallest arc                        1 values,      0 differ  PASS
+      the table's set [0, 3, 23, 78, 122] has the arc 28 with my w = 289; my first such set [0, 3, 23, 78, 122]
+  counts.csv, ML-DSA: 15 numbers                                                                      15 values,      0 differ  PASS
+      mine/table: triples taken as one 0/0, silent quadruples 0/0, pairs in them 0/0, sets of five 172061505/172061505, ratios in H 10777470/10777470, patterns of five 0/0, smallest arc 25759/25759 (span 44, margin 25715), share 0.0000e+00/0.0000e+00, ratio 0.000/0.000
+  counts.csv, ML-DSA: at_coordinates holds a set of the smallest arc                                   1 values,      0 differ  PASS
+      the table's set [0, 13, 26, 179, 232] has the arc 25759 with my w = 3073009; my first such set [0, 13, 26, 179, 232]
+  counts.csv, negacyclic, inverse: 15 numbers                                                         15 values,      0 differ  PASS
+      mine/table: triples taken as one 1288704/1288704, silent quadruples 1024/1024, pairs in them 6144/6144, sets of five 172061505/172061505, ratios in H 10739345/10739345, patterns of five 0/0, smallest arc 25/25 (span 24, margin 1), share 3.7306e-06/3.7306e-06, ratio 0.870/0.870
+  counts.csv, negacyclic, inverse: at_coordinates holds a set of the smallest arc                      1 values,      0 differ  PASS
+      the table's set [0, 2, 76, 122, 199] has the arc 25 with my w = 5685; my first such set [0, 2, 76, 122, 199]
+  counts.csv, negacyclic, inverse, exponents to 25: 15 numbers                                        15 values,      0 differ  PASS
+      mine/table: triples taken as one 1454592/1454592, silent quadruples 1536/1536, pairs in them 9216/9216, sets of five 172061505/172061505, ratios in H 10739345/10739345, patterns of five 512/512, smallest arc 25/25 (span 25, margin 0), share 3.7434e-06/3.7434e-06, ratio 0.873/0.873
+  counts.csv, negacyclic, inverse, exponents to 25: at_coordinates holds a set of the smallest arc         1 values,      0 differ  PASS
+      the table's set [0, 2, 76, 122, 199] has the arc 25 with my w = 5685; my first such set [0, 2, 76, 122, 199]
+  counts.csv, negacyclic, inverse, exponents to 26: 15 numbers                                        15 values,      0 differ  PASS
+      mine/table: triples taken as one 1637376/1637376, silent quadruples 2048/2048, pairs in them 12288/12288, sets of five 172061505/172061505, ratios in H 10739345/10739345, patterns of five 1024/1024, smallest arc 25/25 (span 26, margin -1), share 3.7627e-06/3.7627e-06, ratio 0.877/0.877
+  counts.csv, negacyclic, inverse, exponents to 26: at_coordinates holds a set of the smallest arc         1 values,      0 differ  PASS
+      the table's set [0, 2, 76, 122, 199] has the arc 25 with my w = 5685; my first such set [0, 2, 76, 122, 199]
+  counts.csv, negacyclic, inverse, exponents to 27: 15 numbers                                        15 values,      0 differ  PASS
+      mine/table: triples taken as one 1837568/1837568, silent quadruples 2560/2560, pairs in them 15360/15360, sets of five 172061505/172061505, ratios in H 10739345/10739345, patterns of five 1536/1536, smallest arc 25/25 (span 27, margin -2), share 3.7863e-06/3.7863e-06, ratio 0.883/0.883
+  counts.csv, negacyclic, inverse, exponents to 27: at_coordinates holds a set of the smallest arc         1 values,      0 differ  PASS
+      the table's set [0, 2, 76, 122, 199] has the arc 25 with my w = 5685; my first such set [0, 2, 76, 122, 199]
+  counts.csv, ML-KEM, each half, inverse: 15 numbers                                                  15 values,      0 differ  PASS
+      mine/table: triples taken as one 375040/375040, silent quadruples 0/0, pairs in them 0/0, sets of five 10334625/10334625, ratios in H 657795/657795, patterns of five 0/0, smallest arc 32/32 (span 21, margin 11), share 1.2897e-05/1.2897e-05, ratio 1.143/1.143
+  counts.csv, ML-KEM, each half, inverse: at_coordinates holds a set of the smallest arc               1 values,      0 differ  PASS
+      the table's set [0, 1, 17, 73, 122] has the arc 32 with my w = 289; my first such set [0, 1, 17, 73, 122]
+  counts.csv, ML-DSA, inverse: 15 numbers                                                             15 values,      0 differ  PASS
+      mine/table: triples taken as one 0/0, silent quadruples 0/0, pairs in them 0/0, sets of five 172061505/172061505, ratios in H 10777470/10777470, patterns of five 0/0, smallest arc 30841/30841 (span 44, margin 30797), share 0.0000e+00/0.0000e+00, ratio 0.000/0.000
+  counts.csv, ML-DSA, inverse: at_coordinates holds a set of the smallest arc                          1 values,      0 differ  PASS
+      the table's set [0, 35, 95, 148, 206] has the arc 30841 with my w = 3073009; my first such set [0, 35, 95, 148, 206]
+  counts.csv, stage of 8 points: 15 numbers                                                           15 values,      0 differ  PASS
+      mine/table: triples taken as one 0/0, silent quadruples 0/0, pairs in them 0/0, sets of five 35/35, ratios in H 5/5, patterns of five 0/0, smallest arc 983/983 (span 24, margin 959), share 0.0000e+00/0.0000e+00, ratio 0.000/0.000
+  counts.csv, stage of 8 points: at_coordinates holds a set of the smallest arc                        1 values,      0 differ  PASS
+      the table's set [0, 1, 2, 3, 4] has the arc 983 with my w = 1213; my first such set [0, 1, 2, 3, 4]
+  counts.csv, stage of 16 points: 15 numbers                                                          15 values,      0 differ  PASS
+      mine/table: triples taken as one 416/416, silent quadruples 0/0, pairs in them 0/0, sets of five 1365/1365, ratios in H 60/60, patterns of five 0/0, smallest arc 764/764 (span 24, margin 740), share 5.9429e-06/5.9429e-06, ratio 26.963/26.963
+  counts.csv, stage of 16 points: at_coordinates holds a set of the smallest arc                       1 values,      0 differ  PASS
+      the table's set [0, 1, 3, 9, 12] has the arc 764 with my w = 7154; my first such set [0, 1, 3, 9, 12]
+  counts.csv, stage of 32 points: 15 numbers                                                          15 values,      0 differ  PASS
+      mine/table: triples taken as one 960/960, silent quadruples 0/0, pairs in them 0/0, sets of five 31465/31465, ratios in H 1980/1980, patterns of five 0/0, smallest arc 316/316 (span 24, margin 292), share 1.5484e-06/1.5484e-06, ratio 3.149/3.149
+  counts.csv, stage of 32 points: at_coordinates holds a set of the smallest arc                       1 values,      0 differ  PASS
+      the table's set [0, 2, 5, 17, 25] has the arc 316 with my w = 6315; my first such set [0, 2, 5, 17, 25]
+  counts.csv, stage of 64 points: 15 numbers                                                          15 values,      0 differ  PASS
+      mine/table: triples taken as one 7424/7424, silent quadruples 0/0, pairs in them 0/0, sets of five 595665/595665, ratios in H 37375/37375, patterns of five 0/0, smallest arc 136/136 (span 24, margin 112), share 1.4255e-06/1.4255e-06, ratio 1.378/1.378
+  counts.csv, stage of 64 points: at_coordinates holds a set of the smallest arc                       1 values,      0 differ  PASS
+      the table's set [0, 3, 16, 35, 43] has the arc 136 with my w = 2645; my first such set [0, 3, 16, 35, 43]
+  counts.csv, stage of 128 points: 15 numbers                                                         15 values,      0 differ  PASS
+      mine/table: triples taken as one 87808/87808, silent quadruples 2816/2816, pairs in them 16896/16896, sets of five 10334625/10334625, ratios in H 646105/646105, patterns of five 0/0, smallest arc 26/26 (span 24, margin 2), share 2.0577e-06/2.0577e-06, ratio 0.971/0.971
+  counts.csv, stage of 128 points: at_coordinates holds a set of the smallest arc                      1 values,      0 differ  PASS
+      the table's set [0, 12, 64, 91, 111] has the arc 26 with my w = 5258; my first such set [0, 12, 64, 91, 111]
+  counts.csv, cyclic, q = 769: 15 numbers                                                             15 values,      0 differ  PASS
+      mine/table: triples taken as one 59366400/59366400, silent quadruples 3474176/3474176, pairs in them 20845056/20845056, sets of five 172061505/172061505, ratios in H 10755105/10755105, patterns of five 3608576/3608576, smallest arc 1/1 (span 17, margin -16), share 4.6044e-04/4.6044e-04, ratio 1.073/1.073
+  counts.csv, cyclic, q = 769: at_coordinates holds a set of the smallest arc                          1 values,      0 differ  PASS
+      the table's set [0, 1, 111, 137, 155] has the arc 1 with my w = 343; my first such set [0, 1, 111, 137, 155]
+  counts.csv, cyclic, q = 3329: 15 numbers                                                            15 values,      0 differ  PASS
+      mine/table: triples taken as one 5158400/5158400, silent quadruples 97024/97024, pairs in them 582144/582144, sets of five 172061505/172061505, ratios in H 10762785/10762785, patterns of five 23552/23552, smallest arc 3/3 (span 21, margin -18), share 2.1913e-05/2.1913e-05, ratio 0.959/0.959
+  counts.csv, cyclic, q = 3329: at_coordinates holds a set of the smallest arc                         1 values,      0 differ  PASS
+      the table's set [0, 11, 97, 150, 207] has the arc 3 with my w = 3061; my first such set [0, 11, 97, 150, 207]
+  counts.csv, cyclic, q = 10753: 15 numbers                                                           15 values,      0 differ  PASS
+      mine/table: triples taken as one 1104896/1104896, silent quadruples 28672/28672, pairs in them 172032/172032, sets of five 172061505/172061505, ratios in H 148785/148785, patterns of five 10240/10240, smallest arc 16/16 (span 25, margin -9), share 2.8435e-06/2.8435e-06, ratio 1.299/1.299
+  counts.csv, cyclic, q = 10753: at_coordinates holds a set of the smallest arc                        1 values,      0 differ  PASS
+      the table's set [0, 8, 168, 199, 210] has the arc 16 with my w = 339; my first such set [0, 8, 168, 199, 210]
+  counts.csv, cyclic, q = 12289: 15 numbers                                                           15 values,      0 differ  PASS
+      mine/table: triples taken as one 516608/516608, silent quadruples 2560/2560, pairs in them 15360/15360, sets of five 172061505/172061505, ratios in H 10756670/10756670, patterns of five 0/0, smallest arc 26/26 (span 25, margin 1), share 1.3295e-06/1.3295e-06, ratio 0.793/0.793
+  counts.csv, cyclic, q = 12289: at_coordinates holds a set of the smallest arc                        1 values,      0 differ  PASS
+      the table's set [0, 8, 20, 176, 195] has the arc 26 with my w = 8340; my first such set [0, 8, 20, 176, 195]
+  counts.csv, cyclic, q = 23041: 15 numbers                                                           15 values,      0 differ  PASS
+      mine/table: triples taken as one 268288/268288, silent quadruples 3584/3584, pairs in them 21504/21504, sets of five 172061505/172061505, ratios in H 35/35, patterns of five 0/0, smallest arc 69/69 (span 28, margin 41), share 4.9757e-07/4.9757e-07, ratio 1.044/1.044
+  counts.csv, cyclic, q = 23041: at_coordinates holds a set of the smallest arc                        1 values,      0 differ  PASS
+      the table's set [0, 11, 64, 143, 177] has the arc 69 with my w = 12864; my first such set [0, 11, 64, 143, 177]
+  first pass (character modulo M) against the exact logarithms of the ratios                    77440225 values,      0 differ  PASS
+      every set it keeps has all four ratios in H (77440225 sets over the checks)
+  patterns of five by trial against the formula 2 (span - L + 1) of the protocol                      22 values,      0 differ  PASS
+      for every check and span (sets with coordinate 0)
+  totals n/4 and n/5 times the sums over the sets with coordinate 0 are whole numbers                 66 values,      0 differ  PASS
+  syndromes of the patterns found: silent quadruples s0 = s1 = s2 = 0, s3 != 0; patterns of five all 0     13104 values,      0 differ  PASS
+  silent quadruples and pairs in them by another route, for the 38 rows but ML-DSA: sorting the syndromes of all pairs with values in A, couples of pairs with the same syndromes = 3 x silent quadruples, pairs counted with their partners = pairs_in_silent_quadruples        76 values,      0 differ  PASS
+      cyclic and negacyclic: 81600000 pairs; couples 119808 (table 3 x 39936), pairs with their partners 239616 (table 239616), distinct 239616
+      ML-KEM, each half: 15735808 pairs; couples 3456 (table 3 x 1152), pairs with their partners 6912 (table 6912), distinct 6912
+      negacyclic, inverse: 81600000 pairs; couples 3072 (table 3 x 1024), pairs with their partners 6144 (table 6144), distinct 6144
+      ML-KEM, each half, inverse: 15735808 pairs; couples 0 (table 3 x 0), pairs with their partners 0 (table 0), distinct 0
+      stage of 8 points: 70000 pairs; couples 0 (table 3 x 0), pairs with their partners 0 (table 0), distinct 0
+      stage of 16 points: 300000 pairs; couples 0 (table 3 x 0), pairs with their partners 0 (table 0), distinct 0
+      stage of 32 points: 1240000 pairs; couples 0 (table 3 x 0), pairs with their partners 0 (table 0), distinct 0
+      stage of 64 points: 5040000 pairs; couples 0 (table 3 x 0), pairs with their partners 0 (table 0), distinct 0
+      stage of 128 points: 20320000 pairs; couples 8448 (table 3 x 2816), pairs with their partners 16896 (table 16896), distinct 16896
+      cyclic, exponents to 25: 88258560 pairs; couples 135936 (table 3 x 45312), pairs with their partners 271872 (table 271872), distinct 271872
+      cyclic, exponents to 26: 95178240 pairs; couples 156672 (table 3 x 52224), pairs with their partners 313344 (table 313344), distinct 313344
+      cyclic, exponents to 27: 102359040 pairs; couples 177408 (table 3 x 59136), pairs with their partners 354816 (table 354816), distinct 354816
+      negacyclic, inverse, exponents to 25: 88258560 pairs; couples 4608 (table 3 x 1536), pairs with their partners 9216 (table 9216), distinct 9216
+      negacyclic, inverse, exponents to 26: 95178240 pairs; couples 6144 (table 3 x 2048), pairs with their partners 12288 (table 12288), distinct 12288
+      negacyclic, inverse, exponents to 27: 102359040 pairs; couples 7680 (table 3 x 2560), pairs with their partners 15360 (table 15360), distinct 15360
+      cyclic, q = 769: 42301440 pairs; couples 10422528 (table 3 x 3474176), pairs with their partners 20845056 (table 20845056), distinct 15426816
+      cyclic, q = 3329: 63191040 pairs; couples 291072 (table 3 x 97024), pairs with their partners 582144 (table 582144), distinct 582144
+      cyclic, q = 7937: 81600000 pairs; couples 122880 (table 3 x 40960), pairs with their partners 245760 (table 245760), distinct 245760
+      cyclic, q = 9473: 88258560 pairs; couples 36864 (table 3 x 12288), pairs with their partners 73728 (table 73728), distinct 73728
+      cyclic, q = 10753: 88258560 pairs; couples 86016 (table 3 x 28672), pairs with their partners 172032 (table 172032), distinct 160256
+      cyclic, q = 11777: 88258560 pairs; couples 106752 (table 3 x 35584), pairs with their partners 213504 (table 213504), distinct 213504
+      cyclic, q = 12289: 88258560 pairs; couples 7680 (table 3 x 2560), pairs with their partners 15360 (table 15360), distinct 15360
+      cyclic, q = 13313: 88258560 pairs; couples 29184 (table 3 x 9728), pairs with their partners 58368 (table 58368), distinct 58368
+      cyclic, q = 14081: 88258560 pairs; couples 18432 (table 3 x 6144), pairs with their partners 36864 (table 36864), distinct 36864
+      cyclic, q = 14593: 88258560 pairs; couples 5376 (table 3 x 1792), pairs with their partners 10752 (table 10752), distinct 10752
+      cyclic, q = 15361: 88258560 pairs; couples 17664 (table 3 x 5888), pairs with their partners 35328 (table 35328), distinct 35328
+      cyclic, q = 17921: 109800960 pairs; couples 1536 (table 3 x 512), pairs with their partners 3072 (table 3072), distinct 3072
+      cyclic, q = 18433: 109800960 pairs; couples 119040 (table 3 x 39680), pairs with their partners 238080 (table 238080), distinct 228608
+      cyclic, q = 19457: 109800960 pairs; couples 30720 (table 3 x 10240), pairs with their partners 61440 (table 61440), distinct 61440
+      cyclic, q = 22273: 109800960 pairs; couples 0 (table 3 x 0), pairs with their partners 0 (table 0), distinct 0
+      cyclic, q = 23041: 109800960 pairs; couples 10752 (table 3 x 3584), pairs with their partners 21504 (table 21504), distinct 21504
+      cyclic, q = 23297: 109800960 pairs; couples 75264 (table 3 x 25088), pairs with their partners 150528 (table 150528), distinct 150528
+      cyclic, q = 25601: 109800960 pairs; couples 32256 (table 3 x 10752), pairs with their partners 64512 (table 64512), distinct 64512
+      cyclic, q = 26113: 109800960 pairs; couples 47616 (table 3 x 15872), pairs with their partners 95232 (table 95232), distinct 95232
+      cyclic, q = 26881: 109800960 pairs; couples 10752 (table 3 x 3584), pairs with their partners 21504 (table 21504), distinct 21504
+      cyclic, q = 30977: 109800960 pairs; couples 10752 (table 3 x 3584), pairs with their partners 21504 (table 21504), distinct 21504
+      cyclic, q = 31489: 109800960 pairs; couples 13824 (table 3 x 4608), pairs with their partners 27648 (table 27648), distinct 27648
+      cyclic, q = 32257: 109800960 pairs; couples 0 (table 3 x 0), pairs with their partners 0 (table 0), distinct 0
+  NOTE: cyclic, q = 769: 15426816 distinct pairs share their syndromes with another, against 20845056 = six per silent quadruple (a pair in several quadruples is counted in each, as the protocol defines)
+  NOTE: cyclic, q = 10753: 160256 distinct pairs share their syndromes with another, against 172032 = six per silent quadruple (a pair in several quadruples is counted in each, as the protocol defines)
+  NOTE: cyclic, q = 18433: 228608 distinct pairs share their syndromes with another, against 238080 = six per silent quadruple (a pair in several quadruples is counted in each, as the protocol defines)
+  moduli left out (h_2 <= 2 span), mine against the log                                                1 values,      0 differ  PASS
+C. G1: three references against E0.1
+  my triples taken as one and silent quadruples (and the totals of triples and quadruples) against limits.csv of E0.1        28 values,      0 differ  PASS
+      cyclic, negacyclic: E0.1 1604608 and 39936, counts.csv 1604608 and 39936, mine 1604608 and 39936
+      ML-KEM, each half: E0.1 313600 and 1152, counts.csv 313600 and 1152, mine 313600 and 1152
+      ML-DSA: E0.1 0 and 0, counts.csv 0 and 0, mine 0 and 0
+      cyclic, inverse: E0.1 1604608 and 39936, counts.csv 1604608 and 39936, mine 1604608 and 39936
+      negacyclic, inverse: E0.1 1288704 and 1024, counts.csv 1288704 and 1024, mine 1288704 and 1024
+      ML-KEM, each half, inverse: E0.1 375040 and 0, counts.csv 375040 and 0, mine 375040 and 0
+      ML-DSA, inverse: E0.1 0 and 0, counts.csv 0 and 0, mine 0 and 0
+  counts.csv against limits.csv of E0.1                                                               14 values,      0 differ  PASS
+D. decoding: every triple at 8 and 16 points, random triples, the patterns of five
+  G4, 8 points: all 7000000 triples with values in A decoded by three references                       2 values,      0 differ  PASS
+      taken as one error: decoded 0, my enumeration 0, table 0
+  G4, 16 points: all 70000000 triples with values in A decoded by three references                     2 values,      0 differ  PASS
+      taken as one error: decoded 416, my enumeration 416, table 416
+  G4 in the log                                                                                        1 values,      0 differ  PASS
+      log: 8 points 0, 16 points 416
+  my 200000 random triples with values in A per check, three references: wrong repairs against 200000 x the exact share        22 values,      0 differ  PASS
+      cyclic and negacyclic: 0 against 0.93 (p = 0.79)
+      cyclic, exponents to 25: 0 against 0.92 (p = 0.79)
+      cyclic, exponents to 26: 2 against 0.92 (p = 0.47)
+      cyclic, exponents to 27: 0 against 0.92 (p = 0.8)
+      ML-KEM, each half: 5 against 2.16 (p = 0.14)
+      ML-DSA: 0 against 0.00 (p = 1)
+      negacyclic, inverse: 0 against 0.75 (p = 0.95)
+      negacyclic, inverse, exponents to 25: 0 against 0.75 (p = 0.95)
+      negacyclic, inverse, exponents to 26: 1 against 0.75 (p = 1)
+      negacyclic, inverse, exponents to 27: 0 against 0.76 (p = 0.94)
+      ML-KEM, each half, inverse: 3 against 2.58 (p = 0.95)
+      ML-DSA, inverse: 0 against 0.00 (p = 1)
+      stage of 8 points: 0 against 0.00 (p = 1)
+      stage of 16 points: 2 against 1.19 (p = 0.67)
+      stage of 32 points: 1 against 0.31 (p = 0.53)
+      stage of 64 points: 1 against 0.29 (p = 0.5)
+      stage of 128 points: 0 against 0.41 (p = 1)
+      cyclic, q = 769: 91 against 92.09 (p = 0.97)
+      cyclic, q = 3329: 3 against 4.38 (p = 0.73)
+      cyclic, q = 10753: 0 against 0.57 (p = 1)
+      cyclic, q = 12289: 0 against 0.27 (p = 1)
+      cyclic, q = 23041: 0 against 0.10 (p = 1)
+  G3: four references (two errors in A) repair none of my random triples where no pattern of five exists (every check I count, forward or not); elsewhere against 200000 x 10 x patterns / triples        22 values,      0 differ  PASS
+      cyclic and negacyclic: 0 against 0.00
+      cyclic, exponents to 25: 0 against 0.00
+      cyclic, exponents to 26: 0 against 0.00 (p = 1)
+      cyclic, exponents to 27: 0 against 0.01 (p = 1)
+      ML-KEM, each half: 0 against 0.00
+      ML-DSA: 0 against 0.00
+      negacyclic, inverse: 0 against 0.00
+      negacyclic, inverse, exponents to 25: 0 against 0.00 (p = 1)
+      negacyclic, inverse, exponents to 26: 0 against 0.00 (p = 1)
+      negacyclic, inverse, exponents to 27: 0 against 0.01 (p = 1)
+      ML-KEM, each half, inverse: 0 against 0.00
+      ML-DSA, inverse: 0 against 0.00
+      stage of 8 points: 0 against 0.00
+      stage of 16 points: 0 against 0.00
+      stage of 32 points: 0 against 0.00
+      stage of 64 points: 0 against 0.00
+      stage of 128 points: 0 against 0.00
+      cyclic, q = 769: 53 against 55.98 (p = 0.76)
+      cyclic, q = 3329: 0 against 0.20 (p = 1)
+      cyclic, q = 10753: 0 against 0.05 (p = 1)
+      cyclic, q = 12289: 0 against 0.00
+      cyclic, q = 23041: 0 against 0.00
+  G3, cyclic, q = 769: every triple of my 70480 patterns of five with coordinate 0, four references    704800 values,      0 differ  PASS
+      all 704800 of 704800 repaired wrongly, at the other two coordinates with the negated values; three references repair 0 of them wrongly
+  G3, cyclic, q = 3329: every triple of my 460 patterns of five with coordinate 0, four references      4600 values,      0 differ  PASS
+      all 4600 of 4600 repaired wrongly, at the other two coordinates with the negated values; three references repair 0 of them wrongly
+  G3, cyclic, q = 10753: every triple of my 200 patterns of five with coordinate 0, four references      2000 values,      0 differ  PASS
+      all 2000 of 2000 repaired wrongly, at the other two coordinates with the negated values; three references repair 0 of them wrongly
+  control.csv: random triples, expected for three references (200 000 x the exact share), expected for four (200 000 x 10 x patterns of five / triples with values in A), built triples (10 where a pattern of five exists) and built wrong (all of them)       155 values,      0 differ  PASS
+  control.csv: its wrong repairs against the exact expectations (two-sided p >= 0.001)                62 values,      0 differ  PASS
+      cyclic and negacyclic (mine): three references 0 against 0.93 (p = 0.79), four 0 against 0.00, built 0 of which wrong 0
+      ML-KEM, each half (mine): three references 4 against 2.16 (p = 0.34), four 0 against 0.00, built 0 of which wrong 0
+      ML-DSA (mine): three references 0 against 0.00 (p = 1), four 0 against 0.00, built 0 of which wrong 0
+      stage of 8 points (mine): three references 0 against 0.00 (p = 1), four 0 against 0.00, built 0 of which wrong 0
+      stage of 16 points (mine): three references 0 against 1.19 (p = 0.61), four 0 against 0.00, built 0 of which wrong 0
+      stage of 32 points (mine): three references 1 against 0.31 (p = 0.53), four 0 against 0.00, built 0 of which wrong 0
+      stage of 64 points (mine): three references 1 against 0.29 (p = 0.5), four 0 against 0.00, built 0 of which wrong 0
+      stage of 128 points (mine): three references 0 against 0.41 (p = 1), four 0 against 0.00, built 0 of which wrong 0
+      cyclic, q = 769 (mine): three references 93 against 92.09 (p = 0.95), four 46 against 55.98, built 10 of which wrong 10
+      cyclic, q = 3329 (mine): three references 4 against 4.38 (p = 1), four 1 against 0.20, built 10 of which wrong 10
+      cyclic, q = 7937 (counts.csv): three references 0 against 0.76 (p = 0.93), four 0 against 0.00, built 0 of which wrong 0
+      cyclic, q = 9473 (counts.csv): three references 0 against 0.66 (p = 1), four 0 against 0.00, built 0 of which wrong 0
+      cyclic, q = 10753 (mine): three references 0 against 0.57 (p = 1), four 0 against 0.05, built 10 of which wrong 10
+      cyclic, q = 11777 (counts.csv): three references 0 against 0.46 (p = 1), four 0 against 0.00, built 0 of which wrong 0
+      cyclic, q = 12289 (mine): three references 0 against 0.27 (p = 1), four 0 against 0.00, built 0 of which wrong 0
+      cyclic, q = 13313 (counts.csv): three references 0 against 0.28 (p = 1), four 0 against 0.00, built 0 of which wrong 0
+      cyclic, q = 14081 (counts.csv): three references 0 against 0.24 (p = 1), four 0 against 0.00, built 0 of which wrong 0
+      cyclic, q = 14593 (counts.csv): three references 0 against 0.22 (p = 1), four 0 against 0.00, built 0 of which wrong 0
+      cyclic, q = 15361 (counts.csv): three references 0 against 0.21 (p = 1), four 0 against 0.00, built 0 of which wrong 0
+      cyclic, q = 17921 (counts.csv): three references 1 against 0.19 (p = 0.35), four 0 against 0.00, built 0 of which wrong 0
+      cyclic, q = 18433 (counts.csv): three references 1 against 0.23 (p = 0.41), four 0 against 0.00, built 0 of which wrong 0
+      cyclic, q = 19457 (counts.csv): three references 0 against 0.12 (p = 1), four 0 against 0.00, built 0 of which wrong 0
+      cyclic, q = 22273 (counts.csv): three references 0 against 0.10 (p = 1), four 0 against 0.00, built 0 of which wrong 0
+      cyclic, q = 23041 (mine): three references 0 against 0.10 (p = 1), four 0 against 0.00, built 0 of which wrong 0
+      cyclic, q = 23297 (counts.csv): three references 1 against 0.13 (p = 0.24), four 0 against 0.00, built 0 of which wrong 0
+      cyclic, q = 25601 (counts.csv): three references 0 against 0.10 (p = 1), four 0 against 0.00, built 0 of which wrong 0
+      cyclic, q = 26113 (counts.csv): three references 0 against 0.09 (p = 1), four 0 against 0.00, built 0 of which wrong 0
+      cyclic, q = 26881 (counts.csv): three references 0 against 0.07 (p = 1), four 0 against 0.00, built 0 of which wrong 0
+      cyclic, q = 30977 (counts.csv): three references 0 against 0.05 (p = 1), four 0 against 0.00, built 0 of which wrong 0
+      cyclic, q = 31489 (counts.csv): three references 0 against 0.07 (p = 1), four 0 against 0.02, built 10 of which wrong 10
+      cyclic, q = 32257 (counts.csv): three references 0 against 0.05 (p = 1), four 0 against 0.00, built 0 of which wrong 0
+  control.csv has one row for every forward check (the transforms of the standards, the stages and the other moduli), in the order of counts.csv        31 values,      0 differ  PASS
+      31 rows; my own random triples also cover the inverses and the wider alphabets (cyclic, exponents to 25, cyclic, exponents to 26, cyclic, exponents to 27, negacyclic, inverse, negacyclic, inverse, exponents to 25, negacyclic, inverse, exponents to 26, negacyclic, inverse, exponents to 27, ML-KEM, each half, inverse, ML-DSA, inverse)
+E. small arrays of E25
+  cases and times of E25 run 20261225_0414 with rows [8, 16, 32, 64], mean K <= 30 and outputs of three or more wrong coefficients: at the instances of E25        45 values,      0 differ  PASS
+      45 cases and times from the records, 45 rows in the table
+  the same cases and times at new instances                                                           45 values,      0 differ  PASS
+  instances: those of E25, and 5 times as many after them                                             90 values,      0 differ  PASS
+  G5: wrong repairs at the instances of E25 against its records, every case and time (records 10, table 10)        45 values,      0 differ  PASS
+      ('B', 'two-point, per line', 'hermes1', 16, '1 year'): records 2, table 2
+      ('B', 'two-point, per line', 'hermes2', 32, '0'): records 1, table 1
+      ('B', 'two-point, per line', 'hermes2', 32, '30 days'): records 1, table 1
+      ('B', 'two-point, per line', 'pcmlike', 16, '30 days'): records 1, table 1
+      ('B', 'two-point, population', 'hermes1', 8, '30 days'): records 1, table 1
+      ('B', 'two-point, population', 'hermes1', 8, '1 year'): records 1, table 1
+      ('B', 'two-point, population', 'hermes2', 16, '1 day'): records 1, table 1
+      ('B', 'two-point, population', 'pcmlike', 32, '0'): records 1, table 1
+      ('C', 'two-point, population', 'pcmlike', 16, '1 h'): records 1, table 1
+  mean K and outputs with three, four, five or more wrong coefficients against the records of E25       180 values,      0 differ  PASS
+  expected_uniform: (n - 3)/(q - 1)^2 per output of three wrong coefficients, n (q - 1)/q^3 per output of four or more        90 values,      0 differ  PASS
+  expected_triples_exact: outputs of three wrong with values in A x my exact share of the stage        90 values,      0 differ  PASS
+  positions_<class> and rows_<class>: multiples of 1/20 that sum to expected_positions and expected_rows, every row       360 values,      0 differ  PASS
+  the root of the transform of E25 (smallest base) against the module of E25                           1 values,      0 differ  PASS
+  my simulation of 28 cases and times at the instances of E25 and 17 at new instances (my crossbar, decoder and classes)       405 values,      0 differ  PASS
+      B two-point, population hermes1 8 rows 0, E25 instances: mean K, outputs and wrong repairs by class, mine ['8.094', 2783, 69488, 48330, 31736, 0, 0, 0, 0] table ['8.094', 2783, 69488, 48330, 31736, 0, 0, 0, 0]
+      B two-point, population hermes1 8 rows 1 h, E25 instances: mean K, outputs and wrong repairs by class, mine ['9.8', 2046, 68827, 64608, 46425, 0, 0, 0, 0] table ['9.8', 2046, 68827, 64608, 46425, 0, 0, 0, 0]
+      B two-point, population hermes1 8 rows 1 day, E25 instances: mean K, outputs and wrong repairs by class, mine ['13.03', 1301, 55040, 66752, 92525, 0, 0, 0, 0] table ['13.03', 1301, 55040, 66752, 92525, 0, 0, 0, 0]
+      B two-point, population hermes1 8 rows 30 days, E25 instances: mean K, outputs and wrong repairs by class, mine ['18.46', 454, 35279, 58100, 149688, 0, 0, 0, 1] table ['18.46', 454, 35279, 58100, 149688, 0, 0, 0, 1]
+      B two-point, population hermes1 8 rows 1 year, E25 instances: mean K, outputs and wrong repairs by class, mine ['23.58', 256, 17586, 43793, 194075, 0, 0, 0, 1] table ['23.58', 256, 17586, 43793, 194075, 0, 0, 0, 1]
+      B two-point, population hermes1 8 rows 0, new instances: mean K, outputs and wrong repairs by class, mine ['8.161', 15318, 358796, 261721, 148298, 0, 0, 0, 0] table ['8.161', 15318, 358796, 261721, 148298, 0, 0, 0, 0]
+      B two-point, population hermes1 8 rows 1 h, new instances: mean K, outputs and wrong repairs by class, mine ['9.998', 12586, 349702, 314782, 255858, 0, 0, 0, 0] table ['9.998', 12586, 349702, 314782, 255858, 0, 0, 0, 0]
+      B two-point, population hermes1 8 rows 1 day, new instances: mean K, outputs and wrong repairs by class, mine ['13.25', 6887, 294527, 352993, 457375, 0, 1, 0, 0] table ['13.25', 6887, 294527, 352993, 457375, 0, 1, 0, 0]
+      B two-point, population hermes1 8 rows 30 days, new instances: mean K, outputs and wrong repairs by class, mine ['18.51', 2711, 171762, 306645, 765576, 0, 0, 0, 0] table ['18.51', 2711, 171762, 306645, 765576, 0, 0, 0, 0]
+      B two-point, population hermes1 8 rows 1 year, new instances: mean K, outputs and wrong repairs by class, mine ['23.76', 905, 83361, 217689, 988595, 0, 0, 0, 0] table ['23.76', 905, 83361, 217689, 988595, 0, 0, 0, 0]
+      B two-point, population hermes2 16 rows 0, E25 instances: mean K, outputs and wrong repairs by class, mine ['3.791', 15629, 40684, 31367, 20387, 0, 0, 0, 0] table ['3.791', 15629, 40684, 31367, 20387, 0, 0, 0, 0]
+      B two-point, population hermes2 16 rows 1 h, E25 instances: mean K, outputs and wrong repairs by class, mine ['5.599', 13814, 45311, 50025, 57840, 0, 0, 0, 0] table ['5.599', 13814, 45311, 50025, 57840, 0, 0, 0, 0]
+      B two-point, population hermes2 16 rows 1 day, E25 instances: mean K, outputs and wrong repairs by class, mine ['10.32', 4699, 25608, 43637, 163730, 0, 0, 0, 1] table ['10.32', 4699, 25608, 43637, 163730, 0, 0, 0, 1]
+      B two-point, population hermes2 16 rows 30 days, E25 instances: mean K, outputs and wrong repairs by class, mine ['20.85', 278, 2249, 6639, 252176, 0, 0, 0, 0] table ['20.85', 278, 2249, 6639, 252176, 0, 0, 0, 0]
+      B two-point, population hermes2 16 rows 0, new instances: mean K, outputs and wrong repairs by class, mine ['3.814', 71083, 207329, 155366, 98522, 0, 0, 0, 0] table ['3.814', 71083, 207329, 155366, 98522, 0, 0, 0, 0]
+      B two-point, population hermes2 16 rows 1 h, new instances: mean K, outputs and wrong repairs by class, mine ['5.49', 70401, 243318, 246303, 254452, 1, 0, 0, 0] table ['5.49', 70401, 243318, 246303, 254452, 1, 0, 0, 0]
+      B two-point, population hermes2 16 rows 1 day, new instances: mean K, outputs and wrong repairs by class, mine ['10.03', 28466, 141320, 246108, 778431, 0, 0, 0, 0] table ['10.03', 28466, 141320, 246108, 778431, 0, 0, 0, 0]
+      B two-point, population hermes2 16 rows 30 days, new instances: mean K, outputs and wrong repairs by class, mine ['20.32', 1210, 10950, 35712, 1259047, 0, 0, 0, 0] table ['20.32', 1210, 10950, 35712, 1259047, 0, 0, 0, 0]
+      C two-point, population hermes2 8 rows 1 day, E25 instances: mean K, outputs and wrong repairs by class, mine ['0.3381', 191, 613, 0, 0, 0, 0, 0, 0] table ['0.3381', 191, 613, 0, 0, 0, 0, 0, 0]
+      C two-point, population hermes2 8 rows 30 days, E25 instances: mean K, outputs and wrong repairs by class, mine ['0.9205', 1794, 12329, 1379, 338, 0, 0, 0, 0] table ['0.9205', 1794, 12329, 1379, 338, 0, 0, 0, 0]
+      C two-point, population hermes2 8 rows 1 year, E25 instances: mean K, outputs and wrong repairs by class, mine ['1.876', 6753, 60437, 10437, 1597, 0, 0, 0, 0] table ['1.876', 6753, 60437, 10437, 1597, 0, 0, 0, 0]
+      C two-point, population hermes2 8 rows 1 day, new instances: mean K, outputs and wrong repairs by class, mine ['0.3253', 858, 4292, 318, 0, 0, 0, 0, 0] table ['0.3253', 858, 4292, 318, 0, 0, 0, 0, 0]
+      C two-point, population hermes2 8 rows 30 days, new instances: mean K, outputs and wrong repairs by class, mine ['0.9015', 9874, 63708, 6025, 67, 0, 0, 0, 0] table ['0.9015', 9874, 63708, 6025, 67, 0, 0, 0, 0]
+      C two-point, population hermes2 8 rows 1 year, new instances: mean K, outputs and wrong repairs by class, mine ['1.797', 31185, 296205, 52163, 5101, 0, 0, 0, 0] table ['1.797', 31185, 296205, 52163, 5101, 0, 0, 0, 0]
+      B two-point, per line hermes1 16 rows 0, E25 instances: mean K, outputs and wrong repairs by class, mine ['6.043', 18567, 34001, 59930, 102577, 0, 0, 0, 0] table ['6.043', 18567, 34001, 59930, 102577, 0, 0, 0, 0]
+      B two-point, per line hermes1 16 rows 1 h, E25 instances: mean K, outputs and wrong repairs by class, mine ['7.928', 9712, 23308, 50110, 158620, 0, 0, 0, 0] table ['7.928', 9712, 23308, 50110, 158620, 0, 0, 0, 0]
+      B two-point, per line hermes1 16 rows 1 day, E25 instances: mean K, outputs and wrong repairs by class, mine ['11.67', 1957, 6985, 21209, 228521, 0, 0, 0, 0] table ['11.67', 1957, 6985, 21209, 228521, 0, 0, 0, 0]
+      B two-point, per line hermes1 16 rows 30 days, E25 instances: mean K, outputs and wrong repairs by class, mine ['18.49', 51, 431, 2153, 259418, 0, 0, 0, 0] table ['18.49', 51, 431, 2153, 259418, 0, 0, 0, 0]
+      B two-point, per line hermes1 16 rows 1 year, E25 instances: mean K, outputs and wrong repairs by class, mine ['26.26', 0, 21, 133, 261988, 0, 0, 0, 2] table ['26.26', 0, 21, 133, 261988, 0, 0, 0, 2]
+      B two-point, per line hermes1 16 rows 0, new instances: mean K, outputs and wrong repairs by class, mine ['6.272', 88055, 166259, 292135, 540800, 0, 0, 1, 0] table ['6.272', 88055, 166259, 292135, 540800, 0, 0, 1, 0]
+      B two-point, per line hermes1 16 rows 1 h, new instances: mean K, outputs and wrong repairs by class, mine ['8.26', 45035, 107932, 238556, 827084, 0, 0, 0, 0] table ['8.26', 45035, 107932, 238556, 827084, 0, 0, 0, 0]
+      B two-point, per line hermes1 16 rows 1 day, new instances: mean K, outputs and wrong repairs by class, mine ['12.1', 9454, 32753, 99880, 1153645, 0, 0, 0, 0] table ['12.1', 9454, 32753, 99880, 1153645, 0, 0, 0, 0]
+      B two-point, per line hermes1 16 rows 30 days, new instances: mean K, outputs and wrong repairs by class, mine ['19.27', 348, 2112, 9894, 1297901, 0, 0, 0, 1] table ['19.27', 348, 2112, 9894, 1297901, 0, 0, 0, 1]
+      B two-point, per line hermes1 16 rows 1 year, new instances: mean K, outputs and wrong repairs by class, mine ['27.16', 5, 72, 513, 1310124, 0, 0, 0, 0] table ['27.16', 5, 72, 513, 1310124, 0, 0, 0, 0]
+      B two-point, per line hermes2 32 rows 0, E25 instances: mean K, outputs and wrong repairs by class, mine ['2.766', 45908, 12671, 36221, 26796, 0, 0, 1, 0] table ['2.766', 45908, 12671, 36221, 26796, 0, 0, 1, 0]
+      B two-point, per line hermes2 32 rows 1 h, E25 instances: mean K, outputs and wrong repairs by class, mine ['4.433', 39439, 15060, 54868, 91698, 0, 0, 0, 0] table ['4.433', 39439, 15060, 54868, 91698, 0, 0, 0, 0]
+      B two-point, per line hermes2 32 rows 1 day, E25 instances: mean K, outputs and wrong repairs by class, mine ['9.615', 3363, 2635, 13748, 240119, 0, 0, 0, 0] table ['9.615', 3363, 2635, 13748, 240119, 0, 0, 0, 0]
+      B two-point, per line hermes2 32 rows 30 days, E25 instances: mean K, outputs and wrong repairs by class, mine ['23.71', 0, 1, 6, 262137, 0, 0, 0, 1] table ['23.71', 0, 1, 6, 262137, 0, 0, 0, 1]
+      B two-point, per line pcmlike 16 rows 1 day, E25 instances: mean K, outputs and wrong repairs by class, mine ['0.1803', 147, 57, 8, 0, 0, 0, 0, 0] table ['0.1803', 147, 57, 8, 0, 0, 0, 0, 0]
+      B two-point, per line pcmlike 16 rows 30 days, E25 instances: mean K, outputs and wrong repairs by class, mine ['2.365', 24180, 22167, 18966, 7092, 1, 0, 0, 0] table ['2.365', 24180, 22167, 18966, 7092, 1, 0, 0, 0]
+      B two-point, per line pcmlike 16 rows 1 year, E25 instances: mean K, outputs and wrong repairs by class, mine ['8.618', 7394, 18098, 43110, 179079, 0, 0, 0, 0] table ['8.618', 7394, 18098, 43110, 179079, 0, 0, 0, 0]
+      B two-point, population pcmlike 32 rows 0, E25 instances: mean K, outputs and wrong repairs by class, mine ['9.438', 6764, 13518, 33050, 196806, 0, 0, 1, 0] table ['9.438', 6764, 13518, 33050, 196806, 0, 0, 1, 0]
+      C two-point, population pcmlike 16 rows 0, E25 instances: mean K, outputs and wrong repairs by class, mine ['0.1802', 449, 421, 21, 0, 0, 0, 0, 0] table ['0.1802', 449, 421, 21, 0, 0, 0, 0, 0]
+      C two-point, population pcmlike 16 rows 1 h, E25 instances: mean K, outputs and wrong repairs by class, mine ['2.878', 76255, 192132, 117882, 48394, 0, 0, 1, 0] table ['2.878', 76255, 192132, 117882, 48394, 0, 0, 1, 0]
+      C two-point, population pcmlike 16 rows 1 day, E25 instances: mean K, outputs and wrong repairs by class, mine ['16.64', 4885, 35192, 96872, 1421529, 0, 0, 0, 0] table ['16.64', 4885, 35192, 96872, 1421529, 0, 0, 0, 0]
+  my decoder takes no output with two wrong coefficients as one error (distance 4)                     1 values,      0 differ  PASS
+      0 found
+  positions and rows, in total and by class, against my surrogates (rows: the law of the nonzero values of each row over all outputs of the case, time and instances; exact binomial test of the two counts, p >= 0.001)        40 values,      0 differ  PASS
+      B two-point, population hermes2 16 rows 30 days, E25 instances (261342 outputs), positions: all table 0.150 (3 of 20) mine 0.085 (17 of 200), p = 0.54; three_in_A table 0.000 (0 of 20) mine 0.000 (0 of 200), p = 1; three_other table 0.000 (0 of 20) mine 0.000 (0 of 200), p = 1; four table 0.000 (0 of 20) mine 0.005 (1 of 200), p = 1; five_or_more table 0.150 (3 of 20) mine 0.080 (16 of 200), p = 0.49
+      B two-point, population hermes2 16 rows 30 days, E25 instances (261342 outputs), rows: all table 0.100 (2 of 20) mine 0.050 (10 of 200), p = 0.6; three_in_A table 0.000 (0 of 20) mine 0.000 (0 of 200), p = 1; three_other table 0.000 (0 of 20) mine 0.000 (0 of 200), p = 1; four table 0.050 (1 of 20) mine 0.000 (0 of 200), p = 0.18; five_or_more table 0.050 (1 of 20) mine 0.050 (10 of 200), p = 1
+      B two-point, population hermes2 16 rows 30 days, new instances (1306919 outputs), positions: all table 0.450 (9 of 20) mine 0.450 (18 of 40), p = 1; three_in_A table 0.000 (0 of 20) mine 0.000 (0 of 40), p = 1; three_other table 0.000 (0 of 20) mine 0.000 (0 of 40), p = 1; four table 0.000 (0 of 20) mine 0.025 (1 of 40), p = 1; five_or_more table 0.450 (9 of 20) mine 0.425 (17 of 40), p = 1
+      B two-point, population hermes2 16 rows 30 days, new instances (1306919 outputs), rows: all table 0.400 (8 of 20) mine 0.250 (10 of 40), p = 0.45; three_in_A table 0.000 (0 of 20) mine 0.000 (0 of 40), p = 1; three_other table 0.000 (0 of 20) mine 0.000 (0 of 40), p = 1; four table 0.050 (1 of 20) mine 0.000 (0 of 40), p = 0.67; five_or_more table 0.350 (7 of 20) mine 0.250 (10 of 40), p = 0.65
+      B two-point, per line hermes1 16 rows 1 year, E25 instances (262142 outputs), positions: all table 0.050 (1 of 20) mine 0.105 (21 of 200), p = 0.79; three_in_A table 0.000 (0 of 20) mine 0.000 (0 of 200), p = 1; three_other table 0.000 (0 of 20) mine 0.000 (0 of 200), p = 1; four table 0.000 (0 of 20) mine 0.000 (0 of 200), p = 1; five_or_more table 0.050 (1 of 20) mine 0.105 (21 of 200), p = 0.79
+      B two-point, per line hermes1 16 rows 1 year, E25 instances (262142 outputs), rows: all table 0.000 (0 of 20) mine 0.080 (16 of 200), p = 0.44; three_in_A table 0.000 (0 of 20) mine 0.000 (0 of 200), p = 1; three_other table 0.000 (0 of 20) mine 0.000 (0 of 200), p = 1; four table 0.000 (0 of 20) mine 0.000 (0 of 200), p = 1; five_or_more table 0.000 (0 of 20) mine 0.080 (16 of 200), p = 0.44
+      B two-point, per line hermes1 16 rows 1 year, new instances (1310714 outputs), positions: all table 0.450 (9 of 20) mine 0.300 (12 of 40), p = 0.48; three_in_A table 0.000 (0 of 20) mine 0.000 (0 of 40), p = 1; three_other table 0.000 (0 of 20) mine 0.000 (0 of 40), p = 1; four table 0.000 (0 of 20) mine 0.000 (0 of 40), p = 1; five_or_more table 0.450 (9 of 20) mine 0.300 (12 of 40), p = 0.48
+      B two-point, per line hermes1 16 rows 1 year, new instances (1310714 outputs), rows: all table 0.350 (7 of 20) mine 0.375 (15 of 40), p = 1; three_in_A table 0.000 (0 of 20) mine 0.000 (0 of 40), p = 1; three_other table 0.000 (0 of 20) mine 0.025 (1 of 40), p = 1; four table 0.000 (0 of 20) mine 0.000 (0 of 40), p = 1; five_or_more table 0.350 (7 of 20) mine 0.350 (14 of 40), p = 1
+  my simulated wrong repairs at the instances of E25 against its records                              28 values,      0 differ  PASS
+      mine 10, records 10 over the cases and times I simulate; by class (mine) three_in_A 1, three_other 0, four 3, five_or_more 6
+F. small_arrays_total.csv recounted from small_arrays.csv
+  15 rows (instances and size): cases and times, outputs and wrong repairs by class, summed          180 values,      0 differ  PASS
+      E25 8: 15 rows of small_arrays.csv; expected_uniform 0.17 (exact 0.1721), expected_positions 0.20 (exact 0.2000), expected_rows 0.10 (exact 0.1000), chance_uniform 0.0132 (mine 0.0132 at the exact 0.1721; 2 or more), chance_positions 0.0175 (mine 0.0175 at the exact 0.2000; 2 or more), chance_rows 0.00468 (mine 0.00468 at the exact 0.1000; 2 or more), three_in_A_expected_uniform 0.00 (exact 0.0019), three_in_A_expected_exact 0.00 (exact 0.0000), three_in_A_expected_positions 0.00 (exact 0.0000), three_in_A_expected_rows 0.00 (exact 0.0000), chance_three_in_A_exact 1 (mine 1 at the exact 0.0000; 0 or more), other_classes_expected_uniform 0.17 (exact 0.1702), other_classes_expected_positions 0.20 (exact 0.2000), other_classes_expected_rows 0.10 (exact 0.1000), chance_other_classes_uniform 0.0129 (mine 0.0129 at the exact 0.1702; 2 or more), chance_other_classes_positions 0.0175 (mine 0.0175 at the exact 0.2000; 2 or more), chance_other_classes_rows 0.00468 (mine 0.00468 at the exact 0.1000; 2 or more)
+      E25 16: 21 rows of small_arrays.csv; expected_uniform 1.23 (exact 1.2306), expected_positions 2.75 (exact 2.7500), expected_rows 2.15 (exact 2.1500), chance_uniform 0.00857 (mine 0.00857 at the exact 1.2306; 5 or more), chance_positions 0.145 (mine 0.145 at the exact 2.7500; 5 or more), chance_rows 0.0672 (mine 0.0672 at the exact 2.1500; 5 or more), three_in_A_expected_uniform 0.04 (exact 0.0434), three_in_A_expected_exact 1.17 (exact 1.1704), three_in_A_expected_positions 1.10 (exact 1.1000), three_in_A_expected_rows 0.15 (exact 0.1500), chance_three_in_A_exact 0.69 (mine 0.69 at the exact 1.1704; 1 or more), other_classes_expected_uniform 1.19 (exact 1.1872), other_classes_expected_positions 1.65 (exact 1.6500), other_classes_expected_rows 2.00 (exact 2.0000), chance_other_classes_uniform 0.0327 (mine 0.0327 at the exact 1.1872; 4 or more), chance_other_classes_positions 0.0859 (mine 0.0859 at the exact 1.6500; 4 or more), chance_other_classes_rows 0.143 (mine 0.143 at the exact 2.0000; 4 or more)
+      E25 32: 8 rows of small_arrays.csv; expected_uniform 0.76 (exact 0.7584), expected_positions 0.90 (exact 0.9000), expected_rows 0.85 (exact 0.8500), chance_uniform 0.0416 (mine 0.0416 at the exact 0.7584; 3 or more), chance_positions 0.0629 (mine 0.0629 at the exact 0.9000; 3 or more), chance_rows 0.0549 (mine 0.0549 at the exact 0.8500; 3 or more), three_in_A_expected_uniform 0.06 (exact 0.0623), three_in_A_expected_exact 0.20 (exact 0.1963), three_in_A_expected_positions 0.20 (exact 0.2000), three_in_A_expected_rows 0.00 (exact 0.0000), chance_three_in_A_exact 1 (mine 1 at the exact 0.1963; 0 or more), other_classes_expected_uniform 0.70 (exact 0.6960), other_classes_expected_positions 0.70 (exact 0.7000), other_classes_expected_rows 0.85 (exact 0.8500), chance_other_classes_uniform 0.0337 (mine 0.0337 at the exact 0.6960; 3 or more), chance_other_classes_positions 0.0341 (mine 0.0341 at the exact 0.7000; 3 or more), chance_other_classes_rows 0.0549 (mine 0.0549 at the exact 0.8500; 3 or more)
+      E25 64: 1 rows of small_arrays.csv; expected_uniform 0.28 (exact 0.2841), expected_positions 0.30 (exact 0.3000), expected_rows 0.50 (exact 0.5000), chance_uniform 1 (mine 1 at the exact 0.2841; 0 or more), chance_positions 1 (mine 1 at the exact 0.3000; 0 or more), chance_rows 1 (mine 1 at the exact 0.5000; 0 or more), three_in_A_expected_uniform 0.00 (exact 0.0006), three_in_A_expected_exact 0.00 (exact 0.0008), three_in_A_expected_positions 0.00 (exact 0.0000), three_in_A_expected_rows 0.00 (exact 0.0000), chance_three_in_A_exact 1 (mine 1 at the exact 0.0008; 0 or more), other_classes_expected_uniform 0.28 (exact 0.2835), other_classes_expected_positions 0.30 (exact 0.3000), other_classes_expected_rows 0.50 (exact 0.5000), chance_other_classes_uniform 1 (mine 1 at the exact 0.2835; 0 or more), chance_other_classes_positions 1 (mine 1 at the exact 0.3000; 0 or more), chance_other_classes_rows 1 (mine 1 at the exact 0.5000; 0 or more)
+      E25 8 to 64: 45 rows of small_arrays.csv; expected_uniform 2.45 (exact 2.4451), expected_positions 4.15 (exact 4.1500), expected_rows 3.60 (exact 3.6000), chance_uniform 0.000233 (mine 0.000233 at the exact 2.4451; 10 or more), chance_positions 0.0103 (mine 0.0103 at the exact 4.1500; 10 or more), chance_rows 0.00402 (mine 0.00402 at the exact 3.6000; 10 or more), three_in_A_expected_uniform 0.11 (exact 0.1083), three_in_A_expected_exact 1.37 (exact 1.3676), three_in_A_expected_positions 1.30 (exact 1.3000), three_in_A_expected_rows 0.15 (exact 0.1500), chance_three_in_A_exact 0.745 (mine 0.745 at the exact 1.3676; 1 or more), other_classes_expected_uniform 2.34 (exact 2.3369), other_classes_expected_positions 2.85 (exact 2.8500), other_classes_expected_rows 3.45 (exact 3.4500), chance_other_classes_uniform 0.000717 (mine 0.000717 at the exact 2.3369; 9 or more), chance_other_classes_positions 0.00273 (mine 0.00273 at the exact 2.8500; 9 or more), chance_other_classes_rows 0.00906 (mine 0.00906 at the exact 3.4500; 9 or more)
+      new 8: 15 rows of small_arrays.csv; expected_uniform 0.86 (exact 0.8569), expected_positions 1.60 (exact 1.6000), expected_rows 1.10 (exact 1.1000), chance_uniform 0.576 (mine 0.576 at the exact 0.8569; 1 or more), chance_positions 0.798 (mine 0.798 at the exact 1.6000; 1 or more), chance_rows 0.667 (mine 0.667 at the exact 1.1000; 1 or more), three_in_A_expected_uniform 0.01 (exact 0.0097), three_in_A_expected_exact 0.00 (exact 0.0000), three_in_A_expected_positions 0.00 (exact 0.0000), three_in_A_expected_rows 0.00 (exact 0.0000), chance_three_in_A_exact 1 (mine 1 at the exact 0.0000; 0 or more), other_classes_expected_uniform 0.85 (exact 0.8472), other_classes_expected_positions 1.60 (exact 1.6000), other_classes_expected_rows 1.10 (exact 1.1000), chance_other_classes_uniform 0.571 (mine 0.571 at the exact 0.8472; 1 or more), chance_other_classes_positions 0.798 (mine 0.798 at the exact 1.6000; 1 or more), chance_other_classes_rows 0.667 (mine 0.667 at the exact 1.1000; 1 or more)
+      new 16: 21 rows of small_arrays.csv; expected_uniform 6.15 (exact 6.1498), expected_positions 14.30 (exact 14.3000), expected_rows 13.65 (exact 13.6500), chance_uniform 0.00448 (mine 0.00448 at the exact 6.1498; 14 or more), chance_positions 0.567 (mine 0.567 at the exact 14.3000; 14 or more), chance_rows 0.498 (mine 0.498 at the exact 13.6500; 14 or more), three_in_A_expected_uniform 0.21 (exact 0.2108), three_in_A_expected_exact 5.68 (exact 5.6839), three_in_A_expected_positions 4.55 (exact 4.5500), three_in_A_expected_rows 1.70 (exact 1.7000), chance_three_in_A_exact 0.502 (mine 0.502 at the exact 5.6839; 6 or more), other_classes_expected_uniform 5.94 (exact 5.9390), other_classes_expected_positions 9.75 (exact 9.7500), other_classes_expected_rows 11.95 (exact 11.9500), chance_other_classes_uniform 0.248 (mine 0.248 at the exact 5.9390; 8 or more), chance_other_classes_positions 0.756 (mine 0.756 at the exact 9.7500; 8 or more), chance_other_classes_rows 0.908 (mine 0.908 at the exact 11.9500; 8 or more)
+      new 32: 8 rows of small_arrays.csv; expected_uniform 3.79 (exact 3.7909), expected_positions 4.00 (exact 4.0000), expected_rows 4.90 (exact 4.9000), chance_uniform 0.892 (mine 0.892 at the exact 3.7909; 2 or more), chance_positions 0.908 (mine 0.908 at the exact 4.0000; 2 or more), chance_rows 0.956 (mine 0.956 at the exact 4.9000; 2 or more), three_in_A_expected_uniform 0.31 (exact 0.3110), three_in_A_expected_exact 0.98 (exact 0.9793), three_in_A_expected_positions 0.95 (exact 0.9500), three_in_A_expected_rows 0.55 (exact 0.5500), chance_three_in_A_exact 1 (mine 1 at the exact 0.9793; 0 or more), other_classes_expected_uniform 3.48 (exact 3.4800), other_classes_expected_positions 3.05 (exact 3.0500), other_classes_expected_rows 4.35 (exact 4.3500), chance_other_classes_uniform 0.862 (mine 0.862 at the exact 3.4800; 2 or more), chance_other_classes_positions 0.808 (mine 0.808 at the exact 3.0500; 2 or more), chance_other_classes_rows 0.931 (mine 0.931 at the exact 4.3500; 2 or more)
+      new 64: 1 rows of small_arrays.csv; expected_uniform 1.42 (exact 1.4202), expected_positions 1.05 (exact 1.0500), expected_rows 0.95 (exact 0.9500), chance_uniform 0.056 (mine 0.056 at the exact 1.4202; 4 or more), chance_positions 0.0222 (mine 0.0222 at the exact 1.0500; 4 or more), chance_rows 0.0161 (mine 0.0161 at the exact 0.9500; 4 or more), three_in_A_expected_uniform 0.00 (exact 0.0030), three_in_A_expected_exact 0.00 (exact 0.0041), three_in_A_expected_positions 0.00 (exact 0.0000), three_in_A_expected_rows 0.00 (exact 0.0000), chance_three_in_A_exact 1 (mine 1 at the exact 0.0041; 0 or more), other_classes_expected_uniform 1.42 (exact 1.4172), other_classes_expected_positions 1.05 (exact 1.0500), other_classes_expected_rows 0.95 (exact 0.9500), chance_other_classes_uniform 0.0557 (mine 0.0557 at the exact 1.4172; 4 or more), chance_other_classes_positions 0.0222 (mine 0.0222 at the exact 1.0500; 4 or more), chance_other_classes_rows 0.0161 (mine 0.0161 at the exact 0.9500; 4 or more)
+      new 8 to 64: 45 rows of small_arrays.csv; expected_uniform 12.22 (exact 12.2178), expected_positions 20.95 (exact 20.9500), expected_rows 20.60 (exact 20.6000), chance_uniform 0.0139 (mine 0.0139 at the exact 12.2178; 21 or more), chance_positions 0.525 (mine 0.525 at the exact 20.9500; 21 or more), chance_rows 0.494 (mine 0.494 at the exact 20.6000; 21 or more), three_in_A_expected_uniform 0.53 (exact 0.5344), three_in_A_expected_exact 6.67 (exact 6.6673), three_in_A_expected_positions 5.50 (exact 5.5000), three_in_A_expected_rows 2.25 (exact 2.2500), chance_three_in_A_exact 0.655 (mine 0.655 at the exact 6.6673; 6 or more), other_classes_expected_uniform 11.68 (exact 11.6834), other_classes_expected_positions 15.45 (exact 15.4500), other_classes_expected_rows 18.35 (exact 18.3500), chance_other_classes_uniform 0.2 (mine 0.2 at the exact 11.6834; 15 or more), chance_other_classes_positions 0.58 (mine 0.58 at the exact 15.4500; 15 or more), chance_other_classes_rows 0.814 (mine 0.814 at the exact 18.3500; 15 or more)
+      together 8: 30 rows of small_arrays.csv; expected_uniform 1.03 (exact 1.0289), expected_positions 1.80 (exact 1.8000), expected_rows 1.20 (exact 1.2000), chance_uniform 0.0857 (mine 0.0857 at the exact 1.0289; 3 or more), chance_positions 0.269 (mine 0.269 at the exact 1.8000; 3 or more), chance_rows 0.121 (mine 0.121 at the exact 1.2000; 3 or more), three_in_A_expected_uniform 0.01 (exact 0.0116), three_in_A_expected_exact 0.00 (exact 0.0000), three_in_A_expected_positions 0.00 (exact 0.0000), three_in_A_expected_rows 0.00 (exact 0.0000), chance_three_in_A_exact 1 (mine 1 at the exact 0.0000; 0 or more), other_classes_expected_uniform 1.02 (exact 1.0174), other_classes_expected_positions 1.80 (exact 1.8000), other_classes_expected_rows 1.20 (exact 1.2000), chance_other_classes_uniform 0.0835 (mine 0.0835 at the exact 1.0174; 3 or more), chance_other_classes_positions 0.269 (mine 0.269 at the exact 1.8000; 3 or more), chance_other_classes_rows 0.121 (mine 0.121 at the exact 1.2000; 3 or more)
+      together 16: 42 rows of small_arrays.csv; expected_uniform 7.38 (exact 7.3804), expected_positions 17.05 (exact 17.0500), expected_rows 15.80 (exact 15.8000), chance_uniform 0.000249 (mine 0.000249 at the exact 7.3804; 19 or more), chance_positions 0.35 (mine 0.35 at the exact 17.0500; 19 or more), chance_rows 0.241 (mine 0.241 at the exact 15.8000; 19 or more), three_in_A_expected_uniform 0.25 (exact 0.2542), three_in_A_expected_exact 6.85 (exact 6.8543), three_in_A_expected_positions 5.65 (exact 5.6500), three_in_A_expected_rows 1.85 (exact 1.8500), chance_three_in_A_exact 0.528 (mine 0.528 at the exact 6.8543; 7 or more), other_classes_expected_uniform 7.13 (exact 7.1262), other_classes_expected_positions 11.40 (exact 11.4000), other_classes_expected_rows 13.95 (exact 13.9500), chance_other_classes_uniform 0.0593 (mine 0.0593 at the exact 7.1262; 12 or more), chance_other_classes_positions 0.468 (mine 0.468 at the exact 11.4000; 12 or more), chance_other_classes_rows 0.736 (mine 0.736 at the exact 13.9500; 12 or more)
+      together 32: 16 rows of small_arrays.csv; expected_uniform 4.55 (exact 4.5493), expected_positions 4.90 (exact 4.9000), expected_rows 5.75 (exact 5.7500), chance_uniform 0.477 (mine 0.477 at the exact 4.5493; 5 or more), chance_positions 0.542 (mine 0.542 at the exact 4.9000; 5 or more), chance_rows 0.68 (mine 0.68 at the exact 5.7500; 5 or more), three_in_A_expected_uniform 0.37 (exact 0.3733), three_in_A_expected_exact 1.18 (exact 1.1756), three_in_A_expected_positions 1.15 (exact 1.1500), three_in_A_expected_rows 0.55 (exact 0.5500), chance_three_in_A_exact 1 (mine 1 at the exact 1.1756; 0 or more), other_classes_expected_uniform 4.18 (exact 4.1760), other_classes_expected_positions 3.75 (exact 3.7500), other_classes_expected_rows 5.20 (exact 5.2000), chance_other_classes_uniform 0.406 (mine 0.406 at the exact 4.1760; 5 or more), chance_other_classes_positions 0.322 (mine 0.322 at the exact 3.7500; 5 or more), chance_other_classes_rows 0.594 (mine 0.594 at the exact 5.2000; 5 or more)
+      together 64: 2 rows of small_arrays.csv; expected_uniform 1.70 (exact 1.7043), expected_positions 1.35 (exact 1.3500), expected_rows 1.45 (exact 1.4500), chance_uniform 0.0938 (mine 0.0938 at the exact 1.7043; 4 or more), chance_positions 0.0482 (mine 0.0482 at the exact 1.3500; 4 or more), chance_rows 0.0595 (mine 0.0595 at the exact 1.4500; 4 or more), three_in_A_expected_uniform 0.00 (exact 0.0036), three_in_A_expected_exact 0.00 (exact 0.0050), three_in_A_expected_positions 0.00 (exact 0.0000), three_in_A_expected_rows 0.00 (exact 0.0000), chance_three_in_A_exact 1 (mine 1 at the exact 0.0050; 0 or more), other_classes_expected_uniform 1.70 (exact 1.7007), other_classes_expected_positions 1.35 (exact 1.3500), other_classes_expected_rows 1.45 (exact 1.4500), chance_other_classes_uniform 0.0933 (mine 0.0933 at the exact 1.7007; 4 or more), chance_other_classes_positions 0.0482 (mine 0.0482 at the exact 1.3500; 4 or more), chance_other_classes_rows 0.0595 (mine 0.0595 at the exact 1.4500; 4 or more)
+      together 8 to 64: 90 rows of small_arrays.csv; expected_uniform 14.66 (exact 14.6629), expected_positions 25.10 (exact 25.1000), expected_rows 24.20 (exact 24.2000), chance_uniform 0.000134 (mine 0.000134 at the exact 14.6629; 31 or more), chance_positions 0.141 (mine 0.141 at the exact 25.1000; 31 or more), chance_rows 0.103 (mine 0.103 at the exact 24.2000; 31 or more), three_in_A_expected_uniform 0.64 (exact 0.6427), three_in_A_expected_exact 8.03 (exact 8.0349), three_in_A_expected_positions 6.80 (exact 6.8000), three_in_A_expected_rows 2.40 (exact 2.4000), chance_three_in_A_exact 0.691 (mine 0.691 at the exact 8.0349; 7 or more), other_classes_expected_uniform 14.02 (exact 14.0202), other_classes_expected_positions 18.30 (exact 18.3000), other_classes_expected_rows 21.80 (exact 21.8000), chance_other_classes_uniform 0.00948 (mine 0.00948 at the exact 14.0202; 24 or more), chance_other_classes_positions 0.115 (mine 0.115 at the exact 18.3000; 24 or more), chance_other_classes_rows 0.346 (mine 0.346 at the exact 21.8000; 24 or more)
+  the size of the rows over all sizes is labelled by the smallest and the largest (8 to 64)           15 values,      0 differ  PASS
+  the expectations of every row, in total and by class, against my exact sums (to 0.005; or to the rounding of the values of the rows it sums)       150 values,      0 differ  PASS
+  chances of as many wrong repairs or more: Poisson tails at the exact expectations                  105 values,      0 differ  PASS
+  rows of small_arrays_total.csv: every size and all sizes, for the instances of E25, the new ones and both together        15 values,      0 differ  PASS
+  log: the wrong repairs at the instances of E25 equal its records                                     2 values,      0 differ  PASS
+G. the log and the gates
+  log, table counts against counts.csv (every row, word by word)                                      40 values,      0 differ  PASS
+  log, table control against control.csv (every row, word by word)                                    31 values,      0 differ  PASS
+  log, table small_arrays against small_arrays.csv (every row, word by word)                          90 values,      0 differ  PASS
+  log, table small_arrays_total against small_arrays_total.csv (every row, word by word)              15 values,      0 differ  PASS
+  G1_three_references_equal_E0_1: mine, config.json, log                                               3 values,      0 differ  PASS
+      mine PASS, config.json True, log PASS
+  G2_no_pattern_of_five_for_the_standards: mine, config.json, log                                      3 values,      0 differ  PASS
+      mine PASS, config.json True, log PASS
+  G3_control: mine, config.json, log                                                                   3 values,      0 differ  PASS
+      mine PASS, config.json True, log PASS
+  G4_every_triple_decoded: mine, config.json, log                                                      3 values,      0 differ  PASS
+      mine PASS, config.json True, log PASS
+  G5_wrong_repairs_equal_E25: mine, config.json, log                                                   3 values,      0 differ  PASS
+      mine PASS, config.json True, log PASS
+H. numbers stated before the run
+  trial runs: the smallest arcs of the standards, from my enumeration                                  1 values,      0 differ  PASS
+      smallest arcs of 26 (cyclic and negacyclic forward), 25 (negacyclic inverse), 28 and 32 (ML-KEM forward and inverse) and 25 759 and 30 841 (ML-DSA forward and inverse)
+  trial runs: the stages of 8, 16 and 32 points, from my enumeration                                   1 values,      0 differ  PASS
+      416 and 960 triples taken as one error at 16 and 32 points, 27.0 and 3.1 times the share for any values, none at 8
+  trial runs: patterns of five for q = 769 and 3329 with 256 points (my enumeration)                   1 values,      0 differ  PASS
+      mine: [(769, 3608576), (3329, 23552)]
+  Why: the five-coordinate statement of E27 for q = 7681, from my enumeration                          1 values,      0 differ  PASS
+      none of the sets of five coordinates (the 172 061 505 with coordinate 0 stand for all 8 809 549 056) carries five values of A with four zero syndromes, because the smallest arc of their exponents is 26 against the span 24 of A; margin 2
+  Why: the wrong repairs of E25 where events are few, from its records (8 to 64 rows)                  1 values,      0 differ  PASS
+      E25 found 10 wrong repairs against 2.5 expected from n/q^2 where events are few (mine 2.514)
+  records of E25: wrong repairs with a mean K of 30 or less and those of three wrong values in A         1 values,      0 differ  PASS
+      of its 10 wrong repairs where the mean K is 30 or less, one is a triple with values in A: 10 from the records; the class from my simulation of the cases that hold 10 of them
+  records of E25: rows / q^2 per output of three or more wrong coefficients, 8 to 32 rows              1 values,      0 differ  PASS
+      with N/q^2 2.23 (mine 2.2293)
+  positions baseline before the run against the table (8 to 32 rows, instances of E25)                 1 values,      0 differ  PASS
+      before: 3.58 (358 of 100 surrogates); table 3.85 (77 of 20); p = 0.6
+  Definitions and Scope: the exponents of 1-bit cells (2 W - 2) against those of 2-bit cells and the smallest arcs         1 values,      0 differ  PASS
+      1-bit: 7681 24, 8380417 44, 3329 22, 12289 26; arcs of ML-KEM's halves (28, 32), of 12289 26
+  NOTE: a statement before the run that the files of this repository cannot settle (the runs are not in it): Two earlier runs on the same seeds, without the inverse with a wider alphabet and the expectations by class, gave the same counts.
+  NOTE: a statement before the run that the files of this repository cannot settle (the run is not in it): an earlier run of this plan 'gave the four tables of this run byte for byte'
+I. the Record (R4)
+  Record, run: statements against my values                                                            3 values,      0 differ  PASS
+  Record, transforms: statements against my values                                                     9 values,      0 differ  PASS
+  Record, stages: statements against my values                                                         1 values,      0 differ  PASS
+  Record, wider alphabet: statements against my values                                                 3 values,      0 differ  PASS
+  Record, other moduli: statements against my values                                                   3 values,      0 differ  PASS
+  Record, control: statements against my values                                                        5 values,      0 differ  PASS
+  Record, small arrays: statements against my values                                                  12 values,      0 differ  PASS
+  Record: it names the run 20261226_0315                                                               1 values,      0 differ  PASS
+      runs named: ['20261226_0315']
+  Record: the runs it names exist                                                                      1 values,      0 differ  PASS
+      ['20261226_0315']
+  Record: every other number found in a table, the log, config.json, my values or the plan sections       205 values,      0 differ  PASS
+      205 numbers, 200 of them inside the statements above
+  Record: the line on R3 and R4 names this check and its output and says PASS, which every item of sections A to H supports         1 values,      0 differ  PASS
+      the line is found as stated
+116 items, 0 failed
+R3 independent check: PASS
+R4 numbers of the Record: PASS

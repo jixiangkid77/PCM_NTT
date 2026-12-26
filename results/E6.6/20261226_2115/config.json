@@ -1,0 +1,214 @@
+{
+  "config": {
+    "ALLOCATIONS": 4000,
+    "BATCH": 4096,
+    "BY_TIME": [
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "CELL_BITS": 2,
+    "COUNTS": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        12,
+        12
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        14,
+        14
+      ],
+      [
+        15,
+        15
+      ],
+      [
+        16,
+        16
+      ],
+      [
+        17,
+        20
+      ],
+      [
+        21,
+        24
+      ],
+      [
+        25,
+        32
+      ],
+      [
+        33,
+        48
+      ],
+      [
+        49,
+        64
+      ],
+      [
+        65,
+        1000000
+      ]
+    ],
+    "DAC_BITS": 1,
+    "DECISIONS_TO": 16,
+    "E28_CASES": {
+      "7681": 28000,
+      "ML-KEM": 29000,
+      "ML-DSA": 30000
+    },
+    "E28_INSTANCES": {
+      "7681": 64,
+      "ML-KEM": 64,
+      "ML-DSA": 32
+    },
+    "G5_REFERENCES": [
+      1,
+      2
+    ],
+    "INSTANCES_USED": null,
+    "K_MAX": 120,
+    "LEVEL": 0.01,
+    "N": 256,
+    "NULL_REPLICATES": 2000,
+    "NULL_SEED": 661,
+    "POOLED": [
+      [
+        2,
+        16
+      ],
+      [
+        3,
+        16
+      ],
+      [
+        4,
+        16
+      ],
+      [
+        5,
+        16
+      ],
+      [
+        17,
+        1000000
+      ],
+      [
+        2,
+        1000000
+      ],
+      [
+        3,
+        1000000
+      ]
+    ],
+    "Q": 7681,
+    "REFERENCES": 4,
+    "SETS": [
+      [
+        "E6.5",
+        65000,
+        128
+      ],
+      [
+        "E21.1",
+        21100,
+        256
+      ]
+    ],
+    "SMALLEST_EXPECTED": 5,
+    "SMALLEST_LAW": 5,
+    "TAIL": 0.001,
+    "TOLERANCES": [
+      0.1,
+      0.01
+    ]
+  },
+  "files": {
+    "experiments/E6.6/E6_6_config.py": "e9eb4c65a545c4953d099bbeaffa5a8f1b32d3726b15eee4b20e9d620c002419",
+    "experiments/E6.6/E6_6_count_laws.py": "1982ffdbd81c86168506df5d20c3b13fffb9b628b9f6abf4b1215d2db8eb980e",
+    "src/pcm_ntt/__init__.py": "f1feb4aec5f521835a4885c44179528dc4c7195ad34c5f36967c95ef222551f9",
+    "src/pcm_ntt/alphabet.py": "5a33130e2e9d7e16d2a6c3686ec9c77d8c3c6d9d7507e1f032784acc93416359",
+    "src/pcm_ntt/checker.py": "74b0c17d3d81cc1920cc2dc22fb506abd3ede741c05ea703f9cf4f7d7f368010",
+    "src/pcm_ntt/codewords.py": "46df69e3c4b0689cb4074af0f610dfcf28af3e1b3b3f7d0627b74a867bc09464",
+    "src/pcm_ntt/crossbar.py": "5e49c27bb5f09cbd9280da5eccbee043ec37f60588064f337d785e7f5692b154",
+    "src/pcm_ntt/decoders.py": "ecd7297f33ca4c091e153f716c1254c4849d7ad849780b13da82a1f2e6a11afb",
+    "src/pcm_ntt/devices.py": "a881c3c840664a4dd7401da3af423ff5f2a2f1e8735715c69e07c17347882a43",
+    "src/pcm_ntt/events.py": "268eaae394771d8fa5518f4c43dc658fa9bed08295ea03d97a40557b2bcc5227",
+    "src/pcm_ntt/report.py": "5f58d3dbee98012d4c17681bf0a295e22ab99a7633568127253f291cc8180d56",
+    "src/pcm_ntt/runs.py": "d4260d7b72a810e4133a1df661067e569ad499be441e2bce326c20e038912462",
+    "src/pcm_ntt/stats.py": "52e4a4f192afd02a6706e9257f60155945da71691e1917469f0331d5ef14dd06",
+    "src/pcm_ntt/traces.py": "00e32b5fe40da51c542658b5a712135e2503fea5e87045e31b8fce1e16d59a0e",
+    "src/pcm_ntt/transform.py": "abd6037de1362183457c0ae8cec2b189bebd1cacc9114786106d2469ea09225c"
+  },
+  "records_of": {
+    "E6.4": "20261224_2200",
+    "E6.5": "20261225_0010",
+    "E21.1": "20261224_2311",
+    "E28": "20261226_0046"
+  },
+  "gates": {
+    "G1_no_zero_sum_from_one_event": true,
+    "G2_law_of_the_decisions_within_10_percent": true,
+    "G3_all_one_pairs_are_1_over_A": true,
+    "G4_law_equals_the_exact_count": true,
+    "G5_pairs_that_a_weighted_reference_misses": true
+  }
+}

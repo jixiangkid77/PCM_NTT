@@ -1,0 +1,126 @@
+E6.6 independent check of 20261226_2115
+A. the run and its files
+PASS  config.json: the runs of the records: 4 values, 0 differ
+PASS  config.json: SHA-256 of the code of the run against the repository: 15 values, 0 differ
+PASS  config.json: numbers of the protocol: 16 values, 0 differ
+PASS  log: names the run and ends with 'done': 'E6.6 run 20261226_2115', 'done'
+PASS  log: its tables equal the csv files: 137 lines, 0 differ
+B. what the records mean: instances simulated again from their seeds
+PASS  E6.5: instances 0 and 77 at all 9 times; K is the number of wrong decisions, the weight the number of wrong outputs, s_r = sum of g_i^-r e_i for r = 0: 73728 transforms, 940542 events (0 outside A), 4294 outputs with two wrong coefficients from two events; differ: K 0, weight 0, syndromes 0
+PASS  E21.1: instances 3 and 200 at all 6 times; K is the number of wrong decisions, the weight the number of wrong outputs, s_r = sum of g_i^-r e_i for r = 0 to 2: 49152 transforms, 840527 events (0 outside A), 2019 outputs with two wrong coefficients from two events; differ: K 0, weight 0, syndromes 0
+PASS  E28 7681: instances 0 and 41 at all 8 times; K is the number of wrong decisions, the weight the number of wrong outputs, s_r = sum of g_i^-r e_i for r = 0 to 3: 32768 transforms, 1834028 events (0 outside A), 1122 outputs with two wrong coefficients from two events; differ: K 0, weight 0, syndromes 0
+PASS  E28 ML-KEM: instances 5 and 63 at all 13 times; K is the number of wrong decisions, the weight the number of wrong outputs, s_r = sum of g_i^-r e_i for r = 0 to 3: 53248 transforms, 1827219 events (0 outside A), 1718 outputs with two wrong coefficients from two events; differ: K 0, weight 0, syndromes 0
+PASS  E28 ML-DSA: instances 1 and 30 at all 5 times; K is the number of wrong decisions, the weight the number of wrong outputs, s_r = sum of g_i^-r e_i for r = 0 to 3: 10240 transforms, 382067 events (0 outside A), 442 outputs with two wrong coefficients from two events; differ: K 0, weight 0, syndromes 0
+C. laws 1 to 4 in the space of the sums
+PASS  laws 1 and 2, one draw added after the other up to the largest K of the records: P(0 | K = 2) = 2.0000e-02 (1/50) and 2.8657e-02 (sum of p(a) p(-a)); q P(0 | K) at K = 16 1.0131 and 1.0773, at K = 129 1.000000 and 1.000000
+PASS  laws 3 and 4 of every instance and time: 0 at K = 1; law 3 at K = 2 is the sum of m(a) m(-a): 2688 instances and times, 1645 with K = 2
+PASS  one decision drawn twice, over all transforms with K = 3: by the decisions and by law 3 less the chance of three different decisions: 204.2743 and 204.2743 zero sums
+PASS  masses of the devices of E6.5 against those in its records: 1152 instances and times, largest difference 2.5e-16
+PASS  instances of E21.1: events in the records over those of the device probabilities, within 2 % from 40 t0 on (gate G2 of E6.5, there for its own instances): 25 t0 1.0017, 40 t0 1.0022, 63 t0 1.0017, 100 t0 1.0005, 160 t0 1.0006, 250 t0 1.0008
+PASS  law 4: the protocol lets a decision that can be wrong by +1 and by -1 level enter as two; here it is one factor 1 + o_up x + o_down y, and that does not matter: sum of p_up p_down over the decisions at most 4.4e-05 per transform
+D. the formulas of the run (characters) against my laws (sums)
+PASS  law 1, K = 2 to 129: 128 values, largest difference 3.4e-18, relative 2.6e-14
+PASS  law 2, K = 2 to 129: 128 values, largest difference 3.5e-18, relative 1.2e-15
+PASS  law 3, K = 2 to 129, at six instances of each set and every time (54 of E6.5, 36 of E21.1): 11520 values, largest difference 3.1e-17, relative 5.2e-14
+PASS  law 4, K = 2 to 16, at the same instances and times, +1 and -1 level of a decision taken as two decisions as in the run: 1350 values, largest difference 6.6e-17, relative 3.5e-13
+PASS  law 4, K = 2 to 16, as in my tables, where they are one decision that is wrong once at most: 1350 values, largest difference 1.4e-08, relative 6.9e-07; this convention is the whole difference
+PASS  laws 3 and 4 and the mass at these places are those of my tables: largest difference of law 4 0.0e+00, of the masses 1.3e-16
+PASS  three draws with one decision twice, at the places with K = 3: the run against 3 sum p_c^2 m(-2 v_c) / (sum p)^2 and against law 3 less the chance of three different decisions: 51 places, values up to 1.6e-03, largest differences 3.9e-18 and 6.4e-18
+PASS  pairs in the same row and slice at different digits among three events, at the places with K = 3: law 3 has them as often as law 4, within 10 %: 51 places, 0.2232 and 0.2326 pairs for three events, ratio 0.960
+PASS  pairs missed with the rows kept, references 0 to 3, at these places and two instances of ML-KEM and of ML-DSA at all times: pair by pair against the run and against my table (sums by weighted value): 504 values from 1.7e-08 to 4.2e-02, largest difference 1.8e-16 and 1.8e-16
+E. zero sums by the number of events
+PASS  by_count: counts, shares and laws: 29 rows, 15 columns (K, transforms, zero_sums, share, share_times_q, law_uniform_mass, law_measured_mass, law_device_mass, zero_sums_of_mass, over_mass, law_device_decisions, zero_sums_of_decisions, over_decisions, right_outputs, miss_rate_of_wrong_outputs), 435 cells, 0 differ
+PASS  by_count: intervals: 29 rows, 8 columns (lo, hi, exact_lo, exact_hi, mass_lo, mass_hi, decisions_lo, decisions_hi), 232 cells, 0 differ
+PASS  by_count: every column is recounted: 23 columns
+PASS  by_count_and_time: counts, shares and laws: 22 rows, 16 columns (time_t0, K, transforms, zero_sums, share, share_times_q, law_uniform_mass, law_measured_mass, law_device_mass, zero_sums_of_mass, over_mass, law_device_decisions, zero_sums_of_decisions, over_decisions, right_outputs, miss_rate_of_wrong_outputs), 352 cells, 0 differ
+PASS  by_count_and_time: intervals: 22 rows, 8 columns (lo, hi, exact_lo, exact_hi, mass_lo, mass_hi, decisions_lo, decisions_hi), 176 cells, 0 differ
+PASS  by_count_and_time: every column is recounted: 24 columns
+PASS  three_events: counts, shares and laws: 1 rows, 6 columns (K, transforms, zero_sums, of_device_mass, of_them_one_decision_twice, of_device_decisions), 6 cells, 0 differ
+PASS  three_events: every column is recounted: 6 columns
+PASS  log: zero sums in the transforms with 17 events or more, for every data set of E21.1 and E28: E21.1, 7681 232 in 2064404; E28, 7681 63 in 518895; E28, ML-KEM 210 in 731900; E28, ML-DSA 0 in 70401
+F. the law of K
+PASS  law_of_counts: counts, shares and laws: 9 rows, 16 columns (time_t0, instances, mean_K, smallest, largest, instances_tested, reject, chi_square_per_df, median_distance, K0_over_poisson, K1_over_poisson, K2_over_poisson, K3_over_poisson, tail_observed, tail_of_poisson, tail_ratio), 144 cells, 0 differ
+PASS  law_of_counts: intervals: 9 rows, 2 columns (tail_lo, tail_hi), 18 cells, 0 differ
+PASS  law_of_counts: every column is recounted: 24 columns, in items of their own: poisson_reject, poisson_reject_most, poisson_lo, poisson_hi, poisson_larger, poisson_distance
+PASS  law_of_counts, poisson_reject: mean number of rejections, inside the central 99.9 % of what 2000 sets give, from my 6000 sets: 25 t0 0.24 (0.19 to 0.31); 32 t0 0.92 (0.79 to 1.02); 40 t0 3.94 (3.67 to 4.13); 50 t0 1.33 (1.19 to 1.46); 63 t0 4.01 (3.76 to 4.23); 80 t0 1.38 (1.22 to 1.48); 100 t0 4.06 (3.82 to 4.29); 160 t0 4.20 (3.89 to 4.35); 250 t0 4.32 (4.03 to 4.49)
+PASS  law_of_counts, poisson_reject_most: largest number of rejections, inside the central 99.9 % of what 2000 sets give, from my 6000 sets: 25 t0 3 (2 to 5); 32 t0 5 (4 to 9); 40 t0 12 (10 to 17); 50 t0 6 (5 to 10); 63 t0 13 (10 to 17); 80 t0 8 (5 to 10); 100 t0 12 (10 to 18); 160 t0 12 (10 to 18); 250 t0 15 (11 to 18)
+PASS  law_of_counts, poisson_lo: lower end of the 99 % range, inside the central 99.9 % of what 2000 sets give, from my 6000 sets: 25 t0 0.425 (0.389 to 0.497); 32 t0 0.685 (0.642 to 0.722); 40 t0 0.871 (0.857 to 0.885); 50 t0 0.844 (0.813 to 0.861); 63 t0 0.928 (0.923 to 0.939); 80 t0 0.911 (0.897 to 0.921); 100 t0 0.953 (0.949 to 0.960); 160 t0 0.968 (0.960 to 0.971); 250 t0 0.974 (0.968 to 0.976)
+PASS  law_of_counts, poisson_hi: upper end of the 99 % range, inside the central 99.9 % of what 2000 sets give, from my 6000 sets: 25 t0 1.800 (1.705 to 2.032); 32 t0 1.435 (1.344 to 1.471); 40 t0 1.132 (1.120 to 1.160); 50 t0 1.180 (1.148 to 1.188); 63 t0 1.078 (1.062 to 1.091); 80 t0 1.097 (1.084 to 1.109); 100 t0 1.046 (1.040 to 1.054); 160 t0 1.036 (1.029 to 1.039); 250 t0 1.027 (1.024 to 1.032)
+PASS  law_of_counts, poisson_larger: share of the sets with a chi-square ratio at least as large as the observed one, inside the central 99.9 % of what 2000 sets give, from my 6000 sets: 25 t0 0.0150 (0.008496 to 0.03098); 32 t0 0.0770 (0.05747 to 0.1039); 40 t0 0.1079 (0.08796 to 0.1414); 50 t0 0.1124 (0.09145 to 0.1459); 63 t0 0.0005 (0.0004998 to 0.002499); 80 t0 0.0005 (0.0004998 to 0.002499); 100 t0 0.0005 (0.0004998 to 0.002499); 160 t0 0.0005 (0.0004998 to 0.002499); 250 t0 0.0005 (0.0004998 to 0.002499)
+PASS  law_of_counts, poisson_distance: median distance of the Poisson counts within 2 % of the mean of my sets: 25 t0 0.0001 (0.00005 to 0.00015); 32 t0 0.0010 (0.00094 to 0.00108); 40 t0 0.0032 (0.00309 to 0.00332); 50 t0 0.0079 (0.00767 to 0.00809); 63 t0 0.0127 (0.01243 to 0.01304); 80 t0 0.0178 (0.01740 to 0.01821); 100 t0 0.0218 (0.02128 to 0.02225); 160 t0 0.0302 (0.02952 to 0.03082); 250 t0 0.0378 (0.03700 to 0.03861)
+G. the effect of the law of K, and the onset
+PASS  effect_of_counts: counts, shares and laws: 9 rows, 10 columns (time_t0, transforms_with_events, zero_sums, share, counted_K, poisson_in_each_instance, poisson_in_each_instance_one_mass, one_poisson_for_all, over_counted, over_poisson), 90 cells, 0 differ
+PASS  effect_of_counts: intervals: 9 rows, 6 columns (lo, hi, counted_lo, counted_hi, poisson_lo, poisson_hi), 54 cells, 0 differ
+PASS  effect_of_counts: every column is recounted: 16 columns
+PASS  onset: counts, shares and laws: 9 rows, 10 columns (time_t0, instances, with_a_wrong_output, wrong_share, instance_5_percent, median_instance, instance_95_percent, with_a_miss, misses, wrong_outputs), 90 cells, 0 differ
+PASS  onset: every column is recounted: 10 columns
+H. one check alone
+PASS  the weights g_i^-r and g^j in the order of the outputs are geometric sequences in the natural order: 32 references
+PASS  silent pairs: by differences of places and by ratios in the group of 2 and -1: 32 references, 0 differ
+PASS  silent triples: by two differences of places and one by one: 7681 cyclic, forward, r = 2 270974976 and 270974976; ML-KEM, one half, inverse, r = 1 52483584 and 52483584; ML-KEM, one half, inverse, r = 2 52483584 and 52483584; ML-KEM, one half, inverse, r = 3 52483584 and 52483584; 10 references in all, 0 differ
+PASS  phi: the largest value and 20 random u of every reference by the sum of cosines: largest difference to the transform 3.3e-16
+PASS  single_checks: counts, shares and laws: 32 rows, 21 columns (transform, side, reference, all_one, alphabet, weighted_values, ratios_that_cancel, silent_pairs, pairs, pair_share_times_q, silent_triples, triples, triple_share_times_q, largest_phi, qP_2, qP_3, qP_4, qP_8, K_within_10%, K_within_1%, law_equals_count), 672 cells, 0 differ
+PASS  single_checks: every column is recounted: 21 columns
+PASS  single_checks: transforms, sides and references in the order of the protocol: 32 values, 0 differ
+I. one check alone against the transforms
+PASS  single_against_transforms: counts, shares and laws: 15 rows, 18 columns (source, transform, reference, outputs_with_two, silent, share_times_q, exact_uniform_mass, exact_own_mass, silent_of_own_mass, over_own_mass, exact_own_rows, silent_of_own_rows, over_own_rows, outputs_with_two_from_more_events, silent_of_those, outputs_with_three_or_more, silent_of_them, their_share_times_q), 270 cells, 0 differ
+PASS  single_against_transforms: intervals: 15 rows, 8 columns (lo, hi, exact_lo, exact_hi, mass_lo, mass_hi, rows_lo, rows_hi), 120 cells, 0 differ
+PASS  single_against_transforms: every column is recounted: 26 columns
+PASS  misses_by_instance: counts, shares and laws: 2 rows, 6 columns (law, instances, missed, expected, missed_over_expected, deviance), 12 cells, 0 differ
+PASS  misses_by_instance: intervals: 2 rows, 2 columns (lo, hi), 4 cells, 0 differ
+PASS  misses_by_instance: every column is recounted: 12 columns, in items of their own: deviance_of_allocations, allocations_lo, allocations_hi, allocations_larger
+PASS  no output with two wrong coefficients is missed by both references 1 and 2: 368726 outputs, 0 missed by both
+PASS  misses_by_instance, the columns of the random allocations inside the central 99.9 % of what 4000 give, from 40000 of mine: decisions in two rows, deviance_of_allocations 351.2 (350.1 to 352.1); decisions in two rows, allocations_lo 305.7 (302.8 to 310.4); decisions in two rows, allocations_hi 403.5 (395.7 to 406.1); decisions in two rows, allocations_larger 0.4459 (0.4166 to 0.4706); mass of the device, deviance_of_allocations 392.9 (392.5 to 394.2); mass of the device, allocations_lo 349.0 (346.8 to 353.6); mass of the device, allocations_hi 437.0 (434.4 to 443.8); mass of the device, allocations_larger 0.0002 (0.0002 to 0.0007)
+J. the gates
+PASS  G1: holds for my values, true in config.json and PASS in the log: 1018571 transforms with K = 1, 0 zero sums, 0 right outputs; config.json True, log PASS
+PASS  G2: holds for my values, true in config.json and PASS in the log: simulated over law 4 1.0397 (K = 2), 1.0412 (K = 2-16), 1.0498 (K = 3-16); config.json True, log PASS
+PASS  G3: holds for my values, true in config.json and PASS in the log: 5 references with all weights 1, silent pairs times |A| = pairs in each; config.json True, log PASS
+PASS  G4: holds for my values, true in config.json and PASS in the log: 32 references, largest relative difference 2.8e-15; config.json True, log PASS
+PASS  G5: holds for my values, true in config.json and PASS in the log: references 1 and 2 miss 216, 218.1 of the decisions with their rows, ratio 0.9903 (0.858 to 1.132) over 416 instances; deviance 353.3, 307.0 to 400.8 for 99 % of my allocations; config.json True, log PASS
+PASS  config.json and the log have these five gates and no other
+K. the Record (R4)
+PASS  table of the Record 'K | transforms | zero sums ...': 16 rows, 176 cells, 0 differ
+PASS  table of the Record 'time (t0) | instances tested | mean K ...': 9 rows, 90 cells, 0 differ
+PASS  table of the Record 'time (t0) | simulated | (a) counted K ...': 9 rows, 45 cells, 0 differ
+PASS  table of the Record 'transform | reference | different weighted values ...': 12 rows, 72 cells, 0 differ
+PASS  table of the Record 'transforms | reference | outputs ...': 15 rows, 135 cells, 0 differ
+PASS  table of the Record 'law | missed | expected ...': 2 rows, 12 cells, 0 differ
+PASS  the Record has its six tables: 6 found
+PASS  Record: joined references agree in all 18 columns of single_checks.csv, and every reference is named once: 32 of 32 references, 0 columns differ
+PASS  Record, the run: 0 numbers
+PASS  Record, the table by K: 2 numbers (16, 29)
+PASS  Record, G1: 3 numbers (1018571, 49, 2.791e-2)
+PASS  Record, G2: 4 numbers (1.040, 1.041, 1.050, 90)
+PASS  Record, G2 from four events on: 4 numbers (1.091, 1.038, 1.143, 5)
+PASS  Record, the pairs that can cancel, from E6.5: 8 numbers (1.08, 1.48, 0.995, 1.019, 1.003, 0.984, 1.041, 1.077)
+PASS  Record, law 3 and law 4 at K = 3: 7 numbers (0.991, 0.939, 1.045, 17, 0.858, 204, 1440)
+PASS  Record, the pairs in one row and slice: 0 numbers
+PASS  Record, laws 1 and 2 and the large K: 15 numbers (71, 52, 79, 1.02, 1.24, 0.84, 1.14, 367, 3111356, 0.906, 0.810, 1.001, 0.903, 0.808, 0.998)
+PASS  Record, 17 events or more in E28: 3 numbers (63, 518895, 0.933)
+PASS  Record, K = 2 by time: 6 numbers (2.389e-2, 2.962e-2, 2.223e-2, 2.862e-2, 2.252e-2, 2.867e-2)
+PASS  Record, simulated over law 4 by time: 7 numbers (0.983, 1.065, 0.982, 1.120, 1.295, 1.069, 1.526)
+PASS  Record, the table of the law of K: 1 numbers (2000)
+PASS  Record, up to 50 t0: 1 numbers (0.91)
+PASS  Record, the four times together: 1 numbers (0.004)
+PASS  Record, from 63 t0 on: 5 numbers (1.0115, 0.9995, 0.9905, 0.9949, 1.129)
+PASS  Record, one Poisson K in each instance: 1 numbers (4)
+PASS  Record, one mass for all: 6 numbers (3.5, 2.0, 39, 21, 11, 5)
+PASS  Record, one Poisson K for all: 3 numbers (18, 26, 28)
+PASS  Record, onset at 25 t0: 5 numbers (384, 0.977, 0.244, 5.695, 10)
+PASS  Record, onset at 40 t0: 5 numbers (21.45, 10.46, 51.49, 330, 384)
+PASS  Record, the table of the single checks: 0 numbers
+PASS  Record, the all-one references: 3 numbers (50, 44, 90)
+PASS  Record, the weighted references: 5 numbers (0.48, 1.81, 23040, 365, 1095)
+PASS  Record, the inverse transforms: 0 numbers
+PASS  Record, the table of the pairs: 0 numbers
+PASS  Record, the table of the misses by instance: 1 numbers (416)
+PASS  Record, G5: 5 numbers (218.1, 216, 0.990, 0.858, 1.132)
+PASS  Record, single references: 4 numbers (2, 113, 0.4, 1.1)
+PASS  Record, reference 3: 3 numbers (26, 23.4, 21)
+PASS  Record, the all-one reference: 2 numbers (1.002, 1.080)
+PASS  Record, the power of the weighted references: 1 numbers (216)
+PASS  Record, two wrong coefficients from more events: 4 numbers (53060, 13, 3, 4)
+PASS  Record, three or more wrong coefficients: 9 numbers (0.908, 1.154, 0.940, 1.018, 2.1, 4.1, 479, 6, 104967)
+PASS  Record: every other number traces to a table, the records or the log: 0 left
+PASS  Record: it says that R3 and R4 PASS on every item, which every item above supports: 112 PASS, 0 FAIL before this one
+TOTAL  113 PASS, 0 FAIL

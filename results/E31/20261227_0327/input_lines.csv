@@ -1,0 +1,11 @@
+array,input_line,failures,missed_by_0,missed_by_1,missed_by_2,missed_by_3,three_silent,three_wrong_repair,three_wrong_past_the_input_sum,four_silent,four_wrong_repair,four_wrong_repair_values,four_wrong_past_the_input_sum,four_no_half_turn_silent,four_no_half_turn_wrong_repair,four_no_half_turn_wrong_repair_values,four_no_half_turn_wrong_past_the_input_sum
+"256 rows, 2-bit cells",dead in one slice,1782,0,886,438,886,0,0,0,0,7,350,6,0,0,0,0
+"256 rows, 2-bit cells","dead in several slices, not in all that hold its weights",30334,0,15104,7486,15104,0,0,0,0,134,6700,65,0,0,0,0
+"256 rows, 2-bit cells",dead in all slices that hold its weights,326,262,325,325,325,260,0,0,259,0,0,0,259,0,0,0
+"256 rows, 2-bit cells","open behind a row, in every slice",65280,769,769,769,769,0,253,0,0,261,1935690,4,0,259,1935590,2
+"256 rows, 2-bit cells","open behind a row, in one slice",453833,0,1169,1753,1164,0,3,3,0,10,428,10,0,4,128,4
+"16 rows, 1-bit cells",dead in one slice,187,0,91,51,91,0,0,0,0,0,0,0,0,0,0,0
+"16 rows, 1-bit cells","dead in several slices, not in all that hold its weights",122153,0,56744,24064,56744,0,0,0,0,34,1700,14,0,0,0,0
+"16 rows, 1-bit cells",dead in all slices that hold its weights,4366,270,4365,4365,4365,268,0,0,267,0,0,0,267,0,0,0
+"16 rows, 1-bit cells","open behind a row, in every slice",240,17,17,17,17,0,13,0,0,13,92210,0,0,13,92210,0
+"16 rows, 1-bit cells","open behind a row, in one slice",2640,0,155,223,155,0,0,0,0,0,0,0,0,0,0,0

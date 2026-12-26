@@ -1,0 +1,167 @@
+E31 independent check of 20261227_0327
+(rebuilt in every case: 4 of the 128 instances with 256 rows and 10 of the 256 with 16 rows)
+A. the run
+  config.json: the plan as the protocol states it                                                                 9 values,      0 differ  PASS
+  SHA-256 of the files of the run against the repository                                                         17 values,      0 differ  PASS
+  log: names the run, all 384 instances done, ends with 'done'                                                    1 values,      0 differ  PASS
+  records: names and shapes                                                                                      32 values,      0 differ  PASS
+  records of 256 rows, 2-bit cells: the outcomes add up, no count above what it is a part of                  55552 values,      0 differ  PASS
+  records of 256 rows, 2-bit cells: the dead lines drawn, every instance                                        128 values,      0 differ  PASS
+  records of 256 rows, 2-bit cells: the stuck cells in every case, every instance                               128 values,      0 differ  PASS
+  records of 256 rows, 2-bit cells: inputs that are not 0 on the dead line, every instance                      128 values,      0 differ  PASS
+  records of 256 rows, 2-bit cells: with this line dead alone, these products are wrong                         128 values,      0 differ  PASS
+  records of 16 rows, 1-bit cells: the outcomes add up, no count above what it is a part of                  111104 values,      0 differ  PASS
+  records of 16 rows, 1-bit cells: the dead lines drawn, every instance                                         256 values,      0 differ  PASS
+  records of 16 rows, 1-bit cells: the stuck cells in every case, every instance                                256 values,      0 differ  PASS
+  records of 16 rows, 1-bit cells: inputs that are not 0 on the dead line, every instance                       256 values,      0 differ  PASS
+  records of 16 rows, 1-bit cells: with this line dead alone, these products are wrong                          256 values,      0 differ  PASS
+B. instances rebuilt in every case
+  256 rows, 2-bit cells, instance 0 (dead input line 156): 31 cases, 106 186 349 events, 0 wrong repairs        930 values,      0 differ  PASS
+  256 rows, 2-bit cells, instance 8 (dead input line 93): 31 cases, 105 956 396 events, 1 wrong repairs         930 values,      0 differ  PASS
+  256 rows, 2-bit cells, instance 23 (dead input line 1): 31 cases, 106 043 577 events, 0 wrong repairs         930 values,      0 differ  PASS
+  256 rows, 2-bit cells, instance 127 (dead input line 240): 31 cases, 106 536 074 events, 0 wrong repairs      930 values,      0 differ  PASS
+  256 rows, 2-bit cells, dead input line: what is delivered wrong is W times the input without it             12262 values,      0 differ  PASS
+  16 rows, 1-bit cells, instance 0 (dead input line 13): 31 cases, 1 586 890 events, 0 wrong repairs            930 values,      0 differ  PASS
+  16 rows, 1-bit cells, instance 11 (dead input line 14): 31 cases, 1 482 399 events, 1 wrong repairs           930 values,      0 differ  PASS
+  16 rows, 1-bit cells, instance 7 (dead input line 0): 31 cases, 1 422 292 events, 0 wrong repairs             930 values,      0 differ  PASS
+  16 rows, 1-bit cells, instance 255 (dead input line 8): 31 cases, 1 757 375 events, 0 wrong repairs           930 values,      0 differ  PASS
+  16 rows, 1-bit cells, instance 158 (dead input line 7): 31 cases, 1 884 012 events, 0 wrong repairs           930 values,      0 differ  PASS
+  16 rows, 1-bit cells, instance 4 (dead input line 3): 31 cases, 1 455 558 events, 0 wrong repairs             930 values,      0 differ  PASS
+  16 rows, 1-bit cells, instance 1 (dead input line 11): 31 cases, 1 547 323 events, 0 wrong repairs            930 values,      0 differ  PASS
+  16 rows, 1-bit cells, instance 39 (dead input line 8): 31 cases, 1 624 805 events, 1 wrong repairs            930 values,      0 differ  PASS
+  16 rows, 1-bit cells, instance 2 (dead input line 9): 31 cases, 1 460 886 events, 0 wrong repairs             930 values,      0 differ  PASS
+  16 rows, 1-bit cells, instance 3 (dead input line 13): 31 cases, 1 766 215 events, 0 wrong repairs            930 values,      0 differ  PASS
+  16 rows, 1-bit cells, dead input line: what is delivered wrong is W times the input without it             139211 values,      0 differ  PASS
+C. the network of resistors by other routes
+  256 rows, 2-bit cells, instance 0: 8 outputs a slice from the other side, Kirchhoff's law at every node; 3 slices        4 values,      0 differ  PASS
+      largest difference 1.5e-10, largest sum of the currents at a node 2.2e-10, a cell at the highest level carrying 1
+  16 rows, 1-bit cells, instance 0: 8 outputs a slice from the other side, Kirchhoff's law at every node; all nodes solved at once, every slice        4 values,      0 differ  PASS
+      largest difference 2.5e-11, largest sum of the currents at a node 2.0e-10, a cell at the highest level carrying 1
+D. the failures of an input line
+  input_lines.csv, columns                                                                                       18 values,      0 differ  PASS
+  input_lines.csv, 256 rows, 2-bit cells: 551 555 failures                                                       90 values,      0 differ  PASS
+  input_lines.csv, 16 rows, 1-bit cells: 129 586 failures                                                        90 values,      0 differ  PASS
+  verdicts from the syndromes at given values of the input: one for every failure, all 7680 for some       34493802 values,      0 differ  PASS
+      lines dead in one slice that rule 5 repairs wrongly for some inputs, (line, slice), 256 rows, 2-bit cells: (30, 0), (46, 1), (98, 2), (206, 1), (246, 1), (246, 6), (250, 6)
+      lines dead in one slice that rule 5 repairs wrongly for some inputs, (line, slice), 16 rows, 1-bit cells: none
+E. errors.csv from the records
+  errors.csv, columns                                                                                            52 values,      0 differ  PASS
+  errors.csv: events, their shares and largest level, stuck cells, largest loss                                 372 values,      0 differ  PASS
+  errors.csv: shares, wrong coefficients and misses with their intervals                                       1054 values,      0 differ  PASS
+  errors.csv: what uniform syndromes give, exact limits                                                         372 values,      0 differ  PASS
+  errors.csv: names and counts                                                                                 1426 values,      0 differ  PASS
+F. gates and log
+  G1_no_wrong_product_clean                                                                                       3 values,      0 differ  PASS
+  G2_four_references_never_repair_wrongly                                                                         3 values,      0 differ  PASS
+  G3_no_false_alarm                                                                                               3 values,      0 differ  PASS
+  G4_a_dead_input_line_is_seen_by_its_own_reference_only                                                          3 values,      0 differ  PASS
+  G5_nothing_wrong_passes_references_and_input_sum                                                                3 values,      0 differ  PASS
+  G6_three_references_reject_a_line_dead_in_some_slices                                                           3 values,      0 differ  PASS
+  G7_the_input_sum_sees_what_three_references_pass_of_a_line_lost_in_every_slice                                  3 values,      0 differ  PASS
+  no other gate in config.json or the log                                                                         2 values,      0 differ  PASS
+  log: the table errors as in its csv file                                                                       63 values,      0 differ  PASS
+  log: the table input_lines as in its csv file                                                                  11 values,      0 differ  PASS
+G. the protocol before its Record
+  the protocol states what a rebuild needs                                                                       15 values,      0 differ  PASS
+  the numbers on the first-order formula and on the resistance of a segment                                       2 values,      0 differ  PASS
+  the lines drawn for errors.csv hold none that rule 5 repairs wrongly, as the protocol says                    384 values,      0 differ  PASS
+  the error of a line with an even j, dead in any set of slices, repeats after n/2 outputs                    77364 values,      0 differ  PASS
+  NOTE: what the protocol says of the first run and of the trials is not settled by files of the repository
+H. the Record
+  Record, table of 256 rows, 2-bit cells: every line as my values give it                                        25 values,      0 differ  PASS
+  Record, table of 16 rows, 1-bit cells: every line as my values give it                                         25 values,      0 differ  PASS
+  Record, table of dead lines: every line as my values give it                                                   12 values,      0 differ  PASS
+  Record, table of every failure of one input line: every line as my values give it                              10 values,      0 differ  PASS
+  Record: its tables have these lines and four headers, no other                                                  1 values,      0 differ  PASS
+  Record: - Run `20261227_0327` (03:27 to 06:14 JST, interrupted once and resumed)                                1 values,      0 differ  PASS
+  Record: G1 to G7 PASS.                                                                                          1 values,      0 differ  PASS
+  Record: (`errors.csv`, 131 072 products of 128 instances in every row; the first row is the d...                1 values,      0 differ  PASS
+  Record: (1 048 576 products of 256 instances in every row; `pcmlike` one day after programmin...                1 values,      0 differ  PASS
+  Record: in the 58 cases other than an input line that is dead in every slice 21 076 791 produ...                1 values,      0 differ  PASS
+  Record: Uniform syndromes would give 2.6e-5 silent products with three references, 3.1e-9 wit...                1 values,      0 differ  PASS
+  Record: so the run is too small to see them; it bounds what these errors add to them by the l...                1 values,      0 differ  PASS
+  Record: Three references make 18 wrong repairs against 14.8 of uniform syndromes, and the inp...                1 values,      0 differ  PASS
+  Record: With 256 rows of 2-bit cells 0.8911 at 1e-6 and 0.1480 at 1e-5 stuck cells, 0.5677 at...                1 values,      0 differ  PASS
+  Record: With 16 rows of 1-bit cells the line resistance changes little up to r = 1e-4; at 1e-...                1 values,      0 differ  PASS
+  Record: the calibration of the lines takes back most of it                                                      1 values,      0 differ  PASS
+  Record: 0.9891 with a spread of 2 % and 0.3724 with 5 %; 0.9627 and 0.4775 at 1e-4 and 1e-3 s...                1 values,      0 differ  PASS
+  Record: The line resistance of 0.35 ohm between two cells of 40 kohm (r = 8.75e-6, between tw...                1 values,      0 differ  PASS
+  Record: in the 2-bit array 64 to 70 % of the events of stuck cells are of more than one level...                1 values,      0 differ  PASS
+  Record: In the 1-bit array at most 1.2 % are of two levels, a dead output line apart (91 % of...                1 values,      0 differ  PASS
+  Record: No gate depends on this, and one wrong coefficient of any value is repaired, a dead o...                1 values,      0 differ  PASS
+  Record: where a wrong product has fewer than 3 wrong coefficients on average, s0 misses 3.79 ...                1 values,      0 differ  PASS
+  Record: `delivered wrong` counts what the references return as clean and what they repair to ...                1 values,      0 differ  PASS
+  Record: A dead input line is outside the check, as predicted (G4): the references of the line...                1 values,      0 differ  PASS
+  Record: The sum of the inputs, 255 or 15 additions, catches all of them (G5)                                    1 values,      0 differ  PASS
+  Record: Three references reject every line that is dead in some of the slices (G6), and s0 al...                1 values,      0 differ  PASS
+  Record: A line j >= 3 that is open behind its first row in every slice is repaired to the tra...                1 values,      0 differ  PASS
+  Record: of the 453 833 lines open behind a row in one slice of the 2-bit array three are repa...                1 values,      0 differ  PASS
+  Record: rule 5 takes 7 of the 1782 lines and slices of the 2-bit array, each for 50 of the 76...                1 values,      0 differ  PASS
+  Record: Without these pairs (a rejection when s1 = s3 = 0) rule 5 repairs no line that is dea...                1 values,      0 differ  PASS
+  Record: Of the lines open behind a row four references repair 261 and 10 wrongly in the 2-bit...                1 values,      0 differ  PASS
+  Record: Two dead input lines j, k >= 3 (>= 4 with four references) pass the references and th...                1 values,      0 differ  PASS
+      my own rebuilds: at r = 8.75e-6 four references deliver 0.0000 of the products of instance 0 with 256 rows right (1.0000 without the resistance), 1.0000 of instances 0 to 7 with 16 rows (1.0000);
+      at r = 1e-3 0.0918 of the products of these eight are wrong, 1.0000 if the lines are not fitted again, 0.0676 without the resistance
+  Record: every number outside these lines and sentences is one of the plan                                       6 values,      0 differ  PASS
+      6 numbers: ['256', '2', '16', '1', '1', '7680']
+I. planted errors, in copies
+  planted: records: a repair of the four references as rejected, the sums unchanged                               1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section B
+  planted: records: an event moved to another instance                                                            1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section B
+  planted: records: a rejected product of one instance as silent                                                  1 values,      0 differ  PASS
+      10 items fail that did not, or with other differences, in section B, E, F, H
+  planted: records: a wrong product that passes the input sum with four references                                1 values,      0 differ  PASS
+      5 items fail that did not, or with other differences, in section B, E, F, H
+  planted: records: another dead input line in one instance                                                       1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section A
+  planted: records: a stuck cell more in one instance                                                             1 values,      0 differ  PASS
+      3 items fail that did not, or with other differences, in section A, B, E
+  planted: input_lines.csv: one line dead in one slice less that rule 5 repairs wrongly                           1 values,      0 differ  PASS
+      2 items fail that did not, or with other differences, in section D, F
+  planted: input_lines.csv: one line open in one slice more                                                       1 values,      0 differ  PASS
+      2 items fail that did not, or with other differences, in section D, F
+  planted: errors.csv: last figure of a bootstrap limit                                                           1 values,      0 differ  PASS
+      2 items fail that did not, or with other differences, in section E, F
+  planted: errors.csv: last figure of an exact limit                                                              1 values,      0 differ  PASS
+      2 items fail that did not, or with other differences, in section E, F
+  planted: errors.csv: last figure of the largest loss of a cell                                                  1 values,      0 differ  PASS
+      2 items fail that did not, or with other differences, in section E, F
+  planted: errors.csv: last figure of the wrong repairs of uniform syndromes                                      1 values,      0 differ  PASS
+      2 items fail that did not, or with other differences, in section E, F
+  planted: config.json: another size of the stuck cells                                                           1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section A
+  planted: log: G6 as FAIL                                                                                        1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section F
+  planted: Record: a count of the table of 256 rows                                                               1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section H
+  planted: Record: an interval of the table of 16 rows                                                            1 values,      0 differ  PASS
+      2 items fail that did not, or with other differences, in section H
+  planted: Record: a count of the table of the dead lines                                                         1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section H
+  planted: Record: a count of the table of every failure                                                          1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section H
+  planted: Record: the wrong products in the sentence on G1                                                       1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section H
+  planted: Record: a share of right products                                                                      1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section H
+  planted: Record: the pairs given up with 256 outputs                                                            1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section H
+  planted: Record: the lines open behind their first row                                                          1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section H
+  planted: Record: the wrong repairs of uniform syndromes                                                         1 values,      0 differ  PASS
+      1 items fail that did not, or with other differences, in section H
+  planted: the driver of an input line at its far end                                                             1 values,      0 differ  PASS
+      7 entries of instance 0 differ: line resistance 0.001, events: 0 against 147; line resistance 0.001, wrong: 0 against 146
+  planted: the stuck cells in the fit of their line                                                               1 values,      0 differ  PASS
+      3 entries of instance 0 differ: stuck cells 0.01, events: 379873 against 391955; stuck cells 0.01, weight: 33260 against 33424
+  planted: the offset in place of the gain for the line whose cells are all on                                    1 values,      0 differ  PASS
+      2 entries of instance 1 differ: converter offset 0.2, events: 217985 against 218019; converter offset 0.2, weight: 44546 against 44580
+  planted: a converter without a range                                                                            1 values,      0 differ  PASS
+      2 entries of instance 1 differ: converter offset 0.2, events: 271268 against 218019; converter offset 0.2, weight: 48570 against 44580
+  planted: four references that accept two errors of any value                                                    1 values,      0 differ  PASS
+      1 entries of instance 0 differ: noise of every read 0.1, four: [402, 2287, 1407, 0, 0, 0] against [402, 2084, 1610, 0, 0, 0]
+  planted: one weight of the fourth reference off by one                                                          1 values,      0 differ  PASS
+      1 entries of instance 0 differ: none, four: [0, 0, 659, 0, 0, 3437] against [3437, 659, 0, 0, 0, 0]
+  Record: the line on R3 and R4 says PASS on every item, as every other item of this check does                   1 values,      0 differ  PASS
+TOTAL  118 PASS, 0 FAIL

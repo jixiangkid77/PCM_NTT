@@ -15,3 +15,9 @@ SHA-256 of the liberty files: `ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125c
 The netlists of `synth/E5.1/out/`, `synth/E21.1/out/`, `synth/E26/out/`, `synth/E26.1/out/` and `synth/E26.2/out/` are those of yosys 0.33 and are reproduced by it byte for byte, except the first line, naming the version, which the scripts leave out; other versions map differently (E22). E22 needs a version with the pass `clockgate`; the reports of `synth/E22/out/` are those of yosys 0.68.
 
 The simulations of E26.1 and E26.2 with the delays of the cells use the timing models of `synth/cells/sky130_fd_sc_hd.v` (Icarus Verilog with `-gspecify`), which the script copies to `build/<experiment>/` without their timing checks.
+
+The programs of E26, E26.1 and E26.2 write the library that yosys maps to, without the cells that E26 leaves out, to `build/E26/`. The independent checks of E26.1 and E26.2 read it; without a run of these programs it is written by
+
+```
+python -c "import sys; sys.path[:0] = ['src', 'experiments/E26']; import E26_hardware as H; H.mapping_library()"
+```

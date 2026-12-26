@@ -1,0 +1,97 @@
+Startpoint: rd_index[2] (input port clocked by clk)
+Endpoint: rd_data[11] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ input external delay
+   0.0137    0.0137 ^ rd_index[2] (in)
+   0.2119    0.2256 ^ _03692_/X (sky130_fd_sc_hd__buf_1)
+   0.2487    0.4743 ^ _03693_/X (sky130_fd_sc_hd__buf_1)
+   0.2580    0.7324 ^ _03694_/X (sky130_fd_sc_hd__buf_1)
+   0.9079    1.6402 ^ _04085_/Y (sky130_fd_sc_hd__nor4b_1)
+   0.2728    1.9130 ^ _04086_/X (sky130_fd_sc_hd__buf_1)
+   0.0969    2.0099 v _05578_/Y (sky130_fd_sc_hd__nand3_1)
+   0.0905    2.1004 ^ _05579_/Y (sky130_fd_sc_hd__nand4_1)
+   0.0460    2.1464 v _05585_/Y (sky130_fd_sc_hd__nor4_1)
+   0.1342    2.2806 v _05649_/X (sky130_fd_sc_hd__and4_1)
+   0.0725    2.3532 ^ _05692_/Y (sky130_fd_sc_hd__nand4_1)
+   0.1606    2.5138 ^ _05693_/X (sky130_fd_sc_hd__o22a_1)
+   0.0840    2.5978 v _06833_/Y (sky130_fd_sc_hd__nor2_1)
+   0.2229    2.8207 ^ _06855_/X (sky130_fd_sc_hd__xor2_1)
+   0.1244    2.9451 v _06862_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.3909    3.3361 v _06869_/X (sky130_fd_sc_hd__maj3_1)
+   0.3919    3.7280 v _06876_/X (sky130_fd_sc_hd__maj3_1)
+   0.3919    4.1199 v _06882_/X (sky130_fd_sc_hd__maj3_1)
+   0.3919    4.5118 v _06889_/X (sky130_fd_sc_hd__maj3_1)
+   0.3919    4.9037 v _06895_/X (sky130_fd_sc_hd__maj3_1)
+   0.3919    5.2956 v _06906_/X (sky130_fd_sc_hd__maj3_1)
+   0.4060    5.7016 v _06912_/X (sky130_fd_sc_hd__maj3_1)
+   0.3747    6.0763 v _06919_/X (sky130_fd_sc_hd__maj3_1)
+   0.1282    6.2046 v _06921_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.3336    6.5381 ^ _06924_/Y (sky130_fd_sc_hd__mux2i_1)
+   0.0000    6.5381 ^ rd_data[11] (out)
+             6.5381   data arrival time
+
+  10.0000   10.0000   clock clk (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+   0.0000   10.0000   output external delay
+            10.0000   data required time
+-------------------------------------------------------------
+            10.0000   data required time
+            -6.5381   data arrival time
+-------------------------------------------------------------
+             3.4619   slack (MET)
+
+
+Startpoint: fix_index[0] (input port clocked by clk)
+Endpoint: _10269_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ input external delay
+   0.0122    0.0122 ^ fix_index[0] (in)
+   0.0000    0.0122 ^ _10269_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.0122   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _10269_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.0325   -0.0325   library hold time
+            -0.0325   data required time
+-------------------------------------------------------------
+            -0.0325   data required time
+            -0.0122   data arrival time
+-------------------------------------------------------------
+             0.0448   slack (MET)
+
+
+worst slack max 3.4619
+worst slack min 0.0448
+Net clk
+ Pin capacitance: 0.01543-0.01666
+ Wire capacitance: 0.00000
+ Total capacitance: 0.01543-0.01666
+ Number of drivers: 1
+ Number of loads: 5
+ Number of pins: 6
+
+Driver pins
+ clk input port
+
+Load pins
+ _10311_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ _10312_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00171-0.00188
+ u_cg0.u_icg/CLK input (sky130_fd_sc_hd__dlclkp_1) 0.00400-0.00430
+ u_cg1.u_icg/CLK input (sky130_fd_sc_hd__dlclkp_1) 0.00400-0.00430
+ u_cgw.u_icg/CLK input (sky130_fd_sc_hd__dlclkp_1) 0.00400-0.00430
+

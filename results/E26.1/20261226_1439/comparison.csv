@@ -1,0 +1,47 @@
+design,simulation,input_delay_ns,window,energy_per_transform_nJ,array_nJ,share_of_array,share_of_digital_transform
+checker3,zero delay,1.0,"no error, slow",3.7019,222.28,0.0167,0.0576
+checker3,cell delays,0.35,"no error, slow",6.8517,222.28,0.0308,0.0865
+checker3,cell delays,0.1,"no error, slow",7.5393,222.28,0.0339,
+checker3,cell delays,0.7,"no error, slow",7.1279,222.28,0.0321,
+checker3,zero delay,1.0,"no error, fast",3.6315,222.28,0.0163,0.0565
+checker3,cell delays,0.35,"no error, fast",6.7817,222.28,0.0305,0.0856
+checker3,zero delay,1.0,"one wrong coefficient, slow",7.5128,222.28,0.0338,0.1170
+checker3,cell delays,0.35,"one wrong coefficient, slow",10.9628,222.28,0.0493,0.1384
+checker3,zero delay,1.0,"one wrong coefficient, fast",7.4391,222.28,0.0335,0.1158
+checker3,cell delays,0.35,"one wrong coefficient, fast",10.8883,222.28,0.0490,0.1375
+checker3,zero delay,1.0,"a pair that cancels in s0, slow",3.6918,222.28,0.0166,0.0575
+checker3,cell delays,0.35,"a pair that cancels in s0, slow",6.8357,222.28,0.0308,0.0863
+checker3,zero delay,1.0,"a pair that does not cancel, slow",3.7856,222.28,0.0170,0.0589
+checker3,cell delays,0.35,"a pair that does not cancel, slow",6.934,222.28,0.0312,0.0876
+checker3,zero delay,1.0,"three wrong coefficients, values in A, slow",3.7886,222.28,0.0170,0.0590
+checker3,cell delays,0.35,"three wrong coefficients, values in A, slow",6.9669,222.28,0.0313,0.0880
+checker4,zero delay,1.0,"no error, slow",5.1368,222.28,0.0231,0.0800
+checker4,cell delays,0.35,"no error, slow",9.9593,222.28,0.0448,0.1258
+checker4,cell delays,0.1,"no error, slow",10.9639,222.28,0.0493,
+checker4,cell delays,0.7,"no error, slow",10.5243,222.28,0.0473,
+checker4,zero delay,1.0,"no error, fast",5.0661,222.28,0.0228,0.0789
+checker4,cell delays,0.35,"no error, fast",9.8917,222.28,0.0445,0.1249
+checker4,zero delay,1.0,"one wrong coefficient, slow",12.9247,222.28,0.0581,0.2012
+checker4,cell delays,0.35,"one wrong coefficient, slow",18.0302,222.28,0.0811,0.2277
+checker4,zero delay,1.0,"one wrong coefficient, fast",12.8472,222.28,0.0578,0.2000
+checker4,cell delays,0.35,"one wrong coefficient, fast",17.9569,222.28,0.0808,0.2268
+checker4,zero delay,1.0,"a pair that cancels in s0, slow",24.4694,222.28,0.1101,0.3810
+checker4,cell delays,0.35,"a pair that cancels in s0, slow",31.6925,222.28,0.1426,0.4002
+checker4,zero delay,1.0,"two wrong coefficients, values in A, slow",24.5419,222.28,0.1104,0.3821
+checker4,cell delays,0.35,"two wrong coefficients, values in A, slow",31.8319,222.28,0.1432,0.4020
+checker4,zero delay,1.0,"two wrong coefficients, values in A, fast",24.4439,222.28,0.1100,0.3806
+checker4,cell delays,0.35,"two wrong coefficients, values in A, fast",31.6791,222.28,0.1425,0.4001
+checker4,zero delay,1.0,"two wrong coefficients of any value, slow",24.4821,222.28,0.1101,0.3811
+checker4,cell delays,0.35,"two wrong coefficients of any value, slow",31.7018,222.28,0.1426,0.4003
+checker4,zero delay,1.0,"three wrong coefficients, values in A, slow",20.7248,222.28,0.0932,0.3227
+checker4,cell delays,0.35,"three wrong coefficients, values in A, slow",27.7406,222.28,0.1248,0.3503
+ntt,zero delay,1.0,transforms back to back,64.2325,222.28,0.2890,1.0000
+ntt,cell delays,0.35,transforms back to back,79.1866,222.28,0.3562,1.0000
+reduce,zero delay,1.0,array outputs at the cadence of the array,2.2144,222.28,0.0100,0.0345
+reduce,cell delays,0.35,array outputs at the cadence of the array,3.2992,222.28,0.0148,0.0417
+buffer,zero delay,1.0,0 repairs per transform,6.6892,222.28,0.0301,0.1041
+buffer,cell delays,0.35,0 repairs per transform,6.8814,222.28,0.0310,0.0869
+buffer,zero delay,1.0,1 repair per transform,6.6817,222.28,0.0301,0.1040
+buffer,cell delays,0.35,1 repair per transform,6.8782,222.28,0.0309,0.0869
+buffer,zero delay,1.0,2 repairs per transform,6.6816,222.28,0.0301,0.1040
+buffer,cell delays,0.35,2 repairs per transform,6.8788,222.28,0.0309,0.0869

@@ -1,0 +1,6 @@
+design,netlist,cell_area_um2,setup_slack_ns,hold_slack_ns,max_transition_violations,max_capacitance_violations,clock_pin_net_pF,clock_pin_net_mW,setup_slack_slow_corner_ns,clock_needed_slow_corner_ns,max_transition_violations_slow_corner,max_capacitance_violations_slow_corner
+checker3,synth/E26/out/checker3_gated.v,37330.8032,1.5829,0.2273,0,0,0.0083,0.002689,-7.4086,17.4086,0,0
+checker4,synth/E26/out/checker4_gated.v,70132.2624,1.0087,0.2234,0,0,0.0083,0.002689,-8.7931,18.7931,22,2
+ntt,synth/E26/out/ntt_gated.v,114491.056,3.8439,0.1755,0,0,1.07109,0.347033,-2.9319,12.9319,0,0
+reduce,synth/E26.1/out/reduce.v,6243.488,4.4835,0.0704,0,0,0.01189,0.003854,-1.5499,11.5499,0,0
+buffer,synth/E26.1/out/buffer.v,95950.7744,3.4619,0.0448,0,0,0.01605,0.005199,-3.5422,13.5422,42,4

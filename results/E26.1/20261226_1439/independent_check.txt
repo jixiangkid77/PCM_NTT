@@ -1,0 +1,165 @@
+E26.1 independent check of 20261226_1439
+  files of the run, the plan, the scripts, the reports, the lines, the log, E26 and E10.1            311 values,       0 differ  PASS
+A. plan, configuration, sources and the cadence of the array
+  config.json: clock, cadence, supply, seeds, sizes, delays of the inputs and the array of the protocol        12 values,       0 differ  PASS
+  config.json: the gated builds of E26 and their top modules                                           3 values,       0 differ  PASS
+  config.json: the two new blocks, their top modules and sources                                       2 values,       0 differ  PASS
+  config.json against the plan, every parameter                                                       14 values,       0 differ  PASS
+  SHA-256 of the sources, testbenches and netlists that the run hashed, as they are now               34 values,       0 differ  PASS  (34 files)
+  the run hashed every netlist of E26, source, testbench and the table of E10.1                       16 values,       0 differ  PASS
+  log: ends with done                                                                                  1 values,       0 differ  PASS
+  E10.1: one copy of 7681 with residues, its energy and time per transform, as the log names them; 1114 cycles of 10 ns = the begin, 256 coefficients and 857 idle         9 values,       0 differ  PASS
+B. vectors of the windows of E26 (R0)
+  power_*.hex: the names of the run's files are those of E26 run 20261225_1425, 29 of them            30 values,       0 differ  PASS
+  power_*.hex: contents equal those of E26 run 20261225_1425, byte for byte                           29 values,       0 differ  PASS
+  the windows of E26 take their inputs from these files                                               23 values,       0 differ  PASS
+C. vectors of the reduction and the buffer, and the arithmetic of the protocol
+  reduce_s.hex: 2048 array outputs, 8 transforms of 256                                                1 values,       0 differ  PASS
+  reduce_s.hex: every output below 256 (q - 1)^2 < 2^34                                             2048 values,       0 differ  PASS
+  reduce_s.hex: each transform is the integer sum W x of 256 products of two residues, in index order      2048 values,       0 differ  PASS
+  reduce_s.hex: x uniform residues of seed 2611                                                     2048 values,       0 differ  PASS
+  reduce_test.hex: 512 inputs of 34 bits, the 45 named ones among them, 467 others                     5 values,       0 differ  PASS
+  reduction: the stage-1 sum at most 83 723 < 2^17; t >> 13 at most 10; the fold at most 12 790 < 2q, so one subtraction suffices         5 values,       0 differ  PASS
+  buffer: a verdict by 790 cycles after the first output (257 + 533), two cycles of repairs, 256 reads: done by 1048 < 1114         3 values,       0 differ  PASS
+  buffer_y_0.hex: 8 x 256 outputs below q                                                           2048 values,       0 differ  PASS
+  buffer_f_0.hex: 0 repairs per transform, two of a transform at different coordinates, values below q        16 values,       0 differ  PASS  (0 repairs)
+  buffer_y_1.hex: 8 x 256 outputs below q                                                           2048 values,       0 differ  PASS
+  buffer_f_1.hex: 1 repair per transform, two of a transform at different coordinates, values below q        16 values,       0 differ  PASS  (8 repairs)
+  buffer_y_2.hex: 8 x 256 outputs below q                                                           2048 values,       0 differ  PASS
+  buffer_f_2.hex: 2 repairs per transform, two of a transform at different coordinates, values below q        16 values,       0 differ  PASS  (16 repairs)
+D. the output lines of every simulation of the run against the model and across its simulations
+  checker3: every window in every simulation equals the model (the verdicts of E26 and the decoder of its check), and its window      1031 values,       0 differ  PASS  (26 files)
+  checker3: the lines of each window equal in its simulations at the edge, and to those with the inputs of E26 (verdicts only at the other cadence)        18 values,       0 differ  PASS
+  checker4: every window in every simulation equals the model (the verdicts of E26 and the decoder of its check), and its window      1952 values,       0 differ  PASS  (32 files)
+  checker4: the lines of each window equal in its simulations at the edge, and to those with the inputs of E26 (verdicts only at the other cadence)        22 values,       0 differ  PASS  (the last verdict after the window at 781 cycles, within it at 1114: 3 windows)
+  ntt: every window in every simulation equals the model (W x mod q), and its window                3078 values,       0 differ  PASS  (6 files)
+  ntt: the lines of each window equal in its simulations at the edge, and to those with the inputs of E26 (verdicts only at the other cadence)         4 values,       0 differ  PASS
+  reduce: every window in every simulation equals the model (s mod q), and its window               4098 values,       0 differ  PASS  (2 files)
+  reduce: the lines of each window equal in its simulations at the edge, and to those with the inputs of E26 (verdicts only at the other cadence)         1 values,       0 differ  PASS
+  buffer: every window in every simulation equals the model (the written outputs less their repairs), and its window     12294 values,       0 differ  PASS  (6 files)
+  buffer: the lines of each window equal in its simulations at the edge, and to those with the inputs of E26 (verdicts only at the other cadence)         3 values,       0 differ  PASS
+  test reduce_test_rtl_edge_1ns: R lines equal s mod q                                               513 values,       0 differ  PASS
+  test reduce_test_zero_delay_edge_1ns: R lines equal s mod q                                        513 values,       0 differ  PASS
+  test reduce_test_cell_delays_edge_0.35ns: R lines equal s mod q                                    513 values,       0 differ  PASS
+  test buffer_test0_rtl_edge_1ns: words read equal those written less their repairs                 2049 values,       0 differ  PASS
+  test buffer_test1_rtl_edge_1ns: words read equal those written less their repairs                 2049 values,       0 differ  PASS
+  test buffer_test2_rtl_edge_1ns: words read equal those written less their repairs                 2049 values,       0 differ  PASS
+  rtl/: the lines of every simulation of the protocol, and of no other                                78 values,       0 differ  PASS
+E. my delays of the cells and my simulations
+  cell models: timing checks left out, the delayed copies (*_delayed) tied to the signals themselves      1464 values,       0 differ  PASS  (958 checks left out, 506 delayed copies tied)
+  buffer: SDF of every cell, clock gates at zero delay from clock to gated clock, no triple min::max left         3 values,       0 differ  PASS  (7445 cells, 259 clock gates, 72602 triples, 467 escaped names)
+  checker3: SDF of every cell, clock gates at zero delay from clock to gated clock, no triple min::max left         3 values,       0 differ  PASS  (5149 cells, 2 clock gates, 43589 triples, 2 escaped names)
+  checker4: SDF of every cell, clock gates at zero delay from clock to gated clock, no triple min::max left         3 values,       0 differ  PASS  (10088 cells, 2 clock gates, 84013 triples, 2 escaped names)
+  ntt: SDF of every cell, clock gates at zero delay from clock to gated clock, no triple min::max left         3 values,       0 differ  PASS  (9762 cells, 258 clock gates, 92503 triples, 466 escaped names)
+  reduce: SDF of every cell, clock gates at zero delay from clock to gated clock, no triple min::max left         3 values,       0 differ  PASS  (702 cells, 2 clock gates, 6393 triples, 2 escaped names)
+  my simulations with cell delays: the annotator warns only of the instances with escaped names      1881 values,       0 differ  PASS
+  reduction: the clock to output of the 13 flip-flops of r in my SDF, 0.33 to 0.38 ns, around the 0.35 ns of the inputs with cell delays         4 values,       0 differ  PASS
+  Icarus annotates the instances with escaped names after its warning: with its delay left in the SDF, u_cg1's gated clock rises that delay after the clock (ns, to the 1 ps of the activity file)         1 values,       0 differ  PASS  (rises 0.307 ns after the clock, its SDF delay 0.3067 ns)
+G. implementation: the reports, my timing and the structure of the new blocks
+  implementation.csv: one row per design                                                               5 values,       0 differ  PASS
+  implementation.csv against the statistics and timing reports, every column                          65 values,       0 differ  PASS
+  my timing (typical and slow corner, inputs by inv_2 at the edge, 17.6 fF) equals the reports: slack, pins over the limits, clock net        40 values,       0 differ  PASS  (largest deviation 0)
+  G3: setup slack > 0, hold slack >= 0, no pin over a transition or capacitance limit at the typical corner        20 values,       0 differ  PASS  (checker3 1.5829/0.2273 ns, 0+0 pins, checker4 1.0087/0.2234 ns, 0+0 pins, ntt 3.8439/0.1755 ns, 0+0 pins, reduce 4.4835/0.0704 ns, 0+0 pins, buffer 3.4619/0.0448 ns, 0+0 pins)
+  reduce: cells of the statistics equal the instances of the netlist                                  37 values,       0 differ  PASS
+  reduce: no power-intent, probe or clk* cell                                                         36 values,       0 differ  PASS
+  reduce: no flip-flop with an asynchronous reset or set                                              36 values,       0 differ  PASS
+  buffer: cells of the statistics equal the instances of the netlist                                  51 values,       0 differ  PASS
+  buffer: no power-intent, probe or clk* cell                                                         50 values,       0 differ  PASS
+  buffer: no flip-flop with an asynchronous reset or set                                              50 values,       0 differ  PASS
+  reduce: two clock gates, before the 13 bits of r and the 17 of the stage-1 sum; the two valid bits on the clock; the clock pin drives these four         6 values,       0 differ  PASS
+  buffer: one gate on the clock ahead of 256 word gates, each before 13 flip-flops; two gates of the repair slots (8 + 13 flip-flops each); the clock pin drives the three gates and the two valid bits         9 values,       0 differ  PASS
+  buffer: the 3328 word bits fed by 208 buf_4, each to 16 flip-flops; each of the 13 write-data inputs to 16 of them         5 values,       0 differ  PASS
+  reduce: no input but the clock drives more than 16 cells                                            36 values,       0 differ  PASS  (largest 7)
+  buffer: no input but the clock drives more than 16 cells                                            53 values,       0 differ  PASS  (largest 16)
+F. my simulations against the run's lines and energy.csv
+  my simulations print the lines the run kept, line for line                                          28 values,       0 differ  PASS
+  zero delay, inputs E26: my power (total, sequential, combinational, clock) against energy.csv (mW)        16 values,       0 differ  PASS  (largest deviation 5e-07)
+  zero delay, inputs E26: my energy of each window against energy.csv (nJ)                             4 values,       0 differ  PASS  (largest deviation 4.8e-05)
+  zero delay, inputs edge: my power (total, sequential, combinational, clock) against energy.csv (mW)        32 values,       0 differ  PASS  (largest deviation 5e-07)
+  zero delay, inputs edge: my energy of each window against energy.csv (nJ)                            8 values,       0 differ  PASS  (largest deviation 4.5e-05)
+  cell delays, inputs edge: my power (total, sequential, combinational, clock) against energy.csv (mW)        40 values,       0 differ  PASS  (largest deviation 5e-07)
+  cell delays, inputs edge: my energy of each window against energy.csv (nJ)                          10 values,       0 differ  PASS  (largest deviation 4.7e-05)
+H. scripts of the run against the Flow
+  timing scripts: library of the corner, ideal clock of 10 ns, inputs by inv_2 at the clock edge, outputs 17.6 fF, slack, limits, clock net       140 values,       0 differ  PASS
+  timing scripts: the SDF written at the typical corner only                                          10 values,       0 differ  PASS
+  power scripts: library, netlist, clock of 10 ns, the activity of the window from its testbench, report_power       432 values,       0 differ  PASS
+  power reports: none warns that the period of the activity differs from the clock                    72 values,       0 differ  PASS
+  synthesis scripts of the new blocks: the flow of E26 (mapping library, abc with 10 ns and the constraints)        16 values,       0 differ  PASS
+  abc constraints: drive of inv_2 and a load of 17.6 fF                                                2 values,       0 differ  PASS
+I. energy.csv, functional.csv and comparison.csv from the reports, the lines, E26 and E10.1
+  energy.csv: every window of the protocol in its simulations, in order                              360 values,       0 differ  PASS
+  energy.csv: power, sequential, combinational, clock from the reports (mW)                          288 values,       0 differ  PASS  (largest deviation 0)
+  power reports: the groups add up to the total within 5e-5 of it                                     72 values,       0 differ  PASS  (largest 8.25e-06)
+  energy.csv: clock net from the input pin as implementation.csv (mW)                                 72 values,       0 differ  PASS  (largest deviation 0)
+  energy.csv: transforms, window as printed, cycles per transform at the cadence (781 for E26's inputs, 1114 at the edge), delay of the inputs, mismatches as I count them in the lines; idle without energy per transform, E26 without ratio        92 values,       0 differ  PASS
+  energy.csv: energy = (power + clock net) x window x 10 ns (nJ)                                      72 values,       0 differ  PASS  (largest deviation 4.9e-05)
+  energy.csv: energy per transform = energy / transforms (nJ)                                         63 values,       0 differ  PASS  (largest deviation 5e-05)
+  energy.csv: over_zero_delay = energy over the zero-delay energy at the edge                         52 values,       0 differ  PASS  (largest deviation 4.6e-05)
+  G2: with the inputs of E26, every window as in E26 run 20261225_1425 (every column)                180 values,       0 differ  PASS
+  functional.csv: the tests of the reduction (rtl, zero delay, cell delays) and the buffer's windows in rtl, their values and mismatches from the lines        24 values,       0 differ  PASS
+  functional.csv: the buffer's tests are its windows                                                   3 values,       0 differ  PASS
+  comparison.csv: every window at the edge but idle, in the order of energy.csv                      184 values,       0 differ  PASS
+  comparison.csv: energy, array of E10.1 ('7681, residue', 222.28 nJ), shares of the array and of the digital transform at the same delay       184 values,       0 differ  PASS  (largest deviation 5e-05)
+  comparison.csv: no share of the digital transform where it has no simulation at that delay           4 values,       0 differ  PASS
+J. log and gates
+  implementation.csv equals its lines in the log                                                      65 values,       0 differ  PASS  (5 rows, 13 columns)
+  energy.csv equals its lines in the log                                                            1152 values,       0 differ  PASS  (72 rows, 16 columns; not logged: over_zero_delay)
+  functional.csv equals its lines in the log                                                          30 values,       0 differ  PASS  (6 rows, 5 columns)
+  comparison.csv: not in the log line by line                                                          0 values,       0 differ  PASS
+  log: R0 line                                                                                         4 values,       0 differ  PASS
+  G1_outputs_equal_the_model_and_across_simulations: this check, the log and config.json               3 values,       0 differ  PASS  (this check PASS, log PASS, config.json True; 0 of 16 groups of lines differ; 0 rows of energy.csv with mismatches)
+  G2_energies_with_the_inputs_of_E26_equal_E26: this check, the log and config.json                    3 values,       0 differ  PASS  (this check PASS, log PASS, config.json True)
+  G3_timing_met_at_the_typical_corner: this check, the log and config.json                             3 values,       0 differ  PASS  (this check PASS, log PASS, config.json True)
+  R0_windows_of_E26: this check, the log and config.json                                               3 values,       0 differ  PASS  (this check PASS, log PASS, config.json True)
+  config.json and the log: the gates of the protocol, no other                                         4 values,       0 differ  PASS
+K. Record (R4)
+  Record: run, its first and last line of the log, G1, G2, G3 and R0                                   6 values,       0 differ  PASS
+  Record: the files of the windows of E26 (R0)                                                         1 values,       0 differ  PASS
+  Record: the array of E10.1: its run, its energy and time per transform                               3 values,       0 differ  PASS
+  Record: the new blocks: area, slack, the clock of the slow corner, pins over the limits             11 values,       0 differ  PASS
+  Record: the designs of E26: areas, setup slack with the ports at the edge, checker4 at the slow corner         8 values,       0 differ  PASS
+  Record, sentence: the checkers and the transform keep the areas of E26                               1 values,       0 differ  PASS
+  Record: the tests of the new blocks                                                                  2 values,       0 differ  PASS
+  Record: the inputs of E26 against those at the edge, the windows back to back                       12 values,       0 differ  PASS
+  Record, sentence: with the inputs of E26 the checkers' energies are those of inputs half a period after the edge         1 values,       0 differ  PASS
+  Record: table: the windows of the checkers at the cadence of the array, their cycles                 1 values,       0 differ  PASS
+  Record: table, three references, no error                                                            5 values,       0 differ  PASS
+  Record: table, three references, one wrong coefficient                                               5 values,       0 differ  PASS
+  Record: table, four references, no error                                                             5 values,       0 differ  PASS
+  Record: table, four references, one wrong coefficient                                                5 values,       0 differ  PASS
+  Record: table, four references, two wrong coefficients with values in A                              5 values,       0 differ  PASS
+  Record: table, reduction                                                                             5 values,       0 differ  PASS
+  Record: table, buffer, no repair                                                                     5 values,       0 differ  PASS
+  Record: table, digital transform, back to back                                                       5 values,       0 differ  PASS
+  Record: the ratio of the two simulations of each design (D = 0.35 ns), the largest without error        10 values,       0 differ  PASS
+  Record: the glitches: 1 - zero delay / cell delays over the windows of each checker                  4 values,       0 differ  PASS
+  Record: the other delays of the inputs: the windows without error at the cadence of the array         8 values,       0 differ  PASS
+  Record: a protected array, four references: its parts, their sum, its share of the array             8 values,       0 differ  PASS
+  Record: a protected array, three references: the sums and their shares                               4 values,       0 differ  PASS
+  Record: the reduction: its shares of the array                                                       2 values,       0 differ  PASS
+  Record: the digital transform: energy, share of the array, the array over it                         6 values,       0 differ  PASS
+  Record: a second pass through the reduction in place of the buffer; the times of the copies and the sign split (E10.1)         4 values,       0 differ  PASS
+  Record, sentence: at the cadence of one copy the array holds a transform past its verdict and reads; with the copies and the sign split the next outputs come before those reads end         1 values,       0 differ  PASS  (verdict, repairs and reads by 1048 < 1114 cycles; the copies and the sign split every 672 and 720 cycles)
+  Record: the two models, as the Comparison bullet states them                                         3 values,       0 differ  PASS
+  Record: the logic at the array's voltage; the periphery of the array at the library's (E10.1: converters, accumulation, other)        12 values,       0 differ  PASS
+  Record: the array with CBD(2) inputs in a sign split (E10.1)                                         7 values,       0 differ  PASS
+  Record: the hold slack of the new blocks                                                             2 values,       0 differ  PASS
+  Record: the largest delay from an input port (INTERCONNECT) in the SDF of the five designs           1 values,       0 differ  PASS
+  Record: at rest: a checker and the digital transform, in their cells and on their clock nets from the input pin         4 values,       0 differ  PASS
+  Record: the gate ahead of the buffer's word gates: the clock pins it drives                          1 values,       0 differ  PASS
+  Record, sentence: those clock pins are more than the capacitance limit of its output in the library         1 values,       0 differ  PASS  (256 x 0.0041510000 pF = 1.063 pF against 0.1529030000 pF)
+  Record: the windows of checker3 at the cadence of the array without a repair, zero delay             2 values,       0 differ  PASS
+  Record, sentence: four windows of checker3 at the cadence of the array without a repair: no error (clean) and three all rejected         1 values,       0 differ  PASS  (no error, slow: [0]; a pair that cancels in s0, slow: [2]; a pair that does not cancel, slow: [2]; three wrong coefficients, values in A, slow: [2])
+  Record: every number is checked by an item                                                         156 values,       0 differ  PASS
+  Record: the line on R3 and R4 states the totals of this check                                        5 values,       0 differ  PASS
+P. planted errors, one at a time, in copies in the work folder
+  planted a power value of energy.csv (row 68, power_mW: 0.612517 made 0.613517): caught               1 values,       0 differ  PASS  (by 4 items: cell delays, inputs edge: my power (total, sequential, combi; energy.csv: power, sequential, combinational, clock from the; energy.csv equals its lines in the log)
+  planted a repair of the buffer's vectors (line 1: repair value 7331 made 7332): caught               1 values,       0 differ  PASS  (by 7 items: buffer: every window in every simulation equals the model (t; test buffer_test2_rtl_edge_1ns: words read equal those writt; energy.csv: transforms, window as printed, cycles per transf)
+  planted a slack of implementation.csv (reduce setup_slack_ns 4.4835 made 4.4836): caught             1 values,       0 differ  PASS  (by 3 items: implementation.csv against the statistics and timing reports; implementation.csv equals its lines in the log; Record: the line on R3 and R4 states the totals of this chec)
+  planted a coefficient of a window of E26 (line 301: 3546 made 3547): caught                          1 values,       0 differ  PASS  (by 7 items: power_*.hex: contents equal those of E26 run 20261225_1425, ; checker4: every window in every simulation equals the model ; log: R0 line)
+  planted a share of comparison.csv (row 1, share_of_array: 0.0167 made 0.0168): caught                1 values,       0 differ  PASS  (by 3 items: comparison.csv: energy, array of E10.1 ('7681, residue', 222; Record: table, three references, no error; Record: the line on R3 and R4 states the totals of this chec)
+  planted an output the run kept of the reduction with cell delays (line 1003 made 'R 6722'): caught         1 values,       0 differ  PASS  (by 7 items: reduce: every window in every simulation equals the model (s; reduce: the lines of each window equal in its simulations at; my simulations print the lines the run kept, line for line)
+  planted a verdict latency the run kept of a checker with cell delays (line 5 made 'C 2 0 0 0 0 0 0 4'): caught         1 values,       0 differ  PASS  (by 6 items: checker4: every window in every simulation equals the model ; checker4: the lines of each window equal in its simulations ; energy.csv: transforms, window as printed, cycles per transf)
+  planted a mismatch count of functional.csv (row 3, mismatches: 0 made 1): caught                     1 values,       0 differ  PASS  (by 4 items: functional.csv: the tests of the reduction (rtl, zero delay,; functional.csv equals its lines in the log; Record: the tests of the new blocks)
+  planted a power report of the reduction (total power 2.923025e-04 made 2.925948e-04): caught         1 values,       0 differ  PASS  (by 5 items: energy.csv: power, sequential, combinational, clock from the; power reports: the groups add up to the total within 5e-5 of; energy.csv: energy = (power + clock net) x window x 10 ns (n)
+TOTAL  151 PASS, 0 FAIL

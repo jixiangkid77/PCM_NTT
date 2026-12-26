@@ -1,0 +1,7 @@
+design,test,simulation,values,mismatches
+reduce,"34-bit inputs: every single bit, the largest values, uniform ones",rtl,512,0
+reduce,"34-bit inputs: every single bit, the largest values, uniform ones",zero delay,512,0
+reduce,"34-bit inputs: every single bit, the largest values, uniform ones",cell delays,512,0
+buffer,0 repairs per transform,rtl,2048,0
+buffer,1 repair per transform,rtl,2048,0
+buffer,2 repairs per transform,rtl,2048,0

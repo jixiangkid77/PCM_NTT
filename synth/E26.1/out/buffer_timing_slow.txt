@@ -1,0 +1,156 @@
+Startpoint: rd_index[2] (input port clocked by clk)
+Endpoint: rd_data[11] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ input external delay
+   0.0201    0.0201 ^ rd_index[2] (in)
+   0.3583    0.3784 ^ _03692_/X (sky130_fd_sc_hd__buf_1)
+   0.4628    0.8412 ^ _03693_/X (sky130_fd_sc_hd__buf_1)
+   1.4448    2.2860 v _03751_/X (sky130_fd_sc_hd__or4b_2)
+   0.3332    2.6192 v _03752_/X (sky130_fd_sc_hd__buf_1)
+   0.3818    3.0010 v _03753_/X (sky130_fd_sc_hd__buf_1)
+   0.6754    3.6765 ^ _04672_/Y (sky130_fd_sc_hd__nor2_1)
+   0.3815    4.0579 v _06062_/Y (sky130_fd_sc_hd__a22oi_1)
+   0.1726    4.2305 ^ _06066_/Y (sky130_fd_sc_hd__nand4_1)
+   0.0903    4.3208 v _06067_/Y (sky130_fd_sc_hd__nor4_1)
+   0.1313    4.4521 ^ _06153_/Y (sky130_fd_sc_hd__nand4_1)
+   0.2986    4.7507 ^ _06154_/X (sky130_fd_sc_hd__o22a_1)
+   0.3531    5.1037 ^ _06158_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.4831    5.5868 ^ _06855_/X (sky130_fd_sc_hd__xor2_1)
+   0.2719    5.8587 v _06862_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.8552    6.7139 v _06869_/X (sky130_fd_sc_hd__maj3_1)
+   0.8608    7.5747 v _06876_/X (sky130_fd_sc_hd__maj3_1)
+   0.8608    8.4356 v _06882_/X (sky130_fd_sc_hd__maj3_1)
+   0.8608    9.2964 v _06889_/X (sky130_fd_sc_hd__maj3_1)
+   0.8608   10.1572 v _06895_/X (sky130_fd_sc_hd__maj3_1)
+   0.8608   11.0180 v _06906_/X (sky130_fd_sc_hd__maj3_1)
+   0.8876   11.9056 v _06912_/X (sky130_fd_sc_hd__maj3_1)
+   0.8334   12.7389 v _06919_/X (sky130_fd_sc_hd__maj3_1)
+   0.2464   12.9853 v _06921_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.5569   13.5422 ^ _06924_/Y (sky130_fd_sc_hd__mux2i_1)
+   0.0000   13.5422 ^ rd_data[11] (out)
+            13.5422   data arrival time
+
+  10.0000   10.0000   clock clk (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+   0.0000   10.0000   output external delay
+            10.0000   data required time
+-------------------------------------------------------------
+            10.0000   data required time
+           -13.5422   data arrival time
+-------------------------------------------------------------
+            -3.5422   slack (VIOLATED)
+
+
+Startpoint: fix_index[0] (input port clocked by clk)
+Endpoint: _10269_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ input external delay
+   0.0172    0.0172 ^ fix_index[0] (in)
+   0.0000    0.0172 ^ _10269_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.0172   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _10269_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.0750   -0.0750   library hold time
+            -0.0750   data required time
+-------------------------------------------------------------
+            -0.0750   data required time
+            -0.0172   data arrival time
+-------------------------------------------------------------
+             0.0922   slack (MET)
+
+
+worst slack max -3.5422
+worst slack min 0.0922
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+_04085_/Y                               1.49    1.88   -0.39 (VIOLATED)
+_04086_/A                               1.50    1.88   -0.38 (VIOLATED)
+_05591_/B                               1.50    1.88   -0.38 (VIOLATED)
+_05609_/B                               1.50    1.88   -0.38 (VIOLATED)
+_05641_/B                               1.50    1.88   -0.38 (VIOLATED)
+_06070_/B                               1.50    1.88   -0.38 (VIOLATED)
+_06099_/B                               1.50    1.88   -0.38 (VIOLATED)
+_06122_/B                               1.50    1.88   -0.38 (VIOLATED)
+_06128_/B                               1.50    1.88   -0.38 (VIOLATED)
+_06144_/B                               1.50    1.88   -0.38 (VIOLATED)
+_06147_/C                               1.50    1.88   -0.38 (VIOLATED)
+_03981_/Y                               1.49    1.73   -0.24 (VIOLATED)
+_03982_/A                               1.50    1.73   -0.23 (VIOLATED)
+_05528_/B                               1.50    1.73   -0.23 (VIOLATED)
+_05543_/C                               1.50    1.73   -0.23 (VIOLATED)
+_05615_/C                               1.50    1.73   -0.23 (VIOLATED)
+_05635_/C                               1.50    1.73   -0.23 (VIOLATED)
+_05989_/B                               1.50    1.73   -0.23 (VIOLATED)
+_06004_/C                               1.50    1.73   -0.23 (VIOLATED)
+_06085_/B                               1.50    1.73   -0.23 (VIOLATED)
+_06090_/B                               1.50    1.73   -0.23 (VIOLATED)
+_06104_/C                               1.50    1.73   -0.23 (VIOLATED)
+_04109_/Y                               1.49    1.64   -0.14 (VIOLATED)
+_04110_/B                               1.50    1.64   -0.14 (VIOLATED)
+_05588_/B                               1.50    1.64   -0.14 (VIOLATED)
+_05589_/B                               1.50    1.64   -0.14 (VIOLATED)
+_05823_/B                               1.50    1.64   -0.14 (VIOLATED)
+_06132_/B                               1.50    1.64   -0.14 (VIOLATED)
+_06141_/B                               1.50    1.64   -0.14 (VIOLATED)
+_06146_/B                               1.50    1.64   -0.14 (VIOLATED)
+_06147_/B                               1.50    1.64   -0.14 (VIOLATED)
+_06148_/B                               1.50    1.64   -0.14 (VIOLATED)
+_06149_/B                               1.50    1.64   -0.14 (VIOLATED)
+_04058_/Y                               1.49    1.54   -0.05 (VIOLATED)
+_04059_/A                               1.50    1.54   -0.04 (VIOLATED)
+_06019_/C                               1.50    1.54   -0.04 (VIOLATED)
+_06020_/B                               1.50    1.54   -0.04 (VIOLATED)
+_06090_/C                               1.50    1.54   -0.04 (VIOLATED)
+_06095_/C                               1.50    1.54   -0.04 (VIOLATED)
+_06096_/C                               1.50    1.54   -0.04 (VIOLATED)
+_06101_/C                               1.50    1.54   -0.04 (VIOLATED)
+_06102_/C                               1.50    1.54   -0.04 (VIOLATED)
+
+max capacitance
+
+Pin                                    Limit     Cap   Slack
+------------------------------------------------------------
+_04085_/Y                               0.02    0.02   -0.01 (VIOLATED)
+
+_03981_/Y                               0.02    0.02   -0.00 (VIOLATED)
+
+_04109_/Y                               0.02    0.02   -0.00 (VIOLATED)
+
+_04058_/Y                               0.02    0.02   -0.00 (VIOLATED)
+
+Net clk
+ Pin capacitance: 0.01435-0.01533
+ Wire capacitance: 0.00000
+ Total capacitance: 0.01435-0.01533
+ Number of drivers: 1
+ Number of loads: 5
+ Number of pins: 6
+
+Driver pins
+ clk input port
+
+Load pins
+ _10311_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00160-0.00172
+ _10312_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00160-0.00172
+ u_cg0.u_icg/CLK input (sky130_fd_sc_hd__dlclkp_1) 0.00372-0.00396
+ u_cg1.u_icg/CLK input (sky130_fd_sc_hd__dlclkp_1) 0.00372-0.00396
+ u_cgw.u_icg/CLK input (sky130_fd_sc_hd__dlclkp_1) 0.00372-0.00396
+

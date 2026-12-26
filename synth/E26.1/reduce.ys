@@ -1,0 +1,9 @@
+read_liberty -lib synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_verilog -sv -DQ_MODULUS=7681 -DQ_WIDTH=13 -DN_POINTS=256 -DN_WIDTH=8 -DGATE_CELL rtl/E26/clock_gate.v rtl/E26.1/reduce_fold.v
+hierarchy -check -top reduce_fold
+synth -top reduce_fold -flatten
+dfflibmap -liberty build/E26/sky130_fd_sc_hd__tt_025C_1v80_mapping.lib
+abc -D 10000 -constr synth/E26/abc_constraints.txt -liberty build/E26/sky130_fd_sc_hd__tt_025C_1v80_mapping.lib
+clean
+tee -o synth/E26.1/out/reduce_stat.txt stat -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+write_verilog -noattr synth/E26.1/out/reduce.v

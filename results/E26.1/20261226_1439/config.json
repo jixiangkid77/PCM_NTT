@@ -1,0 +1,94 @@
+{
+  "config": {
+    "ARRAY_CASE": "7681, residue",
+    "BUFFER_SEED": 2612,
+    "BUFFER_TRANSFORMS": 8,
+    "CLOCK_NS": 10,
+    "E10_1_RUN": "results/E10.1/20261226_0226",
+    "EDGE_DELAY_NS": {
+      "zero delay": 1.0,
+      "cell delays": 0.35
+    },
+    "FROM_E26": {
+      "checker3": [
+        "checker_top",
+        "synth/E26/out/checker3_gated.v"
+      ],
+      "checker4": [
+        "checker4_top",
+        "synth/E26/out/checker4_gated.v"
+      ],
+      "ntt": [
+        "ntt_top",
+        "synth/E26/out/ntt_gated.v"
+      ]
+    },
+    "NEW": {
+      "reduce": [
+        "reduce_fold",
+        [
+          "rtl/E26/clock_gate.v",
+          "rtl/E26.1/reduce_fold.v"
+        ]
+      ],
+      "buffer": [
+        "output_buffer",
+        [
+          "rtl/E26/clock_gate.v",
+          "rtl/E26.1/output_buffer.v"
+        ]
+      ]
+    },
+    "PERIOD": 1114,
+    "REDUCE_SEED": 2611,
+    "REDUCE_TESTS": 512,
+    "REDUCE_VALUES": 2048,
+    "SENSITIVITY_NS": [
+      0.1,
+      0.7
+    ],
+    "VDD": 1.8
+  },
+  "files": {
+    "experiments/E26.1/E26_1_config.py": "77d024f18b8a0420233704f30fab471c0379a3cf1bb962b2841b69d77219ca4f",
+    "experiments/E26.1/E26_1_cell_delays.py": "de4eab8230b32dd073d970648c718e5c99b559da657773a9dd96defc60b6566b",
+    "experiments/E26/E26_config.py": "034332c362900e66cf099a5b8e8de272aace6d53d64eebaefbc0468da1482f3c",
+    "experiments/E26/E26_hardware.py": "04e8268f331bc16619a8ab7c62834aca496b3d9f413cfdced1af2d70627d853f",
+    "src/pcm_ntt/__init__.py": "f1feb4aec5f521835a4885c44179528dc4c7195ad34c5f36967c95ef222551f9",
+    "src/pcm_ntt/alphabet.py": "5a33130e2e9d7e16d2a6c3686ec9c77d8c3c6d9d7507e1f032784acc93416359",
+    "src/pcm_ntt/checker.py": "74b0c17d3d81cc1920cc2dc22fb506abd3ede741c05ea703f9cf4f7d7f368010",
+    "src/pcm_ntt/codewords.py": "46df69e3c4b0689cb4074af0f610dfcf28af3e1b3b3f7d0627b74a867bc09464",
+    "src/pcm_ntt/crossbar.py": "5e49c27bb5f09cbd9280da5eccbee043ec37f60588064f337d785e7f5692b154",
+    "src/pcm_ntt/decoders.py": "ecd7297f33ca4c091e153f716c1254c4849d7ad849780b13da82a1f2e6a11afb",
+    "src/pcm_ntt/devices.py": "a881c3c840664a4dd7401da3af423ff5f2a2f1e8735715c69e07c17347882a43",
+    "src/pcm_ntt/events.py": "268eaae394771d8fa5518f4c43dc658fa9bed08295ea03d97a40557b2bcc5227",
+    "src/pcm_ntt/report.py": "5f58d3dbee98012d4c17681bf0a295e22ab99a7633568127253f291cc8180d56",
+    "src/pcm_ntt/runs.py": "d4260d7b72a810e4133a1df661067e569ad499be441e2bce326c20e038912462",
+    "src/pcm_ntt/stats.py": "52e4a4f192afd02a6706e9257f60155945da71691e1917469f0331d5ef14dd06",
+    "src/pcm_ntt/traces.py": "00e32b5fe40da51c542658b5a712135e2503fea5e87045e31b8fce1e16d59a0e",
+    "src/pcm_ntt/transform.py": "abd6037de1362183457c0ae8cec2b189bebd1cacc9114786106d2469ea09225c",
+    "rtl/E26/clock_gate.v": "e7480f58e3aa53ea7e0cf5151c99d60bf71b97867847d255b3425a23c274d6bd",
+    "rtl/E26.1/reduce_fold.v": "2520045be67ef9530e825b6ee44c85b902f4103bee59022a729f44d267269a45",
+    "rtl/E26.1/output_buffer.v": "05d7fcf6ce5ee8d178353343142e11f3ea94da6f0ff4ec8652ba6c6bd21aaf98",
+    "tb/E26.1/tb_reduce.v": "284a20b4f043c4ff7b0a1be413df9f0666d38562e40b4defe774c566777afeb0",
+    "tb/E26.1/tb_buffer.v": "fe5ba73ce4b021035f23ef2a00d2ac60249085d847d6ba969955837410d5c722",
+    "tb/E26.1/tb_stream_edge.v": "5d0c7d802d9f01c23b23d0b66eec355b935149c47c749c0930d1ba0959658a8f",
+    "tb/E26.1/tb_stream4_edge.v": "57c4a1d8d8fb7aa626c173a3af4d827046af1a0accf7e606036344f9631c71dc",
+    "tb/E26.1/tb_ntt_edge.v": "68959617635743e365a113ba6ed402571ddae79359d91cd49d3d9f2df29b3a03",
+    "tb/E26/tb_stream.v": "7c0ab6e84fcf03549b50b95c7813e536bbbedd2f8e9ccce17267e4f116c22eaf",
+    "tb/E26/tb_stream4.v": "18b91ada2975b58045e35e67c10e0746d74ca585d46ea38f7acd7ba30ba63c0a",
+    "tb/E26/tb_ntt.v": "95174b5de7f8a31f95830d50a0592b5965cac7d72b7b963c92b4fb8c1cb0bf58",
+    "tb/E26.1/sdf_annotate.v": "07dd1239c130577d7ecab87ab8cc0bd2fc1c804babf2fd625b552f383d500bcf",
+    "synth/E26/abc_constraints.txt": "178b3d64f9f7938d6f36d5eccd856291d14fa976abe8e5ce937aab57188f5afb",
+    "results/E10.1/20261226_0226/per_transform.csv": "14b284a5ebc8b907b53b41e35b3e5f128d14bb6d22f4e15491ef0f1e6faee4dc",
+    "synth/E26/out/checker3_gated.v": "55305d840d80ac3bf68a3090ba6d17148ec00085ee5ac7789d36fa1e1d51f97b",
+    "synth/E26/out/checker4_gated.v": "2283ad2cac874a940bccc10ebe33f10517f607d808e8292a91603a05fa6784ce",
+    "synth/E26/out/ntt_gated.v": "d6d103161821792a9b00c46ea34c16e48648490d6520e0a4337957ba2b5315bb"
+  },
+  "gates": {
+    "G1_outputs_equal_the_model_and_across_simulations": true,
+    "G2_energies_with_the_inputs_of_E26_equal_E26": true,
+    "G3_timing_met_at_the_typical_corner": true,
+    "R0_windows_of_E26": true
+  }
+}

@@ -16,7 +16,7 @@ PCM_NTT/
 │   └── independent/     independent check, written from the protocol alone
 ├── results/<id>/<run>/  tables and configuration of the run
 ├── logs/<id>/           log of the run (E10: outputs of the array simulator)
-├── rtl/<id>/            design files: E5.1 units and checker, E21.1 checker with the full zero test, E26 checkers in one pass and the digital transform
+├── rtl/<id>/            design files: E5.1 units and checker, E21.1 checker with the full zero test, E26 checkers in one pass and the digital transform, E26.1 reduction of an array output and output buffer
 ├── tb/<id>/             testbenches
 ├── synth/<id>/          yosys and OpenSTA scripts; netlists and reports in out/
 ├── third_party/         unmodified files of another project that an experiment compares with (E25: aihwkit 1.2.0)
@@ -65,6 +65,7 @@ PCM_NTT/
 | [E24](experiments/E24) | [`E24_drift_distributions.py`](experiments/E24/E24_drift_distributions.py) | the alphabet under four distributions of the drift exponent | `20261224_2201`: [tables](results/E24/20261224_2201), [log](logs/E24/E24_20261224_2201.log) |
 | [E25](experiments/E25) | [`E25_measured_devices.py`](experiments/E25/E25_measured_devices.py) | the events and the check with device statistics fitted to measurements (two HERMES fits and an earlier PCM model, as in aihwkit 1.2.0): four converter calibrations, arrays of 4 to 256 rows, 1- and 2-bit cells, up to a year; miss probability of s0 and verdicts of three references where events are few | `20261225_0414`: [tables](results/E25/20261225_0414), [log](logs/E25/E25_20261225_0414.log) |
 | [E26](experiments/E26) | [`E26_hardware.py`](experiments/E26/E26_hardware.py) | the check in one pass beside the array, with three and with four references, and a digital radix-2 transform built the same way: RTL, netlists, timing at two corners and energy per transform, with and without clock gates | `20261225_1425`: [tables](results/E26/20261225_1425), [log](logs/E26/E26_20261225_1425.log) |
+| [E26.1](experiments/E26.1) | [`E26_1_cell_delays.py`](experiments/E26.1/E26_1_cell_delays.py) | the circuits of E26 with their inputs at the clock edge, simulated with every gate at once and with the delays of their cells, and the reduction of an array output and the buffer for repairs beside the array; energy against the array of E10.1 | `20261226_1439`: [tables](results/E26.1/20261226_1439), [log](logs/E26.1/E26.1_20261226_1439.log) |
 | [E27](experiments/E27) | [`E27_alphabet_decoding.py`](experiments/E27/E27_alphabet_decoding.py) | decoding with the alphabet and a fourth reference: seven rules on the 6.3 million transforms of E21.1, every pair of errors with values in A, and every set of five coordinates | `20261225_0902`: [tables](results/E27/20261225_0902), [log](logs/E27/E27_20261225_0902.log) |
 | [E27.1](experiments/E27.1) | [`E27_1_exact_counts.py`](experiments/E27.1/E27_1_exact_counts.py) | which errors with values in the alphabet the check can mistake, counted exactly: patterns of four and five values with zero syndromes for the transforms of ML-KEM and ML-DSA and their inverses, stages of 8 to 128 points, other moduli and wider alphabets; the wrong repairs of the small arrays of E25 against baselines that keep the values of the errors | `20261226_0315`: [tables](results/E27.1/20261226_0315), [log](logs/E27.1/E27.1_20261226_0315.log) |
 | [E28](experiments/E28) | [`E28_input_laws.py`](experiments/E28/E28_input_laws.py) | the events and the check with the input laws of ML-KEM and ML-DSA (centred binomial and uniform coefficients), inputs as residues and in a sign split: digits of the events, values in the alphabet, miss probability of each reference alone, the seven rules of E27 | `20261226_0046`: [tables](results/E28/20261226_0046), [log](logs/E28/E28_20261226_0046.log) |
@@ -82,6 +83,8 @@ python experiments/E29/E29_staged_system.py             # about seven hours on t
 python experiments/E29.1/E29_1_wrong_repairs.py       # half an hour on two cores, after E29; --smoke for a short run
 python experiments/E10.1/E10_1_array.py --neurosim <checkout of DNN_NeuroSim_V1.3>   # half an hour on two cores
 python experiments/E10.1/independent/e10_1_check.py --run results/E10.1/<run> --neurosim <checkout>   # reads build/E10.1 of that run
+python experiments/E26.1/E26_1_cell_delays.py             # 70 minutes on two cores, with the tools below; R0 needs rtl/ of E26 run 20261225_1425 from its records; --smoke for a short run
+python experiments/E26.1/independent/e26_1_check.py --run results/E26.1/<run> --work <empty folder>   # needs the .hex files of rtl/ of that run from its records
 python experiments/E27.1/E27_1_exact_counts.py           # one to two hours on two cores; --smoke for a short run
 python experiments/E27.1/independent/e27_1_check.py --run results/E27.1/<run>
 python experiments/E26/E26_hardware.py                  # an hour on two cores, with the tools below; --smoke for a short run
@@ -104,7 +107,7 @@ python experiments/E21.1/independent/e21_1_check.py --run results/E21.1/<run>
 
 Every other script runs the same way, without arguments, from the top directory of the repository. E17 takes one minute, E18 six, the others less than one, except E5.1 with two.
 
-E5.1, E21 and E22 need Icarus Verilog, E5.1 and E22 yosys, E5.1 OpenSTA, with the library files named in [`synth/README.md`](synth/README.md); E21.1 all three; E26 all three. E22 needs a yosys version with the pass `clockgate`, given by `--yosys`. E10 writes the input of NeuroSim (`E10_make_layer.py`) and reads its output (`E10_extract.py`); the settings are in [`E10_settings.md`](experiments/E10/E10_settings.md).
+E5.1, E21 and E22 need Icarus Verilog, E5.1 and E22 yosys, E5.1 OpenSTA, with the library files named in [`synth/README.md`](synth/README.md); E21.1 all three; E26 all three, E26.1 all three. E22 needs a yosys version with the pass `clockgate`, given by `--yosys`. E10 writes the input of NeuroSim (`E10_make_layer.py`) and reads its output (`E10_extract.py`); the settings are in [`E10_settings.md`](experiments/E10/E10_settings.md).
 
 E10.1 needs a checkout of [DNN_NeuroSim_V1.3](https://github.com/neurosim/DNN_NeuroSim_V1.3) at the commit its protocol names, which the script copies, edits and builds with its makefile; the short excerpts of NeuroSim's source in `experiments/E10.1/E10_1_array.py` that locate the edits remain under NeuroSim's license (Creative Commons Attribution-NonCommercial 4.0). The script also corrects NeuroSim on the paths these cases take in three files, `Tile.cpp`, `SubArray.cpp` and `HTree.cpp` (see the protocol). Its independent check reads the copies that a run leaves in `build/E10.1/` and the library file `synth/sky130_fd_sc_hd__tt_025C_1v80.lib` (see `synth/README.md`).
 

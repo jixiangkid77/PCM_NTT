@@ -1,0 +1,96 @@
+Startpoint: _2377_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _2356_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _2377_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.8723    0.8723 ^ _2377_/Q (sky130_fd_sc_hd__dfxtp_1)
+   1.0094    1.8817 v _1173_/X (sky130_fd_sc_hd__xnor3_1)
+   0.3403    2.2220 v _1179_/X (sky130_fd_sc_hd__xor2_1)
+   0.3825    2.6045 ^ _1183_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.7773    3.3818 v _1190_/X (sky130_fd_sc_hd__xor3_1)
+   0.3336    3.7154 v _1191_/X (sky130_fd_sc_hd__xor2_1)
+   0.8522    4.5675 v _1319_/X (sky130_fd_sc_hd__maj3_1)
+   0.8605    5.4281 v _1320_/X (sky130_fd_sc_hd__maj3_1)
+   0.8619    6.2900 v _1321_/X (sky130_fd_sc_hd__maj3_1)
+   0.8624    7.1524 v _1322_/X (sky130_fd_sc_hd__maj3_1)
+   0.8624    8.0148 v _1323_/X (sky130_fd_sc_hd__maj3_1)
+   0.8611    8.8759 v _1324_/X (sky130_fd_sc_hd__maj3_1)
+   0.8621    9.7380 v _1325_/X (sky130_fd_sc_hd__maj3_1)
+   0.8623   10.6003 v _1326_/X (sky130_fd_sc_hd__maj3_1)
+   0.8824   11.4827 v _1359_/X (sky130_fd_sc_hd__maj3_1)
+   0.3320   11.8147 v _1360_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.5502   12.3649 ^ _1364_/Y (sky130_fd_sc_hd__o21ai_1)
+   0.2935   12.6584 v _1389_/Y (sky130_fd_sc_hd__nand2_1)
+   0.4998   13.1583 ^ _1390_/Y (sky130_fd_sc_hd__xnor2_1)
+   1.4903   14.6486 v _1391_/X (sky130_fd_sc_hd__or4b_2)
+   0.4100   15.0586 ^ _1392_/Y (sky130_fd_sc_hd__a31oi_1)
+   0.4981   15.5566 ^ _1403_/X (sky130_fd_sc_hd__buf_1)
+   0.3481   15.9047 v _1427_/Y (sky130_fd_sc_hd__o211ai_1)
+   0.3266   16.2313 v _1428_/X (sky130_fd_sc_hd__xor2_1)
+   0.0000   16.2313 v _2356_/D (sky130_fd_sc_hd__dfxtp_1)
+            16.2313   data arrival time
+
+  10.0000   10.0000   clock clk (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+            10.0000 ^ _2356_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.3025    9.6975   library setup time
+             9.6975   data required time
+-------------------------------------------------------------
+             9.6975   data required time
+           -16.2313   data arrival time
+-------------------------------------------------------------
+            -6.5338   slack (VIOLATED)
+
+
+Startpoint: in_valid (input port clocked by clk)
+Endpoint: u_cg1.u_icg (rising clock gating-check end-point clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ input external delay
+   0.0178    0.0178 ^ in_valid (in)
+   0.0000    0.0178 ^ u_cg1.u_icg/GATE (sky130_fd_sc_hd__dlclkp_1)
+             0.0178   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ u_cg1.u_icg/CLK (sky130_fd_sc_hd__dlclkp_1)
+  -0.1289   -0.1289   library hold time
+            -0.1289   data required time
+-------------------------------------------------------------
+            -0.1289   data required time
+            -0.0178   data arrival time
+-------------------------------------------------------------
+             0.1467   slack (MET)
+
+
+worst slack max -6.5338
+worst slack min 0.1467
+Net clk
+ Pin capacitance: 0.01063-0.01136
+ Wire capacitance: 0.00000
+ Total capacitance: 0.01063-0.01136
+ Number of drivers: 1
+ Number of loads: 4
+ Number of pins: 5
+
+Driver pins
+ clk input port
+
+Load pins
+ _2347_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00160-0.00172
+ _2380_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00160-0.00172
+ u_cg1.u_icg/CLK input (sky130_fd_sc_hd__dlclkp_1) 0.00372-0.00396
+ u_cg2.u_icg/CLK input (sky130_fd_sc_hd__dlclkp_1) 0.00372-0.00396
+

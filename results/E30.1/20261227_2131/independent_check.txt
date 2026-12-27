@@ -1,0 +1,390 @@
+E30.1 independent check of 20261227_2131
+A. files and plan
+  files of the run, its logs, scripts, netlists and reports                                          506 values,       0 differ  PASS
+    rtl/ holds the inputs and lines of the simulations and 0 other files
+  config.json: modulus, all instances, codes, files of sizes, cycles between two products, the runs it reads        16 values,       0 differ  PASS
+  SHA-256 of every file that the run hashed, as it is now                                             63 values,       0 differ  PASS  (63 files)
+  the run hashed every source, testbench and table that it reads                                      21 values,       0 differ  PASS
+B. the codes, the files of sizes, the arrays
+  A, B and the slices of the four codes: the best constants of E30, as many slices as A B (q - 1) needs        12 values,       0 differ  PASS  (27 x 1 in 9; 23 x 5 in 10; 67 x 1 in 19; 79 x 3 in 21)
+  the four files of sizes: A, B, bits, slices, a width for every converter output and for every sum of either sign, the inverse of A B mod q        28 values,       0 differ  PASS  (code_an27.v: a digit output up to 89390763, 27 bits, a sum from -536805376 to 732736545109, 40 bits and a sign; code_abn23x5.v: a digit output up to 357564075, 29 bits, a sum from -2147221504 to 2930954559829, 42 bits and a sign; code_an67.v: a digit output up to 16252897, 24 bits, a sum from -2147221504 to 135274700831, 37 bits and a sign; code_abn79x3.v: a digit output up to 65011681, 26 bits, a sum from -8588886016 to 541099565087, 39 bits and a sign)
+  reduction: the folded sum of the first stage stays below 4 q for any input                           4 values,       0 differ  PASS  (below 2 q with B ABN, where the subtraction of 2 q never acts)
+  the points of part B: 16, w^(-1), w^(-2), w^(-3)                                                     5 values,       0 differ  PASS
+  arrays.csv: six arrays                                                                               6 values,       0 differ  PASS
+  arrays.csv: rows, bits, factor, bits of a weight, slices, conversions; the slices hold A B W        42 values,       0 differ  PASS
+  arrays.csv: energies, their range, parts, interconnect, tiles, leakage over a product, the energy with the quotient, time, clock, area and energy of a transform from the logs of NeuroSim (four or five digits)        84 values,       0 differ  PASS  (6 arrays, 8 inputs each, twice)
+  arrays.csv: energy and conversions over the plain array                                             12 values,       0 differ  PASS  (largest deviation 4.8e-05)
+  my runs of NeuroSim on the six stored matrices, 8 inputs each, with the ceiling and with the quotient of the shift-adds: energies, parts, times, area, leakage, tiles      1152 values,       0 differ  PASS  (every value that it prints with six digits)
+    shift-adds over the digits per read: plain, part A 2 for 1.14 (6.68 nJ less with the quotient), A = 27, part A 1 for 0.89 (1.20 nJ less with the quotient), A = 23, B = 5, part A 1 for 0.80 (2.48 nJ less with the quotient), plain, part B 1 for 0.62 (0.36 nJ less with the quotient), A = 67, part B 1 for 0.42 (0.97 nJ less with the quotient), A = 79, B = 3, part B 1 for 0.38 (1.22 nJ less with the quotient)
+  R2: the plain arrays take the energies of E10.1, of a run and of a transform (nJ)                    4 values,       0 differ  PASS  (222.28, 11.894, 222.28, 380.6)
+  the cycles between two products: the time of the array of the code at 10 ns                          4 values,       0 differ  PASS
+  G4: the lanes take the digit outputs of a product within the time of the array                       4 values,       0 differ  PASS  (A AN: 832 of 1071 cycles, converters and accumulation alone 468; A ABN: 832 of 1041 cycles, converters and accumulation alone 468; B AN: 208 of 269 cycles, converters and accumulation alone 226; B ABN: 208 of 269 cycles, converters and accumulation alone 226)
+C. outcomes and verdicts
+  records: my instances from their cells on: outcomes of nine schemes, kinds of verdict             9660 values,       0 differ  PASS  (4 instances of part A, 24 of part B, five times each)
+  records: the syndromes and flags that the run kept of these instances are among mine              7521 values,       0 differ  PASS  (at outputs with a flag but for the flagged places)
+  outcomes.csv from the records: 35 cases, nine schemes                                             3780 values,       0 differ  PASS
+  verdicts.csv from the records: the kinds of verdict of the four schemes that are priced           2240 values,       0 differ  PASS
+  R1: three references, rule 5, the codes alone and rule 5 behind them as in outcomes.csv of E30       840 values,       0 differ  PASS  (35 cases)
+  G3: no wrong product behind four references, with rule 5 and rule 7, alone and behind the codes  25559040 values,       0 differ  PASS
+    wrong decisions per product of the array of AN in E30: most in part B hermes1, two-point, population, 1 year, 346.2; pcmlike, per line, 1 year 22.2
+  rule 7 turns repairs of rule 5 into rejections and changes nothing else                             35 values,       0 differ  PASS  (149 products of the plain arrays)
+D. netlists and timing
+  my mapping of the sources gives the ten netlists of the run, line for line                      197694 values,       0 differ  PASS
+  the ten mapping scripts have these sources and the flow of E26                                      90 values,       0 differ  PASS
+  implementation.csv: area, slack, pins above the limits, clock net and the clock of the slow corner, from the reports        90 values,       0 differ  PASS
+  my timing of the ten netlists, every port at the clock edge, against the reports                    60 values,       0 differ  PASS  (largest deviation 0)
+  G2: setup and hold met and no pin above a limit at the typical corner                               40 values,       0 differ  PASS  (least setup slack 0.8287 ns, least hold slack 0.0373 ns)
+E. my own vectors through RTL and netlists
+  decoders, AN, part A, rtl: every digit output and every list as my decoder                      972068 values,       0 differ  PASS  (every residue mod 27 in every lane, every one and two decisions of a digit output, 4201 flags; products with no, one, two and more flagged outputs: 87, 18, 37, 150, 181 of them in two groups or more, 47 with two in one group)
+  decoders, AN, part A, zero delay: every digit output and every list as my decoder                36619 values,       0 differ  PASS
+  decoders, AN, part A, cell delays: every digit output and every list as my decoder               36619 values,       0 differ  PASS
+  reduction, AN, part A, rtl: sums of either sign divided by A B mod q                               708 values,       0 differ  PASS  (358 below 0, from -1099511627776 to 1099511627775)
+  reduction, AN, part A, zero delay: sums of either sign divided by A B mod q                        708 values,       0 differ  PASS
+  reduction, AN, part A, cell delays: sums of either sign divided by A B mod q                       708 values,       0 differ  PASS
+  decoders, ABN, part A, rtl: every digit output and every list as my decoder                    1058622 values,       0 differ  PASS  (every residue mod 115 in every lane, every one and two decisions of a digit output, 9224 flags; products with no, one, two and more flagged outputs: 36, 18, 37, 227, 262 of them in two groups or more, 47 with two in one group)
+  decoders, ABN, part A, zero delay: every digit output and every list as my decoder               36619 values,       0 differ  PASS
+  decoders, ABN, part A, cell delays: every digit output and every list as my decoder              36619 values,       0 differ  PASS
+  reduction, ABN, part A, rtl: sums of either sign divided by A B mod q                              714 values,       0 differ  PASS  (371 below 0, from -4398046511104 to 4398046511103)
+  reduction, ABN, part A, zero delay: sums of either sign divided by A B mod q                       714 values,       0 differ  PASS
+  reduction, ABN, part A, cell delays: sums of either sign divided by A B mod q                      714 values,       0 differ  PASS
+  decoders, AN, part B, rtl: every digit output and every list as my decoder                     1870341 values,       0 differ  PASS  (every residue mod 67 in every lane, every one and two decisions of a digit output, 13937 flags; products with no, one, two and more flagged outputs: 4191, 3479, 549, 730, 1279 of them in two groups or more, 0 with two in one group)
+  decoders, AN, part B, zero delay: every digit output and every list as my decoder                21318 values,       0 differ  PASS
+  decoders, AN, part B, cell delays: every digit output and every list as my decoder               21318 values,       0 differ  PASS
+  reduction, AN, part B, rtl: sums of either sign divided by A B mod q                               699 values,       0 differ  PASS  (340 below 0, from -137438953472 to 137438953471)
+  reduction, AN, part B, zero delay: sums of either sign divided by A B mod q                        699 values,       0 differ  PASS
+  reduction, AN, part B, cell delays: sums of either sign divided by A B mod q                       699 values,       0 differ  PASS
+  decoders, ABN, part B, rtl: every digit output and every list as my decoder                    2224387 values,       0 differ  PASS  (every residue mod 237 in every lane, every one and two decisions of a digit output, 20885 flags; products with no, one, two and more flagged outputs: 1234, 6900, 1774, 735, 2509 of them in two groups or more, 0 with two in one group)
+  decoders, ABN, part B, zero delay: every digit output and every list as my decoder               22154 values,       0 differ  PASS
+  decoders, ABN, part B, cell delays: every digit output and every list as my decoder              22154 values,       0 differ  PASS
+  reduction, ABN, part B, rtl: sums of either sign divided by A B mod q                              705 values,       0 differ  PASS  (349 below 0, from -549755813888 to 549755813887)
+  reduction, ABN, part B, zero delay: sums of either sign divided by A B mod q                       705 values,       0 differ  PASS
+  reduction, ABN, part B, cell delays: sums of either sign divided by A B mod q                      705 values,       0 differ  PASS
+  decision, part A: the decision unit (RTL) decides my vectors as my rule 7                        25956 values,       0 differ  PASS  (12 accepted; 1024 one repaired; 20608 two repaired; 440 a pair half a turn apart rejected; 1216 rejected; 520 one place repaired; 792 one place rejected; 648 two places repaired; 536 two places rejected; 160 more than two flags)
+  every pair of values of A with s1 = 0 alone and every one with s3 = 0 alone, 10 240 each: repaired by the circuit         3 values,       0 differ  PASS
+    cycles from the syndromes to the verdict: accepted 1; one repaired 139 to 394; two repaired 531; a pair half a turn apart rejected 1; rejected 13 to 531; one place repaired 8; one place rejected 8; two places repaired 145; two places rejected 15; more than two flags 1
+  decision, part A: the whole netlist decides these syndromes and flags (its counter of the outputs held)       756 values,       0 differ  PASS  (213 with a flag; 160 pairs with s1 = 0 alone and 160 with s3 = 0 alone)
+  decision, part A, rtl: whole outputs one after the other, their flags with the begin               352 values,       0 differ  PASS
+  decision, part A, zero delay: whole outputs one after the other, their flags with the begin         60 values,       0 differ  PASS
+  decision, part A, cell delays: whole outputs one after the other, their flags with the begin        60 values,       0 differ  PASS
+  decision, part B: the decision unit (RTL) decides my vectors as my rule 7                         4132 values,       0 differ  PASS  (12 accepted; 64 one repaired; 128 two repaired; 440 a pair half a turn apart rejected; 1216 rejected; 136 one place repaired; 792 one place rejected; 648 two places repaired; 536 two places rejected; 160 more than two flags)
+    cycles from the syndromes to the verdict: accepted 1; one repaired 139 to 154; two repaired 291; a pair half a turn apart rejected 1; rejected 13 to 291; one place repaired 8; one place rejected 8; two places repaired 145; two places rejected 15; more than two flags 1
+  decision, part B: the whole netlist decides these syndromes and flags (its counter of the outputs held)       436 values,       0 differ  PASS  (213 with a flag)
+  decision, part B, rtl: whole outputs one after the other, their flags with the begin               328 values,       0 differ  PASS
+  decision, part B, zero delay: whole outputs one after the other, their flags with the begin        220 values,       0 differ  PASS
+  decision, part B, cell delays: whole outputs one after the other, their flags with the begin       112 values,       0 differ  PASS
+  all circuits in one simulation at the pace of the array, part A, AN                                 72 values,       0 differ  PASS  (48 products of instance 41 and 24 of my own; 60 sums below 0 in 24 products; delivered right 51, wrong 0, rejected 21; a verdict at most 792 cycles after the last digit)
+  all circuits in one simulation at the pace of the array, part A, ABN                                72 values,       0 differ  PASS  (48 products of instance 41 and 24 of my own; 59 sums below 0 in 24 products; delivered right 52, wrong 0, rejected 20; a verdict at most 792 cycles after the last digit)
+  all circuits in one simulation at the pace of the array, part B, AN                                576 values,       0 differ  PASS  (480 products of instance 37 and 96 of my own; 227 sums below 0 in 96 products; delivered right 446, wrong 0, rejected 130; a verdict at most 312 cycles after the last digit)
+  all circuits in one simulation at the pace of the array, part B, ABN                               576 values,       0 differ  PASS  (480 products of instance 37 and 96 of my own; 225 sums below 0 in 101 products; delivered right 426, wrong 0, rejected 150; a verdict at most 312 cycles after the last digit)
+F. the vectors of the run
+  tests.csv, decoders, every decision and every pair in RTL: digit outputs, those with an error, flags, products, no mismatch; my own set of the same decisions        20 values,       0 differ  PASS  (my set goes through the RTL above; the run does not keep the inputs of this one)
+  tests.csv, decoders, the other sets in RTL and all three in both simulations of the netlists, from their inputs and lines       192 values,       0 differ  PASS
+  the products that the netlists took are products of their set in RTL; of the pairs one or two wrong digit outputs an output       512 values,       0 differ  PASS
+  the products with flagged outputs: 12 each with none to five, every one of these in one to three digits         8 values,       0 differ  PASS  (A AN: 51 of 60 with a flag in the first or the last digit, 24 of 48 within 16 places; A ABN: 51 of 60 with a flag in the first or the last digit, 24 of 48 within 16 places; B AN: 51 of 60 with a flag in the first or the last digit, 48 of 48 within 16 places; B ABN: 51 of 60 with a flag in the first or the last digit, 48 of 48 within 16 places)
+  tests.csv, reductions: sums and mismatches in RTL and netlists                                      36 values,       0 differ  PASS
+  the sums of the run: every single bit, the largest and the smallest, more than 200 below 0          16 values,       0 differ  PASS
+  decisions.csv: the verdicts of my rule 7 on the syndromes and flags that the run kept, the lines of RTL and netlists against them, their cycles       930 values,       0 differ  PASS  (19632 decisions)
+  every vector is of the kind of its set, and those of the netlists are among those of the RTL     19992 values,       0 differ  PASS
+  one flag at every place: each of the 256 and 16 outputs                                              2 values,       0 differ  PASS  (the error is 0 in 256 and 16)
+    repairable pairs with s1 = 0 alone and with s3 = 0 alone among the vectors of the RTL: part A 512 and 0; part B 0 and 0
+  the files between the circuits: sums, reduced outputs and lists of flags as my model has them; the inputs that the digit outputs give, with the cells of instance 0, give every digit output again      2304 values,       0 differ  PASS
+  chain.csv: from the digit outputs, the lines of the circuits and the right product                  56 values,       0 differ  PASS  (the wrong decisions of the cells are 6443 and those of 1 digits more (part A AN), 7921 (part A ABN), 22927 and those of 46 digits more (part B AN), 20860 (part B ABN))
+G. energy.csv
+  energy.csv: 44 windows in two simulations, their period, products and cycles; mismatches from the lines       504 values,       0 differ  PASS
+  the vectors of every window are of the kind of its name                                             72 values,       0 differ  PASS  (wrong digit outputs in the windows of the decoders: AN part A 0/6/89, ABN part A 0/22/83, AN part B 0/9/188, ABN part B 0/28/184)
+  energy.csv: total, sequential, combinational and clock power of the reports, the clock net from the input pin (mW)       360 values,       0 differ  PASS  (largest deviation 5e-07)
+  energy.csv: energy = (power + clock net) x cycles x 10 ns, and a product's share of it (nJ)        144 values,       0 differ  PASS  (largest deviation 5e-05)
+  my simulations of windows, with my delays: the lines that the run kept                              48 values,       0 differ  PASS
+  my power of these windows against energy.csv (mW)                                                  192 values,       0 differ  PASS  (largest deviation 5e-07)
+  my energy of these windows against energy.csv (nJ)                                                  48 values,       0 differ  PASS  (48 windows, from the netlists on)
+  the power scripts: library, netlist, clock of 10 ns, the activity of their window                   72 values,       0 differ  PASS
+H. totals.csv and break_even.csv
+  totals.csv: the 35 cases, four schemes each                                                        700 values,       0 differ  PASS
+  totals.csv: share of the rejected, array, decoders, reduction, check, buffers, recomputation and their sum, zero delay and cell delays (nJ), to the last digit      2100 values,       0 differ  PASS  (largest deviation 0.0005)
+  break_even.csv: what the code in front costs more, over the recomputations that it saves (nJ), to the last digit       204 values,       0 differ  PASS  (102 pairs of schemes)
+  break_even.csv: no number where the code saves no recomputation, and no other row                   38 values,       0 differ  PASS
+    with every circuit outside the array at 1.3 V the code stays the dearer in 280 of 280 comparisons; with zero delay its distance grows in 58 and shrinks in 82: part A 25 t0 AN against three 85.5 to 79.2 nJ, 25 t0 AN against four 84.0 to 78.4 nJ, 40 t0 AN against three 83.0 to 77.9 nJ, 40 t0 AN against four 81.8 to 77.3 nJ, 63 t0 AN against three 50.7 to 61.0 nJ, 63 t0 AN against four 53.7 to 62.6 nJ, 100 t0 AN against three 21.8 to 46.0 nJ, 100 t0 AN against four 5.9 to 37.7 nJ, 160 t0 AN against three 24.9 to 47.6 nJ, 160 t0 AN against four 8.0 to 38.8 nJ
+I. log and gates
+  log: the ten tables as in their files                                                            11986 values,       0 differ  PASS
+  log: ends with done                                                                                  1 values,       0 differ  PASS
+  G4: in part A the longest verdict comes before the outputs of the next product                       1 values,       0 differ  PASS  (begin, 256 outputs and 533 cycles, against 1041)
+  G1: no mismatch in the lines of the run nor in my own simulations                                  300 values,       0 differ  PASS
+  G1_the_circuits_give_what_the_model_gives: this check, the log and config.json                       3 values,       0 differ  PASS
+  G2_timing_met_at_the_typical_corner: this check, the log and config.json                             3 values,       0 differ  PASS
+  G3_no_wrong_product_behind_four_references: this check, the log and config.json                      3 values,       0 differ  PASS
+  G4_the_circuits_keep_pace_with_the_array_of_256_rows: this check, the log and config.json            3 values,       0 differ  PASS
+  R0_the_sizes_are_those_of_the_codes: this check, the log and config.json                             3 values,       0 differ  PASS
+  R1_rule_5_as_in_E30: this check, the log and config.json                                             3 values,       0 differ  PASS
+  R2_the_plain_arrays_of_E10_1: this check, the log and config.json                                    3 values,       0 differ  PASS
+  log and config.json: these seven gates and no other                                                  7 values,       0 differ  PASS
+  definitions: the shift-adds over the digits                                                          4 values,       0 differ  PASS
+  definitions: the codes and the arrays                                                               10 values,       0 differ  PASS
+  definitions: the inputs of NeuroSim, the sub-transforms                                              2 values,       0 differ  PASS
+  definitions: the cycles of NeuroSim's time, the windows of the decoders                              3 values,       0 differ  PASS
+  definitions: the products                                                                            4 values,       0 differ  PASS
+  definitions: digit outputs of a product                                                              4 values,       0 differ  PASS
+    products of the decision, counted in its RTL: one flag [3], rejected [3]; two flags [31], rejected [5]
+  definitions: the products of the decision with flags                                                 4 values,       0 differ  PASS
+  definitions: the cycles between two products                                                         4 values,       0 differ  PASS
+  definitions: the products of a window                                                                4 values,       0 differ  PASS
+  definitions: the arrays of the circuits in a row                                                     5 values,       0 differ  PASS
+  definitions: the unit of the recomputation                                                           9 values,       0 differ  PASS
+  definitions: the delay of the inputs of the windows of E26.1                                         1 values,       0 differ  PASS
+  definitions: the array of part B in the totals                                                       1 values,       0 differ  PASS
+  definitions: the windows of a rejection of the references alone                                      1 values,       0 differ  PASS
+  definitions: the ten windows of the decision and the ten verdicts                                    1 values,       0 differ  PASS
+  definitions: the pairs half a turn apart that verdicts.csv counts                                    1 values,       0 differ  PASS
+  definitions: the reduction that E30 left out                                                         3 values,       0 differ  PASS
+  definitions: the buffers                                                                             4 values,       0 differ  PASS
+  definitions: known before the run: the arrays over the plain ones, there with two inputs             8 values,       0 differ  PASS
+J. Record
+  Record: the run, the first and the last line of its log, the gates                                   6 values,       0 differ  PASS
+  Record: arrays, plain, part A                                                                       11 values,       0 differ  PASS
+  Record: arrays, A = 27, part A                                                                      12 values,       0 differ  PASS
+  Record: arrays, A = 23, B = 5, part A                                                               13 values,       0 differ  PASS
+  Record: arrays, plain, part B                                                                       11 values,       0 differ  PASS
+  Record: arrays, A = 67, part B                                                                      12 values,       0 differ  PASS
+  Record: arrays, A = 79, B = 3, part B                                                               13 values,       0 differ  PASS
+  Record: a transform of part B takes 32 sub-transforms                                                1 values,       0 differ  PASS
+  Record: the range is that of 8 inputs                                                                1 values,       0 differ  PASS
+  Record: more than its conversions; the shifts and additions of part B                                8 values,       0 differ  PASS
+  Record: the shift-adds over the digits and the accumulation of part A                                7 values,       0 differ  PASS
+  Record: the tiles and the interconnect of part A                                                    10 values,       0 differ  PASS
+  Record: the first step favours the codes, the second the plain array                                 1 values,       0 differ  PASS
+  Record: the additional slices with the quotient                                                      5 values,       0 differ  PASS
+  Record: the interconnect in proportion to the subarrays, alone and with the quotient                 7 values,       0 differ  PASS
+  Record: three references stay ahead of the codes without either step                                 1 values,       0 differ  PASS  (the least distance is 12.7 nJ)
+  Record: circuits, decoders, AN, part A                                                               3 values,       0 differ  PASS
+  Record: circuits, reduction, AN, part A                                                              3 values,       0 differ  PASS
+  Record: circuits, decoders, ABN, part A                                                              3 values,       0 differ  PASS
+  Record: circuits, reduction, ABN, part A                                                             3 values,       0 differ  PASS
+  Record: circuits, decision, part A                                                                   3 values,       0 differ  PASS
+  Record: circuits, decoders, AN, part B                                                               3 values,       0 differ  PASS
+  Record: circuits, reduction, AN, part B                                                              3 values,       0 differ  PASS
+  Record: circuits, decoders, ABN, part B                                                              3 values,       0 differ  PASS
+  Record: circuits, reduction, ABN, part B                                                             3 values,       0 differ  PASS
+  Record: circuits, decision, part B                                                                   3 values,       0 differ  PASS
+  Record: the clock of the table of circuits                                                           1 values,       0 differ  PASS
+  Record: the clock of its slack                                                                       1 values,       0 differ  PASS
+  Record: the vectors of the run                                                                       8 values,       0 differ  PASS
+  Record: every vector is decided as in the model                                                      1 values,       0 differ  PASS
+  Record: the column of the circuits in a row                                                          1 values,       0 differ  PASS  (fewer than the wrong decisions of the cells)
+  Record: the arrays of the circuits in a row                                                          1 values,       0 differ  PASS
+  Record: circuits in a row, part A, AN                                                               10 values,       0 differ  PASS
+  Record: circuits in a row, part A, ABN                                                              10 values,       0 differ  PASS
+  Record: circuits in a row, part B, AN                                                               10 values,       0 differ  PASS
+  Record: circuits in a row, part B, ABN                                                              10 values,       0 differ  PASS
+  Record: a sum below 0                                                                                1 values,       0 differ  PASS
+  Record: energy, decoders, AN, part A, no wrong decision                                              2 values,       0 differ  PASS
+  Record: energy, decoders, AN, part A, 63 t0                                                          4 values,       0 differ  PASS
+  Record: energy, decoders, AN, part A, 160 t0                                                         4 values,       0 differ  PASS
+  Record: energy, reduction, AN, part A, outputs of products                                           2 values,       0 differ  PASS
+  Record: energy, decoders, ABN, part A, no wrong decision                                             2 values,       0 differ  PASS
+  Record: energy, decoders, ABN, part A, 63 t0                                                         4 values,       0 differ  PASS
+  Record: energy, decoders, ABN, part A, 160 t0                                                        4 values,       0 differ  PASS
+  Record: energy, reduction, ABN, part A, outputs of products                                          2 values,       0 differ  PASS
+  Record: energy, decoders, AN, part B, no wrong decision                                              2 values,       0 differ  PASS
+  Record: energy, decoders, AN, part B, hermes2, per line, 1 year                                      4 values,       0 differ  PASS
+  Record: energy, decoders, AN, part B, pcmlike, per line, 1 year                                      3 values,       0 differ  PASS
+  Record: energy, reduction, AN, part B, outputs of products                                           2 values,       0 differ  PASS
+  Record: energy, decoders, ABN, part B, no wrong decision                                             2 values,       0 differ  PASS
+  Record: energy, decoders, ABN, part B, hermes2, per line, 1 year                                     4 values,       0 differ  PASS
+  Record: energy, decoders, ABN, part B, pcmlike, per line, 1 year                                     3 values,       0 differ  PASS
+  Record: energy, reduction, ABN, part B, outputs of products                                          2 values,       0 differ  PASS
+  Record: energy of the decision, no error                                                             4 values,       0 differ  PASS
+  Record: energy of the decision, one wrong output                                                     4 values,       0 differ  PASS
+  Record: energy of the decision, two wrong outputs, values in A                                       4 values,       0 differ  PASS
+  Record: energy of the decision, equal values half a turn apart                                       4 values,       0 differ  PASS
+  Record: energy of the decision, three wrong outputs, values in A                                     4 values,       0 differ  PASS
+  Record: energy of the decision, one flag, repaired                                                   4 values,       0 differ  PASS
+  Record: energy of the decision, one flag, rejected                                                   4 values,       0 differ  PASS
+  Record: energy of the decision, two flags, repaired                                                  4 values,       0 differ  PASS
+  Record: energy of the decision, two flags, rejected                                                  4 values,       0 differ  PASS
+  Record: energy of the decision, more than two flags                                                  4 values,       0 differ  PASS
+  Record: the decoders and the array                                                                   4 values,       0 differ  PASS
+  Record: about twice as much with the delays of the cells, whether decisions are wrong or not         1 values,       0 differ  PASS  (1.98 and 1.88 times)
+  Record: solving for flagged outputs                                                                  6 values,       0 differ  PASS
+  Record: part A, 25 t0                                                                               13 values,       0 differ  PASS
+  Record: part A, 40 t0                                                                               13 values,       0 differ  PASS
+  Record: part A, 63 t0                                                                               13 values,       0 differ  PASS
+  Record: part A, 100 t0                                                                              13 values,       0 differ  PASS
+  Record: part A, 160 t0                                                                              13 values,       0 differ  PASS
+  Record: the digital transform                                                                        2 values,       0 differ  PASS
+  Record: the code does not pay at any of the five times                                               1 values,       0 differ  PASS  (the least distance is 0.75 nJ)
+  Record: the energies at 100 and 160 t0                                                              16 values,       0 differ  PASS
+  Record: how close the code comes to four references                                                  5 values,       0 differ  PASS
+  Record: the distance to four references and the step of the interconnect                             2 values,       0 differ  PASS
+    AN above four references alone: 5.900, 0.754, 8.005, 3.162 nJ (100 t0, 100 t0 with cell delays, 160 t0, 160 t0 with cell delays); its interconnect takes 7.383 nJ more than in proportion
+  Record: the expectation is not met                                                                   1 values,       0 differ  PASS
+  Record: the schemes over the digital transform                                                       2 values,       0 differ  PASS
+  Record: what E30 had                                                                                 1 values,       0 differ  PASS
+  Record: what a recomputation would have to cost, 25 t0                                               5 values,       0 differ  PASS
+  Record: what a recomputation would have to cost, 40 t0                                               9 values,       0 differ  PASS
+  Record: what a recomputation would have to cost, 63 t0                                               9 values,       0 differ  PASS
+  Record: what a recomputation would have to cost, 100 t0                                              9 values,       0 differ  PASS
+  Record: what a recomputation would have to cost, 160 t0                                              9 values,       0 differ  PASS
+  Record: the row of 25 t0                                                                             3 values,       0 differ  PASS
+  Record: from 100 t0 on                                                                               8 values,       0 differ  PASS
+  Record: what would raise and what would lower the energies from which on the code pays               2 values,       0 differ  PASS
+    with all logic outside the array at 1.3 V the code (AN, from 100 t0 on) would pay from 72.1 nJ on, and with the interconnect in proportion from 62.7 nJ on, not 70.3
+  Record: what the code buys                                                                           6 values,       0 differ  PASS
+  Record: the pace of the digital transform                                                            6 values,       0 differ  PASS
+  Record: which schemes have repaired wrongly                                                          4 values,       0 differ  PASS
+  Record: where three references are the cheapest, what they repair wrongly                            4 values,       0 differ  PASS
+    rule 7 repairs 259 of the lines of E27.2 that are open in every slice wrongly for some value of the input (cyclic, 256 points)
+    three references are the cheapest in 34 of 35 cases; of 100 outputs with three errors of any value rule 7 repairs 100 built for it wrongly: four references cannot rule it out either
+  Record: part B, hermes1, two-point, per line, 0                                                     14 values,       0 differ  PASS
+  Record: part B, hermes1, two-point, per line, 1 h                                                   14 values,       0 differ  PASS
+  Record: part B, hermes2, two-point, population, 0                                                   14 values,       0 differ  PASS
+  Record: part B, hermes2, two-point, population, 1 h                                                 14 values,       0 differ  PASS
+  Record: part B, hermes2, two-point, population, 1 day                                               14 values,       0 differ  PASS
+  Record: part B, hermes2, two-point, per line, 30 days                                               14 values,       0 differ  PASS
+  Record: part B, hermes2, two-point, per line, 1 year                                                14 values,       0 differ  PASS
+  Record: part B, pcmlike, two-point, population, 1 h                                                 13 values,       0 differ  PASS
+  Record: part B, pcmlike, two-point, per line, 1 day                                                 13 values,       0 differ  PASS
+  Record: part B, pcmlike, two-point, per line, 30 days                                               13 values,       0 differ  PASS
+  Record: part B, pcmlike, two-point, per line, 1 year                                                13 values,       0 differ  PASS
+  Record: the cases of the table of part B                                                             4 values,       0 differ  PASS
+  Record: the table of part B has these cases and no other                                            11 values,       0 differ  PASS
+  Record: a sub-transform again, the search                                                            7 values,       0 differ  PASS
+  Record: three references are the cheapest of the four schemes in every case of part B                1 values,       0 differ  PASS
+  Record: the codes are the dearest: what the slices add and what they save                            9 values,       0 differ  PASS
+    part B: of the 47.5 / 53.1 nJ of 32 recomputations a code saves at most 42.2 / 47.1
+  Record: where three references reject nearly everything                                              2 values,       0 differ  PASS
+  Record: a repair by division is the dearest way of E26.2                                             1 values,       0 differ  PASS  (with three and with four references in all 30 cases)
+  Record: the best case of a code in part B                                                            1 values,       0 differ  PASS
+  Record: rule 7 behind the codes and alone                                                            6 values,       0 differ  PASS
+  Record: no wrong product with either rule                                                            1 values,       0 differ  PASS
+  Record: the sums over slices and digits are in the array                                             3 values,       0 differ  PASS
+  Record: the leakage of part B                                                                        3 values,       0 differ  PASS
+  Record: the registers of the sums: the reductions behind a code take more bits than the sums of the plain array have         2 values,       0 differ  PASS
+  Record: the digital transform while it waits                                                         3 values,       0 differ  PASS
+  Record: the second buffer of part B                                                                  2 values,       0 differ  PASS
+  Record: what is not priced weighs on the codes as much or more                                       1 values,       0 differ  PASS  (the arrays of the codes leak more, and the digital unit behind them waits more)
+  Record: the lanes and the pace of the array                                                          9 values,       0 differ  PASS
+  Record: the pace of the converters and of the lanes in part A                                        6 values,       0 differ  PASS
+  Record: the pace of the converters and of the lane in part B                                         3 values,       0 differ  PASS
+  Record: the buffer of A = 23 with B = 5                                                              5 values,       0 differ  PASS
+  Record: the supplies                                                                                 4 values,       0 differ  PASS
+  Record: all logic at 1.3 V                                                                          14 values,       0 differ  PASS
+  Record: all logic at 1.3 V in part B                                                                 3 values,       0 differ  PASS
+    part B at 1.3 V: the distance of AN to three references shrinks in 29 of 30 cases, to four in 7; 0 of 280 comparisons turn
+  Record: the windows of the decoders of part B                                                        7 values,       0 differ  PASS
+  Record: the cases with more                                                                          2 values,       0 differ  PASS
+    13 (AN) and 16 (ABN) of the 30 cases of part B have more than 23.5 wrong decisions per sub-transform
+  Record: the line on R3 and R4 says what this check finds                                             1 values,       0 differ  PASS  (0 items before this one fail)
+  Record: every number is checked by an item                                                         667 values,       0 differ  PASS
+P. planted errors, one at a time, in copies in the work folder
+  planted: an outcome in the records (A_042__outcome, (3, 5, 1): +1): caught                           1 values,       0 differ  PASS  (by 3 items: records: my instances from their cells on: outcomes of nine schemes, k; outcomes.csv from the records: 35 cases, nine schemes; Record: rule 7 behind the codes and alone)
+  planted: a verdict in the records of an instance that I do not rebuild (B_pcmlike_1_007__kinds, (4, 1, 7): +1): caught         1 values,       0 differ  PASS  (by 5 items: verdicts.csv from the records: the kinds of verdict of the four scheme; totals.csv: share of the rejected, array, decoders, reduction, check, ; definitions: the windows of a rejection of the references alone)
+  planted: an outcome (row 177, repaired: 2663 made 2664): caught                                      1 values,       0 differ  PASS  (by 2 items: outcomes.csv from the records: 35 cases, nine schemes; log: the ten tables as in their files)
+  planted: a kind of verdict (row 20, two places repaired: 5592 made 5591): caught                     1 values,       0 differ  PASS  (by 3 items: verdicts.csv from the records: the kinds of verdict of the four scheme; log: the ten tables as in their files; definitions: the pairs half a turn apart that verdicts.csv counts)
+  planted: an energy of an array (row 2, energy_nJ: 294.66 made 294.68): caught                        1 values,       0 differ  PASS  (by 14 items: arrays.csv: energies, their range, parts, interconnect, tiles, leakage; totals.csv: share of the rejected, array, decoders, reduction, check, ; break_even.csv: what the code in front costs more, over the recomputat)
+  planted: an energy with the quotient (row 1, energy_with_the_quotient_nJ: 215.61 made 215.63): caught         1 values,       0 differ  PASS  (by 2 items: arrays.csv: energies, their range, parts, interconnect, tiles, leakage; log: the ten tables as in their files)
+  planted: a width in a file of sizes (`define CODE_VW      37 made `define CODE_VW      36): caught         1 values,       0 differ  PASS  (by 3 items: the four files of sizes: A, B, bits, slices, a width for every convert; R0_the_sizes_are_those_of_the_codes: this check, the log and config.js; Record: the run, the first and the last line of its log, the gates)
+  planted: an inverse of A B (1603 made 1604): caught                                                  1 values,       0 differ  PASS  (by 3 items: the four files of sizes: A, B, bits, slices, a width for every convert; R0_the_sizes_are_those_of_the_codes: this check, the log and config.js; Record: the run, the first and the last line of its log, the gates)
+  planted: a slack (row 5, setup_slack_ns: 0.8287 made 0.8288): caught                                 1 values,       0 differ  PASS  (by 2 items: implementation.csv: area, slack, pins above the limits, clock net and ; log: the ten tables as in their files)
+  planted: a gate of a netlist (sky130_fd_sc_hd__xor2_1  made sky130_fd_sc_hd__or2_1 ): caught         1 values,       0 differ  PASS  (by 1 items: my mapping of the sources gives the ten netlists of the run, line for )
+  planted: a flag that the RTL raised (line 212: its flag taken back): caught                          1 values,       0 differ  PASS  (by 5 items: tests.csv, decoders, the other sets in RTL and all three in both simul; G1: no mismatch in the lines of the run nor in my own simulations; G1_the_circuits_give_what_the_model_gives: this check, the log and con)
+  planted: a digit output of the tests (line 20001, bit 30 of 70d40604): caught                        1 values,       0 differ  PASS  (by 5 items: tests.csv, decoders, the other sets in RTL and all three in both simul; G1: no mismatch in the lines of the run nor in my own simulations; G1_the_circuits_give_what_the_model_gives: this check, the log and con)
+  planted: flags of a set (row 15, flagged: 108 made 109): caught                                      1 values,       0 differ  PASS  (by 2 items: tests.csv, decoders, the other sets in RTL and all three in both simul; log: the ten tables as in their files)
+  planted: a sum of the tests (line 501, bit 3 of b43fd09a): caught                                    1 values,       0 differ  PASS  (by 5 items: tests.csv, reductions: sums and mismatches in RTL and netlists; G1: no mismatch in the lines of the run nor in my own simulations; G1_the_circuits_give_what_the_model_gives: this check, the log and con)
+  planted: a value that a netlist repaired (line 10, C 9 1: 6659 made 6660): caught                    1 values,       0 differ  PASS  (by 5 items: decisions.csv: the verdicts of my rule 7 on the syndromes and flags th; G1: no mismatch in the lines of the run nor in my own simulations; G1_the_circuits_give_what_the_model_gives: this check, the log and con)
+  planted: a syndrome of the RTL (line 10503, bit 4 of 04c3): caught                                   1 values,       0 differ  PASS  (by 6 items: decisions.csv: the verdicts of my rule 7 on the syndromes and flags th; every vector is of the kind of its set, and those of the netlists are ; G1: no mismatch in the lines of the run nor in my own simulations)
+  planted: the cycles of a verdict (row 56, cycles_max: 147 made 148): caught                          1 values,       0 differ  PASS  (by 2 items: decisions.csv: the verdicts of my rule 7 on the syndromes and flags th; log: the ten tables as in their files)
+  planted: a digit output of the circuits in a row (line 778, bit 5 of 14ec56): caught                 1 values,       0 differ  PASS  (by 7 items: the files between the circuits: sums, reduced outputs and lists of fla; chain.csv: from the digit outputs, the lines of the circuits and the r; G1: no mismatch in the lines of the run nor in my own simulations)
+  planted: a sum between two circuits (line 4322, bit 0 of 25833e97): caught                           1 values,       0 differ  PASS  (by 5 items: the files between the circuits: sums, reduced outputs and lists of fla; G1: no mismatch in the lines of the run nor in my own simulations; G1_the_circuits_give_what_the_model_gives: this check, the log and con)
+  planted: the products delivered right (row 4, delivered_right: 956 made 957): caught                 1 values,       0 differ  PASS  (by 2 items: chain.csv: from the digit outputs, the lines of the circuits and the r; log: the ten tables as in their files)
+  planted: a power report (total power 9.558459e-04 made 9.568017e-04): caught                         1 values,       0 differ  PASS  (by 2 items: energy.csv: total, sequential, combinational and clock power of the re; energy.csv: energy = (power + clock net) x cycles x 10 ns, and a produ)
+  planted: an energy (row 69, energy_each_nJ: 0.88453 made 0.88455): caught                            1 values,       0 differ  PASS  (by 6 items: energy.csv: energy = (power + clock net) x cycles x 10 ns, and a produ; my energy of these windows against energy.csv (nJ); totals.csv: share of the rejected, array, decoders, reduction, check, )
+  planted: a check in the totals (row 135, check_nJ: 21.621 made 21.623): caught                       1 values,       0 differ  PASS  (by 4 items: totals.csv: share of the rejected, array, decoders, reduction, check, ; log: the ten tables as in their files; definitions: the windows of a rejection of the references alone)
+  planted: a break even (row 10, recomputation_of_nJ_cell_delays: 280.6 made 280.8): caught            1 values,       0 differ  PASS  (by 2 items: break_even.csv: what the code in front costs more, over the recomputat; log: the ten tables as in their files)
+  planted: a number of the Record (| 160 | 90 / 104 | made | 160 | 91 / 104 |): caught                 1 values,       0 differ  PASS  (by 1 items: Record: what a recomputation would have to cost, 160 t0)
+  planted in the decision, part A, without the test of s1 before the search: caught                    1 values,       0 differ  PASS  (41 of 1164 verdicts differ: 40 pairs with s3 = 0 and s1 not; 1 every one of the 16 sets of syndromes that are 0, no, one and two flags)
+  planted in the decision, part A, without the test of s3 before the search: caught                    1 values,       0 differ  PASS  (41 of 1164 verdicts differ: 40 pairs with s1 = 0 and s3 not; 1 every one of the 16 sets of syndromes that are 0, no, one and two flags)
+  planted in the decision, part A, s3 = 0 alone decides, clean only if all are 0: caught               1 values,       0 differ  PASS  (40 of 1164 verdicts differ: 40 pairs with s3 = 0 and s1 not)
+  planted in the decision, part A, s1 = 0 alone decides, clean only if all are 0: caught               1 values,       0 differ  PASS  (40 of 1164 verdicts differ: 40 pairs with s1 = 0 and s3 not)
+  planted in the decision, part A, clean without the test of s0: caught                                1 values,       0 differ  PASS  (15 of 1164 verdicts differ: 14 s1 = s3 = 0, s0 or s2 or both not; 1 every one of the 16 sets of syndromes that are 0, no, one and two flags)
+  planted in the decision, part A, clean without the test of s2: caught                                1 values,       0 differ  PASS  (14 of 1164 verdicts differ: 13 s1 = s3 = 0, s0 or s2 or both not; 1 every one of the 16 sets of syndromes that are 0, no, one and two flags)
+  planted in the decision, part A, one error without s0 s2 = s1^2: caught                              1 values,       0 differ  PASS  (41 of 1164 verdicts differ: 40 s1 s3 = s2^2 and s1 / s0 a place, s0 s2 not s1^2; 1 every one of the 16 sets of syndromes that are 0, no, one and two flags)
+  planted in the decision, part A, one error without s1 s3 = s2^2: caught                              1 values,       0 differ  PASS  (40 of 1164 verdicts differ: 40 s0 s2 = s1^2 and s1 / s0 a place, s1 s3 not s2^2)
+  left out of the decision, part A, one error without s0 != 0: no verdict changes, by reason        1164 values,       0 differ  PASS  (the later tests reject the same)
+  left out of the decision, part A, no rejection at once where s0 s2 = s1^2: no verdict changes, by reason      1164 values,       0 differ  PASS  (the later tests reject the same)
+  planted in the decision, part A, a pair with one place found: caught                                 1 values,       0 differ  PASS  (40 of 1164 verdicts differ: 40 one locator of two is that of no output)
+  planted in the decision, part A, a pair without the test of its first value: caught                  1 values,       0 differ  PASS  (20 of 1164 verdicts differ: 20 a value of A and one that is none)
+  planted in the decision, part A, a pair without the test of its second value: caught                 1 values,       0 differ  PASS  (20 of 1164 verdicts differ: 20 a value of A and one that is none)
+  planted in the decision, part A, one flag without the comparison with s1: caught                     1 values,       0 differ  PASS  (41 of 1164 verdicts differ: 40 one flag, s1 = z s0 alone does not hold; 1 every one of the 16 sets of syndromes that are 0, no, one and two flags)
+  planted in the decision, part A, one flag without the comparison with s2: caught                     1 values,       0 differ  PASS  (40 of 1164 verdicts differ: 40 one flag, s2 = z s1 alone does not hold)
+  planted in the decision, part A, one flag without the comparison with s3: caught                     1 values,       0 differ  PASS  (41 of 1164 verdicts differ: 40 one flag, s3 = z s2 alone does not hold; 1 every one of the 16 sets of syndromes that are 0, no, one and two flags)
+  planted in the decision, part A, two flags without the comparison with s2: caught                    1 values,       0 differ  PASS  (41 of 1164 verdicts differ: 40 two flags, s2 alone does not fit; 1 every one of the 16 sets of syndromes that are 0, no, one and two flags)
+  planted in the decision, part A, two flags without the comparison with s3: caught                    1 values,       0 differ  PASS  (40 of 1164 verdicts differ: 40 two flags, s3 alone does not fit)
+  planted in the decision, part A, two flags with values of A only: caught                             1 values,       0 differ  PASS  (71 of 1164 verdicts differ: 30 two flags, any values, values of A, and 0 at one or both; 40 two flags at equal errors half a turn apart; 1 every one of the 16 sets of syndromes that are 0, no, one and two flags)
+  planted in the decision, part A, more than two flags taken as two: caught                            1 values,       0 differ  PASS  (40 of 1164 verdicts differ: 40 more than two flags, syndromes that two places or a repair explain)
+  planted in the decision, part B, without the test of s1 before the search: caught                    1 values,       0 differ  PASS  (1 of 1084 verdicts differ: 1 every one of the 16 sets of syndromes that are 0, no, one and two flags)
+  planted in the decision, part B, without the test of s3 before the search: caught                    1 values,       0 differ  PASS  (1 of 1084 verdicts differ: 1 every one of the 16 sets of syndromes that are 0, no, one and two flags)
+  left out of the decision, part B, s3 = 0 alone decides, clean only if all are 0: no verdict changes, by reason      1084 values,       0 differ  PASS  (with 16 outputs no pair of A has s1 = 0 alone or s3 = 0 alone)
+  left out of the decision, part B, s1 = 0 alone decides, clean only if all are 0: no verdict changes, by reason      1084 values,       0 differ  PASS  (with 16 outputs no pair of A has s1 = 0 alone or s3 = 0 alone)
+  planted in the decision, part B, clean without the test of s0: caught                                1 values,       0 differ  PASS  (15 of 1084 verdicts differ: 14 s1 = s3 = 0, s0 or s2 or both not; 1 every one of the 16 sets of syndromes that are 0, no, one and two flags)
+  planted in the decision, part B, clean without the test of s2: caught                                1 values,       0 differ  PASS  (14 of 1084 verdicts differ: 13 s1 = s3 = 0, s0 or s2 or both not; 1 every one of the 16 sets of syndromes that are 0, no, one and two flags)
+  planted in the decision, part B, one error without s0 s2 = s1^2: caught                              1 values,       0 differ  PASS  (40 of 1084 verdicts differ: 40 s1 s3 = s2^2 and s1 / s0 a place, s0 s2 not s1^2)
+  planted in the decision, part B, one error without s1 s3 = s2^2: caught                              1 values,       0 differ  PASS  (40 of 1084 verdicts differ: 40 s0 s2 = s1^2 and s1 / s0 a place, s1 s3 not s2^2)
+  left out of the decision, part B, one error without s0 != 0: no verdict changes, by reason        1084 values,       0 differ  PASS  (the later tests reject the same)
+  left out of the decision, part B, no rejection at once where s0 s2 = s1^2: no verdict changes, by reason      1084 values,       0 differ  PASS  (the later tests reject the same)
+  planted in the decision, part B, a pair with one place found: caught                                 1 values,       0 differ  PASS  (40 of 1084 verdicts differ: 40 one locator of two is that of no output)
+  planted in the decision, part B, a pair without the test of its first value: caught                  1 values,       0 differ  PASS  (22 of 1084 verdicts differ: 22 a value of A and one that is none)
+  planted in the decision, part B, a pair without the test of its second value: caught                 1 values,       0 differ  PASS  (18 of 1084 verdicts differ: 18 a value of A and one that is none)
+  planted in the decision, part B, one flag without the comparison with s1: caught                     1 values,       0 differ  PASS  (41 of 1084 verdicts differ: 40 one flag, s1 = z s0 alone does not hold; 1 every one of the 16 sets of syndromes that are 0, no, one and two flags)
+  planted in the decision, part B, one flag without the comparison with s2: caught                     1 values,       0 differ  PASS  (40 of 1084 verdicts differ: 40 one flag, s2 = z s1 alone does not hold)
+  planted in the decision, part B, one flag without the comparison with s3: caught                     1 values,       0 differ  PASS  (41 of 1084 verdicts differ: 40 one flag, s3 = z s2 alone does not hold; 1 every one of the 16 sets of syndromes that are 0, no, one and two flags)
+  planted in the decision, part B, two flags without the comparison with s2: caught                    1 values,       0 differ  PASS  (41 of 1084 verdicts differ: 40 two flags, s2 alone does not fit; 1 every one of the 16 sets of syndromes that are 0, no, one and two flags)
+  planted in the decision, part B, two flags without the comparison with s3: caught                    1 values,       0 differ  PASS  (40 of 1084 verdicts differ: 40 two flags, s3 alone does not fit)
+  planted in the decision, part B, two flags with values of A only: caught                             1 values,       0 differ  PASS  (71 of 1084 verdicts differ: 30 two flags, any values, values of A, and 0 at one or both; 40 two flags at equal errors half a turn apart; 1 every one of the 16 sets of syndromes that are 0, no, one and two flags)
+  planted in the decision, part B, more than two flags taken as two: caught                            1 values,       0 differ  PASS  (40 of 1084 verdicts differ: 40 more than two flags, syndromes that two places or a repair explain)
+  planted in the decoders, AN, part A, an output with two flags listed twice: caught                   1 values,       0 differ  PASS  (0 digit outputs and 27 of 99 lists differ)
+  planted in the decoders, AN, part A, the second output with two flags counted twice: caught          1 values,       0 differ  PASS  (0 digit outputs and 22 of 99 lists differ)
+  planted in the decoders, AN, part A, the list not cleared at the first group: caught                 1 values,       0 differ  PASS  (0 digit outputs and 98 of 99 lists differ)
+  planted in the decoders, AN, part A, the lane left out of the place: caught                          1 values,       0 differ  PASS  (0 digit outputs and 69 of 99 lists differ)
+  planted in the decoders, AN, part A, the count of the list runs over: caught                         1 values,       0 differ  PASS  (0 digit outputs and 46 of 99 lists differ)
+  planted in the decoders, AN, part A, the sign of the top slice lost: caught                          1 values,       0 differ  PASS  (1006 digit outputs and 0 of 99 lists differ)
+  planted in the reduction, AN, part A, without the weight of the sign: caught                         1 values,       0 differ  PASS  (358 of 708 results differ)
+  planted in the reduction, AN, part A, the sign left out: caught                                      1 values,       0 differ  PASS  (358 of 708 results differ)
+  planted in the reduction, AN, part A, without the subtraction of 2 q: caught                         1 values,       0 differ  PASS  (55 of 708 results differ)
+  planted in the reduction, AN, part A, without the subtraction of q: caught                           1 values,       0 differ  PASS  (460 of 708 results differ)
+  planted in the decoders, ABN, part A, without the test of the residue mod B: caught                  1 values,       0 differ  PASS  (5581 digit outputs and 79 of 99 lists differ)
+  planted in the decoders, ABN, part A, no error where the residue mod A is 0: caught                  1 values,       0 differ  PASS  (267 digit outputs and 1 of 99 lists differ)
+  planted in the decoders, ABN, part A, an output with two flags listed twice: caught                  1 values,       0 differ  PASS  (0 digit outputs and 28 of 99 lists differ)
+  planted in the decoders, ABN, part A, the second output with two flags counted twice: caught         1 values,       0 differ  PASS  (0 digit outputs and 20 of 99 lists differ)
+  planted in the decoders, ABN, part A, the list not cleared at the first group: caught                1 values,       0 differ  PASS  (0 digit outputs and 98 of 99 lists differ)
+  planted in the decoders, ABN, part A, the lane left out of the place: caught                         1 values,       0 differ  PASS  (0 digit outputs and 80 of 99 lists differ)
+  planted in the decoders, ABN, part A, the count of the list runs over: caught                        1 values,       0 differ  PASS  (0 digit outputs and 57 of 99 lists differ)
+  planted in the decoders, ABN, part A, the sign of the top slice lost: caught                         1 values,       0 differ  PASS  (781 digit outputs and 0 of 99 lists differ)
+  planted in the reduction, ABN, part A, without the weight of the sign: caught                        1 values,       0 differ  PASS  (371 of 714 results differ)
+  planted in the reduction, ABN, part A, the sign left out: caught                                     1 values,       0 differ  PASS  (371 of 714 results differ)
+  planted in the reduction, ABN, part A, without the subtraction of 2 q: caught                        1 values,       0 differ  PASS  (70 of 714 results differ)
+  planted in the reduction, ABN, part A, without the subtraction of q: caught                          1 values,       0 differ  PASS  (466 of 714 results differ)
+  planted in the decoders, AN, part B, an output with two flags listed twice: caught                   1 values,       0 differ  PASS  (0 digit outputs and 38 of 182 lists differ)
+  planted in the decoders, AN, part B, the second output with two flags counted twice: caught          1 values,       0 differ  PASS  (0 digit outputs and 23 of 182 lists differ)
+  planted in the decoders, AN, part B, the list not cleared at the first group: caught                 1 values,       0 differ  PASS  (0 digit outputs and 181 of 182 lists differ)
+  planted in the decoders, AN, part B, the count of the list runs over: caught                         1 values,       0 differ  PASS  (0 digit outputs and 38 of 182 lists differ)
+  planted in the decoders, AN, part B, the sign of the top slice lost: caught                          1 values,       0 differ  PASS  (69 digit outputs and 0 of 182 lists differ)
+  planted in the reduction, AN, part B, without the weight of the sign: caught                         1 values,       0 differ  PASS  (340 of 699 results differ)
+  planted in the reduction, AN, part B, the sign left out: caught                                      1 values,       0 differ  PASS  (340 of 699 results differ)
+  planted in the reduction, AN, part B, without the subtraction of 2 q: caught                         1 values,       0 differ  PASS  (55 of 699 results differ)
+  planted in the reduction, AN, part B, without the subtraction of q: caught                           1 values,       0 differ  PASS  (440 of 699 results differ)
+  planted in the decoders, ABN, part B, without the test of the residue mod B: caught                  1 values,       0 differ  PASS  (965 digit outputs and 75 of 186 lists differ)
+  planted in the decoders, ABN, part B, no error where the residue mod A is 0: caught                  1 values,       0 differ  PASS  (12 digit outputs and 2 of 186 lists differ)
+  planted in the decoders, ABN, part B, an output with two flags listed twice: caught                  1 values,       0 differ  PASS  (0 digit outputs and 35 of 186 lists differ)
+  planted in the decoders, ABN, part B, the second output with two flags counted twice: caught         1 values,       0 differ  PASS  (0 digit outputs and 23 of 186 lists differ)
+  planted in the decoders, ABN, part B, the list not cleared at the first group: caught                1 values,       0 differ  PASS  (0 digit outputs and 183 of 186 lists differ)
+  planted in the decoders, ABN, part B, the count of the list runs over: caught                        1 values,       0 differ  PASS  (0 digit outputs and 45 of 186 lists differ)
+  planted in the decoders, ABN, part B, the sign of the top slice lost: caught                         1 values,       0 differ  PASS  (64 digit outputs and 0 of 186 lists differ)
+  planted in the reduction, ABN, part B, without the weight of the sign: caught                        1 values,       0 differ  PASS  (349 of 705 results differ)
+  planted in the reduction, ABN, part B, the sign left out: caught                                     1 values,       0 differ  PASS  (349 of 705 results differ)
+  left out of the reduction, ABN, part B, the subtraction of 2 q: no result changes, by reason       705 values,       0 differ  PASS  (the folded sum stays below 2 q for every input)
+  planted in the reduction, ABN, part B, without the subtraction of q: caught                          1 values,       0 differ  PASS  (364 of 705 results differ)
+  planted in the circuits in a row, part A, AN, the reduction without the weight of the sign: caught         1 values,       0 differ  PASS  (in all 24 products with a sum below 0; delivered wrong 0, since the references repair or reject what is left)
+  planted in the circuits in a row, part A, ABN, the reduction without the weight of the sign: caught         1 values,       0 differ  PASS  (in all 24 products with a sum below 0; delivered wrong 0, since the references repair or reject what is left)
+  planted in the circuits in a row, part B, AN, the reduction without the weight of the sign: caught         1 values,       0 differ  PASS  (in all 96 products with a sum below 0; delivered wrong 0, since the references repair or reject what is left)
+  planted in the circuits in a row, part B, ABN, the reduction without the weight of the sign: caught         1 values,       0 differ  PASS  (in all 101 products with a sum below 0; delivered wrong 0, since the references repair or reject what is left)
+  the changed gate of the netlist in simulation: caught                                                1 values,       0 differ  PASS  (7 of 436 verdicts differ)
+TOTAL  362 PASS, 0 FAIL

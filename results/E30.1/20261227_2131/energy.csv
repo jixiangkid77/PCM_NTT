@@ -1,0 +1,73 @@
+design,simulation,window,period_cycles,count,cycles,power_mW,sequential_mW,combinational_mW,clock_mW,clock_pin_net_mW,energy_nJ,energy_each_nJ,mismatches
+"decoders, AN, part A",zero delay,no wrong decision,1071,2,2142,0.946162,0.142576,0.748384,0.055201,0.018283,20.6584,10.3292,0
+"decoders, AN, part A",cell delays,no wrong decision,1071,2,2142,1.905673,0.155311,1.69516,0.055205,0.018283,41.2111,20.60555,0
+"decoders, AN, part A",zero delay,63 t0,1071,2,2142,0.952338,0.142792,0.75431,0.055235,0.018283,20.7907,10.39535,0
+"decoders, AN, part A",cell delays,63 t0,1071,2,2142,1.897788,0.155568,1.686983,0.055239,0.018283,41.0422,20.5211,0
+"decoders, AN, part A",zero delay,160 t0,1071,2,2142,0.955846,0.145769,0.754372,0.055706,0.018283,20.8658,10.4329,0
+"decoders, AN, part A",cell delays,160 t0,1071,2,2142,1.902629,0.158451,1.688471,0.055708,0.018283,41.1459,20.57295,0
+"reduction, AN, part A",zero delay,outputs of products,1071,8,8568,0.319654,0.050251,0.25847,0.010932,0.003854,27.7181,3.46476,0
+"reduction, AN, part A",cell delays,outputs of products,1071,8,8568,0.565051,0.053134,0.500984,0.010932,0.003854,48.7437,6.09296,0
+"decoders, ABN, part A",zero delay,no wrong decision,1041,2,2082,1.671295,0.185214,1.424364,0.061717,0.018283,35.177,17.5885,0
+"decoders, ABN, part A",cell delays,no wrong decision,1041,2,2082,3.154075,0.204432,2.887925,0.06172,0.018283,66.0485,33.02425,0
+"decoders, ABN, part A",zero delay,63 t0,1041,2,2082,1.662437,0.186141,1.414444,0.061852,0.018283,34.9926,17.4963,0
+"decoders, ABN, part A",cell delays,63 t0,1041,2,2082,3.134104,0.205319,2.86693,0.061855,0.018283,65.6327,32.81635,0
+"decoders, ABN, part A",zero delay,160 t0,1041,2,2082,1.668733,0.188712,1.417798,0.062223,0.018283,35.1237,17.56185,0
+"decoders, ABN, part A",cell delays,160 t0,1041,2,2082,3.130387,0.207621,2.860539,0.062227,0.018283,65.5553,32.77765,0
+"reduction, ABN, part A",zero delay,outputs of products,1041,8,8328,0.34134,0.051163,0.279082,0.011094,0.003854,28.7478,3.59348,0
+"reduction, ABN, part A",cell delays,outputs of products,1041,8,8328,0.614588,0.054072,0.549422,0.011094,0.003854,51.5038,6.43797,0
+"decision, part A",zero delay,no error,1071,8,8568,0.479233,0.107551,0.352648,0.01903,0.004035,41.4065,5.17581,0
+"decision, part A",cell delays,no error,1071,8,8568,0.908373,0.113474,0.775862,0.019033,0.004035,78.1751,9.77189,0
+"decision, part A",zero delay,one wrong output,1071,8,8568,1.214328,0.678281,0.433594,0.102456,0.004035,104.3894,13.04867,0
+"decision, part A",cell delays,one wrong output,1071,8,8568,1.675916,0.684984,0.888477,0.102459,0.004035,143.9382,17.99227,0
+"decision, part A",zero delay,"two wrong outputs, values in A",1071,8,8568,2.337059,1.300101,0.851469,0.185489,0.004035,200.585,25.07313,0
+"decision, part A",cell delays,"two wrong outputs, values in A",1071,8,8568,3.008658,1.310488,1.512677,0.185493,0.004035,258.1276,32.26595,0
+"decision, part A",zero delay,equal values half a turn apart,1071,8,8568,0.479572,0.107637,0.352901,0.01903,0.004035,41.4355,5.17944,0
+"decision, part A",cell delays,equal values half a turn apart,1071,8,8568,0.909399,0.113562,0.7768,0.019033,0.004035,78.2631,9.78289,0
+"decision, part A",zero delay,"three wrong outputs, values in A",1071,8,8568,1.953629,1.018196,0.790779,0.14466,0.004035,167.7327,20.96659,0
+"decision, part A",cell delays,"three wrong outputs, values in A",1071,8,8568,2.575917,1.027439,1.403823,0.144663,0.004035,221.0503,27.63129,0
+"decision, part A",zero delay,"one flag, repaired",1071,8,8568,0.502778,0.123171,0.358381,0.021228,0.004035,43.4238,5.42797,0
+"decision, part A",cell delays,"one flag, repaired",1071,8,8568,0.935217,0.129152,0.784835,0.021232,0.004035,80.4751,10.05939,0
+"decision, part A",zero delay,"one flag, rejected",1071,8,8568,0.50217,0.12309,0.357855,0.021228,0.004035,43.3717,5.42146,0
+"decision, part A",cell delays,"one flag, rejected",1071,8,8568,0.933532,0.129049,0.783253,0.021232,0.004035,80.3308,10.04135,0
+"decision, part A",zero delay,"two flags, repaired",1071,8,8568,0.8864,0.418893,0.403249,0.064257,0.004035,76.2925,9.53656,0
+"decision, part A",cell delays,"two flags, repaired",1071,8,8568,1.344243,0.425652,0.854329,0.06426,0.004035,115.5205,14.44006,0
+"decision, part A",zero delay,"two flags, rejected",1071,8,8568,0.524172,0.138548,0.362193,0.023427,0.004035,45.2568,5.6571,0
+"decision, part A",cell delays,"two flags, rejected",1071,8,8568,0.958827,0.144573,0.790827,0.02343,0.004035,82.498,10.31225,0
+"decision, part A",zero delay,more than two flags,1071,8,8568,0.481033,0.107822,0.354178,0.01903,0.004035,41.5607,5.19509,0
+"decision, part A",cell delays,more than two flags,1071,8,8568,0.911321,0.113758,0.778526,0.019033,0.004035,78.4277,9.80346,0
+"decoders, AN, part B",zero delay,no wrong decision,269,8,2152,0.316668,0.076482,0.21356,0.026627,0.008471,6.997,0.87462,0
+"decoders, AN, part B",cell delays,no wrong decision,269,8,2152,0.539516,0.079879,0.433009,0.026627,0.008471,11.7927,1.47409,0
+"decoders, AN, part B",zero delay,"hermes2, per line, 1 year",269,8,2152,0.315202,0.077023,0.211476,0.026703,0.008471,6.9654,0.87067,0
+"decoders, AN, part B",cell delays,"hermes2, per line, 1 year",269,8,2152,0.535093,0.080392,0.427997,0.026704,0.008471,11.6975,1.46219,0
+"decoders, AN, part B",zero delay,"pcmlike, per line, 1 year",269,8,2152,0.339831,0.087354,0.224219,0.028258,0.008471,7.4955,0.93694,0
+"decoders, AN, part B",cell delays,"pcmlike, per line, 1 year",269,8,2152,0.557649,0.090641,0.438737,0.02827,0.008471,12.1829,1.52286,0
+"reduction, AN, part B",zero delay,outputs of products,269,8,2152,0.084406,0.018692,0.058987,0.006727,0.003854,1.8993,0.23741,0
+"reduction, AN, part B",cell delays,outputs of products,269,8,2152,0.146422,0.019442,0.120253,0.006727,0.003854,3.2339,0.40424,0
+"decoders, ABN, part B",zero delay,no wrong decision,269,8,2152,0.414359,0.08279,0.304013,0.027556,0.008471,9.0993,1.13741,0
+"decoders, ABN, part B",cell delays,no wrong decision,269,8,2152,0.799081,0.087329,0.684195,0.027557,0.008471,17.3785,2.17231,0
+"decoders, ABN, part B",zero delay,"hermes2, per line, 1 year",269,8,2152,0.418079,0.084641,0.305629,0.027809,0.008471,9.1794,1.14742,0
+"decoders, ABN, part B",cell delays,"hermes2, per line, 1 year",269,8,2152,0.803326,0.089125,0.686378,0.027823,0.008471,17.4699,2.18374,0
+"decoders, ABN, part B",zero delay,"pcmlike, per line, 1 year",269,8,2152,0.441071,0.094975,0.31688,0.029216,0.008471,9.6741,1.20926,0
+"decoders, ABN, part B",cell delays,"pcmlike, per line, 1 year",269,8,2152,0.814976,0.099321,0.686427,0.029228,0.008471,17.7206,2.21508,0
+"reduction, ABN, part B",zero delay,outputs of products,269,8,2152,0.0848,0.018186,0.059923,0.006691,0.003854,1.9078,0.23847,0
+"reduction, ABN, part B",cell delays,outputs of products,269,8,2152,0.134856,0.018814,0.109351,0.006691,0.003854,2.985,0.37312,0
+"decision, part B",zero delay,no error,269,8,2152,0.161749,0.050266,0.097339,0.014144,0.004035,3.5677,0.44596,0
+"decision, part B",cell delays,no error,269,8,2152,0.273131,0.051748,0.207226,0.014158,0.004035,5.9646,0.74557,0
+"decision, part B",zero delay,one wrong output,269,8,2152,1.6779,1.211164,0.283883,0.182852,0.004035,36.1953,4.52441,0
+"decision, part B",cell delays,one wrong output,269,8,2152,1.895802,1.215695,0.497238,0.182867,0.004035,40.8845,5.11056,0
+"decision, part B",zero delay,"two wrong outputs, values in A",300,8,2400,2.908442,2.127425,0.466261,0.314756,0.004035,69.8995,8.73744,0
+"decision, part B",cell delays,"two wrong outputs, values in A",300,8,2400,3.220059,2.134728,0.770564,0.314769,0.004035,77.3783,9.67229,0
+"decision, part B",zero delay,equal values half a turn apart,269,8,2152,0.162763,0.05055,0.098069,0.014144,0.004035,3.5895,0.44869,0
+"decision, part B",cell delays,equal values half a turn apart,269,8,2152,0.273845,0.052033,0.207655,0.014158,0.004035,5.98,0.7475,0
+"decision, part B",zero delay,"three wrong outputs, values in A",269,8,2152,1.913958,1.339307,0.375144,0.199506,0.004035,41.2752,5.1594,0
+"decision, part B",cell delays,"three wrong outputs, values in A",269,8,2152,2.184974,1.344822,0.64063,0.19952,0.004035,47.1075,5.88844,0
+"decision, part B",zero delay,"one flag, repaired",269,8,2152,0.244914,0.107661,0.114999,0.022253,0.004035,5.3574,0.66968,0
+"decision, part B",cell delays,"one flag, repaired",269,8,2152,0.365528,0.109352,0.23391,0.022268,0.004035,7.953,0.99413,0
+"decision, part B",zero delay,"one flag, rejected",269,8,2152,0.24547,0.107732,0.115484,0.022253,0.004035,5.3694,0.67117,0
+"decision, part B",cell delays,"one flag, rejected",269,8,2152,0.365661,0.109399,0.233996,0.022268,0.004035,7.9559,0.99449,0
+"decision, part B",zero delay,"two flags, repaired",300,8,2400,1.500629,1.075631,0.261905,0.163092,0.004035,36.1119,4.51399,0
+"decision, part B",cell delays,"two flags, repaired",300,8,2400,1.699672,1.079873,0.456692,0.163104,0.004035,40.889,5.11113,0
+"decision, part B",zero delay,"two flags, rejected",269,8,2152,0.324786,0.164367,0.130056,0.030363,0.004035,7.0762,0.88453,0
+"decision, part B",cell delays,"two flags, rejected",269,8,2152,0.454075,0.16624,0.257459,0.030377,0.004035,9.8585,1.23231,0
+"decision, part B",zero delay,more than two flags,269,8,2152,0.16501,0.051172,0.099694,0.014144,0.004035,3.6379,0.45474,0
+"decision, part B",cell delays,more than two flags,269,8,2152,0.277193,0.052678,0.210358,0.014158,0.004035,6.052,0.7565,0

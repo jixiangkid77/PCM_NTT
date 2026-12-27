@@ -1,0 +1,49 @@
+design,simulation,vectors,count,digit_outputs_with_an_error,flagged,products,products_with_a_flag,mismatches
+"decoders, AN, part A",rtl,every decision and every pair of decisions of an output,356096,52650,936,107,54,0
+"decoders, AN, part A",zero delay,every decision and every pair of decisions of an output,26624,3715,72,8,4,0
+"decoders, AN, part A",cell delays,every decision and every pair of decisions of an output,26624,3715,72,8,4,0
+"decoders, AN, part A",rtl,products with up to five flagged outputs,239616,338,338,72,60,0
+"decoders, AN, part A",zero delay,products with up to five flagged outputs,26624,31,31,8,6,0
+"decoders, AN, part A",cell delays,products with up to five flagged outputs,26624,31,31,8,6,0
+"decoders, AN, part A",rtl,"products of an array of E30, 160 t0",53248,787,1,16,1,0
+"decoders, AN, part A",zero delay,"products of an array of E30, 160 t0",26624,397,0,8,0,0
+"decoders, AN, part A",cell delays,"products of an array of E30, 160 t0",26624,397,0,8,0,0
+"reduction, AN, part A",rtl,"every single bit, the largest and the smallest sums, uniform ones",566,,,,,0
+"reduction, AN, part A",zero delay,"every single bit, the largest and the smallest sums, uniform ones",566,,,,,0
+"reduction, AN, part A",cell delays,"every single bit, the largest and the smallest sums, uniform ones",566,,,,,0
+"decoders, ABN, part A",rtl,every decision and every pair of decisions of an output,442624,65000,2340,133,131,0
+"decoders, ABN, part A",zero delay,every decision and every pair of decisions of an output,26624,3236,108,8,6,0
+"decoders, ABN, part A",cell delays,every decision and every pair of decisions of an output,26624,3236,108,8,6,0
+"decoders, ABN, part A",rtl,products with up to five flagged outputs,239616,340,340,72,60,0
+"decoders, ABN, part A",zero delay,products with up to five flagged outputs,26624,39,39,8,6,0
+"decoders, ABN, part A",cell delays,products with up to five flagged outputs,26624,39,39,8,6,0
+"decoders, ABN, part A",rtl,"products of an array of E30, 160 t0",53248,1000,2,16,2,0
+"decoders, ABN, part A",zero delay,"products of an array of E30, 160 t0",26624,508,2,8,2,0
+"decoders, ABN, part A",cell delays,"products of an array of E30, 160 t0",26624,508,2,8,2,0
+"reduction, ABN, part A",rtl,"every single bit, the largest and the smallest sums, uniform ones",568,,,,,0
+"reduction, ABN, part A",zero delay,"every single bit, the largest and the smallest sums, uniform ones",568,,,,,0
+"reduction, ABN, part A",cell delays,"every single bit, the largest and the smallest sums, uniform ones",568,,,,,0
+"decoders, AN, part B",rtl,every decision and every pair of decisions of an output,1586416,234650,3978,7627,3634,0
+"decoders, AN, part B",zero delay,every decision and every pair of decisions of an output,19968,2917,50,96,43,0
+"decoders, AN, part B",cell delays,every decision and every pair of decisions of an output,19968,2917,50,96,43,0
+"decoders, AN, part B",rtl,products with up to five flagged outputs,14976,338,338,72,60,0
+"decoders, AN, part B",zero delay,products with up to five flagged outputs,14976,338,338,72,60,0
+"decoders, AN, part B",cell delays,products with up to five flagged outputs,14976,338,338,72,60,0
+"decoders, AN, part B",rtl,"products of an array of E30, pcmlike, per line, 1 year",13312,1298,58,64,39,0
+"decoders, AN, part B",zero delay,"products of an array of E30, pcmlike, per line, 1 year",13312,1298,58,64,39,0
+"decoders, AN, part B",cell delays,"products of an array of E30, pcmlike, per line, 1 year",13312,1298,58,64,39,0
+"reduction, AN, part B",rtl,"every single bit, the largest and the smallest sums, uniform ones",563,,,,,0
+"reduction, AN, part B",zero delay,"every single bit, the largest and the smallest sums, uniform ones",563,,,,,0
+"reduction, AN, part B",cell delays,"every single bit, the largest and the smallest sums, uniform ones",563,,,,,0
+"decoders, ABN, part B",rtl,every decision and every pair of decisions of an output,1937936,286650,9854,9317,8281,0
+"decoders, ABN, part B",zero delay,every decision and every pair of decisions of an output,19968,2917,99,96,86,0
+"decoders, ABN, part B",cell delays,every decision and every pair of decisions of an output,19968,2917,99,96,86,0
+"decoders, ABN, part B",rtl,products with up to five flagged outputs,14976,340,340,72,60,0
+"decoders, ABN, part B",zero delay,products with up to five flagged outputs,14976,340,340,72,60,0
+"decoders, ABN, part B",cell delays,products with up to five flagged outputs,14976,340,340,72,60,0
+"decoders, ABN, part B",rtl,"products of an array of E30, pcmlike, per line, 1 year",13312,1283,62,64,39,0
+"decoders, ABN, part B",zero delay,"products of an array of E30, pcmlike, per line, 1 year",13312,1283,62,64,39,0
+"decoders, ABN, part B",cell delays,"products of an array of E30, pcmlike, per line, 1 year",13312,1283,62,64,39,0
+"reduction, ABN, part B",rtl,"every single bit, the largest and the smallest sums, uniform ones",565,,,,,0
+"reduction, ABN, part B",zero delay,"every single bit, the largest and the smallest sums, uniform ones",565,,,,,0
+"reduction, ABN, part B",cell delays,"every single bit, the largest and the smallest sums, uniform ones",565,,,,,0

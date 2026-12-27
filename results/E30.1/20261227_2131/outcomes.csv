@@ -1,0 +1,316 @@
+part,device,calibration,time,scheme,products,right,repaired,flagged,wrong,delivered_right_share,wrong_share
+A,drift model of E1,,25,three references,65536,64679,855,2,0,0.99997,0.000e+00
+A,drift model of E1,,25,"four references, rule 5",65536,64679,857,0,0,1.00000,0.000e+00
+A,drift model of E1,,25,"four references, rule 7",65536,64679,857,0,0,1.00000,0.000e+00
+A,drift model of E1,,25,"AN per digit, best A, alone",65536,60879,4657,0,0,1.00000,0.000e+00
+A,drift model of E1,,25,"AN per digit, best A, then rule 5, places solved",65536,60879,4657,0,0,1.00000,0.000e+00
+A,drift model of E1,,25,"AN per digit, best A, then rule 7, places solved",65536,60879,4657,0,0,1.00000,0.000e+00
+A,drift model of E1,,25,"ABN per digit, best A, alone",65536,56060,9473,3,0,0.99995,0.000e+00
+A,drift model of E1,,25,"ABN per digit, best A, then rule 5, places solved",65536,56060,9476,0,0,1.00000,0.000e+00
+A,drift model of E1,,25,"ABN per digit, best A, then rule 7, places solved",65536,56060,9476,0,0,1.00000,0.000e+00
+A,drift model of E1,,40,three references,65536,50598,13170,1768,0,0.97302,0.000e+00
+A,drift model of E1,,40,"four references, rule 5",65536,50598,14687,251,0,0.99617,0.000e+00
+A,drift model of E1,,40,"four references, rule 7",65536,50598,14687,251,0,0.99617,0.000e+00
+A,drift model of E1,,40,"AN per digit, best A, alone",65536,32988,32544,3,1,0.99994,1.526e-05
+A,drift model of E1,,40,"AN per digit, best A, then rule 5, places solved",65536,32988,32548,0,0,1.00000,0.000e+00
+A,drift model of E1,,40,"AN per digit, best A, then rule 7, places solved",65536,32988,32548,0,0,1.00000,0.000e+00
+A,drift model of E1,,40,"ABN per digit, best A, alone",65536,22533,42949,54,0,0.99918,0.000e+00
+A,drift model of E1,,40,"ABN per digit, best A, then rule 5, places solved",65536,22533,43003,0,0,1.00000,0.000e+00
+A,drift model of E1,,40,"ABN per digit, best A, then rule 7, places solved",65536,22533,43003,0,0,1.00000,0.000e+00
+A,drift model of E1,,63,three references,65536,11377,19775,34384,0,0.47534,0.000e+00
+A,drift model of E1,,63,"four references, rule 5",65536,11377,34743,19416,0,0.70374,0.000e+00
+A,drift model of E1,,63,"four references, rule 7",65536,11377,34743,19416,0,0.70374,0.000e+00
+A,drift model of E1,,63,"AN per digit, best A, alone",65536,1537,63824,100,75,0.99733,1.144e-03
+A,drift model of E1,,63,"AN per digit, best A, then rule 5, places solved",65536,1537,63999,0,0,1.00000,0.000e+00
+A,drift model of E1,,63,"AN per digit, best A, then rule 7, places solved",65536,1537,63999,0,0,1.00000,0.000e+00
+A,drift model of E1,,63,"ABN per digit, best A, alone",65536,449,64510,577,0,0.99120,0.000e+00
+A,drift model of E1,,63,"ABN per digit, best A, then rule 5, places solved",65536,449,65087,0,0,1.00000,0.000e+00
+A,drift model of E1,,63,"ABN per digit, best A, then rule 7, places solved",65536,449,65087,0,0,1.00000,0.000e+00
+A,drift model of E1,,100,three references,65536,52,358,65126,0,0.00626,0.000e+00
+A,drift model of E1,,100,"four references, rule 5",65536,52,1350,64134,0,0.02139,0.000e+00
+A,drift model of E1,,100,"four references, rule 7",65536,52,1349,64135,0,0.02138,0.000e+00
+A,drift model of E1,,100,"AN per digit, best A, alone",65536,0,62815,1340,1381,0.95848,2.107e-02
+A,drift model of E1,,100,"AN per digit, best A, then rule 5, places solved",65536,0,65490,46,0,0.99930,0.000e+00
+A,drift model of E1,,100,"AN per digit, best A, then rule 7, places solved",65536,0,65490,46,0,0.99930,0.000e+00
+A,drift model of E1,,100,"ABN per digit, best A, alone",65536,0,60325,5211,0,0.92049,0.000e+00
+A,drift model of E1,,100,"ABN per digit, best A, then rule 5, places solved",65536,0,65532,4,0,0.99994,0.000e+00
+A,drift model of E1,,100,"ABN per digit, best A, then rule 7, places solved",65536,0,65532,4,0,0.99994,0.000e+00
+A,drift model of E1,,160,three references,65536,0,0,65536,0,0.00000,0.000e+00
+A,drift model of E1,,160,"four references, rule 5",65536,0,0,65536,0,0.00000,0.000e+00
+A,drift model of E1,,160,"four references, rule 7",65536,0,0,65536,0,0.00000,0.000e+00
+A,drift model of E1,,160,"AN per digit, best A, alone",65536,0,46596,10221,8719,0.71100,1.330e-01
+A,drift model of E1,,160,"AN per digit, best A, then rule 5, places solved",65536,0,63015,2521,0,0.96153,0.000e+00
+A,drift model of E1,,160,"AN per digit, best A, then rule 7, places solved",65536,0,63015,2521,0,0.96153,0.000e+00
+A,drift model of E1,,160,"ABN per digit, best A, alone",65536,0,38210,27298,28,0.58304,4.272e-04
+A,drift model of E1,,160,"ABN per digit, best A, then rule 5, places solved",65536,0,64346,1190,0,0.98184,0.000e+00
+A,drift model of E1,,160,"ABN per digit, best A, then rule 7, places solved",65536,0,64346,1190,0,0.98184,0.000e+00
+B,hermes1,"two-point, population",0,three references,131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",0,"four references, rule 5",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",0,"four references, rule 7",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",0,"AN per digit, best A, alone",131072,0,0,131071,1,0.00000,7.629e-06
+B,hermes1,"two-point, population",0,"AN per digit, best A, then rule 5, places solved",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",0,"AN per digit, best A, then rule 7, places solved",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",0,"ABN per digit, best A, alone",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",0,"ABN per digit, best A, then rule 5, places solved",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",0,"ABN per digit, best A, then rule 7, places solved",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 h,three references,131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 h,"four references, rule 5",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 h,"four references, rule 7",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 h,"AN per digit, best A, alone",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 h,"AN per digit, best A, then rule 5, places solved",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 h,"AN per digit, best A, then rule 7, places solved",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 h,"ABN per digit, best A, alone",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 h,"ABN per digit, best A, then rule 5, places solved",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 h,"ABN per digit, best A, then rule 7, places solved",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 day,three references,131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 day,"four references, rule 5",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 day,"four references, rule 7",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 day,"AN per digit, best A, alone",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 day,"AN per digit, best A, then rule 5, places solved",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 day,"AN per digit, best A, then rule 7, places solved",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 day,"ABN per digit, best A, alone",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 day,"ABN per digit, best A, then rule 5, places solved",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 day,"ABN per digit, best A, then rule 7, places solved",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",30 days,three references,131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",30 days,"four references, rule 5",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",30 days,"four references, rule 7",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",30 days,"AN per digit, best A, alone",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",30 days,"AN per digit, best A, then rule 5, places solved",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",30 days,"AN per digit, best A, then rule 7, places solved",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",30 days,"ABN per digit, best A, alone",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",30 days,"ABN per digit, best A, then rule 5, places solved",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",30 days,"ABN per digit, best A, then rule 7, places solved",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 year,three references,131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 year,"four references, rule 5",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 year,"four references, rule 7",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 year,"AN per digit, best A, alone",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 year,"AN per digit, best A, then rule 5, places solved",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 year,"AN per digit, best A, then rule 7, places solved",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 year,"ABN per digit, best A, alone",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 year,"ABN per digit, best A, then rule 5, places solved",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, population",1 year,"ABN per digit, best A, then rule 7, places solved",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, per line",0,three references,131072,1092,6915,123065,0,0.06109,0.000e+00
+B,hermes1,"two-point, per line",0,"four references, rule 5",131072,1092,15628,114352,0,0.12756,0.000e+00
+B,hermes1,"two-point, per line",0,"four references, rule 7",131072,1092,15606,114374,0,0.12740,0.000e+00
+B,hermes1,"two-point, per line",0,"AN per digit, best A, alone",131072,1,77640,27716,25715,0.59235,1.962e-01
+B,hermes1,"two-point, per line",0,"AN per digit, best A, then rule 5, places solved",131072,1,122046,9025,0,0.93114,0.000e+00
+B,hermes1,"two-point, per line",0,"AN per digit, best A, then rule 7, places solved",131072,1,122044,9027,0,0.93113,0.000e+00
+B,hermes1,"two-point, per line",0,"ABN per digit, best A, alone",131072,0,61895,66301,2876,0.47222,2.194e-02
+B,hermes1,"two-point, per line",0,"ABN per digit, best A, then rule 5, places solved",131072,0,125125,5947,0,0.95463,0.000e+00
+B,hermes1,"two-point, per line",0,"ABN per digit, best A, then rule 7, places solved",131072,0,125125,5947,0,0.95463,0.000e+00
+B,hermes1,"two-point, per line",1 h,three references,131072,284,2578,128210,0,0.02184,0.000e+00
+B,hermes1,"two-point, per line",1 h,"four references, rule 5",131072,284,6281,124507,0,0.05009,0.000e+00
+B,hermes1,"two-point, per line",1 h,"four references, rule 7",131072,284,6277,124511,0,0.05006,0.000e+00
+B,hermes1,"two-point, per line",1 h,"AN per digit, best A, alone",131072,0,56916,41326,32830,0.43423,2.505e-01
+B,hermes1,"two-point, per line",1 h,"AN per digit, best A, then rule 5, places solved",131072,0,111815,19257,0,0.85308,0.000e+00
+B,hermes1,"two-point, per line",1 h,"AN per digit, best A, then rule 7, places solved",131072,0,111815,19257,0,0.85308,0.000e+00
+B,hermes1,"two-point, per line",1 h,"ABN per digit, best A, alone",131072,0,41097,87123,2852,0.31355,2.176e-02
+B,hermes1,"two-point, per line",1 h,"ABN per digit, best A, then rule 5, places solved",131072,0,115933,15139,0,0.88450,0.000e+00
+B,hermes1,"two-point, per line",1 h,"ABN per digit, best A, then rule 7, places solved",131072,0,115933,15139,0,0.88450,0.000e+00
+B,hermes1,"two-point, per line",1 day,three references,131072,11,247,130814,0,0.00197,0.000e+00
+B,hermes1,"two-point, per line",1 day,"four references, rule 5",131072,11,714,130347,0,0.00553,0.000e+00
+B,hermes1,"two-point, per line",1 day,"four references, rule 7",131072,11,714,130347,0,0.00553,0.000e+00
+B,hermes1,"two-point, per line",1 day,"AN per digit, best A, alone",131072,0,26404,68918,35750,0.20145,2.728e-01
+B,hermes1,"two-point, per line",1 day,"AN per digit, best A, then rule 5, places solved",131072,0,81731,49341,0,0.62356,0.000e+00
+B,hermes1,"two-point, per line",1 day,"AN per digit, best A, then rule 7, places solved",131072,0,81728,49344,0,0.62354,0.000e+00
+B,hermes1,"two-point, per line",1 day,"ABN per digit, best A, alone",131072,0,15649,113476,1947,0.11939,1.485e-02
+B,hermes1,"two-point, per line",1 day,"ABN per digit, best A, then rule 5, places solved",131072,0,85664,45408,0,0.65356,0.000e+00
+B,hermes1,"two-point, per line",1 day,"ABN per digit, best A, then rule 7, places solved",131072,0,85664,45408,0,0.65356,0.000e+00
+B,hermes1,"two-point, per line",30 days,three references,131072,0,7,131065,0,0.00005,0.000e+00
+B,hermes1,"two-point, per line",30 days,"four references, rule 5",131072,0,18,131054,0,0.00014,0.000e+00
+B,hermes1,"two-point, per line",30 days,"four references, rule 7",131072,0,18,131054,0,0.00014,0.000e+00
+B,hermes1,"two-point, per line",30 days,"AN per digit, best A, alone",131072,0,3974,106300,20798,0.03032,1.587e-01
+B,hermes1,"two-point, per line",30 days,"AN per digit, best A, then rule 5, places solved",131072,0,28767,102305,0,0.21947,0.000e+00
+B,hermes1,"two-point, per line",30 days,"AN per digit, best A, then rule 7, places solved",131072,0,28764,102308,0,0.21945,0.000e+00
+B,hermes1,"two-point, per line",30 days,"ABN per digit, best A, alone",131072,0,1660,128968,444,0.01266,3.387e-03
+B,hermes1,"two-point, per line",30 days,"ABN per digit, best A, then rule 5, places solved",131072,0,27183,103889,0,0.20739,0.000e+00
+B,hermes1,"two-point, per line",30 days,"ABN per digit, best A, then rule 7, places solved",131072,0,27183,103889,0,0.20739,0.000e+00
+B,hermes1,"two-point, per line",1 year,three references,131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, per line",1 year,"four references, rule 5",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, per line",1 year,"four references, rule 7",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes1,"two-point, per line",1 year,"AN per digit, best A, alone",131072,0,354,123878,6840,0.00270,5.219e-02
+B,hermes1,"two-point, per line",1 year,"AN per digit, best A, then rule 5, places solved",131072,0,5453,125619,0,0.04160,0.000e+00
+B,hermes1,"two-point, per line",1 year,"AN per digit, best A, then rule 7, places solved",131072,0,5453,125619,0,0.04160,0.000e+00
+B,hermes1,"two-point, per line",1 year,"ABN per digit, best A, alone",131072,0,71,130970,31,0.00054,2.365e-04
+B,hermes1,"two-point, per line",1 year,"ABN per digit, best A, then rule 5, places solved",131072,0,3452,127620,0,0.02634,0.000e+00
+B,hermes1,"two-point, per line",1 year,"ABN per digit, best A, then rule 7, places solved",131072,0,3452,127620,0,0.02634,0.000e+00
+B,hermes2,"two-point, population",0,three references,131072,10309,30309,90454,0,0.30989,0.000e+00
+B,hermes2,"two-point, population",0,"four references, rule 5",131072,10309,44821,75942,0,0.42061,0.000e+00
+B,hermes2,"two-point, population",0,"four references, rule 7",131072,10309,44807,75956,0,0.42050,0.000e+00
+B,hermes2,"two-point, population",0,"AN per digit, best A, alone",131072,832,101942,16284,12014,0.78410,9.166e-02
+B,hermes2,"two-point, population",0,"AN per digit, best A, then rule 5, places solved",131072,832,127703,2537,0,0.98064,0.000e+00
+B,hermes2,"two-point, population",0,"AN per digit, best A, then rule 7, places solved",131072,832,127703,2537,0,0.98064,0.000e+00
+B,hermes2,"two-point, population",0,"ABN per digit, best A, alone",131072,101,92453,36247,2271,0.70613,1.733e-02
+B,hermes2,"two-point, population",0,"ABN per digit, best A, then rule 5, places solved",131072,101,128955,2016,0,0.98462,0.000e+00
+B,hermes2,"two-point, population",0,"ABN per digit, best A, then rule 7, places solved",131072,101,128955,2016,0,0.98462,0.000e+00
+B,hermes2,"two-point, population",1 h,three references,131072,4038,15281,111753,0,0.14739,0.000e+00
+B,hermes2,"two-point, population",1 h,"four references, rule 5",131072,4038,25240,101794,0,0.22337,0.000e+00
+B,hermes2,"two-point, population",1 h,"four references, rule 7",131072,4038,25226,101808,0,0.22327,0.000e+00
+B,hermes2,"two-point, population",1 h,"AN per digit, best A, alone",131072,126,83772,28449,18725,0.64009,1.429e-01
+B,hermes2,"two-point, population",1 h,"AN per digit, best A, then rule 5, places solved",131072,126,123325,7621,0,0.94186,0.000e+00
+B,hermes2,"two-point, population",1 h,"AN per digit, best A, then rule 7, places solved",131072,126,123324,7622,0,0.94185,0.000e+00
+B,hermes2,"two-point, population",1 h,"ABN per digit, best A, alone",131072,9,70174,57695,3194,0.53545,2.437e-02
+B,hermes2,"two-point, population",1 h,"ABN per digit, best A, then rule 5, places solved",131072,9,124518,6545,0,0.95007,0.000e+00
+B,hermes2,"two-point, population",1 h,"ABN per digit, best A, then rule 7, places solved",131072,9,124518,6545,0,0.95007,0.000e+00
+B,hermes2,"two-point, population",1 day,three references,131072,329,2473,128270,0,0.02138,0.000e+00
+B,hermes2,"two-point, population",1 day,"four references, rule 5",131072,329,4759,125984,0,0.03882,0.000e+00
+B,hermes2,"two-point, population",1 day,"four references, rule 7",131072,329,4757,125986,0,0.03880,0.000e+00
+B,hermes2,"two-point, population",1 day,"AN per digit, best A, alone",131072,0,40588,59913,30571,0.30966,2.332e-01
+B,hermes2,"two-point, population",1 day,"AN per digit, best A, then rule 5, places solved",131072,0,94060,37012,0,0.71762,0.000e+00
+B,hermes2,"two-point, population",1 day,"AN per digit, best A, then rule 7, places solved",131072,0,94060,37012,0,0.71762,0.000e+00
+B,hermes2,"two-point, population",1 day,"ABN per digit, best A, alone",131072,0,27068,101218,2786,0.20651,2.126e-02
+B,hermes2,"two-point, population",1 day,"ABN per digit, best A, then rule 5, places solved",131072,0,99285,31787,0,0.75748,0.000e+00
+B,hermes2,"two-point, population",1 day,"ABN per digit, best A, then rule 7, places solved",131072,0,99285,31787,0,0.75748,0.000e+00
+B,hermes2,"two-point, population",30 days,three references,131072,0,30,131042,0,0.00023,0.000e+00
+B,hermes2,"two-point, population",30 days,"four references, rule 5",131072,0,66,131006,0,0.00050,0.000e+00
+B,hermes2,"two-point, population",30 days,"four references, rule 7",131072,0,66,131006,0,0.00050,0.000e+00
+B,hermes2,"two-point, population",30 days,"AN per digit, best A, alone",131072,0,4435,109505,17132,0.03384,1.307e-01
+B,hermes2,"two-point, population",30 days,"AN per digit, best A, then rule 5, places solved",131072,0,26061,105011,0,0.19883,0.000e+00
+B,hermes2,"two-point, population",30 days,"AN per digit, best A, then rule 7, places solved",131072,0,26060,105012,0,0.19882,0.000e+00
+B,hermes2,"two-point, population",30 days,"ABN per digit, best A, alone",131072,0,1668,128994,410,0.01273,3.128e-03
+B,hermes2,"two-point, population",30 days,"ABN per digit, best A, then rule 5, places solved",131072,0,25039,106033,0,0.19103,0.000e+00
+B,hermes2,"two-point, population",30 days,"ABN per digit, best A, then rule 7, places solved",131072,0,25039,106033,0,0.19103,0.000e+00
+B,hermes2,"two-point, population",1 year,three references,131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes2,"two-point, population",1 year,"four references, rule 5",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes2,"two-point, population",1 year,"four references, rule 7",131072,0,0,131072,0,0.00000,0.000e+00
+B,hermes2,"two-point, population",1 year,"AN per digit, best A, alone",131072,0,192,127471,3409,0.00146,2.601e-02
+B,hermes2,"two-point, population",1 year,"AN per digit, best A, then rule 5, places solved",131072,0,2663,128409,0,0.02032,0.000e+00
+B,hermes2,"two-point, population",1 year,"AN per digit, best A, then rule 7, places solved",131072,0,2663,128409,0,0.02032,0.000e+00
+B,hermes2,"two-point, population",1 year,"ABN per digit, best A, alone",131072,0,30,131023,19,0.00023,1.450e-04
+B,hermes2,"two-point, population",1 year,"ABN per digit, best A, then rule 5, places solved",131072,0,1675,129397,0,0.01278,0.000e+00
+B,hermes2,"two-point, population",1 year,"ABN per digit, best A, then rule 7, places solved",131072,0,1675,129397,0,0.01278,0.000e+00
+B,hermes2,"two-point, per line",0,three references,131072,128973,2099,0,0,1.00000,0.000e+00
+B,hermes2,"two-point, per line",0,"four references, rule 5",131072,128973,2099,0,0,1.00000,0.000e+00
+B,hermes2,"two-point, per line",0,"four references, rule 7",131072,128973,2099,0,0,1.00000,0.000e+00
+B,hermes2,"two-point, per line",0,"AN per digit, best A, alone",131072,123293,7774,0,5,0.99996,3.815e-05
+B,hermes2,"two-point, per line",0,"AN per digit, best A, then rule 5, places solved",131072,123293,7779,0,0,1.00000,0.000e+00
+B,hermes2,"two-point, per line",0,"AN per digit, best A, then rule 7, places solved",131072,123293,7779,0,0,1.00000,0.000e+00
+B,hermes2,"two-point, per line",0,"ABN per digit, best A, alone",131072,118104,12945,16,7,0.99982,5.341e-05
+B,hermes2,"two-point, per line",0,"ABN per digit, best A, then rule 5, places solved",131072,118104,12968,0,0,1.00000,0.000e+00
+B,hermes2,"two-point, per line",0,"ABN per digit, best A, then rule 7, places solved",131072,118104,12968,0,0,1.00000,0.000e+00
+B,hermes2,"two-point, per line",1 h,three references,131072,126971,4087,14,0,0.99989,0.000e+00
+B,hermes2,"two-point, per line",1 h,"four references, rule 5",131072,126971,4098,3,0,0.99998,0.000e+00
+B,hermes2,"two-point, per line",1 h,"four references, rule 7",131072,126971,4098,3,0,0.99998,0.000e+00
+B,hermes2,"two-point, per line",1 h,"AN per digit, best A, alone",131072,116437,14616,0,19,0.99986,1.450e-04
+B,hermes2,"two-point, per line",1 h,"AN per digit, best A, then rule 5, places solved",131072,116437,14635,0,0,1.00000,0.000e+00
+B,hermes2,"two-point, per line",1 h,"AN per digit, best A, then rule 7, places solved",131072,116437,14635,0,0,1.00000,0.000e+00
+B,hermes2,"two-point, per line",1 h,"ABN per digit, best A, alone",131072,108047,22988,33,4,0.99972,3.052e-05
+B,hermes2,"two-point, per line",1 h,"ABN per digit, best A, then rule 5, places solved",131072,108047,23025,0,0,1.00000,0.000e+00
+B,hermes2,"two-point, per line",1 h,"ABN per digit, best A, then rule 7, places solved",131072,108047,23025,0,0,1.00000,0.000e+00
+B,hermes2,"two-point, per line",1 day,three references,131072,119765,10957,350,0,0.99733,0.000e+00
+B,hermes2,"two-point, per line",1 day,"four references, rule 5",131072,119765,11272,35,0,0.99973,0.000e+00
+B,hermes2,"two-point, per line",1 day,"four references, rule 7",131072,119765,11272,35,0,0.99973,0.000e+00
+B,hermes2,"two-point, per line",1 day,"AN per digit, best A, alone",131072,93953,37017,28,74,0.99922,5.646e-04
+B,hermes2,"two-point, per line",1 day,"AN per digit, best A, then rule 5, places solved",131072,93953,37119,0,0,1.00000,0.000e+00
+B,hermes2,"two-point, per line",1 day,"AN per digit, best A, then rule 7, places solved",131072,93953,37119,0,0,1.00000,0.000e+00
+B,hermes2,"two-point, per line",1 day,"ABN per digit, best A, alone",131072,78969,51954,123,26,0.99886,1.984e-04
+B,hermes2,"two-point, per line",1 day,"ABN per digit, best A, then rule 5, places solved",131072,78969,52103,0,0,1.00000,0.000e+00
+B,hermes2,"two-point, per line",1 day,"ABN per digit, best A, then rule 7, places solved",131072,78969,52103,0,0,1.00000,0.000e+00
+B,hermes2,"two-point, per line",30 days,three references,131072,96101,30399,4572,0,0.96512,0.000e+00
+B,hermes2,"two-point, per line",30 days,"four references, rule 5",131072,96101,34016,955,0,0.99271,0.000e+00
+B,hermes2,"two-point, per line",30 days,"four references, rule 7",131072,96101,34014,957,0,0.99270,0.000e+00
+B,hermes2,"two-point, per line",30 days,"AN per digit, best A, alone",131072,44689,85597,323,463,0.99400,3.532e-03
+B,hermes2,"two-point, per line",30 days,"AN per digit, best A, then rule 5, places solved",131072,44689,86380,3,0,0.99998,0.000e+00
+B,hermes2,"two-point, per line",30 days,"AN per digit, best A, then rule 7, places solved",131072,44689,86380,3,0,0.99998,0.000e+00
+B,hermes2,"two-point, per line",30 days,"ABN per digit, best A, alone",131072,29721,100065,1215,71,0.99019,5.417e-04
+B,hermes2,"two-point, per line",30 days,"ABN per digit, best A, then rule 5, places solved",131072,29721,101351,0,0,1.00000,0.000e+00
+B,hermes2,"two-point, per line",30 days,"ABN per digit, best A, then rule 7, places solved",131072,29721,101351,0,0,1.00000,0.000e+00
+B,hermes2,"two-point, per line",1 year,three references,131072,60735,47754,22583,0,0.82771,0.000e+00
+B,hermes2,"two-point, per line",1 year,"four references, rule 5",131072,60735,61622,8715,0,0.93351,0.000e+00
+B,hermes2,"two-point, per line",1 year,"four references, rule 7",131072,60735,61619,8718,0,0.93349,0.000e+00
+B,hermes2,"two-point, per line",1 year,"AN per digit, best A, alone",131072,11290,116523,1145,2114,0.97514,1.613e-02
+B,hermes2,"two-point, per line",1 year,"AN per digit, best A, then rule 5, places solved",131072,11290,119766,16,0,0.99988,0.000e+00
+B,hermes2,"two-point, per line",1 year,"AN per digit, best A, then rule 7, places solved",131072,11290,119766,16,0,0.99988,0.000e+00
+B,hermes2,"two-point, per line",1 year,"ABN per digit, best A, alone",131072,5439,119773,5561,299,0.95529,2.281e-03
+B,hermes2,"two-point, per line",1 year,"ABN per digit, best A, then rule 5, places solved",131072,5439,125624,9,0,0.99993,0.000e+00
+B,hermes2,"two-point, per line",1 year,"ABN per digit, best A, then rule 7, places solved",131072,5439,125624,9,0,0.99993,0.000e+00
+B,pcmlike,"two-point, population",0,three references,131072,112700,17867,505,0,0.99615,0.000e+00
+B,pcmlike,"two-point, population",0,"four references, rule 5",131072,112700,18245,127,0,0.99903,0.000e+00
+B,pcmlike,"two-point, population",0,"four references, rule 7",131072,112700,18245,127,0,0.99903,0.000e+00
+B,pcmlike,"two-point, population",0,"AN per digit, best A, alone",131072,79743,49943,1340,46,0.98943,3.510e-04
+B,pcmlike,"two-point, population",0,"AN per digit, best A, then rule 5, places solved",131072,79743,51329,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, population",0,"AN per digit, best A, then rule 7, places solved",131072,79743,51329,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, population",0,"ABN per digit, best A, alone",131072,73389,56823,831,29,0.99344,2.213e-04
+B,pcmlike,"two-point, population",0,"ABN per digit, best A, then rule 5, places solved",131072,73389,57683,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, population",0,"ABN per digit, best A, then rule 7, places solved",131072,73389,57683,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, population",1 h,three references,131072,16978,38725,75369,0,0.42498,0.000e+00
+B,pcmlike,"two-point, population",1 h,"four references, rule 5",131072,16978,54521,59573,0,0.54549,0.000e+00
+B,pcmlike,"two-point, population",1 h,"four references, rule 7",131072,16978,54494,59600,0,0.54529,0.000e+00
+B,pcmlike,"two-point, population",1 h,"AN per digit, best A, alone",131072,1685,109221,9911,10255,0.84615,7.824e-02
+B,pcmlike,"two-point, population",1 h,"AN per digit, best A, then rule 5, places solved",131072,1685,128366,1021,0,0.99221,0.000e+00
+B,pcmlike,"two-point, population",1 h,"AN per digit, best A, then rule 7, places solved",131072,1685,128364,1023,0,0.99220,0.000e+00
+B,pcmlike,"two-point, population",1 h,"ABN per digit, best A, alone",131072,982,105031,24006,1053,0.80882,8.034e-03
+B,pcmlike,"two-point, population",1 h,"ABN per digit, best A, then rule 5, places solved",131072,982,129652,438,0,0.99666,0.000e+00
+B,pcmlike,"two-point, population",1 h,"ABN per digit, best A, then rule 7, places solved",131072,982,129652,438,0,0.99666,0.000e+00
+B,pcmlike,"two-point, population",1 day,three references,131072,5,117,130950,0,0.00093,0.000e+00
+B,pcmlike,"two-point, population",1 day,"four references, rule 5",131072,5,241,130826,0,0.00188,0.000e+00
+B,pcmlike,"two-point, population",1 day,"four references, rule 7",131072,5,241,130826,0,0.00188,0.000e+00
+B,pcmlike,"two-point, population",1 day,"AN per digit, best A, alone",131072,0,12277,90160,28635,0.09367,2.185e-01
+B,pcmlike,"two-point, population",1 day,"AN per digit, best A, then rule 5, places solved",131072,0,51902,79170,0,0.39598,0.000e+00
+B,pcmlike,"two-point, population",1 day,"AN per digit, best A, then rule 7, places solved",131072,0,51894,79178,0,0.39592,0.000e+00
+B,pcmlike,"two-point, population",1 day,"ABN per digit, best A, alone",131072,0,6939,123234,899,0.05294,6.859e-03
+B,pcmlike,"two-point, population",1 day,"ABN per digit, best A, then rule 5, places solved",131072,0,53398,77674,0,0.40739,0.000e+00
+B,pcmlike,"two-point, population",1 day,"ABN per digit, best A, then rule 7, places solved",131072,0,53398,77674,0,0.40739,0.000e+00
+B,pcmlike,"two-point, population",30 days,three references,131072,0,0,131072,0,0.00000,0.000e+00
+B,pcmlike,"two-point, population",30 days,"four references, rule 5",131072,0,0,131072,0,0.00000,0.000e+00
+B,pcmlike,"two-point, population",30 days,"four references, rule 7",131072,0,0,131072,0,0.00000,0.000e+00
+B,pcmlike,"two-point, population",30 days,"AN per digit, best A, alone",131072,0,1,130991,80,0.00001,6.104e-04
+B,pcmlike,"two-point, population",30 days,"AN per digit, best A, then rule 5, places solved",131072,0,16,131056,0,0.00012,0.000e+00
+B,pcmlike,"two-point, population",30 days,"AN per digit, best A, then rule 7, places solved",131072,0,16,131056,0,0.00012,0.000e+00
+B,pcmlike,"two-point, population",30 days,"ABN per digit, best A, alone",131072,0,0,131071,1,0.00000,7.629e-06
+B,pcmlike,"two-point, population",30 days,"ABN per digit, best A, then rule 5, places solved",131072,0,5,131067,0,0.00004,0.000e+00
+B,pcmlike,"two-point, population",30 days,"ABN per digit, best A, then rule 7, places solved",131072,0,5,131067,0,0.00004,0.000e+00
+B,pcmlike,"two-point, population",1 year,three references,131072,0,0,131072,0,0.00000,0.000e+00
+B,pcmlike,"two-point, population",1 year,"four references, rule 5",131072,0,0,131072,0,0.00000,0.000e+00
+B,pcmlike,"two-point, population",1 year,"four references, rule 7",131072,0,0,131072,0,0.00000,0.000e+00
+B,pcmlike,"two-point, population",1 year,"AN per digit, best A, alone",131072,0,0,131072,0,0.00000,0.000e+00
+B,pcmlike,"two-point, population",1 year,"AN per digit, best A, then rule 5, places solved",131072,0,0,131072,0,0.00000,0.000e+00
+B,pcmlike,"two-point, population",1 year,"AN per digit, best A, then rule 7, places solved",131072,0,0,131072,0,0.00000,0.000e+00
+B,pcmlike,"two-point, population",1 year,"ABN per digit, best A, alone",131072,0,0,131072,0,0.00000,0.000e+00
+B,pcmlike,"two-point, population",1 year,"ABN per digit, best A, then rule 5, places solved",131072,0,0,131072,0,0.00000,0.000e+00
+B,pcmlike,"two-point, population",1 year,"ABN per digit, best A, then rule 7, places solved",131072,0,0,131072,0,0.00000,0.000e+00
+B,pcmlike,"two-point, per line",0,three references,131072,131072,0,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, per line",0,"four references, rule 5",131072,131072,0,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, per line",0,"four references, rule 7",131072,131072,0,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, per line",0,"AN per digit, best A, alone",131072,130936,136,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, per line",0,"AN per digit, best A, then rule 5, places solved",131072,130936,136,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, per line",0,"AN per digit, best A, then rule 7, places solved",131072,130936,136,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, per line",0,"ABN per digit, best A, alone",131072,130867,205,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, per line",0,"ABN per digit, best A, then rule 5, places solved",131072,130867,205,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, per line",0,"ABN per digit, best A, then rule 7, places solved",131072,130867,205,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, per line",1 h,three references,131072,130481,591,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, per line",1 h,"four references, rule 5",131072,130481,591,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, per line",1 h,"four references, rule 7",131072,130481,591,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, per line",1 h,"AN per digit, best A, alone",131072,126254,4818,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, per line",1 h,"AN per digit, best A, then rule 5, places solved",131072,126254,4818,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, per line",1 h,"AN per digit, best A, then rule 7, places solved",131072,126254,4818,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, per line",1 h,"ABN per digit, best A, alone",131072,123595,7475,2,0,0.99998,0.000e+00
+B,pcmlike,"two-point, per line",1 h,"ABN per digit, best A, then rule 5, places solved",131072,123595,7477,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, per line",1 h,"ABN per digit, best A, then rule 7, places solved",131072,123595,7477,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, per line",1 day,three references,131072,110953,18502,1617,0,0.98766,0.000e+00
+B,pcmlike,"two-point, per line",1 day,"four references, rule 5",131072,110953,19817,302,0,0.99770,0.000e+00
+B,pcmlike,"two-point, per line",1 day,"four references, rule 7",131072,110953,19811,308,0,0.99765,0.000e+00
+B,pcmlike,"two-point, per line",1 day,"AN per digit, best A, alone",131072,66983,63803,152,134,0.99782,1.022e-03
+B,pcmlike,"two-point, per line",1 day,"AN per digit, best A, then rule 5, places solved",131072,66983,64089,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, per line",1 day,"AN per digit, best A, then rule 7, places solved",131072,66983,64089,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, per line",1 day,"ABN per digit, best A, alone",131072,51097,79294,605,76,0.99480,5.798e-04
+B,pcmlike,"two-point, per line",1 day,"ABN per digit, best A, then rule 5, places solved",131072,51097,79975,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, per line",1 day,"ABN per digit, best A, then rule 7, places solved",131072,51097,79975,0,0,1.00000,0.000e+00
+B,pcmlike,"two-point, per line",30 days,three references,131072,19727,39171,72174,0,0.44936,0.000e+00
+B,pcmlike,"two-point, per line",30 days,"four references, rule 5",131072,19727,63311,48034,0,0.63353,0.000e+00
+B,pcmlike,"two-point, per line",30 days,"four references, rule 7",131072,19727,63265,48080,0,0.63318,0.000e+00
+B,pcmlike,"two-point, per line",30 days,"AN per digit, best A, alone",131072,272,118393,5523,6884,0.90534,5.252e-02
+B,pcmlike,"two-point, per line",30 days,"AN per digit, best A, then rule 5, places solved",131072,272,130430,370,0,0.99718,0.000e+00
+B,pcmlike,"two-point, per line",30 days,"AN per digit, best A, then rule 7, places solved",131072,272,130430,370,0,0.99718,0.000e+00
+B,pcmlike,"two-point, per line",30 days,"ABN per digit, best A, alone",131072,47,108122,21708,1195,0.82526,9.117e-03
+B,pcmlike,"two-point, per line",30 days,"ABN per digit, best A, then rule 5, places solved",131072,47,130722,303,0,0.99769,0.000e+00
+B,pcmlike,"two-point, per line",30 days,"ABN per digit, best A, then rule 7, places solved",131072,47,130722,303,0,0.99769,0.000e+00
+B,pcmlike,"two-point, per line",1 year,three references,131072,165,1376,129531,0,0.01176,0.000e+00
+B,pcmlike,"two-point, per line",1 year,"four references, rule 5",131072,165,3873,127034,0,0.03081,0.000e+00
+B,pcmlike,"two-point, per line",1 year,"four references, rule 7",131072,165,3865,127042,0,0.03075,0.000e+00
+B,pcmlike,"two-point, per line",1 year,"AN per digit, best A, alone",131072,0,51322,45953,33797,0.39156,2.579e-01
+B,pcmlike,"two-point, per line",1 year,"AN per digit, best A, then rule 5, places solved",131072,0,107320,23752,0,0.81879,0.000e+00
+B,pcmlike,"two-point, per line",1 year,"AN per digit, best A, then rule 7, places solved",131072,0,107312,23760,0,0.81873,0.000e+00
+B,pcmlike,"two-point, per line",1 year,"ABN per digit, best A, alone",131072,0,31194,96923,2955,0.23799,2.254e-02
+B,pcmlike,"two-point, per line",1 year,"ABN per digit, best A, then rule 5, places solved",131072,0,108802,22270,0,0.83009,0.000e+00
+B,pcmlike,"two-point, per line",1 year,"ABN per digit, best A, then rule 7, places solved",131072,0,108802,22270,0,0.83009,0.000e+00

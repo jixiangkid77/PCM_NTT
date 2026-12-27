@@ -1,0 +1,5 @@
+part,code,array,products,digit_outputs_with_an_error,named_by_the_decoders,sums_below_0,products_with_a_flag,decision_accepted,decision_repaired,decision_rejected,delivered_right,delivered_wrong,different_from_the_model
+A,AN,160 t0,128,6416,6392,0,20,96,27,5,123,0,0
+A,ABN,160 t0,128,7873,7825,0,39,89,38,1,127,0,0
+B,AN,"pcmlike, per line, 1 year",1024,21548,20524,5,649,237,499,288,736,0,0
+B,ABN,"pcmlike, per line, 1 year",1024,19868,18951,6,623,383,573,68,956,0,0

@@ -1,0 +1,11 @@
+design,netlist,cell_area_um2,setup_slack_ns,hold_slack_ns,max_transition_violations,max_capacitance_violations,clock_pin_net_mW,clock_needed_slow_corner_ns
+"decoders, AN, part A",synth/E30.1/out/decoders_AN_part_A.v,13017.4848,3.9867,0.0373,0,0,0.018283,12.315
+"reduction, AN, part A",synth/E30.1/out/reduction_AN_part_A.v,10645.2096,2.0954,0.0704,0,0,0.003854,16.5338
+"decoders, ABN, part A",synth/E30.1/out/decoders_ABN_part_A.v,20988.88,3.8157,0.0373,0,0,0.018283,12.4071
+"reduction, ABN, part A",synth/E30.1/out/reduction_ABN_part_A.v,11209.5008,1.7429,0.0704,0,0,0.003854,17.2279
+"decision, part A",synth/E30.1/out/decision_part_A.v,73985.9584,0.8287,0.1385,0,0,0.004035,19.5643
+"decoders, AN, part B",synth/E30.1/out/decoders_AN_part_B.v,4297.872,4.8408,0.0373,0,0,0.008471,10.4655
+"reduction, AN, part B",synth/E30.1/out/reduction_AN_part_B.v,9665.52,1.9711,0.0704,0,0,0.003854,16.7475
+"decoders, ABN, part B",synth/E30.1/out/decoders_ABN_part_B.v,5690.4576,3.6292,0.0373,0,0,0.008471,12.8381
+"reduction, ABN, part B",synth/E30.1/out/reduction_ABN_part_B.v,9793.1424,2.5863,0.0704,0,0,0.003854,15.3938
+"decision, part B",synth/E30.1/out/decision_part_B.v,62438.6336,1.6569,0.1385,0,0,0.004035,17.2789

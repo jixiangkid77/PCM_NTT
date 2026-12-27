@@ -1,0 +1,107 @@
+Startpoint: y[67] (input port clocked by clk)
+Endpoint: _3508_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 v input external delay
+   0.0293    0.0293 v y[67] (in)
+   0.6339    0.6631 v _2978_/X (sky130_fd_sc_hd__or2_2)
+   0.2680    0.9312 v _2979_/X (sky130_fd_sc_hd__buf_1)
+   0.4687    1.3999 v _3038_/X (sky130_fd_sc_hd__a31o_2)
+   1.0645    2.4644 v _3039_/X (sky130_fd_sc_hd__mux4_2)
+   0.4475    2.9120 v _3192_/X (sky130_fd_sc_hd__xnor3_1)
+   0.4290    3.3410 ^ _3207_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.7948    4.1358 v _3209_/X (sky130_fd_sc_hd__xnor3_1)
+   0.2836    4.4194 v _3217_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.3856    4.8051 v _3218_/X (sky130_fd_sc_hd__and2_1)
+   0.8332    5.6383 v _3219_/X (sky130_fd_sc_hd__maj3_1)
+   0.9052    6.5435 v _3220_/X (sky130_fd_sc_hd__maj3_1)
+   0.4956    7.0391 ^ _3222_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.4298    7.4689 v _3236_/Y (sky130_fd_sc_hd__o21ai_1)
+   1.5495    9.0184 v _3254_/X (sky130_fd_sc_hd__or4b_2)
+   0.4386    9.4570 v _3255_/X (sky130_fd_sc_hd__a41o_1)
+   0.5321    9.9891 ^ _3261_/Y (sky130_fd_sc_hd__a2bb2oi_1)
+   0.4407   10.4297 ^ _3267_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.2851   10.7149 v _3271_/Y (sky130_fd_sc_hd__o22ai_1)
+   0.5762   11.2910 ^ _3274_/Y (sky130_fd_sc_hd__a31oi_1)
+   0.1968   11.4878 v _3286_/Y (sky130_fd_sc_hd__nor2_1)
+   0.5341   12.0220 v _3287_/X (sky130_fd_sc_hd__mux2_2)
+   0.0000   12.0220 v _3508_/D (sky130_fd_sc_hd__dfxtp_1)
+            12.0220   data arrival time
+
+  10.0000   10.0000   clock clk (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+            10.0000 ^ _3508_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.2931    9.7069   library setup time
+             9.7069   data required time
+-------------------------------------------------------------
+             9.7069   data required time
+           -12.0220   data arrival time
+-------------------------------------------------------------
+            -2.3150   slack (VIOLATED)
+
+
+Startpoint: group[0] (input port clocked by clk)
+Endpoint: _3444_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ input external delay
+   0.0090    0.0090 ^ group[0] (in)
+   0.0000    0.0090 ^ _3444_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.0090   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _3444_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.0725   -0.0725   library hold time
+            -0.0725   data required time
+-------------------------------------------------------------
+            -0.0725   data required time
+            -0.0090   data arrival time
+-------------------------------------------------------------
+             0.0815   slack (MET)
+
+
+worst slack max -2.3150
+worst slack min 0.0815
+Net clk
+ Pin capacitance: 0.05048-0.05391
+ Wire capacitance: 0.00000
+ Total capacitance: 0.05048-0.05391
+ Number of drivers: 1
+ Number of loads: 17
+ Number of pins: 18
+
+Driver pins
+ clk input port
+
+Load pins
+ _3425_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00160-0.00172
+ _3468_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00160-0.00172
+ _3469_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00160-0.00172
+ _3486_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00160-0.00172
+ _3493_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00160-0.00172
+ _3510_/CLK input (sky130_fd_sc_hd__dfxtp_1) 0.00160-0.00172
+ g_lane[0].u_lane.u_cg1.u_icg/CLK input (sky130_fd_sc_hd__dlclkp_1) 0.00372-0.00396
+ g_lane[0].u_lane.u_cg2.u_icg/CLK input (sky130_fd_sc_hd__dlclkp_1) 0.00372-0.00396
+ g_lane[1].u_lane.u_cg1.u_icg/CLK input (sky130_fd_sc_hd__dlclkp_1) 0.00372-0.00396
+ g_lane[1].u_lane.u_cg2.u_icg/CLK input (sky130_fd_sc_hd__dlclkp_1) 0.00372-0.00396
+ g_lane[2].u_lane.u_cg1.u_icg/CLK input (sky130_fd_sc_hd__dlclkp_1) 0.00372-0.00396
+ g_lane[2].u_lane.u_cg2.u_icg/CLK input (sky130_fd_sc_hd__dlclkp_1) 0.00372-0.00396
+ g_lane[3].u_lane.u_cg1.u_icg/CLK input (sky130_fd_sc_hd__dlclkp_1) 0.00372-0.00396
+ g_lane[3].u_lane.u_cg2.u_icg/CLK input (sky130_fd_sc_hd__dlclkp_1) 0.00372-0.00396
+ u_cg1.u_icg/CLK input (sky130_fd_sc_hd__dlclkp_1) 0.00372-0.00396
+ u_cg2.u_icg/CLK input (sky130_fd_sc_hd__dlclkp_1) 0.00372-0.00396
+ u_cg3.u_icg/CLK input (sky130_fd_sc_hd__dlclkp_1) 0.00372-0.00396
+

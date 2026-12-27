@@ -1,0 +1,94 @@
+design,simulation,vectors,count,clean,corrected,rejected,mismatches,cycles_min,cycles_max
+"decision, part A",rtl,no error,512,512,0,0,0,3,3
+"decision, part A",rtl,one wrong output,512,0,512,0,0,141,396
+"decision, part A",rtl,"two wrong outputs, values in A",512,0,512,0,0,533,533
+"decision, part A",rtl,equal values half a turn apart,512,0,0,512,0,3,3
+"decision, part A",rtl,"three wrong outputs, values in A",512,0,0,512,0,403,403
+"decision, part A",rtl,"one flag, repaired",512,0,512,0,0,10,10
+"decision, part A",rtl,"one flag, rejected",512,0,0,512,0,10,10
+"decision, part A",rtl,"two flags, repaired",512,0,512,0,0,147,147
+"decision, part A",rtl,"two flags, rejected",512,0,0,512,0,17,17
+"decision, part A",rtl,more than two flags,512,0,0,512,0,3,3
+"decision, part A",rtl,one flag at every place,1024,0,1024,0,0,10,10
+"decision, part A",rtl,"two flags, one of the two outputs right",512,0,512,0,0,147,147
+"decision, part A",rtl,one syndrome changed,512,0,0,512,0,10,403
+"decision, part A",rtl,every set of syndromes that are 0,512,11,21,480,0,3,403
+"decision, part A",rtl,"two wrong outputs, values in A, s1 = 0",512,0,512,0,0,533,533
+"decision, part A",rtl,products of the arrays of E30,2000,903,816,281,0,3,533
+"decision, part A",zero delay,no error,8,8,0,0,0,3,3
+"decision, part A",zero delay,one wrong output,8,0,8,0,0,162,394
+"decision, part A",zero delay,"two wrong outputs, values in A",8,0,8,0,0,669,808
+"decision, part A",zero delay,equal values half a turn apart,8,0,0,8,0,3,278
+"decision, part A",zero delay,"three wrong outputs, values in A",8,0,0,8,0,403,548
+"decision, part A",zero delay,"one flag, repaired",8,0,8,0,0,10,155
+"decision, part A",zero delay,"one flag, rejected",8,0,0,8,0,10,10
+"decision, part A",zero delay,"two flags, repaired",8,0,8,0,0,147,147
+"decision, part A",zero delay,"two flags, rejected",8,0,0,8,0,17,17
+"decision, part A",zero delay,more than two flags,8,0,0,8,0,3,3
+"decision, part A",zero delay,one flag at every place,8,0,8,0,0,10,10
+"decision, part A",zero delay,"two flags, one of the two outputs right",8,0,8,0,0,147,147
+"decision, part A",zero delay,one syndrome changed,8,0,0,8,0,10,548
+"decision, part A",zero delay,every set of syndromes that are 0,8,0,1,7,0,148,403
+"decision, part A",zero delay,"two wrong outputs, values in A, s1 = 0",8,0,8,0,0,533,808
+"decision, part A",zero delay,products of the arrays of E30,64,24,29,11,0,3,638
+"decision, part A",cell delays,no error,8,8,0,0,0,3,3
+"decision, part A",cell delays,one wrong output,8,0,8,0,0,162,394
+"decision, part A",cell delays,"two wrong outputs, values in A",8,0,8,0,0,669,808
+"decision, part A",cell delays,equal values half a turn apart,8,0,0,8,0,3,278
+"decision, part A",cell delays,"three wrong outputs, values in A",8,0,0,8,0,403,548
+"decision, part A",cell delays,"one flag, repaired",8,0,8,0,0,10,155
+"decision, part A",cell delays,"one flag, rejected",8,0,0,8,0,10,10
+"decision, part A",cell delays,"two flags, repaired",8,0,8,0,0,147,147
+"decision, part A",cell delays,"two flags, rejected",8,0,0,8,0,17,17
+"decision, part A",cell delays,more than two flags,8,0,0,8,0,3,3
+"decision, part A",cell delays,one flag at every place,8,0,8,0,0,10,10
+"decision, part A",cell delays,"two flags, one of the two outputs right",8,0,8,0,0,147,147
+"decision, part A",cell delays,one syndrome changed,8,0,0,8,0,10,548
+"decision, part A",cell delays,every set of syndromes that are 0,8,0,1,7,0,148,403
+"decision, part A",cell delays,"two wrong outputs, values in A, s1 = 0",8,0,8,0,0,533,808
+"decision, part A",cell delays,products of the arrays of E30,64,24,29,11,0,3,638
+"decision, part B",rtl,no error,512,512,0,0,0,3,3
+"decision, part B",rtl,one wrong output,512,0,512,0,0,141,156
+"decision, part B",rtl,"two wrong outputs, values in A",512,0,510,2,0,3,293
+"decision, part B",rtl,equal values half a turn apart,512,0,0,512,0,3,3
+"decision, part B",rtl,"three wrong outputs, values in A",512,0,0,512,0,163,163
+"decision, part B",rtl,"one flag, repaired",512,0,512,0,0,10,10
+"decision, part B",rtl,"one flag, rejected",512,0,0,512,0,10,10
+"decision, part B",rtl,"two flags, repaired",512,0,512,0,0,147,147
+"decision, part B",rtl,"two flags, rejected",512,0,0,512,0,17,17
+"decision, part B",rtl,more than two flags,512,0,0,512,0,3,3
+"decision, part B",rtl,one flag at every place,64,0,64,0,0,10,10
+"decision, part B",rtl,"two flags, one of the two outputs right",512,0,512,0,0,147,147
+"decision, part B",rtl,one syndrome changed,512,0,0,512,0,3,163
+"decision, part B",rtl,every set of syndromes that are 0,512,11,21,480,0,3,163
+"decision, part B",rtl,products of the arrays of E30,2000,397,790,813,0,3,293
+"decision, part B",zero delay,no error,8,8,0,0,0,3,3
+"decision, part B",zero delay,one wrong output,8,0,8,0,0,141,280
+"decision, part B",zero delay,"two wrong outputs, values in A",8,0,8,0,0,425,568
+"decision, part B",zero delay,equal values half a turn apart,8,0,0,8,0,3,278
+"decision, part B",zero delay,"three wrong outputs, values in A",8,0,0,8,0,163,308
+"decision, part B",zero delay,"one flag, repaired",8,0,8,0,0,10,155
+"decision, part B",zero delay,"one flag, rejected",8,0,0,8,0,10,10
+"decision, part B",zero delay,"two flags, repaired",8,0,8,0,0,147,276
+"decision, part B",zero delay,"two flags, rejected",8,0,0,8,0,17,146
+"decision, part B",zero delay,more than two flags,8,0,0,8,0,3,3
+"decision, part B",zero delay,one flag at every place,8,0,8,0,0,10,10
+"decision, part B",zero delay,"two flags, one of the two outputs right",8,0,8,0,0,147,276
+"decision, part B",zero delay,one syndrome changed,8,0,0,8,0,10,308
+"decision, part B",zero delay,every set of syndromes that are 0,8,0,1,7,0,148,163
+"decision, part B",zero delay,products of the arrays of E30,64,12,29,23,0,3,438
+"decision, part B",cell delays,no error,8,8,0,0,0,3,3
+"decision, part B",cell delays,one wrong output,8,0,8,0,0,141,280
+"decision, part B",cell delays,"two wrong outputs, values in A",8,0,8,0,0,425,568
+"decision, part B",cell delays,equal values half a turn apart,8,0,0,8,0,3,278
+"decision, part B",cell delays,"three wrong outputs, values in A",8,0,0,8,0,163,308
+"decision, part B",cell delays,"one flag, repaired",8,0,8,0,0,10,155
+"decision, part B",cell delays,"one flag, rejected",8,0,0,8,0,10,10
+"decision, part B",cell delays,"two flags, repaired",8,0,8,0,0,147,276
+"decision, part B",cell delays,"two flags, rejected",8,0,0,8,0,17,146
+"decision, part B",cell delays,more than two flags,8,0,0,8,0,3,3
+"decision, part B",cell delays,one flag at every place,8,0,8,0,0,10,10
+"decision, part B",cell delays,"two flags, one of the two outputs right",8,0,8,0,0,147,276
+"decision, part B",cell delays,one syndrome changed,8,0,0,8,0,10,308
+"decision, part B",cell delays,every set of syndromes that are 0,8,0,1,7,0,148,163
+"decision, part B",cell delays,products of the arrays of E30,64,12,29,23,0,3,438

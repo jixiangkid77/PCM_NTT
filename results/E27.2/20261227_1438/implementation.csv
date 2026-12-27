@@ -1,0 +1,5 @@
+design,netlist,cell_area_um2,setup_slack_ns,hold_slack_ns,max_transition_violations,max_capacitance_violations,clock_pin_net_mW,clock_needed_slow_corner_ns
+"checker4, 256 points",synth/E26/out/checker4_gated.v,70132.2624,1.0087,0.2234,0,0,0.002689,18.7931
+"checker4 without half-turn pairs, 256 points",synth/E27.2/out/checker4_without_half_turn_pairs_256_points.v,70475.0912,0.9017,0.2234,0,0,0.002689,19.2107
+"checker4, 16 points",synth/E26.2/out/checker4_16_points.v,59271.8464,1.5383,0.2954,0,0,0.002689,17.5952
+"checker4 without half-turn pairs, 16 points",synth/E27.2/out/checker4_without_half_turn_pairs_16_points.v,59189.2672,1.1804,0.2763,0,0,0.002689,17.8341

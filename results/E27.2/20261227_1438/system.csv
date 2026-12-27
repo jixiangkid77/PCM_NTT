@@ -1,0 +1,31 @@
+device,calibration,time,pairs_repaired_by_rule_5,given_up_by_rule_7,rule_5_nJ,rule_7_nJ,rule_5_nJ_cell_delays,rule_7_nJ_cell_delays,array_nJ
+hermes1,"two-point, population",0,0,0,217.592,217.047,245.922,246.571,380.6
+hermes1,"two-point, population",1 h,0,0,217.592,217.047,245.922,246.571,380.6
+hermes1,"two-point, population",1 day,0,0,217.592,217.047,245.922,246.571,380.6
+hermes1,"two-point, population",30 days,0,0,217.592,217.047,245.922,246.571,380.6
+hermes1,"two-point, population",1 year,0,0,217.592,217.047,245.922,246.571,380.6
+hermes1,"two-point, per line",0,2.104,0.003464,216.687,216.113,244.492,245.131,380.6
+hermes1,"two-point, per line",1 h,0.8999,0.001129,217.740,217.183,245.904,246.552,380.6
+hermes1,"two-point, per line",1 day,0.1545,0.0003204,217.717,217.168,246.028,246.677,380.6
+hermes1,"two-point, per line",30 days,0.001831,0,217.610,217.065,245.940,246.590,380.6
+hermes1,"two-point, per line",1 year,1.526e-05,0,217.592,217.047,245.922,246.571,380.6
+hermes2,"two-point, population",0,3.777,0.00679,193.184,192.666,218.129,218.717,380.6
+hermes2,"two-point, population",1 h,2.568,0.005051,209.162,208.604,236.031,236.648,380.6
+hermes2,"two-point, population",1 day,0.6191,0.001373,217.110,216.555,245.256,245.899,380.6
+hermes2,"two-point, population",30 days,0.02651,1.526e-05,217.629,217.084,245.956,246.606,380.6
+hermes2,"two-point, population",1 year,0.0002441,0,217.595,217.050,245.924,246.574,380.6
+hermes2,"two-point, per line",0,0.0036,0,24.456,24.496,35.551,35.991,380.6
+hermes2,"two-point, per line",1 h,0.013,0,26.691,26.726,37.931,38.372,380.6
+hermes2,"two-point, per line",1 day,0.111,0,33.652,33.670,45.352,45.796,380.6
+hermes2,"two-point, per line",30 days,0.811,0.0005646,59.952,59.897,73.439,73.899,380.6
+hermes2,"two-point, per line",1 year,2.97,0.003525,105.608,105.396,122.441,122.936,380.6
+pcmlike,"two-point, population",0,0.18,0,40.554,40.555,52.736,53.185,380.6
+pcmlike,"two-point, population",1 h,3.437,0.009552,173.854,173.386,196.883,197.419,380.6
+pcmlike,"two-point, population",1 day,0.07873,0.0001373,217.600,217.054,245.913,246.562,380.6
+pcmlike,"two-point, population",30 days,0,0,217.592,217.047,245.922,246.571,380.6
+pcmlike,"two-point, population",1 year,0,0,217.592,217.047,245.922,246.571,380.6
+pcmlike,"two-point, per line",0,0,0,22.181,22.226,33.128,33.568,380.6
+pcmlike,"two-point, per line",1 h,0.0001,0,23.640,23.682,34.681,35.122,380.6
+pcmlike,"two-point, per line",1 day,0.429,0.0009613,48.305,48.279,60.988,61.436,380.6
+pcmlike,"two-point, per line",30 days,5.758,0.01326,181.619,181.086,205.085,205.628,380.6
+pcmlike,"two-point, per line",1 year,0.7169,0.00119,217.799,217.242,246.006,246.653,380.6

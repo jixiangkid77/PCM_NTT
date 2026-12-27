@@ -1,0 +1,201 @@
+design,simulation,vectors,count,clean,corrected,two_corrected,rejected,mismatches,cycles_min,cycles_max
+"checker4, 256 points","decision unit, RTL","transforms, 0 wrong, clean",300,300,0,0,0,0,2,2
+"checker4, 256 points","decision unit, RTL","transforms, 1 wrong, corrected",300,0,300,0,0,0,145,394
+"checker4, 256 points","decision unit, RTL","transforms, 2 wrong, corrected",300,0,300,300,0,0,532,532
+"checker4, 256 points","decision unit, RTL","transforms, 2 wrong, rejected",300,0,0,0,300,0,532,532
+"checker4, 256 points","decision unit, RTL","transforms, 3 wrong, rejected",300,0,0,0,300,0,402,402
+"checker4, 256 points","decision unit, RTL","transforms, 4-9 wrong, rejected",300,0,0,0,300,0,402,402
+"checker4, 256 points","decision unit, RTL","transforms, 10+ wrong, rejected",300,0,0,0,300,0,402,402
+"checker4, 256 points","decision unit, RTL","transforms, wrong with s0 = 0",299,0,256,256,43,0,402,532
+"checker4, 256 points","decision unit, RTL",one wrong coefficient,1024,0,1024,0,0,0,140,395
+"checker4, 256 points","decision unit, RTL","s0 = s1 = 0, s2 nonzero",256,0,0,0,256,0,14,14
+"checker4, 256 points","decision unit, RTL","s0 = s2 = 0, s1 nonzero",256,0,0,0,256,0,402,532
+"checker4, 256 points","decision unit, RTL","two wrong coefficients, values in A",512,0,512,512,0,0,532,532
+"checker4, 256 points","decision unit, RTL",two wrong coefficients that cancel in s0,512,0,512,512,0,0,532,532
+"checker4, 256 points","decision unit, RTL",two wrong coefficients of any value,512,0,0,0,512,0,532,532
+"checker4, 256 points","decision unit, RTL","three wrong coefficients, values in A",512,0,0,0,512,0,402,402
+"checker4, 256 points","decision unit, RTL","s0 s2 = s1^2, t no coordinate",256,0,0,0,256,0,395,395
+"checker4, 256 points","decision unit, RTL","one error in s0 to s2, not in s3",256,0,0,0,256,0,14,14
+"checker4, 256 points","decision unit, RTL","s0 = s1 = s2 = 0, s3 nonzero",256,0,0,0,256,0,14,14
+"checker4, 256 points","decision unit, RTL",a double root,256,0,0,0,256,0,402,402
+"checker4, 256 points","decision unit, RTL",uniform syndromes,1024,0,0,0,1024,0,402,402
+"checker4, 256 points","decision unit, RTL","equal values half a turn apart, every place and value of A",6400,0,6400,6400,0,0,532,532
+"checker4, 256 points","decision unit, RTL","equal values half a turn apart, not in A",512,0,0,0,512,0,532,532
+"checker4, 256 points","decision unit, RTL",two different values of A half a turn apart,512,0,512,512,0,0,532,532
+"checker4, 256 points","decision unit, RTL","s1 = s3 = 0, s0 or s2 not",512,0,0,0,512,0,14,532
+"checker4, 256 points","decision unit, RTL",a failed input line that rule 5 repairs,2000,0,2000,2000,0,0,532,532
+"checker4 without half-turn pairs, 256 points","decision unit, RTL","transforms, 0 wrong, clean",300,300,0,0,0,0,2,2
+"checker4 without half-turn pairs, 256 points","decision unit, RTL","transforms, 1 wrong, corrected",300,0,300,0,0,0,145,394
+"checker4 without half-turn pairs, 256 points","decision unit, RTL","transforms, 2 wrong, corrected",300,0,300,300,0,0,532,532
+"checker4 without half-turn pairs, 256 points","decision unit, RTL","transforms, 2 wrong, rejected",300,0,0,0,300,0,532,532
+"checker4 without half-turn pairs, 256 points","decision unit, RTL","transforms, 3 wrong, rejected",300,0,0,0,300,0,402,402
+"checker4 without half-turn pairs, 256 points","decision unit, RTL","transforms, 4-9 wrong, rejected",300,0,0,0,300,0,402,402
+"checker4 without half-turn pairs, 256 points","decision unit, RTL","transforms, 10+ wrong, rejected",300,0,0,0,300,0,402,402
+"checker4 without half-turn pairs, 256 points","decision unit, RTL","transforms, wrong with s0 = 0",299,0,256,256,43,0,402,532
+"checker4 without half-turn pairs, 256 points","decision unit, RTL",one wrong coefficient,1024,0,1024,0,0,0,140,395
+"checker4 without half-turn pairs, 256 points","decision unit, RTL","s0 = s1 = 0, s2 nonzero",256,0,0,0,256,0,14,14
+"checker4 without half-turn pairs, 256 points","decision unit, RTL","s0 = s2 = 0, s1 nonzero",256,0,0,0,256,0,402,532
+"checker4 without half-turn pairs, 256 points","decision unit, RTL","two wrong coefficients, values in A",512,0,512,512,0,0,532,532
+"checker4 without half-turn pairs, 256 points","decision unit, RTL",two wrong coefficients that cancel in s0,512,0,512,512,0,0,532,532
+"checker4 without half-turn pairs, 256 points","decision unit, RTL",two wrong coefficients of any value,512,0,0,0,512,0,532,532
+"checker4 without half-turn pairs, 256 points","decision unit, RTL","three wrong coefficients, values in A",512,0,0,0,512,0,402,402
+"checker4 without half-turn pairs, 256 points","decision unit, RTL","s0 s2 = s1^2, t no coordinate",256,0,0,0,256,0,395,395
+"checker4 without half-turn pairs, 256 points","decision unit, RTL","one error in s0 to s2, not in s3",256,0,0,0,256,0,14,14
+"checker4 without half-turn pairs, 256 points","decision unit, RTL","s0 = s1 = s2 = 0, s3 nonzero",256,0,0,0,256,0,14,14
+"checker4 without half-turn pairs, 256 points","decision unit, RTL",a double root,256,0,0,0,256,0,402,402
+"checker4 without half-turn pairs, 256 points","decision unit, RTL",uniform syndromes,1024,0,0,0,1024,0,402,402
+"checker4 without half-turn pairs, 256 points","decision unit, RTL","equal values half a turn apart, every place and value of A",6400,0,0,0,6400,0,2,2
+"checker4 without half-turn pairs, 256 points","decision unit, RTL","equal values half a turn apart, not in A",512,0,0,0,512,0,2,2
+"checker4 without half-turn pairs, 256 points","decision unit, RTL",two different values of A half a turn apart,512,0,512,512,0,0,532,532
+"checker4 without half-turn pairs, 256 points","decision unit, RTL","s1 = s3 = 0, s0 or s2 not",512,0,0,0,512,0,2,2
+"checker4 without half-turn pairs, 256 points","decision unit, RTL",a failed input line that rule 5 repairs,2000,0,0,0,2000,0,2,2
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL","transforms, 0 wrong, clean",48,48,0,0,0,0,3,3
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL","transforms, 1 wrong, corrected",48,0,48,0,0,0,146,510
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL","transforms, 2 wrong, corrected",48,0,48,48,0,0,533,808
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL","transforms, 2 wrong, rejected",48,0,0,0,48,0,808,808
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL","transforms, 3 wrong, rejected",48,0,0,0,48,0,548,678
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL","transforms, 4-9 wrong, rejected",48,0,0,0,48,0,548,548
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL","transforms, 10+ wrong, rejected",48,0,0,0,48,0,548,548
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL","transforms, wrong with s0 = 0",48,0,40,40,8,0,548,808
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL",one wrong coefficient,48,0,48,0,0,0,163,512
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL","s0 = s1 = 0, s2 nonzero",48,0,0,0,48,0,15,153
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL","s0 = s2 = 0, s1 nonzero",48,0,0,0,48,0,403,678
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL","two wrong coefficients, values in A",48,0,48,48,0,0,678,808
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL",two wrong coefficients that cancel in s0,48,0,48,48,0,0,808,808
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL",two wrong coefficients of any value,48,0,0,0,48,0,808,808
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL","three wrong coefficients, values in A",48,0,0,0,48,0,548,678
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL","s0 s2 = s1^2, t no coordinate",48,0,0,0,48,0,534,541
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL","one error in s0 to s2, not in s3",48,0,0,0,48,0,15,153
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL","s0 = s1 = s2 = 0, s3 nonzero",48,0,0,0,48,0,15,15
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL",a double root,48,0,0,0,48,0,403,548
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL",uniform syndromes,48,0,0,0,48,0,548,548
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL","equal values half a turn apart, every place and value of A",48,0,0,0,48,0,3,148
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL","equal values half a turn apart, not in A",48,0,0,0,48,0,3,3
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL",two different values of A half a turn apart,48,0,48,48,0,0,533,808
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL","s1 = s3 = 0, s0 or s2 not",48,0,0,0,48,0,3,278
+"checker4 without half-turn pairs, 256 points","complete outputs, RTL",a failed input line that rule 5 repairs,48,0,0,0,48,0,3,3
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay","transforms, 0 wrong, clean",8,8,0,0,0,0,3,3
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay","transforms, 1 wrong, corrected",8,0,8,0,0,0,226,471
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay","transforms, 2 wrong, corrected",8,0,8,8,0,0,533,808
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay","transforms, 2 wrong, rejected",8,0,0,0,8,0,808,808
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay","transforms, 3 wrong, rejected",8,0,0,0,8,0,548,678
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay","transforms, 4-9 wrong, rejected",8,0,0,0,8,0,548,548
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay","transforms, 10+ wrong, rejected",8,0,0,0,8,0,548,548
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay","transforms, wrong with s0 = 0",8,0,6,6,2,0,678,808
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay",one wrong coefficient,8,0,8,0,0,0,206,396
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay","s0 = s1 = 0, s2 nonzero",8,0,0,0,8,0,15,153
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay","s0 = s2 = 0, s1 nonzero",8,0,0,0,8,0,403,548
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay","two wrong coefficients, values in A",8,0,8,8,0,0,678,808
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay",two wrong coefficients that cancel in s0,8,0,8,8,0,0,808,808
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay",two wrong coefficients of any value,8,0,0,0,8,0,808,808
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay","three wrong coefficients, values in A",8,0,0,0,8,0,548,678
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay","s0 s2 = s1^2, t no coordinate",8,0,0,0,8,0,534,541
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay","one error in s0 to s2, not in s3",8,0,0,0,8,0,15,153
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay","s0 = s1 = s2 = 0, s3 nonzero",8,0,0,0,8,0,15,15
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay",a double root,8,0,0,0,8,0,403,548
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay",uniform syndromes,8,0,0,0,8,0,548,548
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay","equal values half a turn apart, every place and value of A",8,0,0,0,8,0,3,148
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay","equal values half a turn apart, not in A",8,0,0,0,8,0,3,3
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay",two different values of A half a turn apart,8,0,8,8,0,0,533,808
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay","s1 = s3 = 0, s0 or s2 not",8,0,0,0,8,0,3,278
+"checker4 without half-turn pairs, 256 points","complete outputs, zero delay",a failed input line that rule 5 repairs,8,0,0,0,8,0,3,3
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays","transforms, 0 wrong, clean",8,8,0,0,0,0,3,3
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays","transforms, 1 wrong, corrected",8,0,8,0,0,0,226,471
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays","transforms, 2 wrong, corrected",8,0,8,8,0,0,533,808
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays","transforms, 2 wrong, rejected",8,0,0,0,8,0,808,808
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays","transforms, 3 wrong, rejected",8,0,0,0,8,0,548,678
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays","transforms, 4-9 wrong, rejected",8,0,0,0,8,0,548,548
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays","transforms, 10+ wrong, rejected",8,0,0,0,8,0,548,548
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays","transforms, wrong with s0 = 0",8,0,6,6,2,0,678,808
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays",one wrong coefficient,8,0,8,0,0,0,206,396
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays","s0 = s1 = 0, s2 nonzero",8,0,0,0,8,0,15,153
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays","s0 = s2 = 0, s1 nonzero",8,0,0,0,8,0,403,548
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays","two wrong coefficients, values in A",8,0,8,8,0,0,678,808
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays",two wrong coefficients that cancel in s0,8,0,8,8,0,0,808,808
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays",two wrong coefficients of any value,8,0,0,0,8,0,808,808
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays","three wrong coefficients, values in A",8,0,0,0,8,0,548,678
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays","s0 s2 = s1^2, t no coordinate",8,0,0,0,8,0,534,541
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays","one error in s0 to s2, not in s3",8,0,0,0,8,0,15,153
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays","s0 = s1 = s2 = 0, s3 nonzero",8,0,0,0,8,0,15,15
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays",a double root,8,0,0,0,8,0,403,548
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays",uniform syndromes,8,0,0,0,8,0,548,548
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays","equal values half a turn apart, every place and value of A",8,0,0,0,8,0,3,148
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays","equal values half a turn apart, not in A",8,0,0,0,8,0,3,3
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays",two different values of A half a turn apart,8,0,8,8,0,0,533,808
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays","s1 = s3 = 0, s0 or s2 not",8,0,0,0,8,0,3,278
+"checker4 without half-turn pairs, 256 points","complete outputs, cell delays",a failed input line that rule 5 repairs,8,0,0,0,8,0,3,3
+"checker4, 16 points","decision unit, RTL",no error,16,16,0,0,0,0,2,2
+"checker4, 16 points","decision unit, RTL","one wrong coefficient, every coordinate and value of A",800,0,800,0,0,0,140,155
+"checker4, 16 points","decision unit, RTL",a pair that cancels in s0,512,0,512,512,0,0,292,292
+"checker4, 16 points","decision unit, RTL","two wrong coefficients, values in A",512,0,512,512,0,0,292,292
+"checker4, 16 points","decision unit, RTL","three wrong coefficients, values in A",512,0,0,0,512,0,162,162
+"checker4, 16 points","decision unit, RTL","eight wrong coefficients, values in A",512,0,0,0,512,0,162,162
+"checker4, 16 points","decision unit, RTL",two wrong coefficients of any value,512,0,0,0,512,0,292,292
+"checker4, 16 points","decision unit, RTL","wrong in every coefficient, any value",512,0,0,0,512,0,162,162
+"checker4, 16 points","decision unit, RTL",syndromes of one error at no place,512,0,0,0,512,0,155,155
+"checker4, 16 points","decision unit, RTL",wrong outputs of the devices of E29,512,0,140,19,372,0,140,292
+"checker4, 16 points","decision unit, RTL","equal values half a turn apart, every place and value of A",400,0,400,400,0,0,292,292
+"checker4, 16 points","decision unit, RTL","equal values half a turn apart, not in A",512,0,0,0,512,0,292,292
+"checker4, 16 points","decision unit, RTL",two different values of A half a turn apart,512,0,512,512,0,0,292,292
+"checker4, 16 points","decision unit, RTL","s1 = s3 = 0, s0 or s2 not",512,0,0,0,512,0,14,292
+"checker4, 16 points","decision unit, RTL",a failed input line that rule 5 repairs,1700,0,1700,1700,0,0,292,292
+"checker4 without half-turn pairs, 16 points","decision unit, RTL",no error,16,16,0,0,0,0,2,2
+"checker4 without half-turn pairs, 16 points","decision unit, RTL","one wrong coefficient, every coordinate and value of A",800,0,800,0,0,0,140,155
+"checker4 without half-turn pairs, 16 points","decision unit, RTL",a pair that cancels in s0,512,0,512,512,0,0,292,292
+"checker4 without half-turn pairs, 16 points","decision unit, RTL","two wrong coefficients, values in A",512,0,510,510,2,0,2,292
+"checker4 without half-turn pairs, 16 points","decision unit, RTL","three wrong coefficients, values in A",512,0,0,0,512,0,162,162
+"checker4 without half-turn pairs, 16 points","decision unit, RTL","eight wrong coefficients, values in A",512,0,0,0,512,0,162,162
+"checker4 without half-turn pairs, 16 points","decision unit, RTL",two wrong coefficients of any value,512,0,0,0,512,0,292,292
+"checker4 without half-turn pairs, 16 points","decision unit, RTL","wrong in every coefficient, any value",512,0,0,0,512,0,162,162
+"checker4 without half-turn pairs, 16 points","decision unit, RTL",syndromes of one error at no place,512,0,0,0,512,0,155,155
+"checker4 without half-turn pairs, 16 points","decision unit, RTL",wrong outputs of the devices of E29,512,0,140,19,372,0,140,292
+"checker4 without half-turn pairs, 16 points","decision unit, RTL","equal values half a turn apart, every place and value of A",400,0,0,0,400,0,2,2
+"checker4 without half-turn pairs, 16 points","decision unit, RTL","equal values half a turn apart, not in A",512,0,0,0,512,0,2,2
+"checker4 without half-turn pairs, 16 points","decision unit, RTL",two different values of A half a turn apart,512,0,512,512,0,0,292,292
+"checker4 without half-turn pairs, 16 points","decision unit, RTL","s1 = s3 = 0, s0 or s2 not",512,0,0,0,512,0,2,2
+"checker4 without half-turn pairs, 16 points","decision unit, RTL",a failed input line that rule 5 repairs,1700,0,0,0,1700,0,2,2
+"checker4 without half-turn pairs, 16 points","complete outputs, RTL",no error,16,16,0,0,0,0,3,3
+"checker4 without half-turn pairs, 16 points","complete outputs, RTL","one wrong coefficient, every coordinate and value of A",48,0,48,0,0,0,141,293
+"checker4 without half-turn pairs, 16 points","complete outputs, RTL",a pair that cancels in s0,48,0,48,48,0,0,431,568
+"checker4 without half-turn pairs, 16 points","complete outputs, RTL","two wrong coefficients, values in A",48,0,48,48,0,0,568,568
+"checker4 without half-turn pairs, 16 points","complete outputs, RTL","three wrong coefficients, values in A",48,0,0,0,48,0,308,438
+"checker4 without half-turn pairs, 16 points","complete outputs, RTL","eight wrong coefficients, values in A",48,0,0,0,48,0,308,308
+"checker4 without half-turn pairs, 16 points","complete outputs, RTL",two wrong coefficients of any value,48,0,0,0,48,0,438,568
+"checker4 without half-turn pairs, 16 points","complete outputs, RTL","wrong in every coefficient, any value",48,0,0,0,48,0,308,438
+"checker4 without half-turn pairs, 16 points","complete outputs, RTL",syndromes of one error at no place,48,0,0,0,48,0,294,301
+"checker4 without half-turn pairs, 16 points","complete outputs, RTL",wrong outputs of the devices of E29,48,0,10,1,38,0,270,438
+"checker4 without half-turn pairs, 16 points","complete outputs, RTL","equal values half a turn apart, every place and value of A",48,0,0,0,48,0,3,148
+"checker4 without half-turn pairs, 16 points","complete outputs, RTL","equal values half a turn apart, not in A",48,0,0,0,48,0,3,3
+"checker4 without half-turn pairs, 16 points","complete outputs, RTL",two different values of A half a turn apart,48,0,48,48,0,0,293,568
+"checker4 without half-turn pairs, 16 points","complete outputs, RTL","s1 = s3 = 0, s0 or s2 not",48,0,0,0,48,0,3,278
+"checker4 without half-turn pairs, 16 points","complete outputs, RTL",a failed input line that rule 5 repairs,48,0,0,0,48,0,3,3
+"checker4 without half-turn pairs, 16 points","complete outputs, zero delay",no error,8,8,0,0,0,0,3,3
+"checker4 without half-turn pairs, 16 points","complete outputs, zero delay","one wrong coefficient, every coordinate and value of A",8,0,8,0,0,0,141,292
+"checker4 without half-turn pairs, 16 points","complete outputs, zero delay",a pair that cancels in s0,8,0,8,8,0,0,431,568
+"checker4 without half-turn pairs, 16 points","complete outputs, zero delay","two wrong coefficients, values in A",8,0,8,8,0,0,568,568
+"checker4 without half-turn pairs, 16 points","complete outputs, zero delay","three wrong coefficients, values in A",8,0,0,0,8,0,308,438
+"checker4 without half-turn pairs, 16 points","complete outputs, zero delay","eight wrong coefficients, values in A",8,0,0,0,8,0,308,308
+"checker4 without half-turn pairs, 16 points","complete outputs, zero delay",two wrong coefficients of any value,8,0,0,0,8,0,438,568
+"checker4 without half-turn pairs, 16 points","complete outputs, zero delay","wrong in every coefficient, any value",8,0,0,0,8,0,308,438
+"checker4 without half-turn pairs, 16 points","complete outputs, zero delay",syndromes of one error at no place,8,0,0,0,8,0,294,301
+"checker4 without half-turn pairs, 16 points","complete outputs, zero delay",wrong outputs of the devices of E29,8,0,2,0,6,0,268,308
+"checker4 without half-turn pairs, 16 points","complete outputs, zero delay","equal values half a turn apart, every place and value of A",8,0,0,0,8,0,3,148
+"checker4 without half-turn pairs, 16 points","complete outputs, zero delay","equal values half a turn apart, not in A",8,0,0,0,8,0,3,3
+"checker4 without half-turn pairs, 16 points","complete outputs, zero delay",two different values of A half a turn apart,8,0,8,8,0,0,293,568
+"checker4 without half-turn pairs, 16 points","complete outputs, zero delay","s1 = s3 = 0, s0 or s2 not",8,0,0,0,8,0,3,278
+"checker4 without half-turn pairs, 16 points","complete outputs, zero delay",a failed input line that rule 5 repairs,8,0,0,0,8,0,3,3
+"checker4 without half-turn pairs, 16 points","complete outputs, cell delays",no error,8,8,0,0,0,0,3,3
+"checker4 without half-turn pairs, 16 points","complete outputs, cell delays","one wrong coefficient, every coordinate and value of A",8,0,8,0,0,0,141,292
+"checker4 without half-turn pairs, 16 points","complete outputs, cell delays",a pair that cancels in s0,8,0,8,8,0,0,431,568
+"checker4 without half-turn pairs, 16 points","complete outputs, cell delays","two wrong coefficients, values in A",8,0,8,8,0,0,568,568
+"checker4 without half-turn pairs, 16 points","complete outputs, cell delays","three wrong coefficients, values in A",8,0,0,0,8,0,308,438
+"checker4 without half-turn pairs, 16 points","complete outputs, cell delays","eight wrong coefficients, values in A",8,0,0,0,8,0,308,308
+"checker4 without half-turn pairs, 16 points","complete outputs, cell delays",two wrong coefficients of any value,8,0,0,0,8,0,438,568
+"checker4 without half-turn pairs, 16 points","complete outputs, cell delays","wrong in every coefficient, any value",8,0,0,0,8,0,308,438
+"checker4 without half-turn pairs, 16 points","complete outputs, cell delays",syndromes of one error at no place,8,0,0,0,8,0,294,301
+"checker4 without half-turn pairs, 16 points","complete outputs, cell delays",wrong outputs of the devices of E29,8,0,2,0,6,0,268,308
+"checker4 without half-turn pairs, 16 points","complete outputs, cell delays","equal values half a turn apart, every place and value of A",8,0,0,0,8,0,3,148
+"checker4 without half-turn pairs, 16 points","complete outputs, cell delays","equal values half a turn apart, not in A",8,0,0,0,8,0,3,3
+"checker4 without half-turn pairs, 16 points","complete outputs, cell delays",two different values of A half a turn apart,8,0,8,8,0,0,293,568
+"checker4 without half-turn pairs, 16 points","complete outputs, cell delays","s1 = s3 = 0, s0 or s2 not",8,0,0,0,8,0,3,278
+"checker4 without half-turn pairs, 16 points","complete outputs, cell delays",a failed input line that rule 5 repairs,8,0,0,0,8,0,3,3

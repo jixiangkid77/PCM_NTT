@@ -16,11 +16,11 @@ PCM_NTT/
 │   └── independent/     independent check, with its own code for the model and every count
 ├── results/<id>/<run>/  tables and configuration of the run
 ├── logs/<id>/           log of the run (E10: outputs of the array simulator)
-├── rtl/<id>/            design files: E5.1 units and checker, E21.1 checker with the full zero test, E26 checkers in one pass and the digital transform, E26.1 reduction of an array output and output buffer, E26.2 the circuits of 16 points, two buffers and the difference of two passes
+├── rtl/<id>/            design files: E5.1 units and checker, E21.1 checker with the full zero test, E26 checkers in one pass and the digital transform, E26.1 reduction of an array output and output buffer, E26.2 the circuits of 16 points, two buffers and the difference of two passes, E27.2 the check with four references and rule 7
 ├── tb/<id>/             testbenches
 ├── synth/<id>/          yosys and OpenSTA scripts; netlists and reports in out/
 ├── third_party/         unmodified files of another project that an experiment compares with (E25: aihwkit 1.2.0)
-└── src/pcm_ntt/         shared library: transform, crossbar, alphabet, traces, checker, events, decoders, devices, stats, runs, report
+└── src/pcm_ntt/         shared library: transform, crossbar, alphabet, traces, checker, events, decoders, half_turn, devices, stats, runs, report
 ```
 
 `<run>` is the start time of the run (YYYYMMDD_HHMM, JST); a run never overwrites an earlier one. `config.json` holds the parameters and the SHA-256 of the code of the run. Records of single transforms (`.npz`) are attached to the releases of this repository.
@@ -70,6 +70,7 @@ PCM_NTT/
 | [E26.2](experiments/E26.2) | [`E26_2_staged_check.py`](experiments/E26.2/E26_2_staged_check.py) | the circuits for a transform in stages of 16 points: checks with and without a repair, the digital recomputation of a sub-transform, buffers, and the cost and the cadence of a whole transform with the verdicts of E29; two output buffers, the difference of two passes and small signed inputs for the array of 256 rows | `20261227_0625`: [tables](results/E26.2/20261227_0625), [log](logs/E26.2/E26.2_20261227_0625.log) |
 | [E27](experiments/E27) | [`E27_alphabet_decoding.py`](experiments/E27/E27_alphabet_decoding.py) | decoding with the alphabet and a fourth reference: seven rules on the 6.3 million transforms of E21.1, every pair of errors with values in A, and every set of five coordinates | `20261225_0902`: [tables](results/E27/20261225_0902), [log](logs/E27/E27_20261225_0902.log) |
 | [E27.1](experiments/E27.1) | [`E27_1_exact_counts.py`](experiments/E27.1/E27_1_exact_counts.py) | which errors with values in the alphabet the check can mistake, counted exactly: patterns of four and five values with zero syndromes for the transforms of ML-KEM and ML-DSA and their inverses, stages of 8 to 128 points, other moduli and wider alphabets; the wrong repairs of the small arrays of E25 against baselines that keep the values of the errors | `20261226_0315`: [tables](results/E27.1/20261226_0315), [log](logs/E27.1/E27.1_20261226_0315.log) |
+| [E27.2](experiments/E27.2) | [`E27_2_half_turn.py`](experiments/E27.2/E27_2_half_turn.py) | four references without the pairs of equal values half a turn apart: what that gives up and which failures of an input line it stops, counted exactly for the transforms of ML-KEM and ML-DSA, their inverses and the stages, in the transforms of E27 and E28 and the systems of E29, and in the circuits of E26 and E26.2 | `20261227_1438`: [tables](results/E27.2/20261227_1438), [log](logs/E27.2/E27.2_20261227_1438.log) |
 | [E28](experiments/E28) | [`E28_input_laws.py`](experiments/E28/E28_input_laws.py) | the events and the check with the input laws of ML-KEM and ML-DSA (centred binomial and uniform coefficients), inputs as residues and in a sign split: digits of the events, values in the alphabet, miss probability of each reference alone, the seven rules of E27 | `20261226_0046`: [tables](results/E28/20261226_0046), [log](logs/E28/E28_20261226_0046.log) |
 | [E29](experiments/E29) | [`E29_staged_system.py`](experiments/E29/E29_staged_system.py) | the whole transform in stages of 16 and of 4 points on small arrays with the fitted devices of E25, every sub-transform checked and repaired or recomputed: wrong transforms without a check, with one reference, with three and with four references | `20261225_2249`: [tables](results/E29/20261225_2249), [log](logs/E29/E29_20261225_2249.log) |
 | [E29.1](experiments/E29.1) | [`E29_1_wrong_repairs.py`](experiments/E29.1/E29_1_wrong_repairs.py) | the wrong repairs of three references in the stages of E29, sorted by the number and the values of the wrong coefficients, against errors of any values, the exact share of triples in the alphabet and random positions | `20261226_0903`: [tables](results/E29.1/20261226_0903), [log](logs/E29.1/E29.1_20261226_0903.log) |
@@ -82,6 +83,8 @@ PCM_NTT/
 pip install -r requirements.txt
 python experiments/E1/E1_exactness_baseline.py
 python experiments/E6.4/E6_4_device_quantities.py      # before E6.2, E7 and E20, which read its last run
+python experiments/E27.2/E27_2_half_turn.py               # two to three hours on two cores, after E26 to E29 and E31, with the tools below and the records of E28; --resume <run>, --smoke
+python experiments/E27.2/independent/e27_2_check.py --run results/E27.2/<run> --work <empty folder>
 python experiments/E30/E30_codes_and_checks.py            # one to two hours on two cores, after E10.1 and E26.1; --smoke for a short run
 python experiments/E30/independent/e30_check.py --run results/E30/<run>
 python experiments/E31/E31_other_errors.py                # three hours on two cores; --resume <run> continues an interrupted run, --smoke for a short run
@@ -119,7 +122,7 @@ python experiments/E21.1/independent/e21_1_check.py --run results/E21.1/<run>
 
 Every other script runs the same way, without arguments, from the top directory of the repository. E17 takes one minute, E18 six, the others less than one, except E5.1 with two.
 
-E5.1, E21 and E22 need Icarus Verilog, E5.1 and E22 yosys, E5.1 OpenSTA, with the library files named in [`synth/README.md`](synth/README.md); E21.1 all three; E26 all three, E26.1 all three, E26.2 all three. E22 needs a yosys version with the pass `clockgate`, given by `--yosys`. E10 writes the input of NeuroSim (`E10_make_layer.py`) and reads its output (`E10_extract.py`); the settings are in [`E10_settings.md`](experiments/E10/E10_settings.md).
+E5.1, E21 and E22 need Icarus Verilog, E5.1 and E22 yosys, E5.1 OpenSTA, with the library files named in [`synth/README.md`](synth/README.md); E21.1 all three; E26 all three, E26.1 all three, E26.2 all three, E27.2 all three. E22 needs a yosys version with the pass `clockgate`, given by `--yosys`. E10 writes the input of NeuroSim (`E10_make_layer.py`) and reads its output (`E10_extract.py`); the settings are in [`E10_settings.md`](experiments/E10/E10_settings.md).
 
 E10.1 needs a checkout of [DNN_NeuroSim_V1.3](https://github.com/neurosim/DNN_NeuroSim_V1.3) at the commit its protocol names, which the script copies, edits and builds with its makefile; the short excerpts of NeuroSim's source in `experiments/E10.1/E10_1_array.py` that locate the edits remain under NeuroSim's license (Creative Commons Attribution-NonCommercial 4.0). The script also corrects NeuroSim on the paths these cases take in three files, `Tile.cpp`, `SubArray.cpp` and `HTree.cpp` (see the protocol). Its independent check reads the copies that a run leaves in `build/E10.1/` and the library file `synth/sky130_fd_sc_hd__tt_025C_1v80.lib` (see `synth/README.md`).
 

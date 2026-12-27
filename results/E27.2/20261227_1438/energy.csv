@@ -1,0 +1,69 @@
+design,simulation,window,period_cycles,count,cycles,power_mW,sequential_mW,combinational_mW,clock_mW,clock_pin_net_mW,energy_nJ,energy_each_nJ,mismatches,circuit_with_rule_5_nJ,over_rule_5
+"checker4, 256 points",zero delay,"no error, slow",1114,8,8912,0.458422,0.104089,0.338408,0.015928,0.002689,41.0942,5.13678,0,5.13678,1.0000
+"checker4, 256 points",cell delays,"no error, slow",1114,8,8912,0.891319,0.110336,0.765051,0.015929,0.002689,79.674,9.95925,0,9.95925,1.0000
+"checker4, 256 points",zero delay,"no error, fast",257,8,2056,1.968574,0.450125,1.46725,0.051186,0.002689,40.5292,5.06615,0,5.06615,1.0000
+"checker4, 256 points",cell delays,"no error, fast",257,8,2056,3.846211,0.477216,3.317824,0.051186,0.002689,79.1334,9.89167,0,9.89167,1.0000
+"checker4, 256 points",zero delay,"one wrong coefficient, slow",1114,8,8912,1.157519,0.648531,0.41346,0.095527,0.002689,103.3978,12.92473,0,12.92473,1.0000
+"checker4, 256 points",cell delays,"one wrong coefficient, slow",1114,8,8912,1.615822,0.655411,0.864882,0.095527,0.002689,144.2417,18.03021,0,18.03021,1.0000
+"checker4, 256 points",zero delay,"one wrong coefficient, fast",257,8,2356,4.359682,2.448513,1.56531,0.345874,0.002689,102.7775,12.84719,0,12.84719,1.0000
+"checker4, 256 points",cell delays,"one wrong coefficient, fast",257,8,2356,6.094729,2.474567,3.27431,0.345874,0.002689,143.6552,17.9569,0,17.9569,1.0000
+"checker4, 256 points",zero delay,"a pair that cancels in s0, slow",1114,8,8912,2.19385,1.238812,0.780509,0.174528,0.002689,195.7556,24.46945,0,24.46945,1.0000
+"checker4, 256 points",cell delays,"a pair that cancels in s0, slow",1114,8,8912,2.842242,1.248985,1.418729,0.174528,0.002689,253.5403,31.69254,0,31.69254,1.0000
+"checker4, 256 points",zero delay,"two wrong coefficients, values in A, slow",1114,8,8912,2.200352,1.238943,0.786883,0.174528,0.002689,196.335,24.54188,0,24.54188,1.0000
+"checker4, 256 points",cell delays,"two wrong coefficients, values in A, slow",1114,8,8912,2.854756,1.249167,1.431063,0.174528,0.002689,254.6555,31.83194,0,31.83194,1.0000
+"checker4, 256 points",zero delay,"two wrong coefficients, values in A, fast",257,8,4256,4.592025,2.589542,1.643537,0.358946,0.002689,195.551,24.44387,0,24.44387,1.0000
+"checker4, 256 points",cell delays,"two wrong coefficients, values in A, fast",257,8,4256,5.952023,2.610855,2.982224,0.358946,0.002689,253.4326,31.67908,0,31.67908,1.0000
+"checker4, 256 points",zero delay,"two wrong coefficients of any value, slow",1114,8,8912,2.194987,1.238627,0.781833,0.174528,0.002689,195.8569,24.48211,0,24.48211,1.0000
+"checker4, 256 points",cell delays,"two wrong coefficients of any value, slow",1114,8,8912,2.843078,1.248658,1.419893,0.174528,0.002689,253.6148,31.70185,0,31.70185,1.0000
+"checker4, 256 points",zero delay,"three wrong coefficients, values in A, slow",1114,8,8912,1.857709,0.971645,0.75044,0.135626,0.002689,165.7987,20.72484,0,20.72484,1.0000
+"checker4, 256 points",cell delays,"three wrong coefficients, values in A, slow",1114,8,8912,2.487488,0.981093,1.370774,0.135626,0.002689,221.9246,27.74057,0,27.74057,1.0000
+"checker4, 256 points",zero delay,"equal values half a turn apart, slow",1114,8,8912,1.941915,1.205981,0.561405,0.174528,0.002689,173.3031,21.66289,0,21.66289,1.0000
+"checker4, 256 points",cell delays,"equal values half a turn apart, slow",1114,8,8912,2.444515,1.213622,1.056365,0.174528,0.002689,218.0948,27.26185,0,27.26185,1.0000
+"checker4 without half-turn pairs, 256 points",zero delay,"no error, slow",1114,8,8912,0.460748,0.104083,0.34074,0.015928,0.002689,41.3015,5.16269,0,5.13678,1.0050
+"checker4 without half-turn pairs, 256 points",cell delays,"no error, slow",1114,8,8912,0.864483,0.109614,0.738937,0.015929,0.002689,77.2824,9.6603,0,9.95925,0.9700
+"checker4 without half-turn pairs, 256 points",zero delay,"no error, fast",257,8,2056,1.978096,0.450099,1.476798,0.051186,0.002689,40.7249,5.09061,0,5.06615,1.0048
+"checker4 without half-turn pairs, 256 points",cell delays,"no error, fast",257,8,2056,3.72906,0.47408,3.20381,0.051186,0.002689,76.7248,9.5906,0,9.89167,0.9696
+"checker4 without half-turn pairs, 256 points",zero delay,"one wrong coefficient, slow",1114,8,8912,1.15926,0.648485,0.415248,0.095527,0.002689,103.5529,12.94411,0,12.92473,1.0015
+"checker4 without half-turn pairs, 256 points",cell delays,"one wrong coefficient, slow",1114,8,8912,1.596399,0.654739,0.846133,0.095527,0.002689,142.5107,17.81384,0,18.03021,0.9880
+"checker4 without half-turn pairs, 256 points",zero delay,"one wrong coefficient, fast",257,8,2356,4.366464,2.448337,1.572271,0.345874,0.002689,102.9372,12.86715,0,12.84719,1.0016
+"checker4 without half-turn pairs, 256 points",cell delays,"one wrong coefficient, fast",257,8,2356,6.020966,2.47203,3.203084,0.345874,0.002689,141.9173,17.73966,0,17.9569,0.9879
+"checker4 without half-turn pairs, 256 points",zero delay,"a pair that cancels in s0, slow",1114,8,8912,2.191271,1.238968,0.777775,0.174528,0.002689,195.5257,24.44071,0,24.46945,0.9988
+"checker4 without half-turn pairs, 256 points",cell delays,"a pair that cancels in s0, slow",1114,8,8912,2.824059,1.248627,1.400906,0.174528,0.002689,251.9198,31.48998,0,31.69254,0.9936
+"checker4 without half-turn pairs, 256 points",zero delay,"two wrong coefficients, values in A, slow",1114,8,8912,2.197403,1.239037,0.783841,0.174528,0.002689,196.0722,24.50903,0,24.54188,0.9987
+"checker4 without half-turn pairs, 256 points",cell delays,"two wrong coefficients, values in A, slow",1114,8,8912,2.835811,1.248728,1.412557,0.174528,0.002689,252.9671,31.62089,0,31.83194,0.9934
+"checker4 without half-turn pairs, 256 points",zero delay,"two wrong coefficients, values in A, fast",257,8,4256,4.586088,2.589755,1.637388,0.358946,0.002689,195.2984,24.4123,0,24.44387,0.9987
+"checker4 without half-turn pairs, 256 points",cell delays,"two wrong coefficients, values in A, fast",257,8,4256,5.910383,2.609893,2.941546,0.358946,0.002689,251.6604,31.45755,0,31.67908,0.9930
+"checker4 without half-turn pairs, 256 points",zero delay,"two wrong coefficients of any value, slow",1114,8,8912,2.193112,1.238778,0.779808,0.174528,0.002689,195.6898,24.46122,0,24.48211,0.9991
+"checker4 without half-turn pairs, 256 points",cell delays,"two wrong coefficients of any value, slow",1114,8,8912,2.824506,1.24835,1.40163,0.174528,0.002689,251.9596,31.49495,0,31.70185,0.9935
+"checker4 without half-turn pairs, 256 points",zero delay,"three wrong coefficients, values in A, slow",1114,8,8912,1.855021,0.971803,0.747592,0.135626,0.002689,165.5591,20.69489,0,20.72484,0.9986
+"checker4 without half-turn pairs, 256 points",cell delays,"three wrong coefficients, values in A, slow",1114,8,8912,2.470103,0.980759,1.353724,0.135626,0.002689,220.3752,27.5469,0,27.74057,0.9930
+"checker4 without half-turn pairs, 256 points",zero delay,"equal values half a turn apart, slow",1114,8,8912,0.461369,0.104264,0.341181,0.015928,0.002689,41.3569,5.16961,0,21.66289,0.2386
+"checker4 without half-turn pairs, 256 points",cell delays,"equal values half a turn apart, slow",1114,8,8912,0.86715,0.109803,0.741414,0.015929,0.002689,77.52,9.69,0,27.26185,0.3554
+"checker4, 16 points",zero delay,no error,275,8,2200,0.156724,0.049192,0.096248,0.011283,0.002689,3.5071,0.43839,0,0.43839,1.0000
+"checker4, 16 points",cell delays,no error,275,8,2200,0.264687,0.050608,0.202796,0.011284,0.002689,5.8823,0.73529,0,0.73529,1.0000
+"checker4, 16 points",zero delay,one wrong coefficient,275,8,2200,1.621053,1.176938,0.268981,0.175134,0.002689,35.7223,4.46529,0,4.46529,1.0000
+"checker4, 16 points",cell delays,one wrong coefficient,275,8,2200,1.823908,1.181062,0.46771,0.175135,0.002689,40.1851,5.02314,0,5.02314,1.0000
+"checker4, 16 points",zero delay,a pair that cancels in s0,300,8,2400,2.863695,2.107141,0.447432,0.309121,0.002689,68.7932,8.59915,0,8.59915,1.0000
+"checker4, 16 points",cell delays,a pair that cancels in s0,300,8,2400,3.14602,2.113545,0.723351,0.309122,0.002689,75.569,9.44613,0,9.44613,1.0000
+"checker4, 16 points",zero delay,"two wrong coefficients, values in A",300,8,2400,2.885027,2.109703,0.466203,0.309121,0.002689,69.3052,8.66315,0,8.66315,1.0000
+"checker4, 16 points",cell delays,"two wrong coefficients, values in A",300,8,2400,3.183552,2.116426,0.758003,0.309122,0.002689,76.4698,9.55873,0,9.55873,1.0000
+"checker4, 16 points",zero delay,"three wrong coefficients, values in A",275,8,2200,1.840077,1.297626,0.351606,0.190846,0.002689,40.5409,5.06761,0,5.06761,1.0000
+"checker4, 16 points",cell delays,"three wrong coefficients, values in A",275,8,2200,2.08554,1.302419,0.592276,0.190847,0.002689,45.941,5.74263,0,5.74263,1.0000
+"checker4, 16 points",zero delay,"eight wrong coefficients, values in A",275,8,2200,1.840856,1.298106,0.351905,0.190846,0.002689,40.558,5.06975,0,5.06975,1.0000
+"checker4, 16 points",cell delays,"eight wrong coefficients, values in A",275,8,2200,2.083322,1.302922,0.589554,0.190847,0.002689,45.8922,5.73653,0,5.73653,1.0000
+"checker4, 16 points",zero delay,equal values half a turn apart,300,8,2400,2.809535,2.099099,0.401313,0.309121,0.002689,67.4934,8.43667,0,8.43667,1.0000
+"checker4, 16 points",cell delays,equal values half a turn apart,300,8,2400,3.064488,2.104962,0.650402,0.309122,0.002689,73.6123,9.20154,0,9.20154,1.0000
+"checker4 without half-turn pairs, 16 points",zero delay,no error,275,8,2200,0.157232,0.049078,0.09687,0.011283,0.002689,3.5183,0.43979,0,0.43839,1.0032
+"checker4 without half-turn pairs, 16 points",cell delays,no error,275,8,2200,0.269686,0.050489,0.207914,0.011284,0.002689,5.9923,0.74904,0,0.73529,1.0187
+"checker4 without half-turn pairs, 16 points",zero delay,one wrong coefficient,275,8,2200,1.618329,1.176289,0.266904,0.175134,0.002689,35.6624,4.4578,0,4.46529,0.9983
+"checker4 without half-turn pairs, 16 points",cell delays,one wrong coefficient,275,8,2200,1.829265,1.180602,0.473527,0.175135,0.002689,40.303,5.03787,0,5.02314,1.0029
+"checker4 without half-turn pairs, 16 points",zero delay,a pair that cancels in s0,300,8,2400,2.854226,2.106035,0.43907,0.309121,0.002689,68.566,8.57075,0,8.59915,0.9967
+"checker4 without half-turn pairs, 16 points",cell delays,a pair that cancels in s0,300,8,2400,3.156553,2.112973,0.734457,0.309122,0.002689,75.8218,9.47772,0,9.44613,1.0033
+"checker4 without half-turn pairs, 16 points",zero delay,"two wrong coefficients, values in A",300,8,2400,2.875046,2.108523,0.457402,0.309121,0.002689,69.0656,8.6332,0,8.66315,0.9965
+"checker4 without half-turn pairs, 16 points",cell delays,"two wrong coefficients, values in A",300,8,2400,3.19441,2.11574,0.769547,0.309122,0.002689,76.7304,9.5913,0,9.55873,1.0034
+"checker4 without half-turn pairs, 16 points",zero delay,"three wrong coefficients, values in A",275,8,2200,1.833796,1.296768,0.346184,0.190846,0.002689,40.4027,5.05034,0,5.06761,0.9966
+"checker4 without half-turn pairs, 16 points",cell delays,"three wrong coefficients, values in A",275,8,2200,2.093482,1.301861,0.600775,0.190847,0.002689,46.1158,5.76448,0,5.74263,1.0038
+"checker4 without half-turn pairs, 16 points",zero delay,"eight wrong coefficients, values in A",275,8,2200,1.834665,1.297255,0.346566,0.190846,0.002689,40.4218,5.05272,0,5.06975,0.9966
+"checker4 without half-turn pairs, 16 points",cell delays,"eight wrong coefficients, values in A",275,8,2200,2.090701,1.302358,0.597498,0.190847,0.002689,46.0546,5.75683,0,5.73653,1.0035
+"checker4 without half-turn pairs, 16 points",zero delay,equal values half a turn apart,300,8,2400,0.14506,0.045085,0.08919,0.010785,0.002689,3.546,0.44325,0,8.43667,0.0525
+"checker4 without half-turn pairs, 16 points",cell delays,equal values half a turn apart,300,8,2400,0.247568,0.046391,0.190391,0.010786,0.002689,6.0062,0.75077,0,9.20154,0.0816

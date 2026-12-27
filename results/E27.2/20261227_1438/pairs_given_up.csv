@@ -1,0 +1,13 @@
+check,q,points,values_of_A,pairs_with_values_in_A,given_up,share,of_equal_values,with_opposite_locators
+cyclic,7681,256,50,81600000,6400,7.843e-05,6400,6400
+negacyclic,7681,256,50,81600000,6400,7.843e-05,6400,6400
+"ML-KEM, each half",3329,128,44,15735808,2816,0.000179,2816,2816
+"ML-KEM, each half, outputs in natural order",3329,128,44,15735808,2816,0.000179,2816,2816
+ML-DSA,8380417,256,90,264384000,11520,4.357e-05,11520,11520
+"ML-DSA, outputs in natural order",8380417,256,90,264384000,11520,4.357e-05,11520,11520
+"cyclic, inverse",7681,256,50,81600000,6400,7.843e-05,6400,6400
+"negacyclic, inverse",7681,256,50,81600000,0,0,0,0
+"ML-KEM, each half, inverse",3329,128,44,15735808,0,0,0,0
+"ML-DSA, inverse",8380417,256,90,264384000,0,0,0,0
+"stage of 16 points, 1-bit cells",7681,16,50,300000,400,0.001333,400,400
+"stage of 4 points, 1-bit cells",7681,4,50,15000,100,0.006667,100,100

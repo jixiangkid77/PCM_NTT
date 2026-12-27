@@ -1,0 +1,10 @@
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find u_decide in scope tb_stream4_edge.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find u_stream in scope tb_stream4_edge.DUT.
+C 0 1 2 89 1912 123 7673 533
+C 1 1 2 164 495 236 956 808
+C 2 1 2 10 6659 90 6659 808
+C 3 1 2 68 511 151 478 808
+C 4 1 2 106 239 241 7170 808
+C 5 1 2 104 7170 154 5633 808
+C 6 1 2 170 495 190 1 808
+W 4256

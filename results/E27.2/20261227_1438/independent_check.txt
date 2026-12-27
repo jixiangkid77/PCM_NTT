@@ -1,0 +1,246 @@
+E27.2 independent check of 20261227_1438
+A. files, plan, sources
+  files of the run, its scripts, netlists and reports, and the records it reads                      312 values,       0 differ  PASS
+  rtl/: the inputs and the lines of the simulations of the protocol, no other                        135 values,       0 differ  PASS
+  config.json: moduli, sizes, all instances of E27 and E29, numbers of vectors, the runs it reads        20 values,       0 differ  PASS
+  SHA-256 of every file that the run hashed, as it is now                                             52 values,       0 differ  PASS  (52 files)
+  the run hashed every source, netlist, testbench and table that it reads                             20 values,       0 differ  PASS
+B. the references, the pairs given up, the failures of an input line
+  R0: the four references of the ten transforms and two natural orders each collapse to one input      8784 values,       0 differ  PASS
+  the roots: psi^2 = omega, psi^256 = omega^128 = -1 mod 7681, 17^128 = -1 mod 3329, 1753^256 = -1 mod 8380417         5 values,       0 differ  PASS
+  pairs_given_up.csv: every pair of outputs with every ordered pair of values of A, all counted       108 values,       0 differ  PASS  (1167074424 pairs of errors)
+  the share given up is 1/((n - 1) |A|) where the column factors are constant: every pair of places and of values as often as any other         9 values,       0 differ  PASS
+  G1: n/2 |A| pairs where the column factors are constant, all of equal values at opposite locators; none with the factors h^j, h != 1        36 values,       0 differ  PASS
+  the inverses with h != 1: h^(n/2) is a square root of -1 and no ratio of two values of A           362 values,       0 differ  PASS
+  of all q^2 - 1 syndromes with s1 = s3 = 0 rule 5 corrects those of the equal pairs half a turn apart, 6400 for 256 points and 400 for 16, and rejects every other         3 values,       0 differ  PASS
+  input_lines.csv: the twelve checks with five kinds of failure each                                 120 values,       0 differ  PASS
+  input_lines.csv, cyclic: every failure, 14 counts                                                   70 values,       0 differ  PASS  (551555 failures)
+  input_lines.csv, negacyclic: every failure, 14 counts                                               70 values,       0 differ  PASS  (552364 failures)
+  input_lines.csv, ML-KEM, each half: every failure, 14 counts                                        70 values,       0 differ  PASS  (119995 failures)
+  input_lines.csv, ML-KEM, each half, outputs in natural order: every failure, 14 counts              70 values,       0 differ  PASS  (120650 failures)
+  input_lines.csv, ML-DSA: every failure, 14 counts                                                   70 values,       0 differ  PASS  (1889022 failures)
+  input_lines.csv, ML-DSA, outputs in natural order: every failure, 14 counts                         70 values,       0 differ  PASS  (1890834 failures)
+  input_lines.csv, cyclic, inverse: every failure, 14 counts                                          70 values,       0 differ  PASS  (553708 failures)
+  input_lines.csv, negacyclic, inverse: every failure, 14 counts                                      70 values,       0 differ  PASS  (553963 failures)
+  input_lines.csv, ML-KEM, each half, inverse: every failure, 14 counts                               70 values,       0 differ  PASS  (121570 failures)
+  input_lines.csv, ML-DSA, inverse: every failure, 14 counts                                          70 values,       0 differ  PASS  (1895834 failures)
+  input_lines.csv, stage of 16 points, 1-bit cells: every failure, 14 counts                          70 values,       0 differ  PASS  (129586 failures)
+  input_lines.csv, stage of 4 points, 1-bit cells: every failure, 14 counts                           70 values,       0 differ  PASS  (28500 failures)
+  G2: rule 7 repairs no line wrongly that is dead in some or in all of the slices                3450024 values,       0 differ  PASS  (rightly it repairs, where one or two outputs are wrong: stage of 4 points, dead in one slice: 24 (rule 5: 31); stage of 4 points, dead in several slices: 86 (rule 5: 4177))
+  the proof, counted: every even line that is dead in one slice, several or all of them has s1 = s3 = 0 where the column factors are constant        27 values,       0 differ  PASS  (1174066 failures of even lines)
+  every wrong repair of rule 5 at a line that is dead in some slices has equal values half a turn apart        36 values,       0 differ  PASS  (551 failures)
+  open behind an output in bit-reversed order: whole cosets behind the break explain every missed failure, a break one or two outputs beside them every wrong repair        12 values,       0 differ  PASS
+  the wrong repairs of rule 5 there, place by place: one error one output beside whole cosets, a pair of neighbours two beside, equal for even inputs     26544 values,       0 differ  PASS
+  the wrong repairs of rule 5 at lines that are dead in some slices: all on lines of even inputs, the same failures in both orders of ML-KEM and of ML-DSA       551 values,       0 differ  PASS  (511 different ones)
+  R1: input_lines.csv of E31 for its two arrays                                                      120 values,       0 differ  PASS
+C. the transforms of E27 and E28
+  records: my simulation of whole instances of E27, the outcome of both rules, the number of wrong coefficients, two corrected    294912 values,       0 differ  PASS  (instances 21100, 21201, 21355)
+  R2: time, number of wrong coefficients and outcome of rule 5 of all transforms are those of the records of E27         4 values,       0 differ  PASS
+  R2: wrong, repaired and rejected outputs of rule 5 in by_time.csv of E27                            18 values,       0 differ  PASS
+  every output of E27 that rule 5 repairs at two places, simulated again and decided with both rules    274084 values,       0 differ  PASS  (rule 7 gives up 34 of them)
+  rule 7 changes nothing but a repair of two errors into a rejection                             6291456 values,       0 differ  PASS
+  E28: every output that rule 5 repairs at two places has two errors with values in A by my decision; rule 7 rejects those of equal values half a turn apart    840519 values,       0 differ  PASS
+  transforms.csv: E27 at each time and in all, and the 22 cases of E28                               551 values,       0 differ  PASS
+D. the systems of E29
+  records: my simulation of systems of E29 at five times: outcomes of both rules, pairs taken, transforms computed again, wrong transforms      1120 values,       0 differ  PASS  (14 systems of 1024 transforms; 73362 pairs, 10000 given up)
+  R3: outcomes of rule 5, transforms with a recomputation and wrong transforms of every system are those of the records of E29     30720 values,       0 differ  PASS
+  staged.csv from the records: 60 cases of 65 536 transforms                                        1260 values,       0 differ  PASS
+  R3: repaired and rejected sub-transforms per transform in system.csv of E29 (four digits)          120 values,       0 differ  PASS  (largest deviation 0.015)
+  rule 7 turns repairs of rule 5 into rejections and changes nothing else                           3840 values,       0 differ  PASS
+  the pairs given up by instance 16 of pcmlike after one year (4 points): all at the outputs 0 and 2, both lines wrong at the same digits, in the same slices and by the same levels      9121 values,       0 differ  PASS  (stage [2] of 4)
+  G3: no silent output, no wrong repair, no false alarm and no wrong transform under either rule, in E27, E28 and E29        89 values,       0 differ  PASS
+E. the two sources, the netlists, my vectors, decisions.csv
+  R6: the sources differ in one place only, comments apart, the condition and the outcome in the state CHECK of decide4         8 values,       0 differ  PASS  (388 and 389 lines of code)
+  the states after CHECK: PROD is entered in one place, from CHECK                                     2 values,       0 differ  PASS  (no later state changes, and none is entered with s1 = s3 = 0 any more)
+  checker4 without half-turn pairs, 256 points: my mapping of its sources gives the netlist of the run, line for line     65054 values,       0 differ  PASS
+  checker4 without half-turn pairs, 256 points: the mapping script has its sources and the flow of E26         9 values,       0 differ  PASS
+  checker4 without half-turn pairs, 16 points: my mapping of its sources gives the netlist of the run, line for line     50846 values,       0 differ  PASS
+  checker4 without half-turn pairs, 16 points: the mapping script has its sources and the flow of E26         9 values,       0 differ  PASS
+  pairs of values of A with s1 = 0 and s3 not, and with s3 = 0 and s1 not: with 256 outputs 31, 97, 159 or 225 places apart, and 53, 75, 181 or 203; none with 16 and 4         6 values,       0 differ  PASS  (10240 with 256 outputs and s1 = 0, 10240 with 256 outputs and s3 = 0, 0 with 16 outputs and s1 = 0, 0 with 16 outputs and s3 = 0, 0 with 4 outputs and s1 = 0, 0 with 4 outputs and s3 = 0)
+  checker4, 256 points: the decision unit (RTL) decides my vectors as my rule 5                    17614 values,       0 differ  PASS
+  checker4 without half-turn pairs, 256 points: the decision unit (RTL) decides my vectors as my rule 7     17614 values,       0 differ  PASS  (4 no error; 1024 one error at every place, two values of A and two of any kind; 6400 every pair of equal values of A half a turn apart; 256 equal values outside A half a turn apart; 256 two different values of A half a turn apart; 512 two values of A; 256 two of any value; 256 three values of A; 7050 a dead input line that rule 5 repairs; 160 pairs of A with s1 = 0 and s3 not; 160 pairs of A with s3 = 0 and s1 not; 512 repairable outputs with one of the four syndromes changed; 256 every one of the 16 sets of syndromes that are 0, the others random; 256 s1 = s3 = 0; 256 uniform syndromes)
+  checker4, 256 points: with s1 = s3 = 0 it rejected in DECIDE (s0 = 0), at the end of SEARCH (s2 = 0), of ROOTS or in VAL_CHECK, where it also corrected         3 values,       0 differ  PASS  (cycles)
+  checker4 without half-turn pairs, 256 points: the whole netlist decides these syndromes as my rule 7 (its counter of coefficients held)     15174 values,       0 differ  PASS  (among them the 6400 equal pairs of A half a turn apart, every dead line, and the sets around the tests of s1 and s3, 1088)
+  checker4 without half-turn pairs, 256 points: complete outputs of my own, RTL                      316 values,       0 differ  PASS
+  checker4 without half-turn pairs, 256 points: complete outputs of my own, netlist, zero delay        56 values,       0 differ  PASS
+  checker4 without half-turn pairs, 256 points: complete outputs of my own, netlist, cell delays        42 values,       0 differ  PASS
+  checker4, 16 points: the decision unit (RTL) decides my vectors as my rule 5                      4856 values,       0 differ  PASS
+  checker4 without half-turn pairs, 16 points: the decision unit (RTL) decides my vectors as my rule 7      4856 values,       0 differ  PASS  (4 no error; 64 one error at every place, two values of A and two of any kind; 400 every pair of equal values of A half a turn apart; 256 equal values outside A half a turn apart; 256 two different values of A half a turn apart; 512 two values of A; 256 two of any value; 256 three values of A; 1700 a dead input line that rule 5 repairs; 0 pairs of A with s1 = 0 and s3 not; 0 pairs of A with s3 = 0 and s1 not; 384 repairable outputs with one of the four syndromes changed; 256 every one of the 16 sets of syndromes that are 0, the others random; 256 s1 = s3 = 0; 256 uniform syndromes)
+  checker4, 16 points: with s1 = s3 = 0 it rejected in DECIDE (s0 = 0), at the end of SEARCH (s2 = 0), of ROOTS or in VAL_CHECK, where it also corrected         3 values,       0 differ  PASS  (cycles)
+  checker4 without half-turn pairs, 16 points: the whole netlist decides these syndromes as my rule 7 (its counter of coefficients held)      3378 values,       0 differ  PASS  (among them the 400 equal pairs of A half a turn apart, every dead line, and the sets around the tests of s1 and s3, 640)
+  checker4 without half-turn pairs, 16 points: complete outputs of my own, RTL                       268 values,       0 differ  PASS
+  checker4 without half-turn pairs, 16 points: complete outputs of my own, netlist, zero delay       268 values,       0 differ  PASS
+  checker4 without half-turn pairs, 16 points: complete outputs of my own, netlist, cell delays        70 values,       0 differ  PASS
+  old and new decision unit: the same line, cycles too, wherever s1 or s3 is not 0; 2 cycles in the new one where both are 0     22470 values,       0 differ  PASS  (in the old one 14 to 532 cycles with 256 points, 14 to 292 cycles with 16 points)
+  implementation.csv: area, slack, pins above the limits, clock net and the clock of the slow corner, from the reports        36 values,       0 differ  PASS
+  my timing of the four netlists, every port at the clock edge, against the reports                   24 values,       0 differ  PASS  (largest deviation 0)
+  the pins above a limit in my timing are those of the reports, at both corners; none at the typical one         9 values,       0 differ  PASS  (slow corner: checker4, 256 points: 22 above the transition limit, 2 above that of the load, 22 different; checker4 without half-turn pairs, 256 points: 32 above the transition limit, 3 above that of the load, 32 different; checker4, 16 points: 33 above the transition limit, 3 above that of the load, 33 different; checker4 without half-turn pairs, 16 points: 28 above the transition limit, 3 above that of the load, 28 different)
+  the pins of the old circuits at the slow corner are as many as in E26.1 and E26.2                    4 values,       0 differ  PASS
+  G5: setup and hold met and no pin above a limit at the typical corner                               16 values,       0 differ  PASS  (least setup slack 0.9017 ns, least hold slack 0.2234 ns)
+  256 points: both decision units take the same vectors, E26's 8031 first, then those of the protocol         3 values,       0 differ  PASS
+  256 points: every pair of equal values of A half a turn apart once; the others of the kind of their set; failed lines among those that I count      9936 values,       0 differ  PASS  (1497 different vectors of 2750 dead lines and inputs that rule 5 repairs)
+  16 points: both decision units take the same vectors, E26.2's 4912 first, then those of the protocol         3 values,       0 differ  PASS
+  16 points: every pair of equal values of A half a turn apart once; the others of the kind of their set; failed lines among those that I count      3636 values,       0 differ  PASS  (400 different vectors of 400 dead lines and inputs that rule 5 repairs)
+  decisions.csv from the lines of the simulations and my decisions: verdicts, mismatches, cycles      2200 values,       0 differ  PASS  (55558 decisions)
+  the complete outputs have the syndromes of vectors of their set, every output one line            2528 values,       0 differ  PASS
+  G4: no mismatch in the lines of the run nor in my own simulations of both circuits               55558 values,       0 differ  PASS
+  a circuit without the test of s3 or of s1 on the vectors of the run (RTL): the verdicts that I expect of it        12 values,       0 differ  PASS  (verdicts that would differ from rule 7: without s3, 256 points: 256; without s1, 256 points: 0; without s3, 16 points: 0; without s1, 16 points: 0)
+  the vectors of the run hold no repairable output with only one of s1 and s3 at 0                 26515 values,       0 differ  PASS  (256 points: 627 with only one of them at 0, complete outputs included; 16 points: 0 with only one of them at 0, complete outputs included)
+  the failed lines among the vectors of the run have the syndromes of equal pairs half a turn apart      3700 values,       0 differ  PASS
+F. energy.csv, my windows
+  the windows: ten outputs of the kind of their name; ten pairs of equal values of A half a turn apart in the new ones       170 values,       0 differ  PASS
+  the windows of E26 and E26.2: the same files                                                        24 values,       0 differ  PASS
+  energy.csv: every window of the four circuits in both simulations                                  204 values,       0 differ  PASS
+  energy.csv: total, sequential, combinational and clock power of the reports, the clock net from the input pin (mW)       340 values,       0 differ  PASS  (largest deviation 5e-07)
+  energy.csv: cycles between two outputs, 8 outputs, cycles and mismatches as the lines give them; 8 verdicts in every window       272 values,       0 differ  PASS  (0 lines or verdicts are strange)
+  energy.csv: energy = (power + clock net) x cycles x 10 ns, and an eighth of it (nJ)                136 values,       0 differ  PASS  (largest deviation 4.9e-05)
+  energy.csv: the energy of the circuit with rule 5 in the same window, and the ratio to it          136 values,       0 differ  PASS  (largest deviation 4.7e-05)
+  R4: the old circuits take the energies of E26.1 and E26.2 again (nJ)                                30 values,       0 differ  PASS  (30 windows)
+  my simulations of windows, with my delays: the lines that the run kept                              68 values,       0 differ  PASS
+  my power of these windows against energy.csv (mW)                                                  272 values,       0 differ  PASS  (largest deviation 5e-07)
+  my energy of these windows against energy.csv (nJ)                                                  68 values,       0 differ  PASS  (68 windows, from the netlists on)
+  the power scripts: library, netlist, clock of 10 ns, the activity of their window                   68 values,       0 differ  PASS
+G. system.csv
+  system.csv: the 30 cases of E29 with 16 points, the array of E10.1 (380.6 nJ)                      120 values,       0 differ  PASS
+  system.csv: pairs and pairs given up per transform, the protection with rule 5 and with rule 7 in both simulations (nJ)       180 values,       0 differ  PASS  (largest deviation 0.00049)
+  R5: the protection with rule 5 is that of E26.2 (four references, a repair by division)             60 values,       0 differ  PASS  (largest deviation 0)
+    what the pairs given up change by themselves, a repair by division being dearer than a rejection with its recomputation: -0.089 to +0.000 nJ (zero delay), -0.095 to +0.000 nJ (cell delays); the rest is the two netlists
+H. log and gates
+  log: the eight tables as in their files                                                           6503 values,       0 differ  PASS
+  log: ends with done                                                                                  1 values,       0 differ  PASS
+  G1_rule_7_gives_up_the_equal_values_half_a_turn_apart_and_nothing_else: this check, the log and config.json         3 values,       0 differ  PASS
+  G2_rule_7_repairs_no_line_that_is_dead_in_some_slices: this check, the log and config.json           3 values,       0 differ  PASS
+  G3_no_wrong_product_delivered_and_no_false_alarm: this check, the log and config.json                3 values,       0 differ  PASS
+  G4_the_circuits_decide_as_their_rules: this check, the log and config.json                           3 values,       0 differ  PASS
+  G5_timing_met_at_the_typical_corner: this check, the log and config.json                             3 values,       0 differ  PASS
+  R4_the_circuits_of_E26_and_E26_2_with_their_energies: this check, the log and config.json            3 values,       0 differ  PASS
+  R5_the_protection_of_E26_2_with_rule_5: this check, the log and config.json                          3 values,       0 differ  PASS
+  R6_one_state_changed: this check, the log and config.json                                            3 values,       0 differ  PASS
+  R0_every_reference_collapses: this check, the log and config.json                                    3 values,       0 differ  PASS
+  R1_the_counts_of_E31: this check, the log and config.json                                            3 values,       0 differ  PASS
+  R2_rule_5_as_in_E27: this check, the log and config.json                                             3 values,       0 differ  PASS
+  R3_rule_5_as_in_E29: this check, the log and config.json                                             3 values,       0 differ  PASS
+  log and config.json: these twelve gates and no other                                                12 values,       0 differ  PASS
+I. Record
+  Record: the run, the first and the last line of its log, the gates                                   6 values,       0 differ  PASS
+  Record: pairs given up, cyclic                                                                       3 values,       0 differ  PASS
+  Record: pairs given up, negacyclic                                                                   3 values,       0 differ  PASS
+  Record: pairs given up, ML-KEM, each half                                                            3 values,       0 differ  PASS
+  Record: pairs given up, ML-KEM, each half, outputs in natural order                                  3 values,       0 differ  PASS
+  Record: pairs given up, ML-DSA                                                                       3 values,       0 differ  PASS
+  Record: pairs given up, ML-DSA, outputs in natural order                                             3 values,       0 differ  PASS
+  Record: pairs given up, cyclic, inverse                                                              3 values,       0 differ  PASS
+  Record: pairs given up, negacyclic, inverse                                                          3 values,       0 differ  PASS
+  Record: pairs given up, ML-KEM, each half, inverse                                                   3 values,       0 differ  PASS
+  Record: pairs given up, ML-DSA, inverse                                                              3 values,       0 differ  PASS
+  Record: pairs given up, stage of 16 points, 1-bit cells                                              5 values,       0 differ  PASS
+  Record: pairs given up, stage of 4 points, 1-bit cells                                               5 values,       0 differ  PASS
+  Record, sentence: equal values at opposite locators, n/2 |A| where the factors are constant, none for the three inverses with factors h^j         1 values,       0 differ  PASS
+  Record: failures of an input line, cyclic                                                           15 values,       0 differ  PASS
+  Record: failures of an input line, negacyclic                                                       15 values,       0 differ  PASS
+  Record: failures of an input line, ML-KEM, each half                                                15 values,       0 differ  PASS
+  Record: failures of an input line, ML-KEM, each half, outputs in natural order                      15 values,       0 differ  PASS
+  Record: failures of an input line, ML-DSA                                                           15 values,       0 differ  PASS
+  Record: failures of an input line, ML-DSA, outputs in natural order                                 15 values,       0 differ  PASS
+  Record: failures of an input line, cyclic, inverse                                                  15 values,       0 differ  PASS
+  Record: failures of an input line, negacyclic, inverse                                              15 values,       0 differ  PASS
+  Record: failures of an input line, ML-KEM, each half, inverse                                       15 values,       0 differ  PASS
+  Record: failures of an input line, ML-DSA, inverse                                                  15 values,       0 differ  PASS
+  Record: failures of an input line, stage of 16 points, 1-bit cells                                  17 values,       0 differ  PASS
+  Record: failures of an input line, stage of 4 points, 1-bit cells                                   17 values,       0 differ  PASS
+  Record: wrong repairs of the lines that are dead in some slices, how many different ones; none by rule 7         7 values,       0 differ  PASS
+  Record, sentence: certain for the even inputs where the column factors are constant                  1 values,       0 differ  PASS
+  Record: the wrong repairs of three references at these lines                                         3 values,       0 differ  PASS
+  Record: the right repairs of dead lines at 4 points                                                 12 values,       0 differ  PASS
+  Record, sentence: no wrong repair at 4 points by either rule                                         1 values,       0 differ  PASS
+  Record: a dead line is seen by its own reference only                                                2 values,       0 differ  PASS
+  Record: open lines in the order of the standards: missed by three and four references, wrong repairs         8 values,       0 differ  PASS
+  Record: the same in natural order                                                                    3 values,       0 differ  PASS
+  Record: the reason: whole cosets behind the break explain every missed failure                       1 values,       0 differ  PASS
+  Record: the wrong repairs beside whole cosets                                                        2 values,       0 differ  PASS
+  Record, sentence: a line open right behind its first output is repaired to the transform of another input by rule 7         1 values,       0 differ  PASS
+  Record, sentence: nor does it see a line that is dead in every slice                                 1 values,       0 differ  PASS
+  Record: E27, 7681, uniform                                                                           7 values,       0 differ  PASS
+  Record: E28, 7681, uniform, residue                                                                  7 values,       0 differ  PASS
+  Record: E28, 7681, uniform, sign split                                                               7 values,       0 differ  PASS
+  Record: E28, 7681, CBD(2), residue                                                                   8 values,       0 differ  PASS
+  Record: E28, 7681, CBD(2), sign split                                                                8 values,       0 differ  PASS
+  Record: E28, 7681, CBD(3), residue                                                                   8 values,       0 differ  PASS
+  Record: E28, 7681, CBD(3), sign split                                                                8 values,       0 differ  PASS
+  Record: E28, ML-KEM, uniform, residue                                                                6 values,       0 differ  PASS
+  Record: E28, ML-KEM, uniform, sign split                                                             6 values,       0 differ  PASS
+  Record: E28, ML-KEM, CBD(2), residue                                                                 7 values,       0 differ  PASS
+  Record: E28, ML-KEM, CBD(2), sign split                                                              7 values,       0 differ  PASS
+  Record: E28, ML-KEM, CBD(3), residue                                                                 7 values,       0 differ  PASS
+  Record: E28, ML-KEM, CBD(3), sign split                                                              7 values,       0 differ  PASS
+  Record: E28, ML-DSA, uniform, residue                                                                6 values,       0 differ  PASS
+  Record: E28, ML-DSA, uniform, sign split                                                             6 values,       0 differ  PASS
+  Record: E28, ML-DSA, uniform(2), residue                                                             7 values,       0 differ  PASS
+  Record: E28, ML-DSA, uniform(2), sign split                                                          7 values,       0 differ  PASS
+  Record: E28, ML-DSA, uniform(4), residue                                                             7 values,       0 differ  PASS
+  Record: E28, ML-DSA, uniform(4), sign split                                                          7 values,       0 differ  PASS
+  Record: E28, ML-DSA, uniform(2^17), residue                                                          8 values,       0 differ  PASS
+  Record: E28, ML-DSA, uniform(2^17), sign split                                                       8 values,       0 differ  PASS
+  Record: E28, ML-DSA, uniform(2^19), residue                                                          8 values,       0 differ  PASS
+  Record: E28, ML-DSA, uniform(2^19), sign split                                                       8 values,       0 differ  PASS
+  Record: the wrong outputs of all rows                                                                1 values,       0 differ  PASS
+  Record: what rule 7 gives up of the repairs of rule 5                                                1 values,       0 differ  PASS
+  Record: the pairs given up against even places and values                                            7 values,       0 differ  PASS
+  Record: the same with the alphabet of the case for a sign split, and with the full one               7 values,       0 differ  PASS
+    against even places and the values of the alphabet of its own digits: 7681, CBD(2), sign split 3.31 (28 values); 7681, CBD(3), sign split 2.97 (28 values); ML-KEM, CBD(2), sign split 2.40 (24 values); ML-KEM, CBD(3), sign split 2.54 (24 values)
+  Record: the stages: pairs repaired, sub-transforms and pairs given up with 16 and with 4 points        13 values,       0 differ  PASS
+  Record: the system with most of them                                                                 6 values,       0 differ  PASS
+  Record: the two lines of that system                                                                 2 values,       0 differ  PASS
+  Record: every pair given up in the stages is a right repair of rule 5, no repair with 4 points is wrong         1 values,       0 differ  PASS
+    the pairs given up in that case by system: 9121 in one of its 64 systems, 0 in the others
+  Record: the transforms with a recomputation                                                          1 values,       0 differ  PASS
+  Record: the areas                                                                                    6 values,       0 differ  PASS
+  Record: setup slack and the clock at the slow corner, with rule 7 and with rule 5                   11 values,       0 differ  PASS
+  Record: the pins above the limits of the library at the slow corner                                  9 values,       0 differ  PASS
+  Record: the vectors of decisions.csv                                                                 8 values,       0 differ  PASS
+  Record, sentence: every vector is decided as its rule decides                                        1 values,       0 differ  PASS
+  Record: the cycles of an output with s1 = s3 = 0                                                     2 values,       0 differ  PASS
+  Record: the sizes in the head of the table of energies                                               4 values,       0 differ  PASS
+  Record: energy, no error                                                                             8 values,       0 differ  PASS
+  Record: energy, one wrong coefficient                                                                8 values,       0 differ  PASS
+  Record: energy, two wrong coefficients, values in A                                                  8 values,       0 differ  PASS
+  Record: energy, three wrong coefficients, values in A                                                8 values,       0 differ  PASS
+  Record: energy, equal values half a turn apart                                                       8 values,       0 differ  PASS
+  Record: the difference of the circuits in the other windows, in either direction                     4 values,       0 differ  PASS
+  Record: the recomputation of a rejected output, and what a pair given up costs at 256 points        10 values,       0 differ  PASS
+  Record: the protection with rule 7 against rule 5                                                   10 values,       0 differ  PASS
+  Record: what the pairs given up change in the protection                                             1 values,       0 differ  PASS
+  Record, sentence: most of it is the difference of the netlists                                       1 values,       0 differ  PASS  (the pairs given up are up to 25 % (zero delay) and 18 % (cell delays) of the difference in a case)
+  Record, sentence: the outputs of failed lines repeat the equal pairs                                 1 values,       0 differ  PASS
+  Record: the pairs with one of s1 and s3 at 0, none of them among the vectors of the run             11 values,       0 differ  PASS
+  Record: the vectors of the run that show such a circuit by their verdicts                            3 values,       0 differ  PASS
+  Record: the pairs that this check gives to RTL and netlists                                          1 values,       0 differ  PASS
+  Record: every number is checked by an item                                                         573 values,       0 differ  PASS
+  Record: the line on the independent check says what it finds                                         1 values,       0 differ  PASS  (0 items before this one fail)
+P. planted errors, one at a time, in copies in the work folder
+  planted: a pair given up (row 5, given_up: 11520 made 11521): caught                                 1 values,       0 differ  PASS  (by 2 items: pairs_given_up.csv: every pair of outputs with every ordered pair of v; log: the eight tables as in their files)
+  planted: a wrong repair of rule 7 (row 22, rule_7_wrong_repair: 0 made 1): caught                    1 values,       0 differ  PASS  (by 2 items: input_lines.csv, ML-DSA: every failure, 14 counts; log: the eight tables as in their files)
+  planted: a rejection of rule 7 (row 17, rule_7_rejected: 502005 made 502006): caught                 1 values,       0 differ  PASS  (by 1 items: transforms.csv: E27 at each time and in all, and the 22 cases of E28)
+  planted: a repair in the records (transforms_249__outcome_7, 9044: 2 made 1): caught                 1 values,       0 differ  PASS  (by 3 items: every output of E27 that rule 5 repairs at two places, simulated again; transforms.csv: E27 at each time and in all, and the 22 cases of E28; Record: E27, 7681, uniform)
+  planted: a sub-transform in the records (staged_hermes2_0_16_063__rule_7, (0, 1): 13919 made 1): caught         1 values,       0 differ  PASS  (by 9 items: staged.csv from the records: 60 cases of 65 536 transforms; rule 7 turns repairs of rule 5 into rejections and changes nothing els; system.csv: pairs and pairs given up per transform, the protection wit)
+  planted: a pair of the stages (row 55, of_these_rejected_by_rule_7: 9121 made 9120): caught          1 values,       0 differ  PASS  (by 4 items: staged.csv from the records: 60 cases of 65 536 transforms; log: the eight tables as in their files; R3_rule_5_as_in_E29: this check, the log and config.json)
+  planted: a second change of the source (one <= (t0 != 0) && (p02 == p11) made one <= (t0 != 0) && (p11 == p02)): caught         1 values,       0 differ  PASS  (by 3 items: R6: the sources differ in one place only, comments apart, the conditio; R6_one_state_changed: this check, the log and config.json; Record: the run, the first and the last line of its log, the gates)
+  planted: a gate of the netlist (sky130_fd_sc_hd__xor2_1  made sky130_fd_sc_hd__or2_1 ): caught         1 values,       0 differ  PASS  (by 1 items: checker4 without half-turn pairs, 16 points: my mapping of its sources)
+  planted: a slack (row 2, setup_slack_ns: 0.9017 made 0.9018): caught                                 1 values,       0 differ  PASS  (by 2 items: implementation.csv: area, slack, pins above the limits, clock net and ; log: the eight tables as in their files)
+  planted: a place that the circuit printed (line 601, V 1 2: 54 made 55): caught                      1 values,       0 differ  PASS  (by 5 items: decisions.csv from the lines of the simulations and my decisions: verd; G4: no mismatch in the lines of the run nor in my own simulations of b; G4_the_circuits_decide_as_their_rules: this check, the log and config.)
+  planted: a syndrome of a vector (line 5001: d118003546000 made d118003546001): caught                1 values,       0 differ  PASS  (by 9 items: 16 points: both decision units take the same vectors, E26.2's 4912 fir; 16 points: every pair of equal values of A half a turn apart once; the; decisions.csv from the lines of the simulations and my decisions: verd)
+  planted: the cycles of a verdict (row 198, cycles_max: 568 made 569): caught                         1 values,       0 differ  PASS  (by 2 items: decisions.csv from the lines of the simulations and my decisions: verd; log: the eight tables as in their files)
+  planted: a power report (total power 8.671496e-04 made 8.680167e-04): caught                         1 values,       0 differ  PASS  (by 2 items: energy.csv: total, sequential, combinational and clock power of the re; energy.csv: energy = (power + clock net) x cycles x 10 ns, and an eigh)
+  planted: an energy (row 67, energy_each_nJ: 0.44325 made 0.44327): caught                            1 values,       0 differ  PASS  (by 4 items: energy.csv: energy = (power + clock net) x cycles x 10 ns, and an eigh; my energy of these windows against energy.csv (nJ); log: the eight tables as in their files)
+  planted: a protection (row 29, rule_7_nJ: 181.086 made 181.088): caught                              1 values,       0 differ  PASS  (by 2 items: system.csv: pairs and pairs given up per transform, the protection wit; log: the eight tables as in their files)
+  planted: a number of the Record (| 274 084 | 34 | made | 274 084 | 35 |): caught                     1 values,       0 differ  PASS  (by 1 items: Record: E27, 7681, uniform)
+  planted in the circuit, without the test of s3, 256 points: caught in simulation                     1 values,       0 differ  PASS  (176 of 17614 verdicts differ, 0 other lines; 160 pairs of A with s1 = 0 and s3 not, 16 every one of the 16 sets of syndromes that are 0, the others random)
+  planted in the circuit, without the test of s3, 16 points: caught in simulation                      1 values,       0 differ  PASS  (16 of 4856 verdicts differ, 0 other lines; 16 every one of the 16 sets of syndromes that are 0, the others random)
+  planted in the circuit, without the test of s1, 256 points: caught in simulation                     1 values,       0 differ  PASS  (176 of 17614 verdicts differ, 0 other lines; 160 pairs of A with s3 = 0 and s1 not, 16 every one of the 16 sets of syndromes that are 0, the others random)
+  planted in the circuit, without the test of s1, 16 points: caught in simulation                      1 values,       0 differ  PASS  (16 of 4856 verdicts differ, 0 other lines; 16 every one of the 16 sets of syndromes that are 0, the others random)
+  planted in the circuit, with a clean verdict for an equal pair, 256 points: caught in simulation         1 values,       0 differ  PASS  (13998 of 17614 verdicts differ, 13998 other lines; 4 no error, 6400 every pair of equal values of A half a turn apart, 256 equal values outside A half a turn apart, 7050 a dead input line that rule 5 repairs, 64 repairable outputs with one of the four syndromes changed, 32 every one of the 16 sets of syndromes that are 0, the others random, 192 s1 = s3 = 0)
+  planted in the circuit, with a clean verdict for an equal pair, 16 points: caught in simulation         1 values,       0 differ  PASS  (2652 of 4856 verdicts differ, 2652 other lines; 4 no error, 400 every pair of equal values of A half a turn apart, 256 equal values outside A half a turn apart, 2 two values of A, 1700 a dead input line that rule 5 repairs, 66 repairable outputs with one of the four syndromes changed, 32 every one of the 16 sets of syndromes that are 0, the others random, 192 s1 = s3 = 0)
+  planted in the circuit, with the reject line lost, 256 points: caught in simulation                  1 values,       0 differ  PASS  (0 of 17614 verdicts differ, 14074 other lines; )
+  planted in the circuit, with the reject line lost, 16 points: caught in simulation                   1 values,       0 differ  PASS  (0 of 4856 verdicts differ, 2728 other lines; )
+  the changed gate of the netlist in simulation: caught                                                1 values,       0 differ  PASS  (2 of 3378 verdicts differ, 0 other lines)
+TOTAL  231 PASS, 0 FAIL

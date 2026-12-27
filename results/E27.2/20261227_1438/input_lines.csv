@@ -1,0 +1,61 @@
+check,input_line,failures,missed_by_0,missed_by_1,missed_by_2,missed_by_3,three_silent,three_wrong_repair,four_silent,rule_5_wrong_repair,rule_5_wrong_repair_values,rule_7_wrong_repair,rule_7_wrong_repair_values,half_turn,s1_and_s3_zero
+cyclic,dead in one slice,1782,0,886,438,886,0,0,0,7,350,0,0,7,886
+cyclic,"dead in several slices, not in all that hold its weights",30334,0,15104,7486,15104,0,0,0,134,6700,0,0,134,15102
+cyclic,dead in all slices that hold its weights,326,262,325,325,325,260,0,259,0,0,0,0,0,324
+cyclic,"open behind an output, in every slice",65280,769,769,769,769,0,253,0,261,1935690,259,1935590,2,126
+cyclic,"open behind an output, in one slice",453833,0,1169,1753,1164,0,3,0,10,428,4,128,6,1101
+negacyclic,dead in one slice,1785,0,889,441,889,0,0,0,9,450,0,0,9,889
+negacyclic,"dead in several slices, not in all that hold its weights",30345,0,15113,7753,15113,0,2,0,118,5900,0,0,118,15113
+negacyclic,dead in all slices that hold its weights,319,255,318,318,318,253,0,252,0,0,0,0,0,317
+negacyclic,"open behind an output, in every slice",65280,769,769,769,769,0,253,0,261,1935690,259,1935590,2,126
+negacyclic,"open behind an output, in one slice",454635,0,504,1110,500,0,1,0,8,286,4,86,4,442
+"ML-KEM, each half",dead in one slice,760,0,376,184,376,0,0,0,3,132,0,0,3,376
+"ML-KEM, each half","dead in several slices, not in all that hold its weights",7108,0,3524,1864,3524,0,0,0,32,1408,0,0,32,3524
+"ML-KEM, each half",dead in all slices that hold its weights,162,130,161,161,161,128,0,127,0,0,0,0,0,160
+"ML-KEM, each half","open behind an output, in every slice",16256,5334,5334,5334,5334,1922,3969,1240,5208,8780688,3906,8723400,1302,4652
+"ML-KEM, each half","open behind an output, in one slice",95709,0,29606,12288,29599,0,0,0,332,14608,0,0,332,29592
+"ML-KEM, each half, outputs in natural order",dead in one slice,760,0,376,184,376,0,0,0,3,132,0,0,3,376
+"ML-KEM, each half, outputs in natural order","dead in several slices, not in all that hold its weights",7108,0,3524,1864,3524,0,0,0,32,1408,0,0,32,3524
+"ML-KEM, each half, outputs in natural order",dead in all slices that hold its weights,162,130,161,161,161,128,0,127,0,0,0,0,0,160
+"ML-KEM, each half, outputs in natural order","open behind an output, in every slice",16256,321,321,321,321,0,125,0,129,412788,129,412788,0,62
+"ML-KEM, each half, outputs in natural order","open behind an output, in one slice",96364,0,152,399,153,0,2,0,2,64,1,20,1,129
+ML-DSA,dead in one slice,3060,0,1524,1140,1524,0,0,0,0,0,0,0,0,1524
+ML-DSA,"dead in several slices, not in all that hold its weights",1040910,0,518414,260622,518414,0,0,0,5,450,0,0,5,518414
+ML-DSA,dead in all slices that hold its weights,2303,255,2302,2302,2302,253,0,252,0,0,0,0,0,2301
+ML-DSA,"open behind an output, in every slice",65280,21590,21590,21590,21590,7938,16129,5208,21336,89403238008,16002,89402757948,5334,18860
+ML-DSA,"open behind an output, in one slice",777469,0,241723,137494,241723,0,0,0,0,0,0,0,0,241723
+"ML-DSA, outputs in natural order",dead in one slice,3060,0,1524,1140,1524,0,0,0,0,0,0,0,0,1524
+"ML-DSA, outputs in natural order","dead in several slices, not in all that hold its weights",1040910,0,518414,260622,518414,0,0,0,5,450,0,0,5,518414
+"ML-DSA, outputs in natural order",dead in all slices that hold its weights,2303,255,2302,2302,2302,253,0,252,0,0,0,0,0,2301
+"ML-DSA, outputs in natural order","open behind an output, in every slice",65280,769,769,769,769,0,253,0,253,2111864922,253,2111864922,0,126
+"ML-DSA, outputs in natural order","open behind an output, in one slice",779281,0,575,1883,576,0,0,0,0,0,0,0,0,575
+"cyclic, inverse",dead in one slice,1791,0,895,447,895,0,0,0,7,350,0,0,7,895
+"cyclic, inverse","dead in several slices, not in all that hold its weights",30463,0,15231,7871,15231,0,0,0,162,8100,0,0,162,15231
+"cyclic, inverse",dead in all slices that hold its weights,257,255,256,256,256,253,0,252,0,0,0,0,0,255
+"cyclic, inverse","open behind an output, in every slice",65280,769,769,769,769,0,253,0,261,1935690,259,1935590,2,126
+"cyclic, inverse","open behind an output, in one slice",455917,0,237,860,232,0,1,0,2,90,1,40,1,176
+"negacyclic, inverse",dead in one slice,1792,1,0,0,0,0,0,0,0,0,0,0,0,0
+"negacyclic, inverse","dead in several slices, not in all that hold its weights",30464,9,4,2,6,0,0,0,0,0,0,0,0,0
+"negacyclic, inverse",dead in all slices that hold its weights,256,255,255,255,255,253,0,252,0,0,0,0,0,254
+"negacyclic, inverse","open behind an output, in every slice",65280,769,769,769,769,0,253,0,252,1935360,252,1935360,0,126
+"negacyclic, inverse","open behind an output, in one slice",456171,90,56,61,69,0,4,0,4,124,4,124,0,0
+"ML-KEM, each half, inverse",dead in one slice,768,0,0,0,1,0,0,0,0,0,0,0,0,0
+"ML-KEM, each half, inverse","dead in several slices, not in all that hold its weights",7168,0,2,4,5,0,0,0,0,0,0,0,0,0
+"ML-KEM, each half, inverse",dead in all slices that hold its weights,128,127,127,127,127,125,0,124,0,0,0,0,0,126
+"ML-KEM, each half, inverse","open behind an output, in every slice",16256,321,321,321,321,0,125,0,124,412672,124,412672,0,62
+"ML-KEM, each half, inverse","open behind an output, in one slice",97250,34,29,20,31,0,3,0,1,16,1,16,0,0
+"ML-DSA, inverse",dead in one slice,3072,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ML-DSA, inverse","dead in several slices, not in all that hold its weights",1044992,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ML-DSA, inverse",dead in all slices that hold its weights,256,255,255,255,255,253,0,252,0,0,0,0,0,254
+"ML-DSA, inverse","open behind an output, in every slice",65280,769,769,769,769,0,253,0,252,2111864832,252,2111864832,0,126
+"ML-DSA, inverse","open behind an output, in one slice",782234,0,0,0,1,0,0,0,0,0,0,0,0,0
+"stage of 16 points, 1-bit cells",dead in one slice,187,0,91,51,91,0,0,0,0,0,0,0,0,91
+"stage of 16 points, 1-bit cells","dead in several slices, not in all that hold its weights",122153,0,56744,24064,56744,0,0,0,34,1700,0,0,34,56743
+"stage of 16 points, 1-bit cells",dead in all slices that hold its weights,4366,270,4365,4365,4365,268,0,267,0,0,0,0,0,4364
+"stage of 16 points, 1-bit cells","open behind an output, in every slice",240,17,17,17,17,0,13,0,13,92210,13,92210,0,6
+"stage of 16 points, 1-bit cells","open behind an output, in one slice",2640,0,155,223,155,0,0,0,0,0,0,0,0,155
+"stage of 4 points, 1-bit cells",dead in one slice,31,0,7,8,7,0,0,0,0,0,0,0,0,7
+"stage of 4 points, 1-bit cells","dead in several slices, not in all that hold its weights",24029,0,7676,52,7676,0,23,0,0,0,0,0,0,7675
+"stage of 4 points, 1-bit cells",dead in all slices that hold its weights,4354,258,4353,4098,4353,1,0,0,0,0,0,0,0,4352
+"stage of 4 points, 1-bit cells","open behind an output, in every slice",12,1,1,1,1,0,1,0,0,0,0,0,0,0
+"stage of 4 points, 1-bit cells","open behind an output, in one slice",74,0,6,10,6,0,0,0,0,0,0,0,0,6

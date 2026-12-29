@@ -83,6 +83,7 @@ PCM_NTT/
 | [E30.1](experiments/E30.1) | [`E30_1_code_circuits.py`](experiments/E30.1/E30_1_code_circuits.py) | the circuits of a code on every digit output in front of the four references: the arrays of the codes in NeuroSim, decoders, reduction and a decision that solves for flagged outputs, and the energy of a whole transform against the references alone | `20261227_2131`: [tables](results/E30.1/20261227_2131), [log](logs/E30.1/E30.1_20261227_2131.log) |
 | [E31](experiments/E31) | [`E31_other_errors.py`](experiments/E31/E31_other_errors.py) | stuck cells, line resistance, temperature, converter offset, read noise and dead lines on top of the devices: which promises of the check hold, every failure of one input line counted exactly, and the sum of the inputs as the test of a dead one | `20261227_0327`: [tables](results/E31/20261227_0327), [log](logs/E31/E31_20261227_0327.log) |
 | [E31.1](experiments/E31.1) | [`E31_1_measured_errors.py`](experiments/E31.1/E31_1_measured_errors.py) | the errors of E31 on every fitted device and at three times, with the wire resistance and the activation energy that other papers give: which array sizes a wire allows, what a change of temperature after the calibration does with and without its common part taken out, and four references without the pairs of equal values half a turn apart | `20261227_1550`: [tables](results/E31.1/20261227_1550), [log](logs/E31.1/E31.1_20261227_1550.log) |
+| [E31.2](experiments/E31.2) | [`E31_2_reference_cells.py`](experiments/E31.2/E31_2_reference_cells.py) | how long a calibration of the converter lasts, over time and over a change of temperature, on 16, 8 and 4 rows: reference cells give the common factor, the read noise stays or is drawn anew at the read, the calibration carries it or not, and an array whose lines are never calibrated; reads the records of E31.1 | `20261230_0029`: [tables](results/E31.2/20261230_0029), [log](logs/E31.2/E31.2_20261230_0029.log) |
 
 ## Reproducing
 
@@ -90,6 +91,9 @@ PCM_NTT/
 pip install -r requirements.txt
 python experiments/E1/E1_exactness_baseline.py
 python experiments/E6.4/E6_4_device_quantities.py      # before E6.2, E7 and E20, which read its last run
+python experiments/E31.2/E31_2_reference_cells.py         # three to four hours on two cores, after E31.1; --resume <run>, --smoke
+python experiments/E31.2/E31_2_fits.py --run results/E31.2/<run>     # half an hour
+python experiments/E31.2/independent/e31_2_check.py --run results/E31.2/<run>
 python experiments/E19.2/E19_2_each_configuration.py      # about two hours on two cores, after E29; --resume <run>, --smoke
 python experiments/E19.2/E19_2_early_values.py --run results/E19.2/<run>     # ten minutes
 python experiments/E19.2/independent/e19_2_check.py --run results/E19.2/<run>

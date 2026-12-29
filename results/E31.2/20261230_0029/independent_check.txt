@@ -1,0 +1,131 @@
+E31.2 independent check of 20261230_0029
+A. the run and its files
+PASS  config.json: numbers of the protocol: 18 values, 0 differ
+PASS  config.json: SHA-256 of the code of the run against the repository: 23 values, 0 differ
+PASS  log: names the run and ends with 'done': 'E31.2 run 20261230_0029', 'done'
+PASS  log: its table equals reads.csv: 1351 lines, 0 differ
+PASS  records: 128 instances and 225 cases of every array: 24 values, 0 differ
+PASS  records: the six outcomes add up to 2048 products: 345600 values, 0 differ
+PASS  records: repaired, rejected, silent and wrongly repaired are the wrong products: 345600 values, 0 differ
+PASS  records: no false alarm: 345600 values, 0 differ
+PASS  records: an instance with a wrong product has an event: 172800 values, 0 differ
+PASS  records: calibrated and read at the same time and temperature the known factor is 1, so with a new noise `none` and `known` are one case that is listed twice: 18 pairs of cases, 0 differ
+B. the generators and my decisions
+PASS  no two generators of the run start in the same state (cells, energies, new noise, reference cells, inputs): 7169 generators, 7169 states
+PASS  16 rows: my decisions against the decoders of the repository, on constructed errors of one to five outputs: 30000 errors, 0 and 0 differ (three references, rule 7); 4000 and 13597 repaired
+PASS  16 rows: rule 7 rejects every pair of equal errors half a turn apart and repairs every other pair of equal errors in A: 400 and 5600 pairs
+PASS  8 rows: my decisions against the decoders of the repository, on constructed errors of one to five outputs: 25400 errors, 0 and 0 differ (three references, rule 7); 4000 and 9189 repaired
+PASS  8 rows: rule 7 rejects every pair of equal errors half a turn apart and repairs every other pair of equal errors in A: 200 and 1200 pairs
+C. R0: the cases with 16 rows that E31.1 has too
+PASS  R0, no change of temperature and 5 K with the known factor: wrong of every instance: 2304 values, 0 differ
+PASS  R0, no change of temperature and 5 K with the known factor: events of every instance: 2304 values, 0 differ
+PASS  R0, no change of temperature and 5 K with the known factor: outcomes of every instance: 27648 values, 0 differ
+PASS  also there, 5 K with no factor and 30 K with the known one: wrong of every instance: 2304 values, 0 differ
+PASS  also there, 5 K with no factor and 30 K with the known one: events of every instance: 2304 values, 0 differ
+PASS  also there, 5 K with no factor and 30 K with the known one: outcomes of every instance: 27648 values, 0 differ
+PASS  log: the counts of R0: 18 lines
+D. the factor of the reference cells, and the gain without calibrated lines
+PASS  error of the factor or gain of every instance and case, from the reference cells rebuilt: 172800 values, largest difference 7.8e-12, from the last digits of k_B
+PASS  its root mean square follows from the statistics of the devices: within 5 standard deviations of what sets of 128 instances with my own cells give, in every case: 888 values, farthest +3.8 (8 rows, hermes2, 1 day to 1 year, 30 K, kept, 256 reference cells), 30 beyond 2
+PASS  the error falls with the square root of the number of cells: my own cells, from 16 to 256, within 5 %: noise kept 0.977 to 1.021 of the law; noise new 0.977 to 1.014 of the law
+PASS  noise kept, one cell, calibrated and read at the same time: the error is the spread of the activation energy, 0.015 eV / k_B (1/T_0 - 1/T), within 2 %: 5 K 0.963 %, mine 0.955 to 0.974 %, 30 K 5.337 %, mine 5.312 to 5.410 %
+PASS  noise new, no change of time or temperature: the error is the read noise at the calibration and that at the read, sqrt(2) times the noise of one cell, within 4 %: 64 cells, 0.991 to 1.030 of it; noise of a cell at the first read 7.6 %, 5.4 %, 3.7 %, after one year 9.7 %, 6.9 %, 5.0 %
+PASS  protocol: the known factor is the common one to 5e-5 at 5 K and 0.14 % below the mean of the cells at 30 K: exp(spread^2 / 2) - 1: 4.6e-05 and 0.143 %
+PASS  protocol: the noise of a cell is 4 % to 8 % of its current at the first read, and 64 cells reach 0.7 % to 1.4 % and not 0.1 %: 3.69 % to 7.62 %; 64 cells, first read, 5 K: new 1.37 %, 0.96 %, 0.67 %, kept 0.12 %, 0.12 %, 0.12 %
+E. instances rebuilt with my own arrays
+PASS  16 rows, hermes1, instances 0, 127, 225 cases: events: 450 values, 0 differ
+PASS  16 rows, hermes1, instances 0, 127, 225 cases: wrong products: 450 values, 0 differ
+PASS  16 rows, hermes1, instances 0, 127, 225 cases: outcomes of three references and of rule 7: 5400 values, 0 differ; 598 repaired and 920991 rejected by rule 7
+PASS  16 rows, hermes2, instances 0, 127, 225 cases: events: 450 values, 0 differ
+PASS  16 rows, hermes2, instances 0, 127, 225 cases: wrong products: 450 values, 0 differ
+PASS  16 rows, hermes2, instances 0, 127, 225 cases: outcomes of three references and of rule 7: 5400 values, 0 differ; 73363 repaired and 690661 rejected by rule 7
+PASS  16 rows, pcmlike, instances 0, 127, 225 cases: events: 450 values, 0 differ
+PASS  16 rows, pcmlike, instances 0, 127, 225 cases: wrong products: 450 values, 0 differ
+PASS  16 rows, pcmlike, instances 0, 127, 225 cases: outcomes of three references and of rule 7: 5400 values, 0 differ; 72081 repaired and 699643 rejected by rule 7
+PASS  8 rows, hermes1, instances 0, 127, 225 cases: events: 450 values, 0 differ
+PASS  8 rows, hermes1, instances 0, 127, 225 cases: wrong products: 450 values, 0 differ
+PASS  8 rows, hermes1, instances 0, 127, 225 cases: outcomes of three references and of rule 7: 5400 values, 0 differ; 160480 repaired and 583721 rejected by rule 7
+PASS  8 rows, hermes2, instances 0, 127, 225 cases: events: 450 values, 0 differ
+PASS  8 rows, hermes2, instances 0, 127, 225 cases: wrong products: 450 values, 0 differ
+PASS  8 rows, hermes2, instances 0, 127, 225 cases: outcomes of three references and of rule 7: 5400 values, 0 differ; 139767 repaired and 152099 rejected by rule 7
+PASS  8 rows, pcmlike, instances 0, 127, 225 cases: events: 450 values, 0 differ
+PASS  8 rows, pcmlike, instances 0, 127, 225 cases: wrong products: 450 values, 0 differ
+PASS  8 rows, pcmlike, instances 0, 127, 225 cases: outcomes of three references and of rule 7: 5400 values, 0 differ; 141020 repaired and 241189 rejected by rule 7
+PASS  the wrong repairs of three references, each found again in its instance and case: 57 and 57 in the records, of 48 different products (array, instance, time of the read and input)
+F. reads.csv from the records
+PASS  reads.csv: cases, counts and shares: 1350 rows, 19 columns (rows, device, lines_calibrated, read, kelvin, read_noise, factor, factor_error_rms, products, events_per_product, wrong_share, three_delivered_right, three_rejected, three_silent, three_wrong_repair, rule_7_delivered_right, rule_7_rejected, rule_7_silent, rule_7_wrong_repair), 25650 cells, 0 differ
+PASS  reads.csv: intervals: 1350 rows, 4 columns (three_lo, three_hi, rule_7_lo, rule_7_hi), 5400 cells, 0 differ
+G. the gates
+PASS  R0 holds for my values; config.json and the log say the same: section C; config.json True, log PASS
+PASS  G1 holds for my values; config.json and the log say the same: 0 silent or wrongly repaired by rule 7 in 353894400 products; config.json True, log PASS
+PASS  G2 holds for my values; config.json and the log say the same: 43 cases with 0.9 or more, largest loss 0.0060 (8 rows, hermes1, 1 day to 1 year, 0 K, kept, known); config.json True, log PASS
+PASS  config.json and the log have these three gates and no other
+PASS  log: number of cases of G2 and the largest loss, there from the four digits of reads.csv: 43 cases, 0.0060; mine 43, 0.0060
+PASS  log: products, wrong products and the limit for a count of 0 among them: ('353894400', '248973406', '1.2e-08'); mine 353894400, 248973406, 1.20e-08
+H. the arrays without calibrated lines against the population calibration of E25, and two causes
+PASS  share delivered right with three references, one offset and gain from the population: no difference from E25 that chance does not give, permutation test over the instances at 0.05 for all cases together: 45 cases, smallest chance 0.0399 (4 rows, hermes1, 1 year); here and there: 8 rows hermes1 0 0.170 and 0.146, 8 rows hermes1 1 day 0.042 and 0.049, 8 rows hermes1 1 year 0.001 and 0.004, 8 rows hermes2 0 1.000 and 1.000, 8 rows hermes2 1 day 0.983 and 0.985, 8 rows hermes2 1 year 0.831 and 0.785, 8 rows pcmlike 0 1.000 and 1.000, 8 rows pcmlike 1 day 0.956 and 0.932, 8 rows pcmlike 1 year 0.094 and 0.063, 4 rows hermes1 0 0.985 and 0.988, 4 rows hermes1 1 day 0.971 and 0.971, 4 rows hermes1 1 year 0.953 and 0.889, 4 rows hermes2 0 1.000 and 1.000, 4 rows hermes2 1 day 1.000 and 1.000, 4 rows hermes2 1 year 0.994 and 1.000, 4 rows pcmlike 0 1.000 and 1.000, 4 rows pcmlike 1 day 1.000 and 1.000, 4 rows pcmlike 1 year 0.966 and 0.980
+PASS  noise kept: the fit of a line takes out more than half of the variance of the noise of its cells, at the first read: it leaves 0.44 (16 rows, hermes1), 0.43 (16 rows, hermes2), 0.41 (16 rows, pcmlike), 0.35 (8 rows, hermes1), 0.36 (8 rows, hermes2), 0.32 (8 rows, pcmlike); of the size 0.57 to 0.66
+PASS  pcmlike, 8 rows, no calibrated lines, population, after one year: the spread of the drift exponents is what makes it fail: 6 instances: 0.016 as in the run, 1.000 with one exponent for all cells of a level
+PASS  protocol: two reads 1 s apart share 0.17 to 0.29 of the variance of their noise at the first read, two reads 1 h apart none of it: 0.278 (hermes1), 0.293 (hermes2), 0.171 (pcmlike)
+PASS  protocol: 3328, 832 and 208 cells of an array of 16, 8 and 4 rows: [3328, 832, 208], with 13 slices
+I. the second part: the read noise in the calibration, and 4 rows
+PASS  config_fits.json: SHA-256 of the code of the run against the repository: 24 values, 0 differ
+PASS  log of the second part: ends with 'done', and its table equals fits.csv: 253 lines, 0 differ
+PASS  records: 128 instances and 28 cases of nine arrays, whose six outcomes add up to 2048 products and hold the wrong ones: 32256 values
+PASS  the cases that both parts have, on 16 and 8 rows: events, wrong products and outcomes of every instance: 204288 values, 0 differ; 114 cases
+PASS  instances 0, 127 of 9 arrays rebuilt with my own model, 28 cases: events: 504 values, 0 differ
+PASS  instances 0, 127 of 9 arrays rebuilt with my own model, 28 cases: wrong: 504 values, 0 differ
+PASS  instances 0, 127 of 9 arrays rebuilt with my own model, 28 cases: outcomes: 6048 values, 0 differ
+PASS  fits.csv from its records, with the intervals: 252 rows, 19 columns (rows, device, fit, lines_calibrated, read, factor, products, events_per_product, wrong_share, three_delivered_right, three_lo, three_hi, three_silent, three_wrong_repair, rule_7_delivered_right, rule_7_lo, rule_7_hi, rule_7_silent, rule_7_wrong_repair), 0 cells differ
+PASS  gates of the second part: mine, those of config_fits.json and those of the log: mine {'R0': True, 'G1': True}, config {'R0': True, 'G1': True}, log {'R0': 'PASS', 'G1': 'PASS'}; 0 silent or wrongly repaired by rule 7
+PASS  noise that a line carries: least when it was fitted with the noise of the read, more when fitted without noise, most when fitted to one other noisy read: variance in levels, first read: 16 rows, hermes1 0.0086, 0.0202, 0.0315; 16 rows, hermes2 0.0043, 0.0104, 0.0163; 16 rows, pcmlike 0.0020, 0.0049, 0.0077; 8 rows, hermes1 0.0032, 0.0102, 0.0160; 8 rows, hermes2 0.0017, 0.0048, 0.0075; 8 rows, pcmlike 0.0008, 0.0021, 0.0037; 4 rows, hermes1 0.0008, 0.0039, 0.0079; 4 rows, hermes2 0.0003, 0.0021, 0.0046; 4 rows, pcmlike 0.0002, 0.0010, 0.0018
+PASS  log of the second part: cases of R0, products, wrong products and the limit for a count of 0 among them: ('114', 'True'), ('66060288', '33167699', '9.0e-08'); mine 114, 66060288, 33167699
+PASS  hermes2, 16 rows, first read, a line fitted to the mean of very many reads: made long before the read it lies between the fit without noise and that to one read; made just before the read it shares the slow part of the noise and does better than both: 1 s before 0.997, long before 0.894, without noise 0.979, one read 0.239; the part of the noise that stays in the mean is 0.29 of its variance, my own draws
+PASS  hermes1, 4 rows, after one year, arrays that deliver less than half: fewest with lines fitted without noise, then with the mean of many reads, whose slow part stays, then with one read and without a fit: 0, 1.5 (1, 4, 1, 0 in 4 sets of my own draws), 7 and 13 of 128; slow part 0.56 of the variance
+PASS  the fit of a line with n cells at the highest level takes out (n + 1)/2n of the variance of their noise over uniform inputs: what it leaves, (n - 1)/2n, summed over the lines of an array, against the noise measured on them, within 10 %: ratio 1.023 (16 rows, hermes1), 1.002 (16 rows, hermes2), 0.964 (16 rows, pcmlike), 1.001 (8 rows, hermes1), 1.045 (8 rows, hermes2), 0.931 (8 rows, pcmlike)
+J. the Record (R4)
+PASS  the Record is written: 1987 words
+PASS  Record: it has the three tables that I know, in this order: 3 and 3
+PASS  Record, table 'rows | device | first read | after 1 day ...': every cell, and every row that belongs to it once: 9 rows, 99 numbers, 0 differ
+PASS  Record, table 'rows | device | read noise | first read, 1 h ...': every cell, and every row that belongs to it once: 8 rows, 96 numbers, 0 differ
+PASS  Record, table 'rows | device | first read | 1 h ...': every cell, and every row that belongs to it once: 6 rows, 30 numbers, 0 differ
+PASS  Record, the run: 4 numbers (349175808, 36175872, 245811357, 10761254)
+PASS  Record, what the numbers are: 1 numbers (25)
+PASS  Record, the intervals: 3 numbers (95, 128, 0.083); both tables, widest at 8 rows, pcmlike, (2, 3, 5, 'new', '1 reference cells'); 64 and 256 cells against the known factor: 236 pairs of cases, correlation over the instances 0.05 to 1.00
+PASS  Record, what a calibration knows, the headline: 3 numbers (16, 8, 4); 8 rows lose 0.513 (hermes1, 0), 0.886 (hermes1, 1 day), 0.980 (hermes1, 1 year), 0.003 (hermes2, 0), 0.011 (hermes2, 1 day), 0.139 (hermes2, 1 year), 0.000 (pcmlike, 0), 0.001 (pcmlike, 1 day), 0.055 (pcmlike, 1 year)
+PASS  Record, what a calibration knows, the table: 0 numbers
+PASS  Record, the first number: 0 numbers
+PASS  Record, what the fit does: 1 numbers (16); section H and the table
+PASS  Record, many reads averaged: 0 numbers; section I
+PASS  Record, fitted to one other read: 3 numbers (16, 0.346, 0.371)
+PASS  Record, 4 rows, fitted or not: 2 numbers (4, 0.95)
+PASS  Record, 4 rows, whole arrays: 3 numbers (128, 2, 8); between half and all: 1 array in all these cases
+PASS  Record, a common factor, the headline: 2 numbers (16, 64)
+PASS  Record, without a factor: 3 numbers (0.020, 8, 0.889)
+PASS  Record, calibrated once, the table: 1 numbers (64)
+PASS  Record, hermes1 in that table: 4 numbers (16, 0.026, 8, 0.352)
+PASS  Record, 64 cells, noise kept: 9 numbers (64, 0.13, 0.91, 0.9, 0.006, 43, 16, 0.042, 0.552)
+PASS  Record, 64 cells at 30 K: 6 numbers (64, 0.6, 0.9, 0.033, 0.9, 0.075)
+PASS  Record, 256 cells, noise kept: 3 numbers (256, 0.0031, 0.9)
+PASS  Record, noise new: 11 numbers (64, 0.7, 1.8, 256, 0.3, 0.9, 0.9, 64, 0.052, 256, 0.018); elsewhere up to 0.118 and 0.061
+PASS  Record, no calibration of a line, the headline: 1 numbers (64)
+PASS  Record, 4 rows without calibrated lines: 4 numbers (4, 0.97, 0.984, 0.911)
+PASS  Record, 4 rows without calibrated lines, whole arrays: 9 numbers (2, 4, 7, 13, 128, 30, 4, 1, 115); after 30 days also 1 of pcmlike; between half and all 2 arrays in all
+PASS  Record, 4 rows, before the check: 1 numbers (33); 93.5 % of the wrong ones
+PASS  Record, 8 rows without calibrated lines: 5 numbers (8, 30, 64, 0.972, 0.943); hermes2 0.923 after 30 days and 0.803 after one year
+PASS  Record, lines calibrated later: 2 numbers (0.998, 0.859); section H
+PASS  Record, 8 rows, warmer: 6 numbers (8, 0.972, 0.941, 0.796, 0.694, 4)
+PASS  Record, 16 rows without calibrated lines: 2 numbers (16, 0.983); at other times and on the others at most 0.413
+PASS  Record, 4 rows calibrated once: 7 numbers (4, 64, 1.000, 30, 0.959, 6, 128); without noise 128 of 128 arrays deliver every product in each of the nine cases
+PASS  Record, no wrong product passes: 2 numbers (256572611, 1.2e-8)
+PASS  Record, three references: 3 numbers (54, 44, 768)
+PASS  Record, what an old calibration costs: 0 numbers
+PASS  Record, the earlier results: 1 numbers (16)
+PASS  Record, what does not depend on it: 0 numbers; section H and G1
+PASS  Record, the size of the arrays: 7 numbers (4, 25, 64, 1, 4, 128, 13); 8 rows without a fit: 0.981 (hermes2, 1 day), 0.923 (hermes2, 30 days), 0.951 (pcmlike, 1 day); hermes1 fitted without noise after one year: 0 arrays fail, to the mean of many reads 1.5 (section I)
+PASS  Record, stages of 4 points: 4 numbers (4, 16, 173056, 86528); E29, system.csv: 60 cases with four references
+PASS  Record, rule 7 on 4 points: 2 numbers (6.3, 4); E27.2, staged.csv: 9340 of 148920, 9121 of them in one case (pcmlike, two-point, population, 1 year)
+PASS  Record, what is not among the cases: 2 numbers (4, 8)
+PASS  Record, R3 and R4: the line says PASS on every item, which every item above supports: 117 PASS, 0 FAIL before this one
+PASS  Record: no sentence and no number is left over: 0 numbers, 0 words left
+TOTAL  119 PASS, 0 FAIL

@@ -1,0 +1,143 @@
+[2026-12-30 01:10:12 JST] E25.2 pairs of events, run 20261229_2230
+[2026-12-30 01:18:49 JST] 63 cases with transforms of two events; their numbers and their zero sums equal the records: True
+[2026-12-30 01:18:54 JST] two_events_by_calibration
+[2026-12-30 01:18:54 JST]   cell_bits  digit_bits  rows  calibration  transforms  zero_sums  instances_with_zero_sums  share_times_q       lo        hi  closed_form_times_q  digit_law_times_q  over_digit_law  over_digit_law_lo  over_digit_law_hi  count_lo  count_hi
+[2026-12-30 01:18:54 JST]           1           1     4   population       90572         69                         3          5.852    0.000    17.311              153.620              6.387           0.916              0.000              1.002     0.713     1.159
+[2026-12-30 01:18:54 JST]           1           1     4     per line        1005          0                         0          0.000    0.000     0.000              153.620              0.000                                                                          
+[2026-12-30 01:18:54 JST]           1           2     4   population      219047       2689                       130         94.291   64.367   130.608              153.620             96.454           0.978              0.942              1.009     0.941     1.015
+[2026-12-30 01:18:54 JST]           1           2     4     per line      312922       6251                        71        153.437   76.567   249.222              153.620            151.517           1.013              0.996              1.037     0.988     1.038
+[2026-12-30 01:18:54 JST]           1           4     4   population          11          1                         1        698.273    0.000  2363.385              153.620            596.491                                                                          
+[2026-12-30 01:18:54 JST]           1           4     4     per line      127193       6825                       284        412.152  347.595   483.411              153.620            411.495           1.002              0.979              1.024     0.979     1.025
+[2026-12-30 01:18:54 JST]           1           8     4     per line          82          6                         6        562.024  176.575  1043.099              182.881            547.975           1.026              0.373              1.665     0.383     2.137
+[2026-12-30 01:18:54 JST]           2           1     4   population       86543        626                        41         55.560   10.821   132.963              153.620             58.521           0.949              0.833              0.987     0.877     1.026
+[2026-12-30 01:18:54 JST]           2           1     4     per line      181934        252                        16         10.639    2.030    22.429              153.620             11.396           0.934              0.866              1.148     0.822     1.056
+[2026-12-30 01:18:54 JST]           2           2     4   population         490         21                         7        329.186   88.028   498.864              295.423            369.874           0.890              0.494              1.192     0.555     1.345
+[2026-12-30 01:18:54 JST]           2           2     4     per line      261394       8678                       295        255.001  205.037   314.134              295.423            256.579           0.994              0.976              1.012     0.973     1.015
+[2026-12-30 01:18:54 JST]           2           4     4     per line        1199         82                        45        525.306  392.137   679.245              295.423            524.589           1.001              0.813              1.207     0.802     1.233
+[2026-12-30 01:18:54 JST]           2           8     4     per line           2          0                         0          0.000    0.000     0.000              349.136           1531.058                                                                          
+[2026-12-30 01:18:54 JST]           3           1     4   population         964          7                         2         55.775    0.000   169.306              153.620             55.429           1.006              0.000              1.620     0.405     2.065
+[2026-12-30 01:18:54 JST]           3           1     4     per line       94392        813                        35         66.157    7.096   191.139              153.620             66.500           0.995              0.864              1.080     0.928     1.065
+[2026-12-30 01:18:54 JST]           3           2     4     per line       12519        404                        66        247.873  162.394   348.993              166.978            243.643           1.017              0.945              1.105     0.922     1.120
+[2026-12-30 01:18:54 JST]           3           4     4     per line           7          2                         2       2194.571    0.000  5120.667              202.132            372.234                                                                          
+[2026-12-30 01:18:54 JST]           4           1     4     per line        5422         20                         7         28.333    4.519    91.737              153.620             28.333           1.000              0.502              1.256     0.611     1.543
+[2026-12-30 01:18:54 JST]           4           2     4     per line          33          2                         1        465.515    0.000  1059.448              295.423            360.770                                                                          
+[2026-12-30 01:18:54 JST]           1           1     8   population      173767       1458                       153         64.448   42.776    92.985              153.620             64.094           1.006              0.950              1.069     0.955     1.058
+[2026-12-30 01:18:54 JST]           1           1     8     per line       55085         72                        10         10.040    2.807    19.180              153.620             10.648           0.943              0.786              1.565     0.738     1.187
+[2026-12-30 01:18:54 JST]           1           2     8   population        9655        214                        58        170.247  128.990   217.246              153.620            174.995           0.973              0.865              1.086     0.848     1.111
+[2026-12-30 01:18:54 JST]           1           2     8     per line      276754       7120                       268        197.608  177.077   219.599              153.620            198.276           0.997              0.976              1.019     0.974     1.020
+[2026-12-30 01:18:54 JST]           1           4     8     per line           3          0                         0          0.000    0.000     0.000              153.620            313.222                                                                          
+[2026-12-30 01:18:54 JST]           2           1     8   population         385          8                         3        159.605    0.000   318.392              153.620            253.655           0.629              0.000              0.963     0.273     1.227
+[2026-12-30 01:18:54 JST]           2           1     8     per line      111777       1424                       207         97.853   78.033   124.919              153.620             97.770           1.001              0.950              1.051     0.950     1.054
+[2026-12-30 01:18:54 JST]           2           2     8     per line           5          0                         0          0.000    0.000     0.000              295.423            385.173                                                                          
+[2026-12-30 01:18:54 JST] pairs
+[2026-12-30 01:18:54 JST]   cell_bits  digit_bits  rows  calibration                   pair   pairs   share  opposite_by_one_level  cancelling  share_of_the_zero_sums
+[2026-12-30 01:18:54 JST]           1           1     4   population               one line   88469  0.9768                      0           0                  0.0000
+[2026-12-30 01:18:54 JST]           1           1     4   population    one digit and slice      60  0.0007                     60          60                  0.8696
+[2026-12-30 01:18:54 JST]           1           1     4   population  one digit, two slices    1250  0.0138                    757           0                  0.0000
+[2026-12-30 01:18:54 JST]           1           1     4   population                neither     793  0.0088                    249           9                  0.1304
+[2026-12-30 01:18:54 JST]           1           1     4     per line               one line    1005  1.0000                    504           0                        
+[2026-12-30 01:18:54 JST]           1           1     4     per line    one digit and slice       0  0.0000                      0           0                        
+[2026-12-30 01:18:54 JST]           1           1     4     per line  one digit, two slices       0  0.0000                      0           0                        
+[2026-12-30 01:18:54 JST]           1           1     4     per line                neither       0  0.0000                      0           0                        
+[2026-12-30 01:18:54 JST]           1           2     4   population               one line  112643  0.5142                    191           0                  0.0000
+[2026-12-30 01:18:54 JST]           1           2     4   population    one digit and slice    4556  0.0208                   2079        2079                  0.7731
+[2026-12-30 01:18:54 JST]           1           2     4   population  one digit, two slices   50090  0.2287                  22544           1                  0.0004
+[2026-12-30 01:18:54 JST]           1           2     4   population                neither   51758  0.2363                  23595         609                  0.2265
+[2026-12-30 01:18:54 JST]           1           2     4     per line               one line  188019  0.6008                  96015           0                  0.0000
+[2026-12-30 01:18:54 JST]           1           2     4     per line    one digit and slice    9686  0.0310                   5873        5873                  0.9395
+[2026-12-30 01:18:54 JST]           1           2     4     per line  one digit, two slices   56200  0.1796                  26492           0                  0.0000
+[2026-12-30 01:18:54 JST]           1           2     4     per line                neither   59017  0.1886                  29424         378                  0.0605
+[2026-12-30 01:18:54 JST]           1           4     4   population               one line       4  0.3636                      0           0                  0.0000
+[2026-12-30 01:18:54 JST]           1           4     4   population    one digit and slice       1  0.0909                      1           1                  1.0000
+[2026-12-30 01:18:54 JST]           1           4     4   population  one digit, two slices       4  0.3636                      1           0                  0.0000
+[2026-12-30 01:18:54 JST]           1           4     4   population                neither       2  0.1818                      2           0                  0.0000
+[2026-12-30 01:18:54 JST]           1           4     4     per line               one line   30401  0.2390                  14645           0                  0.0000
+[2026-12-30 01:18:54 JST]           1           4     4     per line    one digit and slice   13634  0.1072                   6733        6748                  0.9887
+[2026-12-30 01:18:54 JST]           1           4     4     per line  one digit, two slices   48871  0.3842                  23554          77                  0.0113
+[2026-12-30 01:18:54 JST]           1           4     4     per line                neither   34287  0.2696                  16947           0                  0.0000
+[2026-12-30 01:18:54 JST]           1           8     4     per line               one line      16  0.1951                      7           0                  0.0000
+[2026-12-30 01:18:54 JST]           1           8     4     per line    one digit and slice      17  0.2073                      6           6                  1.0000
+[2026-12-30 01:18:54 JST]           1           8     4     per line  one digit, two slices      35  0.4268                     11           0                  0.0000
+[2026-12-30 01:18:54 JST]           1           8     4     per line                neither      14  0.1707                      6           0                  0.0000
+[2026-12-30 01:18:54 JST]           2           1     4   population               one line   76039  0.8786                     66           0                  0.0000
+[2026-12-30 01:18:54 JST]           2           1     4   population    one digit and slice     750  0.0087                    563         563                  0.8994
+[2026-12-30 01:18:54 JST]           2           1     4   population  one digit, two slices    3897  0.0450                   2159           0                  0.0000
+[2026-12-30 01:18:54 JST]           2           1     4   population                neither    5857  0.0677                   2610          63                  0.1006
+[2026-12-30 01:18:54 JST]           2           1     4     per line               one line  164949  0.9066                  84045           0                  0.0000
+[2026-12-30 01:18:54 JST]           2           1     4     per line    one digit and slice    1629  0.0090                    208         208                  0.8254
+[2026-12-30 01:18:54 JST]           2           1     4     per line  one digit, two slices    2350  0.0129                   2107           0                  0.0000
+[2026-12-30 01:18:54 JST]           2           1     4     per line                neither   13006  0.0715                   6534          44                  0.1746
+[2026-12-30 01:18:54 JST]           2           2     4   population               one line     143  0.2918                      3           0                  0.0000
+[2026-12-30 01:18:54 JST]           2           2     4   population    one digit and slice      17  0.0347                     11          11                  0.5238
+[2026-12-30 01:18:54 JST]           2           2     4   population  one digit, two slices     154  0.3143                    112           0                  0.0000
+[2026-12-30 01:18:54 JST]           2           2     4   population                neither     176  0.3592                    117          10                  0.4762
+[2026-12-30 01:18:54 JST]           2           2     4     per line               one line  110354  0.4222                  55981           0                  0.0000
+[2026-12-30 01:18:54 JST]           2           2     4     per line    one digit and slice   16234  0.0621                   6924        6924                  0.7979
+[2026-12-30 01:18:54 JST]           2           2     4     per line  one digit, two slices   58929  0.2254                  26623           0                  0.0000
+[2026-12-30 01:18:54 JST]           2           2     4     per line                neither   75877  0.2903                  38111        1754                  0.2021
+[2026-12-30 01:18:54 JST]           2           4     4     per line               one line     264  0.2202                    113           0                  0.0000
+[2026-12-30 01:18:54 JST]           2           4     4     per line    one digit and slice     170  0.1418                     75          75                  0.9146
+[2026-12-30 01:18:54 JST]           2           4     4     per line  one digit, two slices     422  0.3520                    210           0                  0.0000
+[2026-12-30 01:18:54 JST]           2           4     4     per line                neither     343  0.2861                    171           7                  0.0854
+[2026-12-30 01:18:54 JST]           2           8     4     per line               one line       1  0.5000                      0           0                        
+[2026-12-30 01:18:54 JST]           2           8     4     per line    one digit and slice       0  0.0000                      0           0                        
+[2026-12-30 01:18:54 JST]           2           8     4     per line  one digit, two slices       0  0.0000                      0           0                        
+[2026-12-30 01:18:54 JST]           2           8     4     per line                neither       1  0.5000                      0           0                        
+[2026-12-30 01:18:54 JST]           3           1     4   population               one line     611  0.6338                      0           0                  0.0000
+[2026-12-30 01:18:54 JST]           3           1     4   population    one digit and slice       1  0.0010                      1           1                  0.1429
+[2026-12-30 01:18:54 JST]           3           1     4   population  one digit, two slices      69  0.0716                     12           0                  0.0000
+[2026-12-30 01:18:54 JST]           3           1     4   population                neither     283  0.2936                    140           6                  0.8571
+[2026-12-30 01:18:54 JST]           3           1     4     per line               one line   86784  0.9194                  44088           0                  0.0000
+[2026-12-30 01:18:54 JST]           3           1     4     per line    one digit and slice     998  0.0106                    737         737                  0.9065
+[2026-12-30 01:18:54 JST]           3           1     4     per line  one digit, two slices     979  0.0104                    300           0                  0.0000
+[2026-12-30 01:18:54 JST]           3           1     4     per line                neither    5631  0.0597                   2813          76                  0.0935
+[2026-12-30 01:18:54 JST]           3           2     4     per line               one line    4063  0.3245                   2074           0                  0.0000
+[2026-12-30 01:18:54 JST]           3           2     4     per line    one digit and slice     793  0.0633                    355         355                  0.8787
+[2026-12-30 01:18:54 JST]           3           2     4     per line  one digit, two slices    3370  0.2692                   1680           0                  0.0000
+[2026-12-30 01:18:54 JST]           3           2     4     per line                neither    4293  0.3429                   2162          49                  0.1213
+[2026-12-30 01:18:54 JST]           3           4     4     per line               one line       1  0.1429                      0           0                  0.0000
+[2026-12-30 01:18:54 JST]           3           4     4     per line    one digit and slice       3  0.4286                      2           2                  1.0000
+[2026-12-30 01:18:54 JST]           3           4     4     per line  one digit, two slices       2  0.2857                      0           0                  0.0000
+[2026-12-30 01:18:54 JST]           3           4     4     per line                neither       1  0.1429                      0           0                  0.0000
+[2026-12-30 01:18:54 JST]           4           1     4     per line               one line    4750  0.8761                   2395           0                  0.0000
+[2026-12-30 01:18:54 JST]           4           1     4     per line    one digit and slice     201  0.0371                     20          20                  1.0000
+[2026-12-30 01:18:54 JST]           4           1     4     per line  one digit, two slices     142  0.0262                     84           0                  0.0000
+[2026-12-30 01:18:54 JST]           4           1     4     per line                neither     329  0.0607                    160           0                  0.0000
+[2026-12-30 01:18:54 JST]           4           2     4     per line               one line      12  0.3636                      4           0                  0.0000
+[2026-12-30 01:18:54 JST]           4           2     4     per line    one digit and slice       3  0.0909                      2           2                  1.0000
+[2026-12-30 01:18:54 JST]           4           2     4     per line  one digit, two slices       6  0.1818                      4           0                  0.0000
+[2026-12-30 01:18:54 JST]           4           2     4     per line                neither      12  0.3636                      3           0                  0.0000
+[2026-12-30 01:18:54 JST]           1           1     8   population               one line  117874  0.6783                     33           0                  0.0000
+[2026-12-30 01:18:54 JST]           1           1     8   population    one digit and slice    1701  0.0098                    729         729                  0.5000
+[2026-12-30 01:18:54 JST]           1           1     8   population  one digit, two slices   11818  0.0680                   5665           0                  0.0000
+[2026-12-30 01:18:54 JST]           1           1     8   population                neither   42374  0.2439                  21063         729                  0.5000
+[2026-12-30 01:18:54 JST]           1           1     8     per line               one line   51278  0.9309                  26374           0                  0.0000
+[2026-12-30 01:18:54 JST]           1           1     8     per line    one digit and slice       0  0.0000                      0           0                  0.0000
+[2026-12-30 01:18:54 JST]           1           1     8     per line  one digit, two slices     159  0.0029                     98           0                  0.0000
+[2026-12-30 01:18:54 JST]           1           1     8     per line                neither    3648  0.0662                   1826          72                  1.0000
+[2026-12-30 01:18:54 JST]           1           2     8   population               one line    1783  0.1847                      0           0                  0.0000
+[2026-12-30 01:18:54 JST]           1           2     8   population    one digit and slice     251  0.0260                    109         109                  0.5093
+[2026-12-30 01:18:54 JST]           1           2     8   population  one digit, two slices    2672  0.2767                   1463           0                  0.0000
+[2026-12-30 01:18:54 JST]           1           2     8   population                neither    4949  0.5126                   2475         105                  0.4907
+[2026-12-30 01:18:54 JST]           1           2     8     per line               one line   60526  0.2187                  30803           0                  0.0000
+[2026-12-30 01:18:54 JST]           1           2     8     per line    one digit and slice    7175  0.0259                   3724        3724                  0.5230
+[2026-12-30 01:18:54 JST]           1           2     8     per line  one digit, two slices   61915  0.2237                  29473           0                  0.0000
+[2026-12-30 01:18:54 JST]           1           2     8     per line                neither  147138  0.5317                  73741        3396                  0.4770
+[2026-12-30 01:18:54 JST]           1           4     8     per line               one line       1  0.3333                      0           0                        
+[2026-12-30 01:18:54 JST]           1           4     8     per line    one digit and slice       0  0.0000                      0           0                        
+[2026-12-30 01:18:54 JST]           1           4     8     per line  one digit, two slices       0  0.0000                      0           0                        
+[2026-12-30 01:18:54 JST]           1           4     8     per line                neither       2  0.6667                      0           0                        
+[2026-12-30 01:18:54 JST]           2           1     8   population               one line      76  0.1974                      0           0                  0.0000
+[2026-12-30 01:18:54 JST]           2           1     8   population    one digit and slice       8  0.0208                      7           7                  0.8750
+[2026-12-30 01:18:54 JST]           2           1     8   population  one digit, two slices      47  0.1221                     15           0                  0.0000
+[2026-12-30 01:18:54 JST]           2           1     8   population                neither     254  0.6597                    121           1                  0.1250
+[2026-12-30 01:18:54 JST]           2           1     8     per line               one line   51608  0.4617                  26486           0                  0.0000
+[2026-12-30 01:18:54 JST]           2           1     8     per line    one digit and slice    1530  0.0137                    415         415                  0.2914
+[2026-12-30 01:18:54 JST]           2           1     8     per line  one digit, two slices    5629  0.0504                   2718           0                  0.0000
+[2026-12-30 01:18:54 JST]           2           1     8     per line                neither   53010  0.4742                  26522        1009                  0.7086
+[2026-12-30 01:18:54 JST]           2           2     8     per line               one line       1  0.2000                      0           0                        
+[2026-12-30 01:18:54 JST]           2           2     8     per line    one digit and slice       0  0.0000                      0           0                        
+[2026-12-30 01:18:54 JST]           2           2     8     per line  one digit, two slices       1  0.2000                      1           0                        
+[2026-12-30 01:18:54 JST]           2           2     8     per line                neither       3  0.6000                      0           0                        
+[2026-12-30 01:18:54 JST] R0_same_transforms_with_two_events: PASS
+[2026-12-30 01:18:54 JST] done

@@ -1,0 +1,109 @@
+cell_bits,digit_bits,rows,calibration,pair,pairs,share,opposite_by_one_level,cancelling,share_of_the_zero_sums
+1,1,4,population,one line,88469,0.9768,0,0,0.0000
+1,1,4,population,one digit and slice,60,0.0007,60,60,0.8696
+1,1,4,population,"one digit, two slices",1250,0.0138,757,0,0.0000
+1,1,4,population,neither,793,0.0088,249,9,0.1304
+1,1,4,per line,one line,1005,1.0000,504,0,
+1,1,4,per line,one digit and slice,0,0.0000,0,0,
+1,1,4,per line,"one digit, two slices",0,0.0000,0,0,
+1,1,4,per line,neither,0,0.0000,0,0,
+1,2,4,population,one line,112643,0.5142,191,0,0.0000
+1,2,4,population,one digit and slice,4556,0.0208,2079,2079,0.7731
+1,2,4,population,"one digit, two slices",50090,0.2287,22544,1,0.0004
+1,2,4,population,neither,51758,0.2363,23595,609,0.2265
+1,2,4,per line,one line,188019,0.6008,96015,0,0.0000
+1,2,4,per line,one digit and slice,9686,0.0310,5873,5873,0.9395
+1,2,4,per line,"one digit, two slices",56200,0.1796,26492,0,0.0000
+1,2,4,per line,neither,59017,0.1886,29424,378,0.0605
+1,4,4,population,one line,4,0.3636,0,0,0.0000
+1,4,4,population,one digit and slice,1,0.0909,1,1,1.0000
+1,4,4,population,"one digit, two slices",4,0.3636,1,0,0.0000
+1,4,4,population,neither,2,0.1818,2,0,0.0000
+1,4,4,per line,one line,30401,0.2390,14645,0,0.0000
+1,4,4,per line,one digit and slice,13634,0.1072,6733,6748,0.9887
+1,4,4,per line,"one digit, two slices",48871,0.3842,23554,77,0.0113
+1,4,4,per line,neither,34287,0.2696,16947,0,0.0000
+1,8,4,per line,one line,16,0.1951,7,0,0.0000
+1,8,4,per line,one digit and slice,17,0.2073,6,6,1.0000
+1,8,4,per line,"one digit, two slices",35,0.4268,11,0,0.0000
+1,8,4,per line,neither,14,0.1707,6,0,0.0000
+2,1,4,population,one line,76039,0.8786,66,0,0.0000
+2,1,4,population,one digit and slice,750,0.0087,563,563,0.8994
+2,1,4,population,"one digit, two slices",3897,0.0450,2159,0,0.0000
+2,1,4,population,neither,5857,0.0677,2610,63,0.1006
+2,1,4,per line,one line,164949,0.9066,84045,0,0.0000
+2,1,4,per line,one digit and slice,1629,0.0090,208,208,0.8254
+2,1,4,per line,"one digit, two slices",2350,0.0129,2107,0,0.0000
+2,1,4,per line,neither,13006,0.0715,6534,44,0.1746
+2,2,4,population,one line,143,0.2918,3,0,0.0000
+2,2,4,population,one digit and slice,17,0.0347,11,11,0.5238
+2,2,4,population,"one digit, two slices",154,0.3143,112,0,0.0000
+2,2,4,population,neither,176,0.3592,117,10,0.4762
+2,2,4,per line,one line,110354,0.4222,55981,0,0.0000
+2,2,4,per line,one digit and slice,16234,0.0621,6924,6924,0.7979
+2,2,4,per line,"one digit, two slices",58929,0.2254,26623,0,0.0000
+2,2,4,per line,neither,75877,0.2903,38111,1754,0.2021
+2,4,4,per line,one line,264,0.2202,113,0,0.0000
+2,4,4,per line,one digit and slice,170,0.1418,75,75,0.9146
+2,4,4,per line,"one digit, two slices",422,0.3520,210,0,0.0000
+2,4,4,per line,neither,343,0.2861,171,7,0.0854
+2,8,4,per line,one line,1,0.5000,0,0,
+2,8,4,per line,one digit and slice,0,0.0000,0,0,
+2,8,4,per line,"one digit, two slices",0,0.0000,0,0,
+2,8,4,per line,neither,1,0.5000,0,0,
+3,1,4,population,one line,611,0.6338,0,0,0.0000
+3,1,4,population,one digit and slice,1,0.0010,1,1,0.1429
+3,1,4,population,"one digit, two slices",69,0.0716,12,0,0.0000
+3,1,4,population,neither,283,0.2936,140,6,0.8571
+3,1,4,per line,one line,86784,0.9194,44088,0,0.0000
+3,1,4,per line,one digit and slice,998,0.0106,737,737,0.9065
+3,1,4,per line,"one digit, two slices",979,0.0104,300,0,0.0000
+3,1,4,per line,neither,5631,0.0597,2813,76,0.0935
+3,2,4,per line,one line,4063,0.3245,2074,0,0.0000
+3,2,4,per line,one digit and slice,793,0.0633,355,355,0.8787
+3,2,4,per line,"one digit, two slices",3370,0.2692,1680,0,0.0000
+3,2,4,per line,neither,4293,0.3429,2162,49,0.1213
+3,4,4,per line,one line,1,0.1429,0,0,0.0000
+3,4,4,per line,one digit and slice,3,0.4286,2,2,1.0000
+3,4,4,per line,"one digit, two slices",2,0.2857,0,0,0.0000
+3,4,4,per line,neither,1,0.1429,0,0,0.0000
+4,1,4,per line,one line,4750,0.8761,2395,0,0.0000
+4,1,4,per line,one digit and slice,201,0.0371,20,20,1.0000
+4,1,4,per line,"one digit, two slices",142,0.0262,84,0,0.0000
+4,1,4,per line,neither,329,0.0607,160,0,0.0000
+4,2,4,per line,one line,12,0.3636,4,0,0.0000
+4,2,4,per line,one digit and slice,3,0.0909,2,2,1.0000
+4,2,4,per line,"one digit, two slices",6,0.1818,4,0,0.0000
+4,2,4,per line,neither,12,0.3636,3,0,0.0000
+1,1,8,population,one line,117874,0.6783,33,0,0.0000
+1,1,8,population,one digit and slice,1701,0.0098,729,729,0.5000
+1,1,8,population,"one digit, two slices",11818,0.0680,5665,0,0.0000
+1,1,8,population,neither,42374,0.2439,21063,729,0.5000
+1,1,8,per line,one line,51278,0.9309,26374,0,0.0000
+1,1,8,per line,one digit and slice,0,0.0000,0,0,0.0000
+1,1,8,per line,"one digit, two slices",159,0.0029,98,0,0.0000
+1,1,8,per line,neither,3648,0.0662,1826,72,1.0000
+1,2,8,population,one line,1783,0.1847,0,0,0.0000
+1,2,8,population,one digit and slice,251,0.0260,109,109,0.5093
+1,2,8,population,"one digit, two slices",2672,0.2767,1463,0,0.0000
+1,2,8,population,neither,4949,0.5126,2475,105,0.4907
+1,2,8,per line,one line,60526,0.2187,30803,0,0.0000
+1,2,8,per line,one digit and slice,7175,0.0259,3724,3724,0.5230
+1,2,8,per line,"one digit, two slices",61915,0.2237,29473,0,0.0000
+1,2,8,per line,neither,147138,0.5317,73741,3396,0.4770
+1,4,8,per line,one line,1,0.3333,0,0,
+1,4,8,per line,one digit and slice,0,0.0000,0,0,
+1,4,8,per line,"one digit, two slices",0,0.0000,0,0,
+1,4,8,per line,neither,2,0.6667,0,0,
+2,1,8,population,one line,76,0.1974,0,0,0.0000
+2,1,8,population,one digit and slice,8,0.0208,7,7,0.8750
+2,1,8,population,"one digit, two slices",47,0.1221,15,0,0.0000
+2,1,8,population,neither,254,0.6597,121,1,0.1250
+2,1,8,per line,one line,51608,0.4617,26486,0,0.0000
+2,1,8,per line,one digit and slice,1530,0.0137,415,415,0.2914
+2,1,8,per line,"one digit, two slices",5629,0.0504,2718,0,0.0000
+2,1,8,per line,neither,53010,0.4742,26522,1009,0.7086
+2,2,8,per line,one line,1,0.2000,0,0,
+2,2,8,per line,one digit and slice,0,0.0000,0,0,
+2,2,8,per line,"one digit, two slices",1,0.2000,1,0,
+2,2,8,per line,neither,3,0.6000,0,0,

@@ -1,0 +1,111 @@
+Independent check of E25.2, run 20261229_2230
+A. the run and its files
+PASS  config.json: numbers of the protocol: 19 values, 0 differ
+PASS  config.json: SHA-256 of the code against the repository: 23 values, 0 differ
+PASS  config_pairs.json: SHA-256 of the code against the repository: 24 values, 0 differ
+PASS  log: names the run and ends with 'done': 'E25.2 run 20261229_2230', 'done'
+PASS  log of the pairs: names the run and ends with 'done': 'E25.2 pairs of events, run 20261229_2230', 'done'
+PASS  log: its tables equal the csv files: geometries, cases, zero_sums, 1108 lines, 0 differ
+PASS  log of the pairs: its tables equal the csv files: two_events_by_calibration, pairs, 137 lines, 0 differ
+B. the records: instances built again from their seeds
+PASS  the records hold the 192 cases with every instance and time: 192 cases, 0 other keys
+PASS  one instance of every case at every time (n, zeros, right, K, several, outside, wrong, silent): 192 instances in 32 geometries and sizes, 1966080 transforms, 149779609 events, 59520 values, 0 differ
+PASS  R0: cells and digits of one bit against the records of E25.1 (numbers of events, zero sums, right and wrong outputs, misses, both laws): 12 cases, 752640 values, 0 of the counts differ, largest difference of a law 2e-13 transforms
+PASS  the records agree with each other in every case: 8 relations (n adds up to the inputs; K from n where no transform has more than 16 events; without events every sum is 0 and every output right; a zero sum is a right output or a miss of s_0; right and wrong outputs make the inputs; a value outside the alphabet needs more than one level; laws where the instance has an event and at most 50 per transform on average; no law elsewhere)
+PASS  records of the pairs: every case with two events in a transform, its transforms and zero sums as in the records: 63 cases, 2023162 transforms, 37044 zero sums
+C. the alphabets, the closed form and the law of the digits
+PASS  the sixteen alphabets and the closed form at K = 2 against E7: cells-digits, values, closed form times q: 1-1 50 153.6, 1-2 50 153.6, 1-4 50 153.6, 1-8 42 182.9, 2-1 50 153.6, 2-2 26 295.4, 2-4 26 295.4, 2-8 22 349.1, 3-1 50 153.6, 3-2 46 167.0, 3-4 38 202.1, 3-8 20 384.1, 4-1 50 153.6, 4-2 26 295.4, 4-4 14 548.6, 4-8 12 640.1
+PASS  at K = 2 the closed form is one over the number of values
+PASS  the closed form in all records: the counted K times mine, K = 1 to 16, and 1/q beyond: largest difference 9e-15 transforms
+PASS  law of the digits with every pattern, by K, at a sample of instances and times of every geometry and size that has it: 206 instances and times, 3502 values, largest difference 4e-12 transforms; cells-digits-rows, places, zero sums of the law and counted: 1-1-4 13 1.2 0, 1-1-8 12 9.8 7, 1-2-4 12 22.4 14, 1-2-8 12 76.7 83, 1-4-4 12 69.5 66, 2-1-4 12 50.0 41, 2-1-8 12 16.7 17, 2-2-4 12 19.6 21, 2-2-8 12 3.2 4, 2-4-4 12 3.5 4, 3-1-4 12 2.5 1, 3-1-8 13 3.5 4, 3-2-4 12 4.2 7, 3-4-4 12 3.2 6, 4-1-4 12 3.2 4, 4-2-4 12 3.2 4, 4-4-4 12 3.2 3
+PASS  law of the digits with drawn patterns: the run against 8 draws of 65536 patterns a digit of my own: digits of 8 bits on 4 rows and of 4 bits on 8, 10 instances and times, 23 values; distance in units of my spread: root mean square 0.99 (expected 1.18), largest 2.3 (2-bit cells, 8-bit digits, hermes2, 4 rows, per line, K = 2 to 8); zero sums mine 2.951, run 2.953
+PASS  transforms with a number of events that the drawn patterns do not give: few, and only where patterns are drawn: 5 (2-bit cells, 8-bit digits, hermes2, 4 rows, population: 1; 2-bit cells, 8-bit digits, hermes2, 4 rows, per line: 1; 4-bit cells, 8-bit digits, hermes2, 4 rows, population: 1; 4-bit cells, 8-bit digits, pcmlike, 4 rows, population: 2); the law of the digits has no zero sums for them
+D. the tables from the records
+PASS  geometries: counts, shares and laws: 32 rows, 17 columns (cell_bits, digit_bits, rows, converter_bits, values, closed_form_at_2_times_q, instances_and_times, without_events, up_to_50_events, more, median_events, over_one_level, outside_the_alphabet, outside_where_few, wrong_outputs, misses_of_s0, misses_times_q), 544 cells, 0 differ
+PASS  geometries: intervals: 32 rows, 2 columns (lo, hi), 64 cells, 0 differ
+PASS  geometries: every column is recounted: 19 columns
+PASS  cases: counts, shares and laws: 960 rows, 15 columns (cell_bits, digit_bits, device, rows, calibration, time, mean_K, wrong_outputs, misses_of_s0, misses_times_q, transforms_with_two_events, zero_sums_at_two, instances_with_law, zero_sums, digit_law), 14400 cells, 0 differ
+PASS  cases: every column is recounted: 15 columns
+PASS  zero_sums: counts, shares and laws: 113 rows, 13 columns (cell_bits, digit_bits, rows, K, transforms, zero_sums, instances_with_zero_sums, share_times_q, closed_form_times_q, digit_law_times_q, law_digit, over_closed_form, over_digit_law), 1469 cells, 0 differ
+PASS  zero_sums: intervals: 113 rows, 8 columns (lo, hi, over_closed_form_lo, over_closed_form_hi, over_digit_law_lo, over_digit_law_hi, count_lo, count_hi), 904 cells, 0 differ
+PASS  zero_sums: every column is recounted: 21 columns
+PASS  two_events_by_calibration: counts, shares and laws: 27 rows, 11 columns (cell_bits, digit_bits, rows, calibration, transforms, zero_sums, instances_with_zero_sums, share_times_q, closed_form_times_q, digit_law_times_q, over_digit_law), 297 cells, 0 differ
+PASS  two_events_by_calibration: intervals: 27 rows, 6 columns (lo, hi, over_digit_law_lo, over_digit_law_hi, count_lo, count_hi), 162 cells, 0 differ
+PASS  two_events_by_calibration: every column is recounted: 17 columns
+PASS  pairs: counts, shares and laws: 108 rows, 10 columns (cell_bits, digit_bits, rows, calibration, pair, pairs, share, opposite_by_one_level, cancelling, share_of_the_zero_sums), 1080 cells, 0 differ
+PASS  pairs: every column is recounted: 10 columns
+PASS  no value below zero in the tables: 0 values; 2 cells show a zero with a minus sign, the rounded sum of a law that is zero up to its rounding error, and count as zero: zero_sums, 2 8 4 3, law_digit; zero_sums, 4 8 4 4-8, law_digit
+E. the gates
+PASS  R0: numbers of events, zero sums, misses and the law of the digits of E25.1: 12 cases, largest difference of the law 2e-13
+PASS  G1: no zero sum with one event: 0 in 2296556 transforms with K = 1
+PASS  G2: zero sums within 10 % of the law of the digits on 4 and on 8 rows: 4 rows 0.9976, 8 rows 1.0002
+PASS  config.json: the gates: 7 values, 0 differ
+PASS  config_pairs.json: the same transforms with two events: 1 values, 0 differ
+PASS  logs: the gates: 4 values, 0 differ
+F. why digits of several bits raise the share of zero sums at two events
+PASS  the pairs of events by kind, those of one level in opposite directions and those that cancel, against the records: cells of 1 bit, digits of 4, 4 rows: all 389 instances with two events, 127204 transforms, 6826 zero sums; the other cases: 395 instances, 458876 transforms; 0 instances differ
+PASS  two events in one line never cancel, whatever their directions: their digits differ: 0 of 1151675 pairs, 383827 of them of one level in opposite directions
+PASS  two events in one digit and slice cancel when their levels are opposite; nearly all have one level: 28649 of 59418 pairs cancel, 28634 with one level each
+      cells of 1 bit, 4 rows: which pairs cancel (share of the pairs, part that cancels, contribution to the share of zero sums in 1/q)
+      digits of 1: one line 97.7%, 0.0%, 0.0; one digit and slice 0.1%, 100.0%, 5.0; one digit, two slices 1.4%, 0.0%, 0.0; neither 0.9%, 1.1%, 0.8; together 5.8/q
+      digits of 2: one line 56.5%, 0.0%, 0.0; one digit and slice 2.7%, 55.8%, 114.8; one digit, two slices 20.0%, 0.0%, 0.0; neither 20.8%, 0.9%, 14.3; together 129.1/q
+      digits of 4: one line 23.9%, 0.0%, 0.0; one digit and slice 10.7%, 49.5%, 407.5; one digit, two slices 38.4%, 0.2%, 4.6; neither 27.0%, 0.0%, 0.0; together 412.2/q
+PASS  cells of 1 bit, 4 rows: from digits of 1 to digits of 4 bits fewer pairs lie in one line and more in one digit and slice: one line 97.7%, 56.5%, 23.9%; one digit and slice 0.07%, 2.68%, 10.72%
+PASS  digits of 4 bits: the share above the closed form comes from pairs in one digit and slice, half of which are opposite: 407.5/q of 412.2/q: 10.7% of the pairs, 49.5% of them cancel; the closed form lets any pair cancel with 1 in 50, 153.6/q
+PASS  digits of 2 bits: independent decisions with the same chances give less; the common values of the digit raise the share: at the instances and times with 267166 of the transforms with two events counted 158.9/q, law of the digits 159.0/q, independent decisions 67.1/q, closed form 153.6/q; pairs in one digit and slice 2.8%, for independent decisions 1.1%; in one digit 23.7% and 6.9%; in one line 53.2% and 59.0%
+PASS  digits of 4 bits: independent decisions with the same chances give less; the common values of the digit raise the share: at the instances and times with 95527 of the transforms with two events counted 354.2/q, law of the digits 352.4/q, independent decisions 150.2/q, closed form 153.6/q; pairs in one digit and slice 9.3%, for independent decisions 3.8%; in one digit 48.7% and 26.6%; in one line 24.5% and 20.6%
+G. the classes where the count lies outside the interval of chance
+      52 classes of one geometry and size with 100 or more zero sums of the law; outside the interval of the count: 1-1, 4 rows, K = 2 and more: 115 of 146.0, 0.788 (0.650 to 0.945); 1-2, 4 rows, K = 9-16: 199 of 235.7, 0.844 (0.731 to 0.970); 2-1, 4 rows, K = 9-16: 283 of 339.8, 0.833 (0.739 to 0.936); 2-1, 4 rows, K = 2 and more: 2744 of 2898.6, 0.947 (0.912 to 0.983); 5 % of 52 are 2.6
+      cells of 1, digits of 1, 4 rows, K = 2 and more: at 248 instances and times with 100% of the law whole inputs give 122.8 zero sums for the 145.9 of the law of the digits; the count over the law is then 0.936 (0.773 to 1.123) in place of 0.788
+      cells of 1, digits of 2, 4 rows, K = 9-16: at 368 instances and times with 66% of the law whole inputs give 151.7 zero sums for the 154.5 of the law of the digits; the count over the law is then 0.855 (0.740 to 0.982) in place of 0.844
+      cells of 2, digits of 1, 4 rows, K = 9-16: at 323 instances and times with 88% of the law whole inputs give 287.3 zero sums for the 299.1 of the law of the digits; the count over the law is then 0.863 (0.765 to 0.970) in place of 0.833
+      cells of 2, digits of 1, 4 rows, K = 2 and more: at 323 instances and times with 92% of the law whole inputs give 2626.2 zero sums for the 2656.2 of the law of the digits; the count over the law is then 0.957 (0.921 to 0.993) in place of 0.947
+PASS  cells and digits of one bit on 4 rows: the four highest bits of an input explain the count: count over the law with whole inputs 0.936 (0.773 to 1.123), law 122.9
+PASS  the other classes: whole inputs change the law by a few percent only, so the four highest bits are not the reason there: 1-2, K = 9-16: law 232.8, count over it 0.855 (0.740 to 0.982); 2-1, K = 9-16: law 327.9, count over it 0.863 (0.765 to 0.970); 2-1, K = 2 and more: law 2868.7, count over it 0.957 (0.921 to 0.993)
+PASS  every digit from an input of its own: the law of the digits holds, 2 events and more, and the other one does not: 10 instances and times (1-1 hermes1 2 1 year, 1-1 hermes1 61 1 year, 1-1 hermes1 85 1 year, 1-2 pcmlike 56 1 day, 1-2 pcmlike 56 30 days, 1-2 pcmlike 69 1 h, 2-1 hermes2 49 0, 2-1 hermes2 57 0, 2-1 pcmlike 23 30 days, 2-1 pcmlike 40 1 h), 2000000 new transforms each; zero sums and law 290/264 274/262 94973/94911 164721/164437 123434/122999 139487/139271 56660/56579 47431/47671 135239/134856 47632/47671; largest distance 1.6 standard deviations, from the other law up to 290
+PASS  whole inputs: the law with whole inputs holds, 2 events and more, and the other one does not: 10 instances and times (1-1 hermes1 2 1 year, 1-1 hermes1 61 1 year, 1-1 hermes1 85 1 year, 1-2 pcmlike 56 1 day, 1-2 pcmlike 56 30 days, 1-2 pcmlike 69 1 h, 2-1 hermes2 49 0, 2-1 hermes2 57 0, 2-1 pcmlike 23 30 days, 2-1 pcmlike 40 1 h), 2000000 new transforms each; zero sums and law 0/0 270/261 92619/92899 166491/166283 119187/119363 137895/138200 53210/53066 43351/43122 130890/130895 43054/43122; largest distance 1.1 standard deviations, from the other law up to 21
+PASS  every digit from an input of its own: the law of the digits holds, 9 to 16 events, and the other one does not: 10 instances and times (1-1 hermes1 2 1 year, 1-1 hermes1 61 1 year, 1-1 hermes1 85 1 year, 1-2 pcmlike 56 1 day, 1-2 pcmlike 56 30 days, 1-2 pcmlike 69 1 h, 2-1 hermes2 49 0, 2-1 hermes2 57 0, 2-1 pcmlike 23 30 days, 2-1 pcmlike 40 1 h), 2000000 new transforms each; zero sums and law 0/-0 210/203 297/253 17238/17177 42117/42052 56/54 24394/24459 19217/19270 95189/94576 19285/19270; largest distance 2.8 standard deviations, from the other law up to 13
+PASS  whole inputs: the law with whole inputs holds, 9 to 16 events, and the other one does not: 10 instances and times (1-1 hermes1 2 1 year, 1-1 hermes1 61 1 year, 1-1 hermes1 85 1 year, 1-2 pcmlike 56 1 day, 1-2 pcmlike 56 30 days, 1-2 pcmlike 69 1 h, 2-1 hermes2 49 0, 2-1 hermes2 57 0, 2-1 pcmlike 23 30 days, 2-1 pcmlike 40 1 h), 2000000 new transforms each; zero sums and law 0/-0 205/203 215/228 16836/16852 41383/41388 42/44 23558/23584 17708/17524 93998/93905 17413/17524; largest distance 1.4 standard deviations, from the other law up to 13
+H. the Record
+PASS  Record, the run: 10 numbers, mine 22, 30, 0, 29, 1, 10, 1, 18, 192, 251658240; logs of other experiments with lines in this time: E19.2, E26.3, E29.2
+PASS  Record, the law of the digits by geometry and size: 2 numbers, mine 6, 100; 19 geometries and sizes; count over the law without that one 0.947 to 1.059
+PASS  Record, all geometries: 10 numbers, mine 56197, 56334, 0.99756, 0.99044, 1.0048, 13893, 13890, 1.0002, 0.98447, 1.0163
+PASS  Record, no fitted quantity: words only; my law of section C, from the deviations of the cells and the chances of the input values alone, equals the records
+PASS  Record, the exception: 3 numbers, mine 0.78764, 0.18354, 0.93983
+PASS  Record, the classes outside the interval of chance: 2 numbers, mine 52, 100; 1-1, K = 2 and more 0.788 (0.650 to 0.945); 1-2, K = 9-16 0.844 (0.731 to 0.970); 2-1, K = 9-16 0.833 (0.739 to 0.936); 2-1, K = 2 and more 0.947 (0.912 to 0.983); 5 % of 52 are 2.6
+PASS  Record, the cause for cells and digits of one bit: words only; with whole inputs the count over the law is 0.936 (0.773 to 1.123)
+PASS  Record, two events, the heading: 1 numbers, mine 5000; 15 cases: 8 below, 2 above, 5 with the closed form inside
+PASS  Record, the head of the table: words only
+PASS  Record, table, cells of 1, digits of 1, 4 rows, population: 12 numbers, mine 90572, 5.8516, 0, 17.311, 153.62, 6.3875, 0.91611, 0, 1.0021, 97.678, 0.066246, 86.957
+PASS  Record, table, cells of 1, digits of 2, 4 rows, population: 12 numbers, mine 219047, 94.291, 64.367, 130.61, 153.62, 96.454, 0.97758, 0.94207, 1.0085, 51.424, 2.0799, 77.315
+PASS  Record, table, cells of 1, digits of 2, 4 rows, per line: 12 numbers, mine 312922, 153.44, 76.567, 249.22, 153.62, 151.52, 1.0127, 0.99582, 1.0372, 60.085, 3.0953, 93.953
+PASS  Record, table, cells of 1, digits of 4, 4 rows, per line: 12 numbers, mine 127193, 412.15, 347.6, 483.41, 153.62, 411.49, 1.0016, 0.97934, 1.0244, 23.901, 10.719, 98.872
+PASS  Record, table, cells of 2, digits of 1, 4 rows, population: 12 numbers, mine 86543, 55.56, 10.821, 132.96, 153.62, 58.521, 0.9494, 0.83294, 0.98726, 87.863, 0.86662, 89.936
+PASS  Record, table, cells of 2, digits of 1, 4 rows, per line: 12 numbers, mine 181934, 10.639, 2.0298, 22.429, 153.62, 11.396, 0.93355, 0.86605, 1.1481, 90.664, 0.89538, 82.54
+PASS  Record, table, cells of 2, digits of 2, 4 rows, per line: 12 numbers, mine 261394, 255, 205.04, 314.13, 295.42, 256.58, 0.99385, 0.97591, 1.0117, 42.217, 6.2105, 79.788
+PASS  Record, table, cells of 3, digits of 1, 4 rows, per line: 12 numbers, mine 94392, 66.157, 7.0964, 191.14, 153.62, 66.5, 0.99484, 0.86358, 1.0798, 91.94, 1.0573, 90.652
+PASS  Record, table, cells of 3, digits of 2, 4 rows, per line: 12 numbers, mine 12519, 247.87, 162.39, 348.99, 166.98, 243.64, 1.0174, 0.94458, 1.1045, 32.455, 6.3344, 87.871
+PASS  Record, table, cells of 4, digits of 1, 4 rows, per line: 12 numbers, mine 5422, 28.333, 4.5192, 91.737, 153.62, 28.333, 0.99998, 0.50209, 1.2563, 87.606, 3.7071, 100
+PASS  Record, table, cells of 1, digits of 1, 8 rows, population: 12 numbers, mine 173767, 64.448, 42.776, 92.985, 153.62, 64.094, 1.0055, 0.95015, 1.0686, 67.835, 0.9789, 50
+PASS  Record, table, cells of 1, digits of 1, 8 rows, per line: 12 numbers, mine 55085, 10.04, 2.8075, 19.18, 153.62, 10.648, 0.94289, 0.7861, 1.5652, 93.089, 0, 0
+PASS  Record, table, cells of 1, digits of 2, 8 rows, population: 12 numbers, mine 9655, 170.25, 128.99, 217.25, 153.62, 175, 0.97287, 0.86518, 1.0861, 18.467, 2.5997, 50.935
+PASS  Record, table, cells of 1, digits of 2, 8 rows, per line: 12 numbers, mine 276754, 197.61, 177.08, 219.6, 153.62, 198.28, 0.99663, 0.97582, 1.019, 21.87, 2.5926, 52.303
+PASS  Record, table, cells of 2, digits of 1, 8 rows, per line: 12 numbers, mine 111777, 97.853, 78.033, 124.92, 153.62, 97.77, 1.0009, 0.95012, 1.0508, 46.171, 1.3688, 29.143
+PASS  Record: the table has no other row: 15 rows
+PASS  Record, which pairs cancel: words only; zero sums from one digit and slice: 77.3% to 100.0% on 4 rows, at most 52.3% on 8 rows; 99.95% of these pairs have one level each
+PASS  Record, cells of 1 bit and digits of 4: 7 numbers, mine 10.719, 6748, 6825, 412.15, 347.6, 483.41, 2.6829; 49.5% of them cancel; independent decisions with the same chances give 150/q where 354/q are counted (section F)
+PASS  Record, digits of one bit: 1 numbers, mine 3.7071
+PASS  Record, the expectation: 2 numbers, mine 8, 15; above: 1-4, 4 rows, per line; 1-2, 8 rows, per line; the interval contains the closed form in the others: 1-2, 4 rows, per line 153/q; 2-2, 4 rows, per line 255/q; 3-1, 4 rows, per line 66/q; 3-2, 4 rows, per line 248/q; 1-2, 8 rows, population 170/q
+PASS  Record, the upper part of the range of E7, the heading: words only
+PASS  Record, the upper part of the range of E7: 9 numbers, mine 340, 2, 62914560, 29.472, 104.29, 67.632, 93.679, 0.96009, 1.0665
+PASS  Record, the reason: 1 numbers, mine 255
+PASS  Record, the geometries of 295/q: 4 numbers, mine 295.42, 33, 1199, 261884; median of the events on 4 and 8 rows: 2-2 19.9, 2-2 124.7, 2-4 34.7, 2-4 125.8, 4-2 48.2, 4-2 155.3
+PASS  Record, the geometries above 2/q: 7 numbers, mine 32, 2, 2.8851, 19.503, 24, 0.95423, 1.9306; 1-1, 8 rows 6.6; 1-2, 4 rows 19.5; 1-2, 8 rows 9.5; 1-4, 4 rows 13.1; 2-1, 4 rows 4.4; 2-1, 8 rows 2.9; 2-2, 4 rows 13.1; 3-1, 4 rows 5.1
+PASS  Record, the largest share of a case: 9 numbers, mine 20000, 313.68, 4.0838, 1123, 27499, 1121, 113, 913, 2; instance 20: 1121 of 1121 wrong outputs; the other instances 2 of 26378
+PASS  Record, one reference alone: 3 numbers, mine 50, 0.73285, 1.1258; 27 geometries and sizes
+PASS  Record, the other references: words only
+PASS  Record, the range of E7: 7 numbers, mine 153.62, 640.08, 5.8516, 412.15, 130.64, 178.15, 9; count over the law 0.916 to 1.017
+PASS  Record, R3 and R4: words only; 89 items before this one, 0 fail
+PASS  Record: no number is left over: 150 characters of words are left
+      words without a number that I do not check: none
+TOTAL  91 PASS, 0 FAIL

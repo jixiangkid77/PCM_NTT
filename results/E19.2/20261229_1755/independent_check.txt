@@ -1,0 +1,108 @@
+E19.2 independent check of 20261229_1755
+A. the run and its files
+PASS  config.json: SHA-256 of the code against the repository: 24 values, 0 differ
+PASS  config_early_values.json: SHA-256 of the code against the repository: 19 values, 0 differ
+PASS  config.json: the plan of the protocol: 22 values, 0 differ
+PASS  log: names the run and ends with 'done': 'E19.2 run 20261229_1755', 'done'
+PASS  log: its tables equal the csv files: 148 lines, 0 differ
+PASS  log: R0: 9 of 9 true
+PASS  log of the second part: names the run and ends with 'done': 'E19.2 values of the events at the early times, run 20261229_1755', 'done'
+PASS  log of the second part: its tables equal the csv files: 34 lines, 0 differ
+PASS  log of the second part: R0: 1 of 1 true
+PASS  log: R0 for part B and for every configuration of part A: 9 lines
+B. what a reference sees from the last output
+PASS  8 stages of 2 points give the transform: 256 by 256 entries
+PASS  4 stages of 4 points give the transform: 256 by 256 entries
+PASS  2 stages of 16 points give the transform: 256 by 256 entries
+PASS  a wrong value e on one output changes the syndromes by e times those of a unit error: 40 transforms with one wrong value for each of 6 stages, 4 references, 0 differ
+C. part A: rebuilt instances
+PASS  2-bit cells, 2-bit digits: instance 5 at 25 t0, all inputs and references, equals the records: 8128590 events, 16384 wrong outputs, 553 misses of the 256 references (3 of s_0)
+PASS  2-bit cells, 4-bit digits: instance 11 at 63 t0, all inputs and references, equals the records: 60352351 events, 16384 wrong outputs, 539 misses of the 256 references (4 of s_0)
+PASS  3-bit cells, 1-bit digits: instance 17 at 25 t0, all inputs and references, equals the records: 4659093 events, 16384 wrong outputs, 563 misses of the 256 references (3 of s_0)
+PASS  4-bit cells, 4-bit digits: instance 23 at 250 t0, all inputs and references, equals the records: 49080525 events, 16384 wrong outputs, 517 misses of the 256 references (3 of s_0)
+PASS  4-bit cells, 8-bit digits: instance 29 at 63 t0, all inputs and references, equals the records: 31449727 events, 16384 wrong outputs, 538 misses of the 256 references (2 of s_0)
+PASS  drift spread x 2: instance 35 at 25 t0, all inputs and references, equals the records: 3362918 events, 16384 wrong outputs, 527 misses of the 256 references (2 of s_0)
+PASS  drift spread x 4: instance 41 at 63 t0, all inputs and references, equals the records: 102112174 events, 16384 wrong outputs, 511 misses of the 256 references (1 of s_0)
+PASS  drift spread x 8: instance 47 at 250 t0, all inputs and references, equals the records: 252280542 events, 16384 wrong outputs, 558 misses of the 256 references (2 of s_0)
+PASS  4-bit cells, 8-bit digits: 8 instances at the 8 early times equal the records: 35464571 events, 244971 wrong outputs, 24488 misses of the 256 references
+PASS  on the first 64 inputs of each, a converter that reads the drifted array gives these output errors and the trace model these numbers of events: 72 and 72 of 72
+D. part B: rebuilt instances
+PASS  stages of 16 points, hermes1, population: instances 34 and 3 at all times equal the records: 52155693 events, 10240 wrong transforms, 0 missed by three references, 3290 counts
+PASS  stages of 16 points, hermes1, per line: instances 56 and 8 at all times equal the records: 5722521 events, 10240 wrong transforms, 0 missed by three references, 3290 counts
+PASS  stages of 16 points, hermes2, population: instances 41 and 13 at all times equal the records: 6360323 events, 10240 wrong transforms, 0 missed by three references, 3290 counts
+PASS  stages of 16 points, hermes2, per line: instances 18 and 19 at all times equal the records: 69360 events, 7169 wrong transforms, 1748 missed by three references, 3290 counts
+PASS  stages of 16 points, pcmlike, population: instances 61 and 23 at all times equal the records: 13169178 events, 10196 wrong transforms, 920 missed by three references, 3290 counts
+PASS  stages of 16 points, pcmlike, per line: instances 54 and 28 at all times equal the records: 730099 events, 7104 wrong transforms, 859 missed by three references, 3290 counts
+PASS  stages of 4 points, hermes1, population: instances 18 and 33 at all times equal the records: 513946 events, 4096 wrong transforms, 164 missed by three references, 3310 counts
+PASS  stages of 4 points, hermes1, per line: instances 0 and 38 at all times equal the records: 0 events, 0 wrong transforms, 0 missed by three references, 3310 counts
+PASS  stages of 4 points, hermes2, population: instances 21 and 43 at all times equal the records: 559008 events, 3072 wrong transforms, 0 missed by three references, 3310 counts
+PASS  stages of 4 points, hermes2, per line: instances 0 and 48 at all times equal the records: 0 events, 0 wrong transforms, 0 missed by three references, 3310 counts
+PASS  stages of 4 points, pcmlike, population: instances 41 and 53 at all times equal the records: 460192 events, 2048 wrong transforms, 95 missed by three references, 3310 counts
+PASS  stages of 4 points, pcmlike, per line: instances 0 and 58 at all times equal the records: 0 events, 0 wrong transforms, 0 missed by three references, 3310 counts
+PASS  the syndromes at the last output are the contributions in sight: 24 instances, 491520 syndromes, 0 differ
+E. the second part: the lines, their values and the laws
+PASS  events by value, wrong outputs, misses of s_0 and s_128, lines with events, and the same with inputs of its own for every line equal the records of the second part: 64 instances and times, 48 with the lines, 3485 misses of s_0 with own inputs
+PASS  the closed form with the counted values, s_0 and s_128, every class of K: 1792 expected misses, largest relative difference 6.1e-11
+PASS  the law of the lines, s_0, every class of K: 672 expected misses, largest relative difference 1.6e-09
+PASS  law of the values, s_0 in all instances up to 149 events: between the smallest and the largest value of my law in the class: 5632 classes, 0 outside; for one and two events equal to 3e-12
+F. the records
+PASS  part A: shapes, numbers of transforms, misses within the wrong outputs, events outside the alphabet within those over one level, smallest K in the lowest class: 8 configurations
+PASS  no reference misses a single event: 112079 transforms, 256 references
+PASS  part B: events and wrong transforms equal those of E29 without a check: 7680 counts, 0 instances differ
+PASS  part B: the classes add up to the wrong transforms, every syndrome is the sum in sight, and what more references miss every one of them misses: 12 cases
+PASS  second part: events, wrong outputs and misses against the records of the run: 5 values, 0 differ
+PASS  second part: with inputs of its own for every line an instance has at most its 4096 transforms as wrong outputs, none at the last two times; lines with both signs within those with events, at most 2048: 1432312 wrong outputs, 926 lines at most
+G. the tables from the records
+PASS  seen_from_the_last_output: counts, rates and laws: 17 rows, 10 columns (points_of_a_stage, stage, stages, outputs, seen_by_s0, seen_by_s1, seen_by_s2, seen_by_s3, seen_by_three, seen_by_four), 170 cells, 0 differ
+PASS  seen_from_the_last_output: every column is recounted: 10 columns
+PASS  stages: counts, rates and laws: 41 rows, 13 columns (points_of_a_stage, device, calibration, time, transforms, mean_K, wrong_outputs, missed_by_s0, missed_by_s1, missed_by_three, no_event_seen_by_three, missed_by_four, no_event_seen_by_four), 533 cells, 0 differ
+PASS  stages: intervals: 41 rows, 8 columns (lo_s0, hi_s0, lo_s1, hi_s1, lo_three, hi_three, lo_four, hi_four), 328 cells, 0 differ
+PASS  stages: every column is recounted: 21 columns
+PASS  stages_by_events_seen: counts, rates and laws: 16 rows, 8 columns (points_of_a_stage, events_seen, wrong_s0, missed_s0, s0_times_q, wrong_s1_to_s3, missed_s1_to_s3, s1_to_s3_times_q), 128 cells, 0 differ
+PASS  stages_by_events_seen: intervals: 16 rows, 8 columns (lo_s0, hi_s0, exact_lo_s0, exact_hi_s0, lo_s1_to_s3, hi_s1_to_s3, exact_lo_s1_to_s3, exact_hi_s1_to_s3), 128 cells, 0 differ
+PASS  stages_by_events_seen: every column is recounted: 16 columns
+PASS  configurations: counts, rates and laws: 8 rows, 8 columns (case, events_outside, wrong_outputs, missed_by_s0, s0_times_q, all_references_times_q, spread_of_the_references, spread_expected), 64 cells, 0 differ
+PASS  configurations: intervals: 8 rows, 6 columns (lo, hi, exact_lo, exact_hi, all_lo, all_hi), 48 cells, 0 differ
+PASS  configurations: every column is recounted: 14 columns
+PASS  by_time: counts, rates and laws: 32 rows, 14 columns (case, time_t0, transforms, mean_K, smallest_K, events_over_one_level, events_outside, right_with_events, wrong_outputs, missed_by_s0, s0_times_q, all_references_times_q, spread_of_the_references, spread_expected), 448 cells, 0 differ
+PASS  by_time: intervals: 32 rows, 6 columns (lo, hi, exact_lo, exact_hi, all_lo, all_hi), 192 cells, 0 differ
+PASS  by_time: every column is recounted: 20 columns
+PASS  by_K: counts, rates and laws: 28 rows, 10 columns (case, K, wrong_outputs, missed_by_s0, s0_times_q, all_references_times_q, spread_of_the_references, spread_expected, uniform_law_at_first_K_times_q, at_last_K_times_q), 280 cells, 0 differ
+PASS  by_K: intervals: 28 rows, 6 columns (lo, hi, exact_lo, exact_hi, all_lo, all_hi), 168 cells, 0 differ
+PASS  by_K: every column is recounted: 16 columns
+PASS  early_values: counts, rates and laws: 8 rows, 12 columns (time_t0, events, share_2^0, share_2^4, share_2^8, share_2^12, share_2^16, share_2^20, share_outside, share_in_the_high_digit, lines_with_events, lines_with_both_signs), 96 cells, 0 differ
+PASS  early_values: every column is recounted: 12 columns
+PASS  early_by_K: counts, rates and laws: 13 rows, 11 columns (K, wrong_outputs, uniform_law_at_first_K_times_q, missed_by_s0, s0_times_q, law_of_the_values_s0_times_q, missed_by_s128, s128_times_q, law_of_the_values_s128_times_q, odd_references_times_q, other_references_times_q), 143 cells, 0 differ
+PASS  early_by_K: intervals: 13 rows, 12 columns (lo_s0, hi_s0, exact_lo_s0, exact_hi_s0, lo_s128, hi_s128, exact_lo_s128, exact_hi_s128, lo_odd, hi_odd, lo_other, hi_other), 156 cells, 0 differ
+PASS  early_by_K: every column is recounted: 23 columns
+PASS  early_laws: counts, rates and laws: 10 rows, 12 columns (K, wrong_outputs, missed_by_s0, s0_times_q, law_of_the_values_times_q, count_over_law_of_the_values, law_of_the_lines_times_q, count_over_law_of_the_lines, wrong_outputs_own_inputs, missed_by_s0_own_inputs, s0_times_q_own_inputs, own_over_common_inputs), 120 cells, 0 differ
+PASS  early_laws: intervals: 10 rows, 6 columns (lo_values, hi_values, lo_lines, hi_lines, lo_own, hi_own), 60 cells, 0 differ
+PASS  early_laws: every column is recounted: 18 columns
+H. the gates
+PASS  G1: holds for my values, true in config.json and PASS in the log: the 256 references together, 8 intervals from 0.9921 to 1.0090; config.json True, log PASS
+PASS  G2: holds for my values, true in config.json and PASS in the log: s_0, 8 exact intervals from 0.849 to 1.177; 385 misses or more; config.json True, log PASS
+PASS  G3: holds for my values, true in config.json and PASS in the log: in every instance and time: 321322 without an event in sight all missed, 291657 with one none missed; config.json True, log PASS
+PASS  the configurations and the log have these gates and R0 of the second part, and no other: second part {'R0_same_as_the_records': True}
+I. the Record (R4)
+PASS  the Record has its two tables: 2 found
+PASS  table of the Record 'configuration | events outside the alphabet | missed by s_0 ...': 8 rows, 40 cells, 0 differ
+PASS  table of the Record 'events K | wrong outputs | s_0, times q ...': 13 rows, 91 cells, 0 differ
+PASS  Record, the run: 0 numbers
+PASS  Record, every configuration at the common times: 9 numbers (3145728, 295, 3075, 172, 2398, 1830, 118, 3388, 10089)
+PASS  Record, the eight configurations: 8 numbers (8, 18, 0.4, 0.047, 0.054, 0.049, 88, 24)
+PASS  Record, few events: 6 numbers (105, 17.4, 2.2, 6.1, 1.02, 3.04)
+PASS  Record, 150 events and more: 8 numbers (147, 1.27, 1.02, 1.57, 211, 1.38, 1.01, 1.83)
+PASS  Record, the law of the lines: 5 numbers (1.003, 0.989, 1.017, 22009, 21944.0)
+PASS  Record, the values and the lines: 7 numbers (1234, 56, 2048, 735, 1.18, 1.14, 1.23)
+PASS  Record, inputs of its own: 7 numbers (0.99, 0.96, 1.02, 0.47, 1.45, 0.63, 1.02)
+PASS  Record, the references: 11 numbers (1476, 737, 498, 26.7, 3.05, 29, 128, 8344, 47, 0, 161)
+PASS  Record, what a reference sees: 7 numbers (256, 16, 48, 64, 16, 2, 8)
+PASS  Record, the misses of hermes2: 8 numbers (0.59, 27, 45, 2.2, 36, 0.67, 32, 0.39)
+PASS  Record, three and four references: 5 numbers (52742, 1731720, 52725, 44642, 44622)
+PASS  Record, many events: 2 numbers (21, 2.3)
+PASS  Record, four stages of 4 points: 3 numbers (623, 256, 319488)
+PASS  Record, by the events in sight: 26 numbers (303809, 264201, 193, 181, 205, 3.4, 2.5, 4.5, 4.0, 2.6, 6.0, 1.02, 0.87, 1.19, 1.11, 1.02, 1.21, 1.22, 1.06, 1.41, 1.01, 1.10, 0.49, 0.22, 0.93, 2.9)
+PASS  Record, what this says: 0 numbers
+PASS  Record: every other number traces to a table, the records or the log: 0 left
+PASS  Record: it says that R3 and R4 PASS on every item, which every item above supports: 96 PASS, 0 FAIL before this one
+TOTAL  97 PASS, 0 FAIL

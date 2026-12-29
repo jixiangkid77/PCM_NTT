@@ -59,6 +59,7 @@ PCM_NTT/
 | [E18](experiments/E18) | [`E18_radix4_lifetime.py`](experiments/E18/E18_radix4_lifetime.py) | the radix-4 row of E17 with 40 instances | `20261224_2202`: [tables](results/E18/20261224_2202), [log](logs/E18/E18_20261224_2202.log) |
 | [E19](experiments/E19) | [`E19_alphabet_across_geometries.py`](experiments/E19/E19_alphabet_across_geometries.py) | alphabet and cancellation of two events at three storage geometries | `20261224_2201`: [tables](results/E19/20261224_2201), [log](logs/E19/E19_20261224_2201.log) |
 | [E19.1](experiments/E19.1) | [`E19_1_outside_the_alphabet.py`](experiments/E19.1/E19_1_outside_the_alphabet.py) | the miss probability where the assumptions behind the alphabet fail: wider cells and digits, two to eight times the spread of the drift exponent, early times with few events; by time and by number of events, against 1/q and against the bound (q - 1) m^K | `20261225_0252`: [tables](results/E19.1/20261225_0252), [log](logs/E19.1/E19.1_20261225_0252.log) |
+| [E19.2](experiments/E19.2) | [`E19_2_each_configuration.py`](experiments/E19.2/E19_2_each_configuration.py) | is 1/q the miss probability outside the alphabet for every configuration by itself: wider cells and digits up to 4 and 8 bits, larger drift spreads, with s0 and with all 256 references; and a transform in stages that is checked at its last output only, where most errors inside are out of sight; at few events the misses of s_0 against a law in which every output line is wrong by itself | `20261229_1755`: [tables](results/E19.2/20261229_1755), [log](logs/E19.2/E19.2_20261229_1755.log) |
 | [E20](experiments/E20) | [`E20_miss_probability_of_counts.py`](experiments/E20/E20_miss_probability_of_counts.py) | miss probability with the measured number of events and with a Poisson number of the same mean | `20261224_2201`: [tables](results/E20/20261224_2201), [log](logs/E20/E20_20261224_2201.log) |
 | [E21](experiments/E21) | [`E21_rtl_model_comparison.py`](experiments/E21/E21_rtl_model_comparison.py) | the locator circuit against the decision of the algorithm, 800 cases | `20261224_2201`: [tables](results/E21/20261224_2201), [log](logs/E21/E21_20261224_2201.log) |
 | [E21.1](experiments/E21.1) | [`E21_1_decision_rule.py`](experiments/E21.1/E21_1_decision_rule.py) | the verdict of the check against the error that is really there, for two decision rules: 6.3 million transforms, all errors of one and two coefficients, RTL, area, timing and energy | `20261224_2311`: [tables](results/E21.1/20261224_2311), [log](logs/E21.1/E21.1_20261224_2311.log) |
@@ -89,6 +90,9 @@ PCM_NTT/
 pip install -r requirements.txt
 python experiments/E1/E1_exactness_baseline.py
 python experiments/E6.4/E6_4_device_quantities.py      # before E6.2, E7 and E20, which read its last run
+python experiments/E19.2/E19_2_each_configuration.py      # about two hours on two cores, after E29; --resume <run>, --smoke
+python experiments/E19.2/E19_2_early_values.py --run results/E19.2/<run>     # ten minutes
+python experiments/E19.2/independent/e19_2_check.py --run results/E19.2/<run>
 python experiments/E29.2/E29_2_standard_transforms.py     # two to three hours on two cores; --resume <run>, --smoke
 python experiments/E29.2/independent/e29_2_check.py --run results/E29.2/<run>
 python experiments/E25.2/E25_2_geometries.py              # one to two hours on two cores, after E25.1; --resume <run>, --smoke

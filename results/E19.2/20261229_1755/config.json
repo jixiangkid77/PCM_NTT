@@ -1,0 +1,208 @@
+{
+  "config": {
+    "BATCH": 16384,
+    "B_INSTANCES": 64,
+    "B_REFERENCES": 4,
+    "CASES": {
+      "2-bit cells, 2-bit digits": [
+        2,
+        2,
+        1
+      ],
+      "2-bit cells, 4-bit digits": [
+        2,
+        4,
+        1
+      ],
+      "3-bit cells, 1-bit digits": [
+        3,
+        1,
+        1
+      ],
+      "4-bit cells, 4-bit digits": [
+        4,
+        4,
+        1
+      ],
+      "4-bit cells, 8-bit digits": [
+        4,
+        8,
+        1
+      ],
+      "drift spread x 2": [
+        2,
+        1,
+        2
+      ],
+      "drift spread x 4": [
+        2,
+        1,
+        4
+      ],
+      "drift spread x 8": [
+        2,
+        1,
+        8
+      ]
+    },
+    "CHUNK": 2048,
+    "COUNTED_RADICES": [
+      2,
+      4,
+      16
+    ],
+    "EARLY": {
+      "4-bit cells, 8-bit digits": [
+        1.005,
+        1.006,
+        1.007,
+        1.008,
+        1.01,
+        1.012,
+        1.02,
+        1.05
+      ]
+    },
+    "EARLY_BATCH": 4096,
+    "FIRST_SEED": 19200,
+    "INPUT_SEED": 1921,
+    "INSTANCES": 64,
+    "K_STRATA": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        15,
+        19
+      ],
+      [
+        20,
+        29
+      ],
+      [
+        30,
+        49
+      ],
+      [
+        50,
+        74
+      ],
+      [
+        75,
+        99
+      ],
+      [
+        100,
+        149
+      ],
+      [
+        150,
+        299
+      ],
+      [
+        300,
+        999
+      ],
+      [
+        1000,
+        1000000000
+      ]
+    ],
+    "N": 256,
+    "Q": 7681,
+    "R0_INPUTS": 64,
+    "RADICES": [
+      16,
+      4
+    ],
+    "SEEN": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        10,
+        19
+      ],
+      [
+        20,
+        49
+      ],
+      [
+        50,
+        1000000000
+      ]
+    ],
+    "TAUS": [
+      25,
+      63,
+      250
+    ],
+    "TOLERANCE_ALL": 0.03,
+    "TOLERANCE_ONE": 0.2
+  },
+  "files": {
+    "experiments/E19.2/E19_2_config.py": "4d2508beae60cbf4141d137a5885fd16b489d1b8805941a602635a5947c3ec76",
+    "experiments/E19.2/E19_2_each_configuration.py": "040ef49971bef0055a66c87fcf61fdd246bc951d3cd2e8ca501952d7cd84f31d",
+    "experiments/E19.1/E19_1_config.py": "9b9118947dfa594c93267fab92dfdee67d2e989866f8ff5cb0a2db385bdf33c3",
+    "experiments/E19.1/E19_1_outside_the_alphabet.py": "93c7c79cb9049e1fc7ee3984569cdf3408e2564013dabbf3186195379079449a",
+    "experiments/E29/E29_config.py": "f860e5b2640940860e4e342c382935ed432d255b45e1e215942a3c85da309767",
+    "experiments/E29/E29_staged_system.py": "ac62d9d262ff4ac402bcb60dd78e7bd93c1dd761e46ad90fa43a361428e65ee5",
+    "experiments/E25/E25_config.py": "924c4e8216df5fa7e097f3089efea8d7c17e473131849a87ac23efd7ad39b9c9",
+    "experiments/E25/E25_g1_aihwkit.py": "1b21d66df503d6b9b2c19e3d68210241a9ad0a981e44ce2e222dade6d838b132",
+    "experiments/E25/E25_measured_devices.py": "a4f5ae56f94476231aeea8d81d50553fa1a95a27e06dc4e8ccbdd4bd793ec954",
+    "src/pcm_ntt/__init__.py": "f1feb4aec5f521835a4885c44179528dc4c7195ad34c5f36967c95ef222551f9",
+    "src/pcm_ntt/alphabet.py": "5a33130e2e9d7e16d2a6c3686ec9c77d8c3c6d9d7507e1f032784acc93416359",
+    "src/pcm_ntt/checker.py": "74b0c17d3d81cc1920cc2dc22fb506abd3ede741c05ea703f9cf4f7d7f368010",
+    "src/pcm_ntt/codewords.py": "46df69e3c4b0689cb4074af0f610dfcf28af3e1b3b3f7d0627b74a867bc09464",
+    "src/pcm_ntt/crossbar.py": "5e49c27bb5f09cbd9280da5eccbee043ec37f60588064f337d785e7f5692b154",
+    "src/pcm_ntt/decoders.py": "ecd7297f33ca4c091e153f716c1254c4849d7ad849780b13da82a1f2e6a11afb",
+    "src/pcm_ntt/devices.py": "a881c3c840664a4dd7401da3af423ff5f2a2f1e8735715c69e07c17347882a43",
+    "src/pcm_ntt/digit_law.py": "439dea948e1fc06ce7301b0db2ce49050ea875c1ff45193b1bca1a34f3b0ea4b",
+    "src/pcm_ntt/events.py": "268eaae394771d8fa5518f4c43dc658fa9bed08295ea03d97a40557b2bcc5227",
+    "src/pcm_ntt/half_turn.py": "51de2b19385ad0df772d7f2bf6de57b9a88648ca1352ba69af4c7b9fdf1a8973",
+    "src/pcm_ntt/report.py": "5f58d3dbee98012d4c17681bf0a295e22ab99a7633568127253f291cc8180d56",
+    "src/pcm_ntt/runs.py": "d4260d7b72a810e4133a1df661067e569ad499be441e2bce326c20e038912462",
+    "src/pcm_ntt/stats.py": "52e4a4f192afd02a6706e9257f60155945da71691e1917469f0331d5ef14dd06",
+    "src/pcm_ntt/traces.py": "00e32b5fe40da51c542658b5a712135e2503fea5e87045e31b8fce1e16d59a0e",
+    "src/pcm_ntt/transform.py": "abd6037de1362183457c0ae8cec2b189bebd1cacc9114786106d2469ea09225c"
+  },
+  "gates": {
+    "G1_all_references_of_every_configuration_at_1_over_q": true,
+    "G2_s0_of_every_configuration_at_1_over_q": true,
+    "G3_no_event_seen_always_missed_one_seen_never": true
+  }
+}

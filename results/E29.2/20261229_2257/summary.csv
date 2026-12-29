@@ -1,0 +1,9 @@
+transform,inputs,transforms,wrong_without_check,wrong_with_s0,wrong_3 references,upper_limit_3 references,silent_3 references,"wrong_4 references, rule 5","upper_limit_4 references, rule 5","silent_4 references, rule 5","wrong_4 references, rule 7","upper_limit_4 references, rule 7","silent_4 references, rule 7"
+ML-KEM,CBD(2),983040,724899,53234,10,1.87e-05,0,0,3.05e-06,0,0,3.05e-06,0
+ML-KEM,uniform,983040,810680,27578,17,2.77e-05,0,0,3.05e-06,0,0,3.05e-06,0
+ML-DSA,uniform(2),983040,900359,13952,0,3.05e-06,0,0,3.05e-06,0,0,3.05e-06,0
+ML-DSA,uniform,983040,922327,8016,0,3.05e-06,0,0,3.05e-06,0,0,3.05e-06,0
+ML-KEM inverse,uniform,983040,806236,28557,23,3.51e-05,0,0,3.05e-06,0,0,3.05e-06,0
+ML-DSA inverse,uniform,983040,907735,7365,0,3.05e-06,0,0,3.05e-06,0,0,3.05e-06,0
+ML-KEM,all,1966080,1535579,80812,27,2.00e-05,0,0,1.52e-06,0,0,1.52e-06,0
+ML-DSA,all,1966080,1822686,21968,0,1.52e-06,0,0,1.52e-06,0,0,1.52e-06,0

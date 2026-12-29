@@ -1,0 +1,113 @@
+{
+  "config": {
+    "CALIBRATIONS": [
+      "two-point, population",
+      "two-point, per line"
+    ],
+    "CELL_BITS": 1,
+    "CLASSES": [
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        9,
+        16
+      ],
+      [
+        2,
+        16
+      ],
+      [
+        17,
+        null
+      ],
+      [
+        2,
+        null
+      ]
+    ],
+    "DAC_BITS": 1,
+    "ENUMERATE_TO": 16,
+    "G2_LAW": 100,
+    "G2_TOLERANCE": 0.1,
+    "HIGH_BITS": 4,
+    "JOINT_BY_NUMBER": 4,
+    "JOINT_TO": 8,
+    "K_MAX": 16,
+    "LAW_TO": 50.0,
+    "N": 256,
+    "PARTS": {
+      "B": [
+        128,
+        2048
+      ],
+      "C": [
+        1536,
+        1024
+      ]
+    },
+    "PATTERNS": {
+      "32": 16384
+    },
+    "Q": 7681,
+    "REFERENCES": 4,
+    "ROWS": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "SEED": 2500,
+    "SMALLEST_LAW": 5
+  },
+  "files": {
+    "experiments/E25.1/E25_1_config.py": "e671e3562641f8e1c1029ff90210cb9318942f01b41fde43c4c40a420cc7f71e",
+    "experiments/E25.1/E25_1_law_on_devices.py": "e61b9672f19028879f86bbf111327d51fc14de6e06755a0da83c23a0b28d5da5",
+    "experiments/E25/E25_config.py": "924c4e8216df5fa7e097f3089efea8d7c17e473131849a87ac23efd7ad39b9c9",
+    "experiments/E25/E25_g1_aihwkit.py": "1b21d66df503d6b9b2c19e3d68210241a9ad0a981e44ce2e222dade6d838b132",
+    "experiments/E25/E25_measured_devices.py": "a4f5ae56f94476231aeea8d81d50553fa1a95a27e06dc4e8ccbdd4bd793ec954",
+    "experiments/E6.6/E6_6_config.py": "e9eb4c65a545c4953d099bbeaffa5a8f1b32d3726b15eee4b20e9d620c002419",
+    "experiments/E6.6/E6_6_count_laws.py": "1982ffdbd81c86168506df5d20c3b13fffb9b628b9f6abf4b1215d2db8eb980e",
+    "src/pcm_ntt/__init__.py": "f1feb4aec5f521835a4885c44179528dc4c7195ad34c5f36967c95ef222551f9",
+    "src/pcm_ntt/alphabet.py": "5a33130e2e9d7e16d2a6c3686ec9c77d8c3c6d9d7507e1f032784acc93416359",
+    "src/pcm_ntt/checker.py": "74b0c17d3d81cc1920cc2dc22fb506abd3ede741c05ea703f9cf4f7d7f368010",
+    "src/pcm_ntt/codewords.py": "46df69e3c4b0689cb4074af0f610dfcf28af3e1b3b3f7d0627b74a867bc09464",
+    "src/pcm_ntt/crossbar.py": "5e49c27bb5f09cbd9280da5eccbee043ec37f60588064f337d785e7f5692b154",
+    "src/pcm_ntt/decoders.py": "ecd7297f33ca4c091e153f716c1254c4849d7ad849780b13da82a1f2e6a11afb",
+    "src/pcm_ntt/devices.py": "a881c3c840664a4dd7401da3af423ff5f2a2f1e8735715c69e07c17347882a43",
+    "src/pcm_ntt/digit_law.py": "439dea948e1fc06ce7301b0db2ce49050ea875c1ff45193b1bca1a34f3b0ea4b",
+    "src/pcm_ntt/events.py": "268eaae394771d8fa5518f4c43dc658fa9bed08295ea03d97a40557b2bcc5227",
+    "src/pcm_ntt/half_turn.py": "51de2b19385ad0df772d7f2bf6de57b9a88648ca1352ba69af4c7b9fdf1a8973",
+    "src/pcm_ntt/report.py": "5f58d3dbee98012d4c17681bf0a295e22ab99a7633568127253f291cc8180d56",
+    "src/pcm_ntt/runs.py": "d4260d7b72a810e4133a1df661067e569ad499be441e2bce326c20e038912462",
+    "src/pcm_ntt/stats.py": "52e4a4f192afd02a6706e9257f60155945da71691e1917469f0331d5ef14dd06",
+    "src/pcm_ntt/traces.py": "00e32b5fe40da51c542658b5a712135e2503fea5e87045e31b8fce1e16d59a0e",
+    "src/pcm_ntt/transform.py": "abd6037de1362183457c0ae8cec2b189bebd1cacc9114786106d2469ea09225c",
+    "third_party/aihwkit_1_2_0_noise/base.py": "97d9786715590b03dbea7141e3c1fd15bc96b0445d6d0a28cec5fb8b01bed03a",
+    "third_party/aihwkit_1_2_0_noise/hermes.py": "9f9da7f4d8da6b1457ae04145ef4f69c3e49488261dc75404609002d1388fd99",
+    "third_party/aihwkit_1_2_0_noise/pcm.py": "2d5621763b19e62de96f9a3f42f82da2afb083e380685bbbe21bb48e559ea2cc"
+  },
+  "gates": {
+    "R0_same_transforms_as_E25": true,
+    "G1_no_zero_sum_with_one_event": true,
+    "G2_digit_law_within_10_percent": true,
+    "G3_joint_law_within_10_percent": true
+  },
+  "zero_sums_with_one_event": 0,
+  "over_digit_law": {
+    "all": 0.994,
+    "4 rows": 0.904,
+    "8 rows": 0.991,
+    "16 rows": 1.002,
+    "32 rows": 1.003
+  }
+}

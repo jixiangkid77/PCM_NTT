@@ -20,7 +20,7 @@ PCM_NTT/
 ├── tb/<id>/             testbenches
 ├── synth/<id>/          yosys and OpenSTA scripts; netlists and reports in out/
 ├── third_party/         unmodified files of another project that an experiment compares with (E25: aihwkit 1.2.0)
-└── src/pcm_ntt/         shared library: transform, crossbar, alphabet, traces, checker, events, decoders, half_turn, devices, stats, runs, report
+└── src/pcm_ntt/         shared library: transform, crossbar, alphabet, traces, checker, events, digit_law, decoders, half_turn, devices, stats, runs, report
 ```
 
 `<run>` is the start time of the run (YYYYMMDD_HHMM, JST); a run never overwrites an earlier one. `config.json` holds the parameters and the SHA-256 of the code of the run. Records of single transforms (`.npz`) are attached to the releases of this repository.
@@ -66,6 +66,7 @@ PCM_NTT/
 | [E23](experiments/E23) | [`E23_alphabet_at_stage_outputs.py`](experiments/E23/E23_alphabet_at_stage_outputs.py) | the alphabet at the output of a stage, for arrays of 256, 16 and 4 rows | `20261224_2201`: [tables](results/E23/20261224_2201), [log](logs/E23/E23_20261224_2201.log) |
 | [E24](experiments/E24) | [`E24_drift_distributions.py`](experiments/E24/E24_drift_distributions.py) | the alphabet under four distributions of the drift exponent | `20261224_2201`: [tables](results/E24/20261224_2201), [log](logs/E24/E24_20261224_2201.log) |
 | [E25](experiments/E25) | [`E25_measured_devices.py`](experiments/E25/E25_measured_devices.py) | the events and the check with device statistics fitted to measurements (two HERMES fits and an earlier PCM model, as in aihwkit 1.2.0): four converter calibrations, arrays of 4 to 256 rows, 1- and 2-bit cells, up to a year; miss probability of s0 and verdicts of three references where events are few | `20261225_0414`: [tables](results/E25/20261225_0414), [log](logs/E25/E25_20261225_0414.log) |
+| [E25.1](experiments/E25.1) | [`E25_1_law_on_devices.py`](experiments/E25.1/E25_1_law_on_devices.py) | the laws of the miss probability at every number of events on the fitted devices of E25: independent contributions, independent decisions, and all decisions of a digit under the same input bits; pairs of events by position, both definitions of a miss, each reference alone | `20261229_2134`: [tables](results/E25.1/20261229_2134), [log](logs/E25.1/E25.1_20261229_2134.log) |
 | [E26](experiments/E26) | [`E26_hardware.py`](experiments/E26/E26_hardware.py) | the check in one pass beside the array, with three and with four references, and a digital radix-2 transform built the same way: RTL, netlists, timing at two corners and energy per transform, with and without clock gates | `20261225_1425`: [tables](results/E26/20261225_1425), [log](logs/E26/E26_20261225_1425.log) |
 | [E26.1](experiments/E26.1) | [`E26_1_cell_delays.py`](experiments/E26.1/E26_1_cell_delays.py) | the circuits of E26 with their inputs at the clock edge, simulated with every gate at once and with the delays of their cells, and the reduction of an array output and the buffer for repairs beside the array; energy against the array of E10.1 | `20261226_1439`: [tables](results/E26.1/20261226_1439), [log](logs/E26.1/E26.1_20261226_1439.log) |
 | [E26.2](experiments/E26.2) | [`E26_2_staged_check.py`](experiments/E26.2/E26_2_staged_check.py) | the circuits for a transform in stages of 16 points: checks with and without a repair, the digital recomputation of a sub-transform, buffers, and the cost and the cadence of a whole transform with the verdicts of E29; two output buffers, the difference of two passes and small signed inputs for the array of 256 rows | `20261227_0625`: [tables](results/E26.2/20261227_0625), [log](logs/E26.2/E26.2_20261227_0625.log) |
@@ -86,6 +87,8 @@ PCM_NTT/
 pip install -r requirements.txt
 python experiments/E1/E1_exactness_baseline.py
 python experiments/E6.4/E6_4_device_quantities.py      # before E6.2, E7 and E20, which read its last run
+python experiments/E25.1/E25_1_law_on_devices.py          # half an hour on two cores, after E25; --resume <run>, --smoke
+python experiments/E25.1/independent/e25_1_check.py --run results/E25.1/<run>
 python experiments/E6.7/E6_7_value_and_count.py           # five minutes on two cores, after E6.5; --smoke for a short run
 python experiments/E6.7/independent/e6_7_check.py --run results/E6.7/<run>
 python experiments/E31.1/E31_1_measured_errors.py         # one to two hours on two cores; --resume <run>, --smoke

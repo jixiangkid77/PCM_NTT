@@ -1,0 +1,97 @@
+Independent check of E25.1, run 20261229_2134
+A. the run and its files
+PASS  config.json: numbers of the protocol: 20 values, 0 differ
+PASS  config.json: SHA-256 of the code of the run against the repository: 25 values, 0 differ
+PASS  log: names the run and ends with 'done': 'E25.1 run 20261229_2134', 'done'
+PASS  log: its tables equal the csv files: 409 lines, 0 differ
+B. the records: instances built again from their seeds
+PASS  the records hold the 27 cases of parts B and C with every instance and time: 27 cases, 0 other keys
+PASS  two instances of every case at every time (n, zeros, right, wrong_and_zero, silent, wrong, K, K2, several, largest, histogram, weight, pairs, pairs_that_cancel, pairs_at_two): 54 instances, 522240 transforms, 38990578 events, 45730 values, 0 differ; at 27 places with more than 50 events per transform the records hold only a part of the pairs
+PASS  R0: the records of all 38400 instances and times against those of E25 (events, over one level, wrong outputs, misses of s_0, numbers of events, weights, right outputs with events): 189 values, 0 differ
+PASS  two events in one line never cancel as a pair: 0 of 1252301 pairs at K = 2; their digits differ, their signs need not: opposite in 3583 of 880314 (0.4%, population) and 114239 of 223161 (51.2%, per line) of the pairs in one line in the instances built again, where the laws are computed
+PASS  the records agree with each other in every case: 8 relations (K from the histogram where it ends below 63; laws where a mean of K up to 50 has events; n is the histogram of K in classes; right and wrong outputs make the batch; the pairs are K (K - 1) / 2 where the laws are computed, and never more; the pairs at K = 2 are its transforms, those that cancel its zero sums; without events every sum is 0 and every output right; zero sums are right outputs and misses)
+C. the laws, in the space of the sums
+PASS  law 1 is 154/q at K = 2: 153.62/q
+PASS  law 1 in all records: the counted K times my law: largest difference 2e-15 transforms
+PASS  4 rows: laws 1 to 4 by K, the law of K, the references, the pairs and law 5 at my places: 2721 instances and times (all); largest difference in transforms (pairs: for one event pair) by_uniform 2e-15 of 46257, by_mass 1e-14 of 46257, by_decisions 1e-13 of 46257, by_digit 5e-13 of 46257, law_of_K 4e-12 of 27755, miss_of_law 6e-13 of 10884, expected_pairs 5e-16 of 8163, expected_in_one_digit 3e-17 of 2721, miss_of_joint_law 6e-06 of 10884, by_joint 7e-12 of 46257; zero sums there: counted 1232, laws 1 to 4 11788.8, 546.4, 464.8, 1363.6
+PASS  8 rows: laws 1 to 4 by K, the law of K, the references, the pairs and law 5 at my places: 179 instances and times; largest difference in transforms (pairs: for one event pair) by_uniform 2e-15 of 3043, by_mass 1e-14 of 3043, by_decisions 1e-13 of 3043, by_digit 2e-14 of 3043, law_of_K 7e-12 of 1938, miss_of_law 9e-13 of 716, expected_pairs 3e-16 of 537, expected_in_one_digit 3e-17 of 179, miss_of_joint_law 3e-05 of 228; zero sums there: counted 111, laws 1 to 4 665.4, 446.9, 210.7, 127.1
+PASS  16 rows: laws 1 to 4 by K, the law of K, the references, the pairs at my places: 116 instances and times; largest difference in transforms (pairs: for one event pair) by_uniform 2e-15 of 1972, by_mass 5e-14 of 1972, by_decisions 1e-13 of 1972, by_digit 3e-12 of 1972, law_of_K 6e-12 of 1398, miss_of_law 7e-12 of 464, expected_pairs 2e-14 of 348, expected_in_one_digit 2e-15 of 116; zero sums there: counted 262, laws 1 to 4 330.6, 353.6, 273.7, 278.9
+PASS  32 rows: laws 2 to 4, the references and the pairs of the run against 8 draws of 16384 patterns a digit: 5 instances and times, 61 values; distance in units of my spread: root mean square 1.16 (expected 1.18), largest 2.1 (B pcmlike 32 rows per line 3 1 h law 3); sums mine and run: law 4, K = 2 25.09 and 25.36, law 4, K = 3 to 16 6.103 and 6.167, law 4, 17 and more 0.1665 and 0.1665, law 2 36.74 and 36.84, law 3 32.81 and 32.93, pairs in one digit 3.658e+04 and 3.65e+04, s_0 by law 4 680 and 678.8, s_1 by law 4 650.3 and 648.7, s_2 by law 4 652.9 and 651.2, s_3 by law 4 650.3 and 648.8, pairs by law 3, one line 1.478e+04 and 1.465e+04, pairs by law 3, one digit 3.218e+04 and 3.206e+04, pairs by law 3, other 3.852e+05 and 3.838e+05
+PASS  no transform has a number of events that the drawn patterns do not give: 0
+D. the tables from the records
+PASS  by_count: counts, shares and laws: 230 rows, 19 columns (cases, K, transforms, zero_sums, share_times_q, instances_with_zero_sums, instances_with_half_of_them, right_outputs, misses, law_uniform, over_uniform, law_mass, over_mass, law_decisions, over_decisions, law_digit, over_digit, law_joint, over_joint), 4370 cells, 0 differ
+PASS  by_count: intervals: 230 rows, 18 columns (lo, hi, exact_lo, exact_hi, uniform_lo, uniform_hi, mass_lo, mass_hi, decisions_lo, decisions_hi, digit_lo, digit_hi, digit_count_lo, digit_count_hi, joint_lo, joint_hi, joint_count_lo, joint_count_hi), 4140 cells, 0 differ
+PASS  by_count: every column is recounted: 37 columns
+PASS  cases: counts, shares and laws: 135 rows, 21 columns (part, device, rows, calibration, time, mean_K, variance_over_mean_within, transforms_with_events, right_with_events, wrong_outputs, zero_sums, zero_sums_per_event_transform_times_q, instances_with_law, miss_s0_times_q, miss_s1_times_q, miss_s2_times_q, miss_s3_times_q, closed_form_times_q, closed_form_poisson_times_q, digit_law_times_q, counted_with_law_times_q), 2835 cells, 0 differ
+PASS  cases: intervals: 135 rows, 8 columns (lo_s0, hi_s0, lo_s1, hi_s1, lo_s2, hi_s2, lo_s3, hi_s3), 1080 cells, 0 differ
+PASS  cases: every column is recounted: 29 columns
+PASS  pairs: counts, shares and laws: 24 rows, 9 columns (cases, pair, pairs, share_of_pairs, over_independent_decisions, over_the_digit_law, pairs_at_K_2, share_at_K_2, cancelling_at_K_2), 216 cells, 0 differ
+PASS  pairs: intervals: 24 rows, 4 columns (lo, hi, digit_lo, digit_hi), 96 cells, 0 differ
+PASS  pairs: every column is recounted: 13 columns
+PASS  references: counts, shares and laws: 16 rows, 8 columns (rows, reference, wrong_outputs, zero_with_events, digit_law, over_law, joint_law, over_joint_law), 128 cells, 0 differ
+PASS  references: intervals: 16 rows, 4 columns (lo, hi, joint_lo, joint_hi), 64 cells, 0 differ
+PASS  references: every column is recounted: 12 columns
+PASS  no cell of the tables is a zero with a minus sign: 0 cells
+E. the gates
+PASS  R0: the transforms are those of E25: 27 cases
+PASS  G1: no zero sum with one event: 0 in 2632723 transforms with K = 1
+PASS  G2: zero sums within 10 % of law 4 for all cases and every number of rows with a law of 100 or more: all 0.994, 4 rows 0.904, 8 rows 0.991, 16 rows 1.002, 32 rows 1.003
+PASS  G3: zero sums of s_0 within 10 % of law 5 on 4 and 8 rows: 4 rows 1.036, 8 rows 0.996
+PASS  config.json: the gates: 5 values, 0 differ
+PASS  log: the gates: 4 values, 0 differ
+F. why law 4 is above the count on 4 rows
+PASS  4 rows, zero sums by K: law 4 has more than law 5, and most of the difference is at K = 5: 2721 instances and times; counted 1232, law 4 1363.6, law 5 at the counted K 1211.1 (count over law 5 1.017); difference 152.5, at K = 5 132.3 (counted 13, law 4 149.8, law 5 17.5); by K from 2 to 9 counted 522 0 327 13 174 9 79 4, law 4 556.6 0.1 312.8 149.8 158.9 5.9 83.4 3.7, law 5 551.1 0.1 308.3 17.5 156.2 5.2 82.0 3.2
+PASS  4 rows: the zero sums of law 4 with an input whose four high bits are all one (7680 to 8191): 334.9 of 1363.6, at K = 5 135.0 of 149.8; the other 1028.4 have possible inputs
+PASS  the weights of the digits 12, 11, 10, 9 and 0 add up to 7681: 7681
+PASS  4 rows, K = 5 without a condition on K: five events of one line at these five digits are the difference of the two laws: law 4 149.6, law 5 17.4; of them the events of one line 130.7 and 0.4, 0.985 of the difference
+PASS  where the line is wrong only with a one of a certain input, law 5 has none of them: that input would be 7681 or more: 128.8 of 130.7 in law 4, 0.0 in law 5; lines that one input alone decides 34.9
+PASS  13 independent bits: law 4 holds for s_0, and the other law does not: 12 instances and times (10 with 4 rows, 2 with 8), 4000000 transforms each; zero sums 95361/95342.8 490/542.3 576/527.8 507/526.7 515/508.2 465/471.3 1006115/1007151.1 722473/722547.8 621625/621518.9 189987/189821.9 542958/543080.7 85935/85460.8; sum 3267007 of 3267500.2, largest distance 2.2 standard deviations; the other law gives 3227960.0, distance up to 576
+PASS  13 independent bits: law 4 holds for s_1, and the other law does not: 12 instances and times (10 with 4 rows, 2 with 8), 4000000 transforms each; zero sums 165/158.6 490/542.3 576/527.8 507/526.7 515/508.2 465/471.3 1/4.8 360/336.3 67/69.9 113/118.4 127/137.0 2836/2852.4; sum 6222 of 6253.7, largest distance 2.2 standard deviations; the other law gives 3604.7, distance up to 576
+PASS  inputs below q: law 5 holds for s_0, and the other law does not: 12 instances and times (10 with 4 rows, 2 with 8), 4000000 transforms each; zero sums 86571/86243.7 0/0.0 0/-0.0 0/-0.0 0/0.0 0/0.0 1009308/1010791.6 707997/707788.1 612295/612563.1 186221/185798.4 539009/538499.6 86430/86275.6; sum 3227831 of 3227960.0, largest distance 1.5 standard deviations; the other law gives 3267500.2, distance up to 28
+PASS  inputs below q: law 5 holds for s_1, and the other law does not: 12 instances and times (10 with 4 rows, 2 with 8), 4000000 transforms each; zero sums 105/121.1 0/0.0 0/0.0 0/0.0 0/0.0 0/0.0 0/0.9 265/291.3 38/52.6 61/65.1 138/121.7 2955/2951.9; sum 3562 of 3604.7, largest distance 2.0 standard deviations; the other law gives 6253.7, distance up to 23
+G. the Record
+PASS  Record, the run: 6 numbers, mine 21, 34, 22, 7, 27, 55050240
+PASS  Record, law 4 on 8, 16 and 32 rows, laws 4 and 5 on 4 rows: words only; 1 is inside the interval of the count over law 4 in all 15 classes with 8 rows or more, and over law 5 in all with 4; 4 rows at 4 to 8 events: law 4 0.847 (0.593 to 0.961), law 5 1.058 (0.938 to 1.121), at 2 events law 4 0.938 (0.870 to 0.999)
+PASS  Record, law 4, all cases and by size: 9 numbers, mine 14116721, 25182, 25325, 0.99436, 0.98254, 1.0062, 0.9909, 1.0023, 1.0025
+PASS  Record, 4 rows: 11 numbers, mine 0.90351, 0.74637, 0.96393, 602, 710.89, 1211.1, 1232, 1.0173, 0.95162, 1.0494, 569.24
+PASS  Record, the references: 8 numbers, mine 1.0007, 1.0359, 0.98701, 0.99635, 0.91537, 0.97212, 0.97451, 0.98976
+PASS  Record, law 1 is right from 17 events on, wrong at two and three and on 32 rows: words only; count over law 1 at 4, 8, 16 and 32 rows: K = 2 0.055 (0.018 to 0.111), 0.309 (0.252 to 0.371), 0.850 (0.817 to 0.884), 1.160 (1.119 to 1.199); K = 3 0.000 (0.000 to 0.000), 0.093 (0.057 to 0.147), 0.754 (0.696 to 0.812), 1.372 (1.255 to 1.493); K = 4-8 0.542 (0.191 to 1.031), 1.087 (0.798 to 1.433), 0.990 (0.927 to 1.054), 1.298 (1.181 to 1.419); K = 9-16 3.005 (0.772 to 6.999), 0.923 (0.728 to 1.149), 1.104 (0.978 to 1.231), 1.397 (1.102 to 1.710); K = 17 and more law 1.5, 1.069 (0.814 to 1.335), 1.076 (0.951 to 1.201), 1.024 (0.812 to 1.257)
+PASS  Record, law 1 at K = 2: 1 numbers, mine 153.62
+PASS  Record, the head of the table: words only
+PASS  Record, table, 4 rows, population: 9 numbers, mine 2374060, 1232, 8.3999, 2.7487, 17.114, 0.10471, 2.458, 2.6507, 0.90352
+PASS  Record, table, 8 rows, population: 9 numbers, mine 3288501, 5765, 50.39, 41.146, 60.861, 0.36194, 1.3411, 1.4531, 0.99211
+PASS  Record, table, 8 rows, per line: 9 numbers, mine 93049, 83, 10.04, 2.8075, 19.18, 0.070666, 0.03764, 0.71237, 0.91364
+PASS  Record, table, 16 rows, population: 9 numbers, mine 4653005, 9334, 127.72, 121.72, 133.93, 0.82534, 1.0295, 1.0738, 0.99635
+PASS  Record, table, 16 rows, per line: 9 numbers, mine 1815445, 3753, 139.39, 129.11, 150.05, 0.97397, 0.70838, 1.0428, 1.0173
+PASS  Record, table, 32 rows, population: 9 numbers, mine 280578, 239, 179.81, 149.35, 213.09, 1.2023, 1.0019, 1.0457, 1.0196
+PASS  Record, table, 32 rows, per line: 9 numbers, mine 1609272, 4776, 178.11, 171.77, 184.09, 1.1898, 0.93053, 1.0089, 1.0017
+PASS  Record, 4 rows, per line: 2 numbers, mine 2811, 23.275; law 4 0.016
+PASS  Record, law 1 on 16 and 32 rows: 7 numbers, mine 13.689, 0.86311, 0.83177, 0.89368, 1.1904, 1.1552, 1.2235
+PASS  Record, from 17 events on: 3 numbers, mine 1.067, 0.97097, 1.1712
+PASS  Record, the share at K = 2 by case: 5 numbers, mine 15, 20000, 7.5499, 180.94, 153.62; hermes1, 4 rows, population, B, hermes2, 32 rows, per line, B; above: hermes1, 16 rows, per line, B; hermes2, 32 rows, per line, B; pcmlike, 32 rows, per line, B
+PASS  Record, pairs in one line: 2 numbers, mine 97.155, 76.953
+PASS  Record, pairs that cancel: 6 numbers, mine 465, 522, 2468, 4538, 1.7418, 5.494
+PASS  Record, pairs in one digit: 4 numbers, mine 1.3814, 1.7551, 0.99933, 1.0022
+PASS  Record, every line calibrated by itself: 11 numbers, mine 93.089, 25.56, 5.3768, 1.0404, 1.0194, 1.0428, 0.98722, 1.1006, 1.0089, 0.97866, 1.0381
+PASS  Record, law 2 errs in both directions: words only; 4 rows, population 2.458 (1.015 to 4.410); 8 rows, population 1.341 (1.128 to 1.572); 8 rows, per line 0.038 (0.012 to 0.069)
+PASS  Record, laws 2 and 3 with the population calibration: words only; law 3 2.651 (1.086 to 4.762); 1.453 (1.222 to 1.703)
+PASS  Record, laws 2 and 3 on 8 rows, per line: 7 numbers, mine 2205.1, 83, 116.51, 0.71237, 0.41216, 1.0852, 10; at K = 2 law 2 gives 2066.2, 1969.2 of them from both directions of one decision
+PASS  Record, the signs of a pair in one line: words only; opposite signs: 0.4% with the population calibration, 51.2% with every line calibrated by itself
+PASS  Record, instances that hold the zero sums: 10 numbers, mine 78, 3, 595, 39, 1710, 281, 256, 93, 10, 2
+PASS  Record, the ratios rest on them far less: words only; without the instances that hold half: 4 rows, share -58.4%, ratio to law 4 -16.2%, to law 5 -5.1% (the zero sums left allow 8.8%); 8 rows, per line, share -47.9%, ratio to law 4 +30.9% (they allow 31.6%)
+PASS  Record, the spread of the count alone: 4 numbers, mine 0.85377, 0.95539, 0.96128, 1.0757
+PASS  Record, count over the closed form: 3 numbers, mine 100, 0.10719, 1.4502; 34 cases and times, C hermes2 8 rows population 1 day and B hermes2 32 rows per line 1 day
+PASS  Record, Poisson numbers: 3 numbers, mine 0.86128, 1.0427, 20000; 66 cases and times
+PASS  Record, variance of K: 3 numbers, mine 50, 0.71029, 1.8225; 83 cases and times; 4 rows: 18, at most 0.883
+PASS  Record, s_0 alone: 2 numbers, mine 60.235, 0.78421; B pcmlike 32 rows per line 1 h
+PASS  Record, the weakest reference on small arrays: 10 numbers, mine 47.035, 0, 161.01, 3.259, 0.47517, 6.8069, 29.973, 4.9274, 66.985, 0.08093; one instance holds 99.4% and 99.1% of the misses of s_1 and s_3, four hold 94.9% of those of s_2
+PASS  Record, s_1 to s_3 on 16 and 32 rows: 1 numbers, mine 9.9836; 195 values, s_2 of B hermes2 16 rows per line 1 year
+PASS  Record, above 50 events: 3 numbers, mine 50, 0.61531, 1.4943; 120 values
+PASS  Record, right outputs: 3 numbers, mine 809, 25182, 3.2126
+PASS  Record, the range of E7: 2 numbers, mine 153.62, 640.08
+PASS  Record, the geometry of 154/q: 11 numbers, mine 153.62, 8.3823, 47.414, 38.692, 57.065, 130.64, 125.44, 135.78, 178.15, 171.87, 184.18; 6 of the sixteen geometries give it (bits of a cell and of a digit: 1-1, 1-2, 1-4, 2-1, 3-1, 4-1)
+PASS  Record, the other geometries: 2 numbers, mine 24, 256; 66 cases of part A with 2-bit cells
+PASS  Record, R3 and R4: words only; 85 items before this one, 0 fail
+PASS  Record: no number is left over: 502 characters of words are left
+      words without a number that I do not check: (`by_count.csv`, `references.csv`) / No law has a fitted quantity / Counted zero sums over those of each law / Why** (`pairs.csv`) / All lines see the same bits in a digit / Not as I expected / Few instances hold the zero sums of the small arrays / By case and time** (`cases.csv`) / References alone / Both definitions of a miss
+TOTAL  87 PASS, 0 FAIL

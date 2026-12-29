@@ -1,0 +1,90 @@
+E6.7 independent check of results/E6.7/20261229_1920, with the records of E6.5 20261225_0010
+A. the run and its files
+PASS  config.json: SHA-256 of the plan, the code and the modules that it imports, against the repository: 11 values, 0 differ
+PASS  config.json: numbers of the protocol: 17 values, 0 differ
+PASS  log: names the run and its records, and ends with 'done': 'E6.7 run 20261229_1920: records of E6.5 run 20261225_0010', 'done'
+PASS  log: its tables equal the csv files: 84 lines, 0 differ
+B. the records of E6.5
+PASS  size of the records: 128 instances, 9 times 25 to 250 t0, 4096 inputs, 4718592 transforms; events in 5 classes and 50 values
+PASS  no event outside the alphabet or of more than one level: 0 and 0
+PASS  instances 9 and 101 simulated again from their seeds at 63, 80, 100 t0: K is the number of events of a transform, the mass counts its events by value in the class of K; the pairs of events of two different transforms, counted one by one, that cancel: 24576 transforms, 133241 events, 3867253298 pairs; differ: K 0, sum mod q 0, events by class and value 0, shares of the pairs 0
+C. the law of the device
+PASS  the expected events by value of my decisions are those of E6.5: 57600 values, largest difference 2.1e-15 of the largest value
+PASS  my joint law of the number of events and one marked event: its sum over the values is k P(k): 18432 values, largest difference 2.2e-15
+PASS  one and two events: my law against the direct sums over the decisions, o_c and o_c (sum of the odds - o_c): 2304 masses, largest distance 1.8e-15
+PASS  independent decisions simulated for instance 113 at 50 and 63 t0 and instance 107 at 100 t0 (8e5, 4e5 and 2e5 transforms): the change of the mass with the number of events over that of my law (within 4 standard errors of 1), P(k), and two events that cancel: 50 t0, 1: 1.001 +- 0.037; 50 t0, 2: 1.017 +- 0.058; 50 t0, 3-5: 1.036 +- 0.102; 50 t0, 6-15: 1.002 +- 0.033; 50 t0, chi-square of P(k) 8.3 for 11 numbers k; 50 t0, two events that cancel 6182, my law 6138.3; 63 t0, 1: 0.937 +- 0.094; 63 t0, 2: 1.030 +- 0.050; 63 t0, 3-5: 0.899 +- 0.036; 63 t0, 6-15: 0.997 +- 0.025; 63 t0, chi-square of P(k) 12.4 for 15 numbers k; 63 t0, two events that cancel 1143, my law 1118.4; 100 t0, 3-5: 0.861 +- 0.117; 100 t0, 6-15: 0.980 +- 0.074; 100 t0, 16+: 0.993 +- 0.033; 100 t0, chi-square of P(k) 12.1 for 14 numbers k; 100 t0, two events that cancel 0, my law 1.6
+D. inside an instance
+PASS  inside_an_instance: rows and columns: 25 rows; 12 columns, each in one of my items
+PASS  inside_an_instance: counts and distances: instances, events, distance; 75 cells, 0 differ
+PASS  inside_an_instance: law of the device: law_of_the_device, law_against_the_other_events, law_largest_instance; 75 cells, 0 differ
+PASS  inside_an_instance: independent_draws, independent_draws_99_percent, from random draws: 25 rows, my 2000 draws each; they differ by at most 1.5 standard errors (4 allowed)
+PASS  inside_an_instance: draws_with_the_law, draws_with_the_law_99_percent, from random draws: 25 rows, my 2000 draws each; they differ by at most 2.2 standard errors (4 allowed)
+PASS  slope: rows and columns: 6 rows; 7 columns, each in one of my items
+PASS  slope: slopes and intervals: slope, lo, hi; 18 cells, 0 differ
+PASS  slope: dealt_at_random, dealt_smallest, dealt_largest, from 20 deals: 6 rows, against 60 deals of mine; all events together -0.007 with a deviation of 0.033
+E. the pool
+PASS  pool: rows and columns: 5 rows; 11 columns, each in one of my items
+PASS  pool: counts and distances: events, distance_to_all_events, distance_to_the_masses_of_the_times, distance_to_the_masses_of_the_instances; 20 cells, 0 differ
+PASS  pool: P2: P2, P2_times, P2_instances, P2_all_events; 20 cells, 0 differ
+PASS  pool: shuffled, shuffled_99_percent, from random draws: 5 rows, my 1000 draws each; they differ by at most 1.2 standard errors (4 allowed)
+F. through time
+PASS  through_time: rows and columns: 9 rows; 22 columns, each in one of my items
+PASS  through_time: counts and distances: events, share_of_the_13_largest_instances, instances, distance_to_the_next_time; 36 cells, 0 differ
+PASS  through_time: P2 of the pool and its fall: P2_of_the_pool, pool_lo, pool_hi, pool_fall_to_the_last_time, fall_lo, fall_hi; 54 cells, 0 differ
+PASS  through_time: P2 inside the instances: P2_inside_the_instances, lo, hi; 27 cells, 0 differ
+PASS  through_time: by the law of the device: P2_by_the_device, P2_by_the_device_plain_mean, lines, values, signs, signs_of_the_pool; 54 cells, 0 differ
+PASS  through_time: independent_draws, draws_99_percent, from random draws: 8 rows, my 2000 draws each; they differ by at most 0.4 standard errors (4 allowed)
+G. the closed form, by convolution on Z_q
+PASS  closed_form: rows and columns: 9 rows; 16 columns, each in one of my items
+PASS  closed_form: counts: transforms, zero_sums; 18 cells, 0 differ
+PASS  closed_form: expected zero sums and their ratio: one_mass, mass_of_the_count, ratio, lo, hi; 45 cells, 0 differ
+PASS  closed_form: single instances and times: instances_with_5, smallest_ratio, largest_ratio; 27 cells, 0 differ
+PASS  closed_form: counted over expected: counted_over_one_mass, counted_lo, counted_hi; 27 cells, 0 differ
+PASS  closed_form: one mass for a pool: mass_of_the_pool_at_this_time, mass_of_the_instance_over_all_times; 18 cells, 0 differ
+PASS  closed_form_by_count: rows and columns: 15 rows; 8 columns, each in one of my items
+PASS  closed_form_by_count: counts: transforms, zero_sums; 30 cells, 0 differ
+PASS  closed_form_by_count: expected zero sums: one_mass, mass_of_the_count; 30 cells, 0 differ
+PASS  closed_form_by_count: counted over expected: counted_over_one_mass, lo, hi; 45 cells, 0 differ
+PASS  from 16 events on the sum is within about 10 % of 1/q: 16 events, every instance and time with such transforms: 1.061 times 1/q over the transforms, 0.949 to 1.103
+H. two events
+PASS  two_events: rows and columns: 8 rows; 15 columns, each in one of my items
+PASS  two_events: counts: transforms, zero_sums; 16 cells, 0 differ
+PASS  two_events: closed form: one_mass, mass_of_the_count, over_one_mass; 24 cells, 0 differ
+PASS  two_events: two different decisions: two_different_decisions, decisions_over_one_mass, decisions; 24 cells, 0 differ
+PASS  two_events: pairs of events of different transforms: pairs_of_two_event_transforms, pairs_of_all_transforms, measured_ratio, lo, hi; 40 cells, 0 differ
+PASS  two_events: shift of the mass by the law: mass_moved; 8 cells, 0 differ
+I. the gates
+PASS  R0_records: PASS, and so says the log: 5760 classes of instance and time, 0 differ; 56566650 events
+PASS  G1_pool_is_a_mixture_of_instances: PASS, and so says the log: distances to the masses of the instances over those to all events: 0.108, 0.117, 0.087, 0.048, 0.026; 0.25 allowed
+PASS  G2_closed_form_keeps_its_value: PASS, and so says the log: largest change 1.26 % at 32 t0, 5 % allowed; 6 times with 20 expected zero sums or more
+J. the Record (R4)
+PASS  Record, the run: 2 numbers (56566650, 4718592)
+PASS  Record, inside an instance, the distances: 5 numbers (25, 0.035, 0.143, 0.031, 0.143)
+PASS  Record, inside an instance, the cases above the draws: 7 numbers (3, 0.0828, 0.0559, 0.0339, 0.0884, 0.0569, 0.0345)
+PASS  Record, inside an instance, the slope: 5 numbers (1.041, 0.938, 1.125, -0.076, 0.045)
+PASS  Record, inside an instance, the law: 6 numbers (0.0239, 0.0020, 0.0246, 0.0036, 0.0079, 0.0066)
+PASS  Record, inside an instance, one instance and 25 t0: 2 numbers (0.053, 0.0074)
+PASS  Record, the pool: 5 numbers (0.0280, 0.0168, 0.0030, 0.0026, 0.0033)
+PASS  Record, the pool, every class: 3 numbers (47.8, 0.00006, 0.00005)
+PASS  Record, the pool, the share: 2 numbers (2.6, 12)
+PASS  Record, the pool, P2: 4 numbers (0.03059, 0.02893, 0.03063, 0.02893)
+PASS  Record, through time, the distances: 8 numbers (0.025, 0.137, 0.1246, 0.1307, 13, 8, 11, 185)
+PASS  Record, through time, P2 of the pool: 12 numbers (0.03152, 0.02842, 0.03298, 0.02883, 0.02867, 0.02899, 0.0023, 0.0006, 0.0034, 0.0027, -0.0003, 0.0041)
+PASS  Record, through time, P2 inside the instances: 4 numbers (0.01447, 0.01172, 0.01761, 0.02847)
+PASS  Record, through time, lines and signs: 6 numbers (2.7, 75, 0.41, 0.97, 0.985, 0.986)
+PASS  Record, through time, the weights: 4 numbers (13, 45, 0.021, 0.0147)
+PASS  Record, through time, K = 2 in E6.6: 3 numbers (0.0071, 73, 29)
+PASS  Record, the closed form: 10 numbers (0.9983, 0.9976, 0.9989, 1.029, 3.3, 1.013, 0.9976, 1.0025, 0.942, 1.018)
+PASS  Record, the closed form, the measured values: 6 numbers (8250, 9808, 0.9962, 0.9935, 0.9988, 0.9982)
+PASS  Record, the closed form, the measured values at one time: 10 numbers (1.087, 1.031, 1.154, 1.012, 0.9915, 0.9861, 0.9967, 0.9981, 0.9915, 1.0036)
+PASS  Record, the closed form, the conclusion: 1 numbers (6)
+PASS  Record, the closed form, few decisions: 3 numbers (19, 27, 390)
+PASS  Record, what the closed form leaves out: 11 numbers (1.031, 1.009, 1.052, 1.048, 1.023, 1.072, 0.853, 0.783, 0.921, 1.004, 0.866)
+PASS  Record, over a pool: 10 numbers (3.1, 1.9, 1.43, 1.21, 1.10, 1.05, 1.04, 10773, 9514, 10155)
+PASS  Record, over a pool, the count: 7 numbers (9808, 9514, 10773, 9514, 495, 501.8, 521.4)
+PASS  Record, over a pool, the conclusion: 0 numbers
+PASS  Record, the array: 2 numbers (256, 7681)
+PASS  Record: every word and number is in one of these sentences: 0 left
+PASS  Known before the run: the law of the device (up to 15 events) and the closed forms of the first 8 instances: 0.0007 to 0.0079, 0.207 %; the protocol: 0.0007, 0.0079, 0.21
+PASS  Known before the run: counted over expected zero sums: 1.0309
+TOTAL  78 PASS, 0 FAIL

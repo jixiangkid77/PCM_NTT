@@ -1,0 +1,11 @@
+netlist,check,check_nJ,digital_transform_nJ,storage_nJ,share_of_the_digital_transform,share_if_storage_cost_nothing
+before,"three references, no error",6.85,79.19,40.06,0.0865,0.1751
+before,"three references, one error",10.96,79.19,40.06,0.1384,0.2802
+before,"four references, no error",9.66,79.19,40.06,0.1220,0.2469
+before,"four references, one error",17.81,79.19,40.06,0.2250,0.4553
+before,"four references, two errors",31.62,79.19,40.06,0.3993,0.8082
+layout,"three references, no error",12.81,160.01,95.02,0.0801,0.1971
+layout,"three references, one error",20.32,160.01,95.02,0.1270,0.3126
+layout,"four references, no error",17.88,160.01,95.02,0.1117,0.2751
+layout,"four references, one error",32.04,160.01,95.02,0.2002,0.4930
+layout,"four references, two errors",54.60,160.01,95.02,0.3413,0.8402

@@ -1,0 +1,114 @@
+E26.5 independent check of 20261230_1314
+  files of the run, its scripts, the netlists and the earlier tables it reads                         24 values,       0 differ  PASS
+A. files, scripts, inputs and outputs of the window
+  config.json: the files named there are unchanged                                                    13 values,       0 differ  PASS
+  config.json: the checks, the window, the netlist, the earlier runs and the macros are those of the protocol        11 values,       0 differ  PASS
+  the scripts of the power, before and with the layout                                                 2 values,       0 differ  PASS
+  the script of the timing: netlist, ports at the clock edge, delays                                   6 values,       0 differ  PASS
+  the inputs are those of E26.1                                                                     1024 values,       0 differ  PASS
+  they are residues, four transforms, and no pattern: every sixteenth of the range is there         1024 values,       0 differ  PASS
+  every output that the run kept against my transform                                               1024 values,       0 differ  PASS
+  the cycles that it printed: every transform and the window                                           5 values,       0 differ  PASS
+  the lines are those of E26.1 for the same window                                                     9 values,       0 differ  PASS  (one file for both simulations: that with the layout, the later one)
+B. the cells of the digital transform, divided by the connections
+  before: every cell stands in one part                                                             9762 values,       0 differ  PASS
+  before: parts.csv, the cells of every part                                                          22 values,       0 differ  PASS
+  before: the clock gates that I take for those of words carry the names of words, 128 in each bank         2 values,       0 differ  PASS
+  layout: every cell stands in one part                                                             9941 values,       0 differ  PASS
+  layout: parts.csv, the cells of every part                                                          22 values,       0 differ  PASS
+  layout: the clock gates that I take for those of words carry the names of words, 128 in each bank         2 values,       0 differ  PASS
+  parts.csv: storage and rest                                                                         22 values,       0 differ  PASS
+  every cell of the netlist stands in the same part with the layout                                 9762 values,       0 differ  PASS
+  what the layout adds are buffers and diodes                                                        179 values,       0 differ  PASS  (clock tree of the words: 45; write data: 48; butterfly, control and ports: logic: 28; clock gates and clock tree of the rest: 58; 24 of them diodes)
+    before: 13 cells lead to data and to enables of words and to nothing else; they stand in the rest
+    layout: 13 cells lead to data and to enables of words and to nothing else; they stand in the rest
+C. parts.csv from the power of every cell (R0)
+  before: the net of the clock pin (mW), my sum over its pins and wires against the timing report         1 values,       0 differ  PASS  (0.34703 and 0.34703)
+  before: the parts of parts.csv add up to the flip-flops, the logic and the clock network of the report of E26.1 (nJ)         3 values,       0 differ  PASS  (largest deviation 0.00045)
+  before: with the net of the clock pin they are the energy of a transform of E26.1 and E26.3 (nJ)         2 values,       0 differ  PASS  (79.1866 nJ)
+  before: the report has the power of every cell of the netlist and of no other                     9762 values,       0 differ  PASS
+  before: its groups are those of the earlier report (mW)                                              4 values,       0 differ  PASS  (largest deviation 4.6e-07)
+  before: its lines, by my division, add up to its groups (mW)                                         3 values,       0 differ  PASS  (largest deviation 3.2e-06)
+  before: parts.csv, the energy of every part (nJ)                                                    11 values,       0 differ  PASS  (largest deviation 0.00042)
+  before: parts.csv, its share                                                                        11 values,       0 differ  PASS  (largest deviation 4.8e-05)
+  layout: the net of the clock pin (mW), my sum over its pins and wires against the timing report         1 values,       0 differ  PASS  (0.02031 and 0.02031)
+  layout: the parts of parts.csv add up to the flip-flops, the logic and the clock network of the report of E26.3 (nJ)         3 values,       0 differ  PASS  (largest deviation 0.00059)
+  layout: with the net of the clock pin they are the energy of a transform of E26.1 and E26.3 (nJ)         2 values,       0 differ  PASS  (160.0075 nJ)
+  layout: the report has the power of every cell of the netlist and of no other                     9941 values,       0 differ  PASS
+  layout: its groups are those of the earlier report (mW)                                              4 values,       0 differ  PASS  (largest deviation 4.4e-06)
+  layout: its lines, by my division, add up to its groups (mW)                                         3 values,       0 differ  PASS  (largest deviation 2.3e-06)
+  layout: parts.csv, the energy of every part (nJ)                                                    11 values,       0 differ  PASS  (largest deviation 0.00049)
+  layout: parts.csv, its share                                                                        11 values,       0 differ  PASS  (largest deviation 4.4e-05)
+D. the first transform with my own bench and delays, and the power of every cell from my activity
+  before: the energy of every part (nJ), one transform of mine against the mean of the four in parts.csv, within 1 %        10 values,       0 differ  PASS  (largest deviation +0.4 %, butterfly, control and ports: logic; all cells +0.16 %)
+  before: storage without the net of the clock pin (nJ), within 1 %                                    1 values,       0 differ  PASS  (35.67 and 35.63)
+  layout: the energy of every part (nJ), one transform of mine against the mean of the four in parts.csv, within 1 %        10 values,       0 differ  PASS  (largest deviation +0.4 %, butterfly, control and ports: logic; all cells +0.09 %)
+  layout: storage without the net of the clock pin (nJ), within 1 %                                    1 values,       0 differ  PASS  (95.02 and 95.02)
+  the outputs of my simulations are those of my transform                                            512 values,       0 differ  PASS
+  every pin has its activity from the simulation, and the simulator takes every delay without an error     69914 values,       0 differ  PASS
+  the clock gates of the words open once for every word written, no other gate beside it: pulses in each bank         2 values,       0 differ  PASS
+E. shares.csv and storage.csv
+  shares.csv: every check before and with the layout                                                  20 values,       0 differ  PASS
+  shares.csv: the check (E26.3, E26.1, E27.2), the transform, its storage (nJ), the share of both        50 values,       0 differ  PASS  (largest deviation 0.0046)
+  storage.csv: its rows                                                                                4 values,       0 differ  PASS
+  storage.csv: its energies (nJ); the macros: edges of a transform x the number of their library file         4 values,       0 differ  PASS  (largest deviation 0.0036)
+  the library file of the macro has the hash of config.json                                            1 values,       0 differ  PASS
+  its unit of energy is 1 V x 1 V x 1 pF = 1 pJ, and it gives one number for every edge of both clocks, selected or not        12 values,       0 differ  PASS  (6 states, 9.589466 pJ)
+  the timing tool reads it so: one clock at 100 MHz takes two edges of this energy in every cycle (mW)         1 values,       0 differ  PASS  (1.91789 mW)
+    the shortest period of the file, 1.791 ns, is 3.70 times its largest delay, 0.484 ns
+F. log and gate
+  log: ends with done                                                                                  1 values,       0 differ  PASS
+  parts.csv equals its lines in the log                                                               22 values,       0 differ  PASS  (22 rows)
+  shares.csv equals its lines in the log                                                              10 values,       0 differ  PASS  (10 rows)
+  storage.csv equals its lines in the log                                                              4 values,       0 differ  PASS  (4 rows)
+  log: cells, cycles, mismatches of both simulations                                                   8 values,       0 differ  PASS
+  log: the total power and the sum over the cells (mW)                                                 4 values,       0 differ  PASS  (largest deviation 2.5e-05)
+  log: the energy of a transform, that of the earlier run and the storage (nJ)                         6 values,       0 differ  PASS  (largest deviation 0.00031)
+  R0: this check, the log and config.json, and no other gate                                           2 values,       0 differ  PASS
+G. Record (R4)
+  Record: the run, the first and the last line of its log                                              5 values,       0 differ  PASS
+  Record: R0                                                                                           4 values,       0 differ  PASS
+  Record: the storage of the digital transform                                                         4 values,       0 differ  PASS
+  Record: table, the parts                                                                            55 values,       0 differ  PASS
+  Record, sentence: words and their clock gates are the smaller part of the storage                    1 values,       0 differ  PASS  (45 % and 19 %)
+  Record: the largest part with the layout                                                             2 values,       0 differ  PASS
+  Record, sentence: the data of a write reach every word of its bank and no other                      1 values,       0 differ  PASS  (26 bits, 128 words each; with the layout 15.3 pF of wires and 8.1 pF of pins on its nets)
+  Record, sentence: one clock gate of a bank opens for a write                                         1 values,       0 differ  PASS  (2304 pulses for 2304 words written)
+  Record: the heading on the shares                                                                    6 values,       0 differ  PASS
+  Record: table, the shares                                                                           20 values,       0 differ  PASS
+  Record: the clock network of the rest                                                                2 values,       0 differ  PASS
+  Record: the clock buffers that the rest shares with the words, and those of its own                  4 values,       0 differ  PASS
+  Record: the shares without the shared buffers                                                        2 values,       0 differ  PASS
+  Record: the shares with the clock network of the rest as in the netlist                              2 values,       0 differ  PASS
+  Record, sentence: the netlist has no clock tree                                                      1 values,       0 differ  PASS
+  Record: the expectation of at most twice the share                                                   4 values,       0 differ  PASS
+  Record, sentence: the multiplexer of the write data and the swap of the banks are counted as storage, and the shares are larger by it         1 values,       0 differ  PASS  (multiplexer 1.2 and 5.9 nJ, swap 1.1 and 2.6 nJ; counted to the rest 17.4 % and 24.3 % with the layout)
+    before: 52 registers of the rest take what is read from the words, 3.1 nJ; as part of the storage they would make the shares 19.0 % and 26.8 %
+    layout: 52 registers of the rest take what is read from the words, 3.5 nJ; as part of the storage they would make the shares 20.8 % and 29.1 %
+  Record: the published macros and the flip-flops                                                      4 values,       0 differ  PASS
+  Record: the number of the macros read as a power in mW                                               3 values,       0 differ  PASS
+  Record: the words of the macros                                                                      2 values,       0 differ  PASS
+  Record: the shares of E26.3 at the end                                                               2 values,       0 differ  PASS
+  Record: what a cheaper memory makes of them                                                          2 values,       0 differ  PASS
+  Record: the shares without a tree of the rest                                                        2 values,       0 differ  PASS
+  Record: the shares with one error                                                                    2 values,       0 differ  PASS
+  Record: the array against the digital transform without storage                                      8 values,       0 differ  PASS
+  Record: the same with flip-flops on both sides (paths.csv of E26.3)                                  3 values,       0 differ  PASS
+  Record: the rest once more                                                                           1 values,       0 differ  PASS
+  Record: every number is checked by an item                                                         120 values,       0 differ  PASS
+  Record: the line on R3 and R4 says what this check finds                                             1 values,       0 differ  PASS  (0 items before this one fail)
+    values half-way between two roundings to the digits of the Record: 0
+P. planted errors, one at a time, in copies in the work folder
+  planted an energy of parts.csv (row 16, energy_nJ: 3.581 made 3.583): caught                         1 values,       0 differ  PASS  (by 3 items: layout: parts.csv, the energy of every part (nJ); parts.csv equals its lines in the log; Record: the line on R3 and R4 says what this check finds)
+  planted a number of cells (row 6, cells: 2115 made 2116): caught                                     1 values,       0 differ  PASS  (by 3 items: before: parts.csv, the cells of every part; parts.csv equals its lines in the log; Record: the line on R3 and R4 says what this check finds)
+  planted a share of parts.csv (row 1, share: 0.1152 made 0.1154): caught                              1 values,       0 differ  PASS  (by 3 items: before: parts.csv, its share; parts.csv equals its lines in the log; Record: the line on R3 and R4 says what this check finds)
+  planted a share of shares.csv (row 6, share_if_storage_cost_nothing: 0.1971 made 0.1973): caught         1 values,       0 differ  PASS  (by 3 items: shares.csv: the check (E26.3, E26.1, E27.2), the transform, ; shares.csv equals its lines in the log; Record: the line on R3 and R4 says what this check finds)
+  planted an energy of storage.csv (row 2, energy_nJ: 95.02 made 95.04): caught                        1 values,       0 differ  PASS  (by 3 items: storage.csv: its energies (nJ); the macros: edges of a trans; storage.csv equals its lines in the log; Record: the line on R3 and R4 says what this check finds)
+  planted an output of the transform (Y 2 1519 made Y 2 1520): caught                                  1 values,       0 differ  PASS  (by 5 items: every output that the run kept against my transform; the lines are those of E26.1 for the same window; R0: this check, the log and config.json, and no other gate)
+  planted a clock of the netlist (a flip-flop of word 5 of bank 0 on the clock of word 6): caught         1 values,       0 differ  PASS  (by 21 items: before: parts.csv, the cells of every part; before: the clock gates that I take for those of words carry; every cell of the netlist stands in the same part with the l)
+  planted an energy of E26.3 (row 1, energy_each_nJ: 12.81095 made 12.86095): caught                   1 values,       0 differ  PASS  (by 4 items: shares.csv: the check (E26.3, E26.1, E27.2), the transform, ; Record: table, the shares; Record: the shares with the clock network of the rest as in )
+  planted a gate in config.json ("R0_energies_of_E26_1_and_E26_3": true made "R0_energies_of_E26_1_and_E26_3": false): caught         1 values,       0 differ  PASS  (by 2 items: R0: this check, the log and config.json, and no other gate; Record: the line on R3 and R4 says what this check finds)
+  planted a number of the Record (2.46 times with the layout made 2.64 times with the layout): caught         1 values,       0 differ  PASS  (by 2 items: Record: the expectation of at most twice the share; Record: the line on R3 and R4 says what this check finds)
+  planted a cell of a table of the Record (| 8.0 % | 19.7 % | made | 8.0 % | 19.9 % |): caught         1 values,       0 differ  PASS  (by 2 items: Record: table, the shares; Record: the line on R3 and R4 says what this check finds)
+  planted the power of one cell (1.0206842944e-06 3.2848038245e-06 4.1324673718e-12 4.3054919843e-06 u_b0.g_grou made 1.0206842944e-06 3.2848038245e-06 4.1324673718e-12 6.4582379764e-06 u_b0.g_grou): caught         1 values,       0 differ  PASS  (by 10 items: before: its lines, by my division, add up to its groups (mW); before: parts.csv, the energy of every part (nJ); before: parts.csv, its share)
+TOTAL  98 PASS, 0 FAIL

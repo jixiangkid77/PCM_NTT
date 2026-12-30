@@ -1,0 +1,54 @@
+{
+  "config": {
+    "CHECKS": {
+      "three references, no error": [
+        "checker3, 256 points",
+        "no error, slow"
+      ],
+      "three references, one error": [
+        "checker3, 256 points",
+        "one wrong coefficient, slow"
+      ],
+      "four references, no error": [
+        "checker4 without half-turn pairs, 256 points",
+        "no error, slow"
+      ],
+      "four references, one error": [
+        "checker4 without half-turn pairs, 256 points",
+        "one wrong coefficient, slow"
+      ],
+      "four references, two errors": [
+        "checker4 without half-turn pairs, 256 points",
+        "two wrong coefficients, values in A, slow"
+      ]
+    },
+    "CIRCUIT": "digital transform",
+    "E26_1_NETLIST": "synth/E26/out/ntt_gated.v",
+    "E26_1_RUN": "results/E26.1/20261226_1439",
+    "E26_1_TOP": "ntt_top",
+    "E26_3_RUN": "results/E26.3/20261229_1815",
+    "MACROS": 2,
+    "MACRO_EDGE_PJ": 9.589466,
+    "MACRO_SHA256": "f36f91f35700d936c1c82aeaffed0084b938aceed60551588ae9a02cbd706f56",
+    "NAME": "ntt",
+    "WINDOW": "transforms back to back"
+  },
+  "files": {
+    "experiments/E26.5/E26_5_config.py": "f9321147c8b123a5c57b2e14198594b8aea7f42ceefbb15b9bd62af5180363be",
+    "experiments/E26.5/E26_5_storage.py": "93e1a3d660ef9afb3404744b5d8d3a35ab31f99f1bc7ce70db64b9babfa2a19b",
+    "experiments/E26.3/E26_3_config.py": "1bf703362b1950dbd211358b3b96fd61a4bf4ff6988ca8664525e2e40497edff",
+    "experiments/E26.3/E26_3_hardware.py": "f120ddb78e0af682aed02d8a1eac2914a8b497a79d2178cf449c4f2a7e1eedf8",
+    "experiments/E26.3/E26_3_layout.py": "90fd5ae0fd947778037305e70f17eb287d66cc40466e16830f8e6c5f0e1e2957",
+    "experiments/E26/E26_hardware.py": "04e8268f331bc16619a8ab7c62834aca496b3d9f413cfdced1af2d70627d853f",
+    "experiments/E26/E26_config.py": "034332c362900e66cf099a5b8e8de272aace6d53d64eebaefbc0468da1482f3c",
+    "experiments/E26.1/E26_1_cell_delays.py": "de4eab8230b32dd073d970648c718e5c99b559da657773a9dd96defc60b6566b",
+    "experiments/E26.1/E26_1_config.py": "77d024f18b8a0420233704f30fab471c0379a3cf1bb962b2841b69d77219ca4f",
+    "synth/E26/out/ntt_gated.v": "d6d103161821792a9b00c46ea34c16e48648490d6520e0a4337957ba2b5315bb",
+    "synth/E26.3/out/digital_transform_routed.v": "9830da32e1f7eb7c3ca038334d6e56346e204b8f7cf0ba0f561d99b498b986c8",
+    "results/E26.3/20261229_1815/energy.csv": "f789f7ffa41390997384b3dcce659013063600a466369fcf2e01e4ba584a2bc0",
+    "results/E26.3/20261229_1815/timing.csv": "26f00aa97f811bc91ae11509a308f9ff79e840537d11da3a471525a53eeed671"
+  },
+  "gates": {
+    "R0_energies_of_E26_1_and_E26_3": true
+  }
+}

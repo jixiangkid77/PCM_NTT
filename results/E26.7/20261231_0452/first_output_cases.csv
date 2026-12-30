@@ -1,0 +1,61 @@
+stage,design,simulation,case,count,agree,expected_to_agree,mismatches
+q7681_16,"first output, q7681_16",rtl,right transform,64,64,64,0
+q7681_16,"first output, q7681_16",rtl,one input line dead,64,0,0,0
+q7681_16,"first output, q7681_16",zero delay,right transform,64,64,64,0
+q7681_16,"first output, q7681_16",zero delay,one input line dead,64,0,0,0
+q7681_16,"first output, q7681_16",cell delays,right transform,64,64,64,0
+q7681_16,"first output, q7681_16",cell delays,one input line dead,64,0,0,0
+kem16,"first output, kem16",rtl,right transform,64,64,64,0
+kem16,"first output, kem16",rtl,one input line dead,64,0,0,0
+kem16,"first output, kem16",zero delay,right transform,64,64,64,0
+kem16,"first output, kem16",zero delay,one input line dead,64,0,0,0
+kem16,"first output, kem16",cell delays,right transform,64,64,64,0
+kem16,"first output, kem16",cell delays,one input line dead,64,0,0,0
+kem8,"first output, kem8",rtl,right transform,64,64,64,0
+kem8,"first output, kem8",rtl,one input line dead,64,0,0,0
+kem8,"first output, kem8",zero delay,right transform,64,64,64,0
+kem8,"first output, kem8",zero delay,one input line dead,64,0,0,0
+kem8,"first output, kem8",cell delays,right transform,64,64,64,0
+kem8,"first output, kem8",cell delays,one input line dead,64,0,0,0
+kem4,"first output, kem4",rtl,right transform,64,64,64,0
+kem4,"first output, kem4",rtl,one input line dead,64,0,0,0
+kem4,"first output, kem4",zero delay,right transform,64,64,64,0
+kem4,"first output, kem4",zero delay,one input line dead,64,0,0,0
+kem4,"first output, kem4",cell delays,right transform,64,64,64,0
+kem4,"first output, kem4",cell delays,one input line dead,64,0,0,0
+kem4c,"first output, kem4c",rtl,right transform,64,64,64,0
+kem4c,"first output, kem4c",rtl,one input line dead,64,0,0,0
+kem4c,"first output, kem4c",zero delay,right transform,64,64,64,0
+kem4c,"first output, kem4c",zero delay,one input line dead,64,0,0,0
+kem4c,"first output, kem4c",cell delays,right transform,64,64,64,0
+kem4c,"first output, kem4c",cell delays,one input line dead,64,0,0,0
+dsa16,"first output, dsa16",rtl,right transform,64,64,64,0
+dsa16,"first output, dsa16",rtl,one input line dead,64,0,0,0
+dsa16,"first output, dsa16",zero delay,right transform,64,64,64,0
+dsa16,"first output, dsa16",zero delay,one input line dead,64,0,0,0
+dsa16,"first output, dsa16",cell delays,right transform,64,64,64,0
+dsa16,"first output, dsa16",cell delays,one input line dead,64,0,0,0
+dsa16c,"first output, dsa16c",rtl,right transform,64,64,64,0
+dsa16c,"first output, dsa16c",rtl,one input line dead,64,0,0,0
+dsa16c,"first output, dsa16c",zero delay,right transform,64,64,64,0
+dsa16c,"first output, dsa16c",zero delay,one input line dead,64,0,0,0
+dsa16c,"first output, dsa16c",cell delays,right transform,64,64,64,0
+dsa16c,"first output, dsa16c",cell delays,one input line dead,64,0,0,0
+dsa4,"first output, dsa4",rtl,right transform,64,64,64,0
+dsa4,"first output, dsa4",rtl,one input line dead,64,0,0,0
+dsa4,"first output, dsa4",zero delay,right transform,64,64,64,0
+dsa4,"first output, dsa4",zero delay,one input line dead,64,0,0,0
+dsa4,"first output, dsa4",cell delays,right transform,64,64,64,0
+dsa4,"first output, dsa4",cell delays,one input line dead,64,0,0,0
+dsa4c,"first output, dsa4c",rtl,right transform,64,64,64,0
+dsa4c,"first output, dsa4c",rtl,one input line dead,64,0,0,0
+dsa4c,"first output, dsa4c",zero delay,right transform,64,64,64,0
+dsa4c,"first output, dsa4c",zero delay,one input line dead,64,0,0,0
+dsa4c,"first output, dsa4c",cell delays,right transform,64,64,64,0
+dsa4c,"first output, dsa4c",cell delays,one input line dead,64,0,0,0
+256 points,"first output, 256 points",rtl,right transform,64,64,64,0
+256 points,"first output, 256 points",rtl,one input line dead,64,0,0,0
+256 points,"first output, 256 points",zero delay,right transform,64,64,64,0
+256 points,"first output, 256 points",zero delay,one input line dead,64,0,0,0
+256 points,"first output, 256 points",cell delays,right transform,64,64,64,0
+256 points,"first output, 256 points",cell delays,one input line dead,64,0,0,0

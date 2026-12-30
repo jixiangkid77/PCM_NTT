@@ -1,0 +1,97 @@
+circuits,stage,standard,points,simulation,way,references,check_nJ,one_wrong_nJ,computing_nJ,first_output_nJ,check_over_computing,check_and_first_output_over_computing,check_per_output_and_bit_pJ
+E26.7,q7681_16,7681,16,zero delay,no repair,3,0.24921,0.24841,1.47074,0.0461,0.1694,0.2008,1.198
+E26.7,q7681_16,7681,16,zero delay,no repair,4,0.34749,0.34427,1.47074,0.0461,0.2363,0.2676,1.671
+E26.7,q7681_16,7681,16,zero delay,repair of one by trial,3,0.27968,0.60389,1.47074,0.0461,0.1902,0.2215,1.345
+E26.7,q7681_16,7681,16,zero delay,repair of one by trial,4,0.3835,0.77072,1.47074,0.0461,0.2608,0.2921,1.844
+E26.7,kem16,ML-KEM,16,zero delay,no repair,3,0.22301,0.22235,1.53838,0.10124,0.1450,0.2108,1.162
+E26.7,kem16,ML-KEM,16,zero delay,no repair,4,0.30883,0.3106,1.53838,0.10124,0.2008,0.2666,1.608
+E26.7,kem16,ML-KEM,16,zero delay,repair of one by trial,3,0.25696,0.62369,1.53838,0.10124,0.1670,0.2328,1.338
+E26.7,kem16,ML-KEM,16,zero delay,repair of one by trial,4,0.34775,0.78655,1.53838,0.10124,0.2260,0.2919,1.811
+E26.7,kem8,ML-KEM,8,zero delay,no repair,3,0.12851,0.12819,0.6229,0.0271,0.2063,0.2498,1.339
+E26.7,kem8,ML-KEM,8,zero delay,no repair,4,0.17615,0.17702,0.6229,0.0271,0.2828,0.3263,1.835
+E26.7,kem8,ML-KEM,8,zero delay,repair of one by trial,3,0.1568,0.41309,0.6229,0.0271,0.2517,0.2952,1.633
+E26.7,kem8,ML-KEM,8,zero delay,repair of one by trial,4,0.20775,0.53961,0.6229,0.0271,0.3335,0.3770,2.164
+E26.7,kem4,ML-KEM,4,zero delay,no repair,3,0.08286,0.08201,0.25539,0.03286,0.3244,0.4531,1.726
+E26.7,kem4,ML-KEM,4,zero delay,no repair,4,0.10815,0.10749,0.25539,0.03286,0.4235,0.5521,2.253
+E26.7,kem4,ML-KEM,4,zero delay,repair of one by trial,3,0.10914,0.30084,0.25539,0.03286,0.4273,0.5560,2.274
+E26.7,kem4,ML-KEM,4,zero delay,repair of one by trial,4,0.13692,0.39721,0.25539,0.03286,0.5361,0.6648,2.852
+E26.7,kem4c,ML-KEM,4,zero delay,no repair,3,0.08157,0.08048,0.25539,0.01609,0.3194,0.3824,1.699
+E26.7,kem4c,ML-KEM,4,zero delay,no repair,4,0.10762,0.10635,0.25539,0.01609,0.4214,0.4844,2.242
+E26.7,kem4c,ML-KEM,4,zero delay,repair of one by trial,3,0.10835,0.29975,0.25539,0.01609,0.4243,0.4873,2.257
+E26.7,kem4c,ML-KEM,4,zero delay,repair of one by trial,4,0.13656,0.39577,0.25539,0.01609,0.5347,0.5977,2.845
+E26.7,dsa16,ML-DSA,16,zero delay,no repair,3,0.5979,0.59967,2.50162,0.26014,0.2390,0.3430,1.625
+E26.7,dsa16,ML-DSA,16,zero delay,no repair,4,0.82215,0.82131,2.50162,0.26014,0.3286,0.4326,2.234
+E26.7,dsa16,ML-DSA,16,zero delay,repair of one by trial,3,0.64618,1.25772,2.50162,0.26014,0.2583,0.3623,1.756
+E26.7,dsa16,ML-DSA,16,zero delay,repair of one by trial,4,0.87438,1.60951,2.50162,0.26014,0.3495,0.4535,2.376
+E26.7,dsa16c,ML-DSA,16,zero delay,no repair,3,0.58789,0.59047,2.50162,0.07157,0.2350,0.2636,1.598
+E26.7,dsa16c,ML-DSA,16,zero delay,no repair,4,0.80995,0.81256,2.50162,0.07157,0.3238,0.3524,2.201
+E26.7,dsa16c,ML-DSA,16,zero delay,repair of one by trial,3,0.63315,1.24552,2.50162,0.07157,0.2531,0.2817,1.721
+E26.7,dsa16c,ML-DSA,16,zero delay,repair of one by trial,4,0.85751,1.59649,2.50162,0.07157,0.3428,0.3714,2.330
+E26.7,dsa4,ML-DSA,4,zero delay,no repair,3,0.19334,0.19078,0.40887,0.08538,0.4729,0.6817,2.102
+E26.7,dsa4,ML-DSA,4,zero delay,no repair,4,0.26874,0.26611,0.40887,0.08538,0.6573,0.8661,2.921
+E26.7,dsa4,ML-DSA,4,zero delay,repair of one by trial,3,0.2366,0.57129,0.40887,0.08538,0.5787,0.7875,2.572
+E26.7,dsa4,ML-DSA,4,zero delay,repair of one by trial,4,0.31414,0.759,0.40887,0.08538,0.7683,0.9771,3.415
+E26.7,dsa4c,ML-DSA,4,zero delay,no repair,3,0.19085,0.18796,0.40887,0.02658,0.4668,0.5318,2.074
+E26.7,dsa4c,ML-DSA,4,zero delay,no repair,4,0.26282,0.26016,0.40887,0.02658,0.6428,0.7078,2.857
+E26.7,dsa4c,ML-DSA,4,zero delay,repair of one by trial,3,0.2329,0.56517,0.40887,0.02658,0.5696,0.6346,2.532
+E26.7,dsa4c,ML-DSA,4,zero delay,repair of one by trial,4,0.30696,0.75428,0.40887,0.02658,0.7508,0.8158,3.337
+E26.2,q7681_16,7681,16,zero delay,no repair,3,0.25044,0.25085,1.47802,,0.1694,,1.204
+E26.2,q7681_16,7681,16,zero delay,no repair,4,0.36011,0.35861,1.47802,,0.2436,,1.731
+E26.2,q7681_16,7681,16,zero delay,repair of one by trial,3,0.28231,0.60949,1.47802,,0.1910,,1.357
+E26.2,q7681_16,7681,16,zero delay,repair of one by trial,4,0.39079,0.7794,1.47802,,0.2644,,1.879
+E26.6,q7681_8,7681,8,zero delay,no repair,3,0.15143,0.15246,0.60809,,0.2490,,1.456
+E26.6,q7681_8,7681,8,zero delay,no repair,4,0.2008,0.20237,0.60809,,0.3302,,1.931
+E26.6,q7681_8,7681,8,zero delay,repair of one by trial,3,0.18021,0.41091,0.60809,,0.2964,,1.733
+E26.6,q7681_8,7681,8,zero delay,repair of one by trial,4,0.23267,0.5261,0.60809,,0.3826,,2.237
+E26.6,q7681_4,7681,4,zero delay,no repair,3,0.09627,0.09651,0.25273,,0.3809,,1.851
+E26.6,q7681_4,7681,4,zero delay,no repair,4,0.13095,0.13019,0.25273,,0.5181,,2.518
+E26.6,q7681_4,7681,4,zero delay,repair of one by trial,3,0.1257,0.30666,0.25273,,0.4974,,2.417
+E26.6,q7681_4,7681,4,zero delay,repair of one by trial,4,0.16087,0.39601,0.25273,,0.6365,,3.094
+E26.7,q7681_16,7681,16,cell delays,no repair,3,0.44239,0.44619,1.64252,0.05575,0.2693,0.3033,2.127
+E26.7,q7681_16,7681,16,cell delays,no repair,4,0.66065,0.65786,1.64252,0.05575,0.4022,0.4362,3.176
+E26.7,q7681_16,7681,16,cell delays,repair of one by trial,3,0.47919,0.86864,1.64252,0.05575,0.2917,0.3257,2.304
+E26.7,q7681_16,7681,16,cell delays,repair of one by trial,4,0.68993,1.16406,1.64252,0.05575,0.4200,0.4540,3.317
+E26.7,kem16,ML-KEM,16,cell delays,no repair,3,0.39976,0.39911,1.80201,0.18416,0.2218,0.3240,2.082
+E26.7,kem16,ML-KEM,16,cell delays,no repair,4,0.56091,0.56868,1.80201,0.18416,0.3113,0.4135,2.921
+E26.7,kem16,ML-KEM,16,cell delays,repair of one by trial,3,0.43594,0.92076,1.80201,0.18416,0.2419,0.3441,2.271
+E26.7,kem16,ML-KEM,16,cell delays,repair of one by trial,4,0.59998,1.18132,1.80201,0.18416,0.3330,0.4351,3.125
+E26.7,kem8,ML-KEM,8,cell delays,no repair,3,0.21739,0.21774,0.71229,0.03126,0.3052,0.3491,2.264
+E26.7,kem8,ML-KEM,8,cell delays,no repair,4,0.33566,0.33645,0.71229,0.03126,0.4712,0.5151,3.496
+E26.7,kem8,ML-KEM,8,cell delays,repair of one by trial,3,0.25175,0.5883,0.71229,0.03126,0.3534,0.3973,2.622
+E26.7,kem8,ML-KEM,8,cell delays,repair of one by trial,4,0.37335,0.81501,0.71229,0.03126,0.5242,0.5680,3.889
+E26.7,kem4,ML-KEM,4,cell delays,no repair,3,0.14458,0.14363,0.28142,0.05237,0.5138,0.6998,3.012
+E26.7,kem4,ML-KEM,4,cell delays,no repair,4,0.19923,0.20054,0.28142,0.05237,0.7079,0.8940,4.151
+E26.7,kem4,ML-KEM,4,cell delays,repair of one by trial,3,0.17345,0.42099,0.28142,0.05237,0.6163,0.8024,3.614
+E26.7,kem4,ML-KEM,4,cell delays,repair of one by trial,4,0.23136,0.56522,0.28142,0.05237,0.8221,1.0082,4.820
+E26.7,kem4c,ML-KEM,4,cell delays,no repair,3,0.14361,0.14115,0.28142,0.01862,0.5103,0.5765,2.992
+E26.7,kem4c,ML-KEM,4,cell delays,no repair,4,0.20028,0.19826,0.28142,0.01862,0.7117,0.7778,4.173
+E26.7,kem4c,ML-KEM,4,cell delays,repair of one by trial,3,0.17492,0.41285,0.28142,0.01862,0.6216,0.6877,3.644
+E26.7,kem4c,ML-KEM,4,cell delays,repair of one by trial,4,0.23491,0.56483,0.28142,0.01862,0.8347,0.9009,4.894
+E26.7,dsa16,ML-DSA,16,cell delays,no repair,3,1.19277,1.18445,3.21111,0.58335,0.3715,0.5531,3.241
+E26.7,dsa16,ML-DSA,16,cell delays,no repair,4,1.65919,1.65484,3.21111,0.58335,0.5167,0.6984,4.509
+E26.7,dsa16,ML-DSA,16,cell delays,repair of one by trial,3,1.24289,2.11616,3.21111,0.58335,0.3871,0.5687,3.377
+E26.7,dsa16,ML-DSA,16,cell delays,repair of one by trial,4,1.71461,2.73002,3.21111,0.58335,0.5340,0.7156,4.659
+E26.7,dsa16c,ML-DSA,16,cell delays,no repair,3,1.16975,1.16993,3.21111,0.08822,0.3643,0.3918,3.179
+E26.7,dsa16c,ML-DSA,16,cell delays,no repair,4,1.63278,1.63326,3.21111,0.08822,0.5085,0.5360,4.437
+E26.7,dsa16c,ML-DSA,16,cell delays,repair of one by trial,3,1.21095,2.07144,3.21111,0.08822,0.3771,0.4046,3.291
+E26.7,dsa16c,ML-DSA,16,cell delays,repair of one by trial,4,1.6755,2.69179,3.21111,0.08822,0.5218,0.5493,4.553
+E26.7,dsa4,ML-DSA,4,cell delays,no repair,3,0.40122,0.39409,0.47266,0.16766,0.8489,1.2036,4.361
+E26.7,dsa4,ML-DSA,4,cell delays,no repair,4,0.57703,0.56809,0.47266,0.16766,1.2208,1.5755,6.272
+E26.7,dsa4,ML-DSA,4,cell delays,repair of one by trial,3,0.4465,0.90402,0.47266,0.16766,0.9447,1.2994,4.853
+E26.7,dsa4,ML-DSA,4,cell delays,repair of one by trial,4,0.62725,1.22245,0.47266,0.16766,1.3271,1.6818,6.818
+E26.7,dsa4c,ML-DSA,4,cell delays,no repair,3,0.3967,0.38925,0.47266,0.03232,0.8393,0.9077,4.312
+E26.7,dsa4c,ML-DSA,4,cell delays,no repair,4,0.5571,0.55411,0.47266,0.03232,1.1786,1.2470,6.055
+E26.7,dsa4c,ML-DSA,4,cell delays,repair of one by trial,3,0.4402,0.88911,0.47266,0.03232,0.9313,0.9997,4.785
+E26.7,dsa4c,ML-DSA,4,cell delays,repair of one by trial,4,0.59467,1.21061,0.47266,0.03232,1.2581,1.3265,6.464
+E26.2,q7681_16,7681,16,cell delays,no repair,3,0.43252,0.43299,1.65131,,0.2619,,2.079
+E26.2,q7681_16,7681,16,cell delays,no repair,4,0.66622,0.67059,1.65131,,0.4034,,3.203
+E26.2,q7681_16,7681,16,cell delays,repair of one by trial,3,0.46756,0.862,1.65131,,0.2831,,2.248
+E26.2,q7681_16,7681,16,cell delays,repair of one by trial,4,0.67268,1.15646,1.65131,,0.4074,,3.234
+E26.6,q7681_8,7681,8,cell delays,no repair,3,0.25824,0.26431,0.66637,,0.3875,,2.483
+E26.6,q7681_8,7681,8,cell delays,no repair,4,0.35871,0.36497,0.66637,,0.5383,,3.449
+E26.6,q7681_8,7681,8,cell delays,repair of one by trial,3,0.29187,0.56946,0.66637,,0.4380,,2.806
+E26.6,q7681_8,7681,8,cell delays,repair of one by trial,4,0.38949,0.74401,0.66637,,0.5845,,3.745
+E26.6,q7681_4,7681,4,cell delays,no repair,3,0.18546,0.18175,0.26874,,0.6901,,3.567
+E26.6,q7681_4,7681,4,cell delays,no repair,4,0.25634,0.24907,0.26874,,0.9539,,4.930
+E26.6,q7681_4,7681,4,cell delays,repair of one by trial,3,0.22159,0.4293,0.26874,,0.8246,,4.261
+E26.6,q7681_4,7681,4,cell delays,repair of one by trial,4,0.29366,0.5717,0.26874,,1.0927,,5.647

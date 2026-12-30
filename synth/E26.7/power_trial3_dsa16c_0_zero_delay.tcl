@@ -1,0 +1,6 @@
+read_liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_verilog synth/E26.7/out/trial3_dsa16c.v
+link_design trial_top
+create_clock -name clk -period 15 [get_ports clk]
+read_vcd -scope tb_trial/DUT build/E26.7/trial3_dsa16c_0_zero_delay.vcd
+report_power -digits 6

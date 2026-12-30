@@ -1,0 +1,33 @@
+standard,stages,simulation,way,references,sub_transforms,checks_nJ,first_outputs_nJ,computing_all_nJ,checks_over_computing,checks_and_first_outputs_over_computing
+ML-KEM,16 x 8,zero delay,no repair,3,48,7.68,2.49,44.55,0.1724,0.2282
+ML-KEM,16 x 8,zero delay,no repair,4,48,10.58,2.49,44.55,0.2375,0.2933
+ML-KEM,16 x 8,zero delay,repair of one by trial,3,48,9.13,2.49,44.55,0.2049,0.2608
+ML-KEM,16 x 8,zero delay,repair of one by trial,4,48,12.21,2.49,44.55,0.2741,0.3300
+ML-KEM,16 x 8,cell delays,no repair,3,48,13.35,3.95,51.63,0.2586,0.3351
+ML-KEM,16 x 8,cell delays,no repair,4,48,19.72,3.95,51.63,0.3819,0.4584
+ML-KEM,16 x 8,cell delays,repair of one by trial,3,48,15.03,3.95,51.63,0.2912,0.3676
+ML-KEM,16 x 8,cell delays,repair of one by trial,4,48,21.55,3.95,51.63,0.4174,0.4938
+ML-KEM,4 x 4 x 8,zero delay,no repair,3,160,14.64,4.00,52.62,0.2781,0.3541
+ML-KEM,4 x 4 x 8,zero delay,no repair,4,160,19.45,4.00,52.62,0.3695,0.4456
+ML-KEM,4 x 4 x 8,zero delay,repair of one by trial,3,160,18.94,4.00,52.62,0.3599,0.4359
+ML-KEM,4 x 4 x 8,zero delay,repair of one by trial,4,160,24.15,4.00,52.62,0.4589,0.5350
+ML-KEM,4 x 4 x 8,cell delays,no repair,3,160,25.40,5.54,58.82,0.4319,0.5261
+ML-KEM,4 x 4 x 8,cell delays,no repair,4,160,36.31,5.54,58.82,0.6174,0.7116
+ML-KEM,4 x 4 x 8,cell delays,repair of one by trial,3,160,30.35,5.54,58.82,0.5161,0.6103
+ML-KEM,4 x 4 x 8,cell delays,repair of one by trial,4,160,41.79,5.54,58.82,0.7105,0.8048
+ML-DSA,16 x 16,zero delay,no repair,3,32,18.97,5.31,80.05,0.2370,0.3033
+ML-DSA,16 x 16,zero delay,no repair,4,32,26.11,5.31,80.05,0.3262,0.3925
+ML-DSA,16 x 16,zero delay,repair of one by trial,3,32,20.47,5.31,80.05,0.2557,0.3220
+ML-DSA,16 x 16,zero delay,repair of one by trial,4,32,27.71,5.31,80.05,0.3462,0.4125
+ML-DSA,16 x 16,cell delays,no repair,3,32,37.80,10.75,102.76,0.3679,0.4724
+ML-DSA,16 x 16,cell delays,no repair,4,32,52.67,10.75,102.76,0.5126,0.6172
+ML-DSA,16 x 16,cell delays,repair of one by trial,3,32,39.26,10.75,102.76,0.3821,0.4867
+ML-DSA,16 x 16,cell delays,repair of one by trial,4,32,54.24,10.75,102.76,0.5279,0.6324
+ML-DSA,4 x 4 x 4 x 4,zero delay,no repair,3,256,49.02,10.57,104.67,0.4683,0.5693
+ML-DSA,4 x 4 x 4 x 4,zero delay,no repair,4,256,67.66,10.57,104.67,0.6464,0.7474
+ML-DSA,4 x 4 x 4 x 4,zero delay,repair of one by trial,3,256,59.86,10.57,104.67,0.5719,0.6728
+ML-DSA,4 x 4 x 4 x 4,zero delay,repair of one by trial,4,256,79.04,10.57,104.67,0.7551,0.8561
+ML-DSA,4 x 4 x 4 x 4,cell delays,no repair,3,256,101.84,16.94,121.00,0.8417,0.9816
+ML-DSA,4 x 4 x 4 x 4,cell delays,no repair,4,256,143.89,16.94,121.00,1.1892,1.3292
+ML-DSA,4 x 4 x 4 x 4,cell delays,repair of one by trial,3,256,113.09,16.94,121.00,0.9347,1.0746
+ML-DSA,4 x 4 x 4 x 4,cell delays,repair of one by trial,4,256,154.32,16.94,121.00,1.2754,1.4153

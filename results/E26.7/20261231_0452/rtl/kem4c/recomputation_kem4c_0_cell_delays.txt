@@ -1,0 +1,40 @@
+WARNING: build/E26.7/tb_small_10ns.v:31: Excess hex digits (1 of '0a7b') while reading 12-bit words.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[0] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[1] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[2] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[3] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find u_cg_ctl in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find u_cg_dp in scope tb_small.DUT.
+Y 0 1963 388 2032 3020
+T 0 18
+Y 1 773 2964 847 1525
+T 1 18
+Y 2 2824 1286 1670 500
+T 2 18
+Y 3 2105 2237 209 245
+T 3 18
+Y 4 630 228 625 1834
+T 4 18
+Y 5 67 687 2614 2719
+T 5 18
+Y 6 1410 2764 2972 1574
+T 6 18
+Y 7 278 574 1595 142
+T 7 18
+Y 8 463 666 1857 2699
+T 8 18
+Y 9 2823 3188 2105 366
+T 9 18
+Y 10 1164 827 2155 2761
+T 10 18
+Y 11 1039 3113 1065 2883
+T 11 18
+Y 12 1862 504 124 3108
+T 12 18
+Y 13 3192 751 145 542
+T 13 18
+Y 14 1243 1513 346 329
+T 14 18
+Y 15 541 536 2587 2173
+T 15 18
+W 304

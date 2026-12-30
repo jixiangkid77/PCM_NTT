@@ -1,0 +1,56 @@
+stage,design,netlist,clock_ns,cell_area_um2,setup_slack_ns,hold_slack_ns,max_transition_violations,max_capacitance_violations,clock_pin_net_mW,clock_needed_slow_corner_ns
+q7681_16,"detector3, q7681_16",synth/E26.7/out/detector3_q7681_16.v,10,16035.3792,1.4559,0.171,0,0,0.002689,17.4826
+q7681_16,"detector4, q7681_16",synth/E26.7/out/detector4_q7681_16.v,10,22451.5328,1.303,0.1654,0,0,0.002689,17.748
+q7681_16,"trial3, q7681_16",synth/E26.7/out/trial3_q7681_16.v,10,31174.8992,1.6806,0.2346,0,0,0.002689,16.9494
+q7681_16,"trial4, q7681_16",synth/E26.7/out/trial4_q7681_16.v,10,38409.3376,1.4305,0.2349,0,0,0.002689,17.4555
+q7681_16,"recomputation, q7681_16",synth/E26.7/out/recomputation_q7681_16.v,10,27503.8784,3.9111,0.2216,0,0,0.001345,12.6491
+q7681_16,"first output, q7681_16",synth/E26.7/out/first_output_q7681_16.v,10,1412.6048,3.6969,0.1638,0,0,0.001345,13.5183
+kem16,"detector3, kem16",synth/E26.7/out/detector3_kem16.v,10,14677.8272,1.6018,0.2133,0,0,0.002689,17.166
+kem16,"detector4, kem16",synth/E26.7/out/detector4_kem16.v,10,20647.3024,1.6611,0.1764,0,0,0.002689,16.8492
+kem16,"trial3, kem16",synth/E26.7/out/trial3_kem16.v,10,32975.376,2.1,0.2065,0,0,0.002689,16.0976
+kem16,"trial4, kem16",synth/E26.7/out/trial4_kem16.v,10,39400.288,1.4627,0.2462,0,0,0.002689,17.514
+kem16,"recomputation, kem16",synth/E26.7/out/recomputation_kem16.v,10,29640.928,3.0159,0.208,0,0,0.001345,14.2273
+kem16,"first output, kem16",synth/E26.7/out/first_output_kem16.v,10,4162.7424,2.2266,0.1591,0,0,0.001345,15.6867
+kem8,"detector3, kem8",synth/E26.7/out/detector3_kem8.v,10,13457.9072,1.6103,0.2083,0,0,0.002689,17.5229
+kem8,"detector4, kem8",synth/E26.7/out/detector4_kem8.v,10,18655.392,1.6166,0.2031,0,0,0.002689,17.1273
+kem8,"trial3, kem8",synth/E26.7/out/trial3_kem8.v,10,30760.752,1.7484,0.1689,0,0,0.002689,17.1614
+kem8,"trial4, kem8",synth/E26.7/out/trial4_kem8.v,10,37170.6496,1.5888,0.1923,0,0,0.002689,17.0898
+kem8,"recomputation, kem8",synth/E26.7/out/recomputation_kem8.v,10,23458.7488,3.7132,0.2025,0,0,0.001345,13.1007
+kem8,"first output, kem8",synth/E26.7/out/first_output_kem8.v,10,1321.2672,4.0902,0.1558,0,0,0.001345,12.6261
+kem4,"detector3, kem4",synth/E26.7/out/detector3_kem4.v,10,14687.8368,1.128,0.2149,0,0,0.002689,17.7134
+kem4,"detector4, kem4",synth/E26.7/out/detector4_kem4.v,10,19767.7088,1.2245,0.2031,0,0,0.002689,17.5901
+kem4,"trial3, kem4",synth/E26.7/out/trial3_kem4.v,10,31791.7408,1.3852,0.2121,0,0,0.002689,17.5138
+kem4,"trial4, kem4",synth/E26.7/out/trial4_kem4.v,10,37802.5056,1.3762,0.2235,0,0,0.002689,17.5241
+kem4,"recomputation, kem4",synth/E26.7/out/recomputation_kem4.v,10,18686.672,3.6982,0.1949,0,0,0.001345,13.0841
+kem4,"first output, kem4",synth/E26.7/out/first_output_kem4.v,10,4304.128,1.5263,0.1558,0,0,0.001345,17.5919
+kem4c,"detector3, kem4c",synth/E26.7/out/detector3_kem4c.v,10,14208.6272,1.145,0.2149,0,0,0.002689,17.7031
+kem4c,"detector4, kem4c",synth/E26.7/out/detector4_kem4c.v,10,19479.9328,1.2555,0.2031,0,0,0.002689,17.7431
+kem4c,"trial3, kem4c",synth/E26.7/out/trial3_kem4c.v,10,31123.6,1.3597,0.213,0,0,0.002689,17.5608
+kem4c,"trial4, kem4c",synth/E26.7/out/trial4_kem4c.v,10,37492.208,1.4528,0.2148,0,0,0.002689,17.4967
+kem4c,"recomputation, kem4c",synth/E26.7/out/recomputation_kem4c.v,10,18686.672,3.6982,0.1949,0,0,0.001345,13.0841
+kem4c,"first output, kem4c",synth/E26.7/out/first_output_kem4c.v,10,1321.2672,4.0902,0.1558,0,0,0.001345,12.6261
+dsa16,"detector3, dsa16",synth/E26.7/out/detector3_dsa16.v,15,45416.0576,2.5162,0.1654,0,0,0.001793,25.3465
+dsa16,"detector4, dsa16",synth/E26.7/out/detector4_dsa16.v,15,62975.3984,2.6179,0.2484,0,0,0.001793,24.935
+dsa16,"trial3, dsa16",synth/E26.7/out/trial3_dsa16.v,15,78210.0096,2.4533,0.1875,0,0,0.001793,25.8401
+dsa16,"trial4, dsa16",synth/E26.7/out/trial4_dsa16.v,15,96618.9152,2.4073,0.2427,0,0,0.001793,26.305
+dsa16,"recomputation, dsa16",synth/E26.7/out/recomputation_dsa16.v,15,51269.1712,2.1996,0.2215,0,0,0.000896,27.3114
+dsa16,"first output, dsa16",synth/E26.7/out/first_output_dsa16.v,15,10989.2896,2.73,0.1585,0,0,0.000896,24.8823
+dsa16c,"detector3, dsa16c",synth/E26.7/out/detector3_dsa16c.v,15,40770.352,2.4129,0.1866,0,0,0.001793,25.7118
+dsa16c,"detector4, dsa16c",synth/E26.7/out/detector4_dsa16c.v,15,56120.0736,2.8093,0.2408,0,0,0.001793,25.0307
+dsa16c,"trial3, dsa16c",synth/E26.7/out/trial3_dsa16c.v,15,73571.8112,2.4326,0.1875,0,0,0.001793,26.7174
+dsa16c,"trial4, dsa16c",synth/E26.7/out/trial4_dsa16c.v,15,89871.1936,2.4061,0.2525,0,0,0.001793,26.3112
+dsa16c,"recomputation, dsa16c",synth/E26.7/out/recomputation_dsa16c.v,15,51269.1712,2.1996,0.2215,0,0,0.000896,27.3114
+dsa16c,"first output, dsa16c",synth/E26.7/out/first_output_dsa16c.v,15,2397.2992,4.6714,0.1586,0,0,0.000896,22.3873
+dsa4,"detector3, dsa4",synth/E26.7/out/detector3_dsa4.v,15,41985.2672,2.2291,0.1906,0,0,0.001793,26.1239
+dsa4,"detector4, dsa4",synth/E26.7/out/detector4_dsa4.v,15,59743.5488,3.0597,0.2442,0,0,0.001793,24.6701
+dsa4,"trial3, dsa4",synth/E26.7/out/trial3_dsa4.v,15,74038.5088,1.9221,0.202,0,0,0.001793,26.6906
+dsa4,"trial4, dsa4",synth/E26.7/out/trial4_dsa4.v,15,92303.5264,2.1402,0.2086,0,0,0.001793,26.7126
+dsa4,"recomputation, dsa4",synth/E26.7/out/recomputation_dsa4.v,15,28621.2,2.4976,0.1949,0,0,0.000896,26.0726
+dsa4,"first output, dsa4",synth/E26.7/out/first_output_dsa4.v,15,11758.7776,2.5525,0.1607,0,0,0.000896,25.3801
+dsa4c,"detector3, dsa4c",synth/E26.7/out/detector3_dsa4c.v,15,37887.5872,1.9418,0.191,0,0,0.001793,26.7851
+dsa4c,"detector4, dsa4c",synth/E26.7/out/detector4_dsa4c.v,15,53214.7872,1.9577,0.2442,0,0,0.001793,26.723
+dsa4c,"trial3, dsa4c",synth/E26.7/out/trial3_dsa4c.v,15,69870.7616,2.1456,0.202,0,0,0.001793,26.2433
+dsa4c,"trial4, dsa4c",synth/E26.7/out/trial4_dsa4c.v,15,86025.0048,2.575,0.2137,0,0,0.001793,25.7694
+dsa4c,"recomputation, dsa4c",synth/E26.7/out/recomputation_dsa4c.v,15,28621.2,2.4976,0.1949,0,0,0.000896,26.0726
+dsa4c,"first output, dsa4c",synth/E26.7/out/first_output_dsa4c.v,15,2397.2992,4.6714,0.1586,0,0,0.000896,22.3873
+256 points,"first output, 256 points",synth/E26.7/out/first_output_256_points.v,10,1412.6048,3.6969,0.1638,0,0,0.001345,13.5183

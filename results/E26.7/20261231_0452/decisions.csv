@@ -1,0 +1,1377 @@
+stage,design,simulation,errors,count,clean,corrected,rejected,mismatches,cycles_to_verdict_min,cycles_to_verdict_max,cycles_to_rejection_max
+q7681_16,"detector3, q7681_16",rtl,no error,16,16,0,0,0,2,2,0
+q7681_16,"detector3, q7681_16",rtl,"one wrong coefficient, every coordinate and value of A",800,0,0,800,0,2,2,2
+q7681_16,"detector3, q7681_16",rtl,a pair that cancels in s0,512,0,0,512,0,2,2,2
+q7681_16,"detector3, q7681_16",rtl,"two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+q7681_16,"detector3, q7681_16",rtl,"three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+q7681_16,"detector3, q7681_16",rtl,"eight wrong coefficients, values in A",512,0,0,512,0,2,2,2
+q7681_16,"detector3, q7681_16",rtl,two wrong coefficients of any value,512,0,0,512,0,2,2,2
+q7681_16,"detector3, q7681_16",rtl,"wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+q7681_16,"detector3, q7681_16",rtl,syndromes of one error at no place,512,0,0,512,0,2,2,2
+q7681_16,"detector3, q7681_16",rtl,wrong outputs of the devices of E29,512,0,0,512,0,2,2,2
+q7681_16,"detector3, q7681_16","rtl, alone",no error,16,16,0,0,0,2,2,0
+q7681_16,"detector3, q7681_16","rtl, alone","one wrong coefficient, every coordinate and value of A",800,0,0,800,0,2,2,2
+q7681_16,"detector3, q7681_16","rtl, alone",a pair that cancels in s0,512,0,0,512,0,2,2,2
+q7681_16,"detector3, q7681_16","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+q7681_16,"detector3, q7681_16","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+q7681_16,"detector3, q7681_16","rtl, alone","eight wrong coefficients, values in A",512,0,0,512,0,2,2,2
+q7681_16,"detector3, q7681_16","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,2,2,2
+q7681_16,"detector3, q7681_16","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+q7681_16,"detector3, q7681_16","rtl, alone",syndromes of one error at no place,512,0,0,512,0,2,2,2
+q7681_16,"detector3, q7681_16","rtl, alone",wrong outputs of the devices of E29,512,0,0,512,0,2,2,2
+q7681_16,"detector3, q7681_16",zero delay,no error,16,16,0,0,0,2,2,0
+q7681_16,"detector3, q7681_16",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+q7681_16,"detector3, q7681_16",zero delay,a pair that cancels in s0,24,0,0,24,0,2,2,2
+q7681_16,"detector3, q7681_16",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+q7681_16,"detector3, q7681_16",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+q7681_16,"detector3, q7681_16",zero delay,"eight wrong coefficients, values in A",24,0,0,24,0,2,2,2
+q7681_16,"detector3, q7681_16",zero delay,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+q7681_16,"detector3, q7681_16",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+q7681_16,"detector3, q7681_16",zero delay,syndromes of one error at no place,24,0,0,24,0,2,2,2
+q7681_16,"detector3, q7681_16",zero delay,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+q7681_16,"detector3, q7681_16",cell delays,no error,16,16,0,0,0,2,2,0
+q7681_16,"detector3, q7681_16",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+q7681_16,"detector3, q7681_16",cell delays,a pair that cancels in s0,24,0,0,24,0,2,2,2
+q7681_16,"detector3, q7681_16",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+q7681_16,"detector3, q7681_16",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+q7681_16,"detector3, q7681_16",cell delays,"eight wrong coefficients, values in A",24,0,0,24,0,2,2,2
+q7681_16,"detector3, q7681_16",cell delays,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+q7681_16,"detector3, q7681_16",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+q7681_16,"detector3, q7681_16",cell delays,syndromes of one error at no place,24,0,0,24,0,2,2,2
+q7681_16,"detector3, q7681_16",cell delays,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+q7681_16,"detector4, q7681_16",rtl,no error,16,16,0,0,0,2,2,0
+q7681_16,"detector4, q7681_16",rtl,"one wrong coefficient, every coordinate and value of A",800,0,0,800,0,2,2,2
+q7681_16,"detector4, q7681_16",rtl,a pair that cancels in s0,512,0,0,512,0,2,2,2
+q7681_16,"detector4, q7681_16",rtl,"two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+q7681_16,"detector4, q7681_16",rtl,"three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+q7681_16,"detector4, q7681_16",rtl,"eight wrong coefficients, values in A",512,0,0,512,0,2,2,2
+q7681_16,"detector4, q7681_16",rtl,two wrong coefficients of any value,512,0,0,512,0,2,2,2
+q7681_16,"detector4, q7681_16",rtl,"wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+q7681_16,"detector4, q7681_16",rtl,syndromes of one error at no place,512,0,0,512,0,2,2,2
+q7681_16,"detector4, q7681_16",rtl,wrong outputs of the devices of E29,512,0,0,512,0,2,2,2
+q7681_16,"detector4, q7681_16","rtl, alone",no error,16,16,0,0,0,2,2,0
+q7681_16,"detector4, q7681_16","rtl, alone","one wrong coefficient, every coordinate and value of A",800,0,0,800,0,2,2,2
+q7681_16,"detector4, q7681_16","rtl, alone",a pair that cancels in s0,512,0,0,512,0,2,2,2
+q7681_16,"detector4, q7681_16","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+q7681_16,"detector4, q7681_16","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+q7681_16,"detector4, q7681_16","rtl, alone","eight wrong coefficients, values in A",512,0,0,512,0,2,2,2
+q7681_16,"detector4, q7681_16","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,2,2,2
+q7681_16,"detector4, q7681_16","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+q7681_16,"detector4, q7681_16","rtl, alone",syndromes of one error at no place,512,0,0,512,0,2,2,2
+q7681_16,"detector4, q7681_16","rtl, alone",wrong outputs of the devices of E29,512,0,0,512,0,2,2,2
+q7681_16,"detector4, q7681_16",zero delay,no error,16,16,0,0,0,2,2,0
+q7681_16,"detector4, q7681_16",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+q7681_16,"detector4, q7681_16",zero delay,a pair that cancels in s0,24,0,0,24,0,2,2,2
+q7681_16,"detector4, q7681_16",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+q7681_16,"detector4, q7681_16",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+q7681_16,"detector4, q7681_16",zero delay,"eight wrong coefficients, values in A",24,0,0,24,0,2,2,2
+q7681_16,"detector4, q7681_16",zero delay,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+q7681_16,"detector4, q7681_16",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+q7681_16,"detector4, q7681_16",zero delay,syndromes of one error at no place,24,0,0,24,0,2,2,2
+q7681_16,"detector4, q7681_16",zero delay,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+q7681_16,"detector4, q7681_16",cell delays,no error,16,16,0,0,0,2,2,0
+q7681_16,"detector4, q7681_16",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+q7681_16,"detector4, q7681_16",cell delays,a pair that cancels in s0,24,0,0,24,0,2,2,2
+q7681_16,"detector4, q7681_16",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+q7681_16,"detector4, q7681_16",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+q7681_16,"detector4, q7681_16",cell delays,"eight wrong coefficients, values in A",24,0,0,24,0,2,2,2
+q7681_16,"detector4, q7681_16",cell delays,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+q7681_16,"detector4, q7681_16",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+q7681_16,"detector4, q7681_16",cell delays,syndromes of one error at no place,24,0,0,24,0,2,2,2
+q7681_16,"detector4, q7681_16",cell delays,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+q7681_16,"trial3, q7681_16",rtl,no error,16,16,0,0,0,3,3,0
+q7681_16,"trial3, q7681_16",rtl,"one wrong coefficient, every coordinate and value of A",800,0,800,0,0,14,39,0
+q7681_16,"trial3, q7681_16",rtl,a pair that cancels in s0,512,0,0,512,0,3,14,14
+q7681_16,"trial3, q7681_16",rtl,"two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+q7681_16,"trial3, q7681_16",rtl,"three wrong coefficients, values in A",512,0,0,512,0,9,9,9
+q7681_16,"trial3, q7681_16",rtl,"eight wrong coefficients, values in A",512,0,0,512,0,9,9,9
+q7681_16,"trial3, q7681_16",rtl,two wrong coefficients of any value,512,0,0,512,0,9,9,9
+q7681_16,"trial3, q7681_16",rtl,"wrong in every coefficient, any value",512,0,0,512,0,9,9,9
+q7681_16,"trial3, q7681_16",rtl,syndromes of one error at no place,512,0,0,512,0,29,40,40
+q7681_16,"trial3, q7681_16",rtl,wrong outputs of the devices of E29,512,0,121,391,0,9,29,20
+q7681_16,"trial3, q7681_16","rtl, alone",no error,16,16,0,0,0,3,3,0
+q7681_16,"trial3, q7681_16","rtl, alone","one wrong coefficient, every coordinate and value of A",800,0,800,0,0,14,29,0
+q7681_16,"trial3, q7681_16","rtl, alone",a pair that cancels in s0,512,0,0,512,0,3,3,3
+q7681_16,"trial3, q7681_16","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+q7681_16,"trial3, q7681_16","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,9,9,9
+q7681_16,"trial3, q7681_16","rtl, alone","eight wrong coefficients, values in A",512,0,0,512,0,9,9,9
+q7681_16,"trial3, q7681_16","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,9,9,9
+q7681_16,"trial3, q7681_16","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,9,9,9
+q7681_16,"trial3, q7681_16","rtl, alone",syndromes of one error at no place,512,0,0,512,0,29,29,29
+q7681_16,"trial3, q7681_16","rtl, alone",wrong outputs of the devices of E29,512,0,121,391,0,9,29,9
+q7681_16,"trial3, q7681_16",zero delay,no error,16,16,0,0,0,3,3,0
+q7681_16,"trial3, q7681_16",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,14,37,0
+q7681_16,"trial3, q7681_16",zero delay,a pair that cancels in s0,24,0,0,24,0,3,14,14
+q7681_16,"trial3, q7681_16",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,9,9,9
+q7681_16,"trial3, q7681_16",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,9,9,9
+q7681_16,"trial3, q7681_16",zero delay,"eight wrong coefficients, values in A",24,0,0,24,0,9,9,9
+q7681_16,"trial3, q7681_16",zero delay,two wrong coefficients of any value,24,0,0,24,0,9,9,9
+q7681_16,"trial3, q7681_16",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,9,9,9
+q7681_16,"trial3, q7681_16",zero delay,syndromes of one error at no place,24,0,0,24,0,29,40,40
+q7681_16,"trial3, q7681_16",zero delay,wrong outputs of the devices of E29,24,0,7,17,0,9,29,20
+q7681_16,"trial3, q7681_16",cell delays,no error,16,16,0,0,0,3,3,0
+q7681_16,"trial3, q7681_16",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,14,37,0
+q7681_16,"trial3, q7681_16",cell delays,a pair that cancels in s0,24,0,0,24,0,3,14,14
+q7681_16,"trial3, q7681_16",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,9,9,9
+q7681_16,"trial3, q7681_16",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,9,9,9
+q7681_16,"trial3, q7681_16",cell delays,"eight wrong coefficients, values in A",24,0,0,24,0,9,9,9
+q7681_16,"trial3, q7681_16",cell delays,two wrong coefficients of any value,24,0,0,24,0,9,9,9
+q7681_16,"trial3, q7681_16",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,9,9,9
+q7681_16,"trial3, q7681_16",cell delays,syndromes of one error at no place,24,0,0,24,0,29,40,40
+q7681_16,"trial3, q7681_16",cell delays,wrong outputs of the devices of E29,24,0,7,17,0,9,29,20
+q7681_16,"trial4, q7681_16",rtl,no error,16,16,0,0,0,3,3,0
+q7681_16,"trial4, q7681_16",rtl,"one wrong coefficient, every coordinate and value of A",800,0,800,0,0,16,43,0
+q7681_16,"trial4, q7681_16",rtl,a pair that cancels in s0,512,0,0,512,0,3,16,16
+q7681_16,"trial4, q7681_16",rtl,"two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+q7681_16,"trial4, q7681_16",rtl,"three wrong coefficients, values in A",512,0,0,512,0,9,9,9
+q7681_16,"trial4, q7681_16",rtl,"eight wrong coefficients, values in A",512,0,0,512,0,9,9,9
+q7681_16,"trial4, q7681_16",rtl,two wrong coefficients of any value,512,0,0,512,0,9,9,9
+q7681_16,"trial4, q7681_16",rtl,"wrong in every coefficient, any value",512,0,0,512,0,9,9,9
+q7681_16,"trial4, q7681_16",rtl,syndromes of one error at no place,512,0,0,512,0,31,44,44
+q7681_16,"trial4, q7681_16",rtl,wrong outputs of the devices of E29,512,0,121,391,0,9,32,22
+q7681_16,"trial4, q7681_16","rtl, alone",no error,16,16,0,0,0,3,3,0
+q7681_16,"trial4, q7681_16","rtl, alone","one wrong coefficient, every coordinate and value of A",800,0,800,0,0,16,31,0
+q7681_16,"trial4, q7681_16","rtl, alone",a pair that cancels in s0,512,0,0,512,0,3,3,3
+q7681_16,"trial4, q7681_16","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+q7681_16,"trial4, q7681_16","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,9,9,9
+q7681_16,"trial4, q7681_16","rtl, alone","eight wrong coefficients, values in A",512,0,0,512,0,9,9,9
+q7681_16,"trial4, q7681_16","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,9,9,9
+q7681_16,"trial4, q7681_16","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,9,9,9
+q7681_16,"trial4, q7681_16","rtl, alone",syndromes of one error at no place,512,0,0,512,0,31,31,31
+q7681_16,"trial4, q7681_16","rtl, alone",wrong outputs of the devices of E29,512,0,121,391,0,9,31,9
+q7681_16,"trial4, q7681_16",zero delay,no error,16,16,0,0,0,3,3,0
+q7681_16,"trial4, q7681_16",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,16,41,0
+q7681_16,"trial4, q7681_16",zero delay,a pair that cancels in s0,24,0,0,24,0,3,16,16
+q7681_16,"trial4, q7681_16",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,9,9,9
+q7681_16,"trial4, q7681_16",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,9,9,9
+q7681_16,"trial4, q7681_16",zero delay,"eight wrong coefficients, values in A",24,0,0,24,0,9,9,9
+q7681_16,"trial4, q7681_16",zero delay,two wrong coefficients of any value,24,0,0,24,0,9,9,9
+q7681_16,"trial4, q7681_16",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,9,9,9
+q7681_16,"trial4, q7681_16",zero delay,syndromes of one error at no place,24,0,0,24,0,31,44,44
+q7681_16,"trial4, q7681_16",zero delay,wrong outputs of the devices of E29,24,0,7,17,0,9,31,22
+q7681_16,"trial4, q7681_16",cell delays,no error,16,16,0,0,0,3,3,0
+q7681_16,"trial4, q7681_16",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,16,41,0
+q7681_16,"trial4, q7681_16",cell delays,a pair that cancels in s0,24,0,0,24,0,3,16,16
+q7681_16,"trial4, q7681_16",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,9,9,9
+q7681_16,"trial4, q7681_16",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,9,9,9
+q7681_16,"trial4, q7681_16",cell delays,"eight wrong coefficients, values in A",24,0,0,24,0,9,9,9
+q7681_16,"trial4, q7681_16",cell delays,two wrong coefficients of any value,24,0,0,24,0,9,9,9
+q7681_16,"trial4, q7681_16",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,9,9,9
+q7681_16,"trial4, q7681_16",cell delays,syndromes of one error at no place,24,0,0,24,0,31,44,44
+q7681_16,"trial4, q7681_16",cell delays,wrong outputs of the devices of E29,24,0,7,17,0,9,31,22
+kem16,"detector3, kem16",rtl,no error,16,16,0,0,0,2,2,0
+kem16,"detector3, kem16",rtl,"one wrong coefficient, every coordinate and value of A",736,0,0,736,0,2,2,2
+kem16,"detector3, kem16",rtl,a pair that cancels in s0,512,0,0,512,0,2,2,2
+kem16,"detector3, kem16",rtl,"two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem16,"detector3, kem16",rtl,"three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem16,"detector3, kem16",rtl,"eight wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem16,"detector3, kem16",rtl,two wrong coefficients of any value,512,0,0,512,0,2,2,2
+kem16,"detector3, kem16",rtl,"wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+kem16,"detector3, kem16",rtl,syndromes of one error at no place,512,0,0,512,0,2,2,2
+kem16,"detector3, kem16",rtl,wrong outputs of the devices of E29,512,0,0,512,0,2,2,2
+kem16,"detector3, kem16","rtl, alone",no error,16,16,0,0,0,2,2,0
+kem16,"detector3, kem16","rtl, alone","one wrong coefficient, every coordinate and value of A",736,0,0,736,0,2,2,2
+kem16,"detector3, kem16","rtl, alone",a pair that cancels in s0,512,0,0,512,0,2,2,2
+kem16,"detector3, kem16","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem16,"detector3, kem16","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem16,"detector3, kem16","rtl, alone","eight wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem16,"detector3, kem16","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,2,2,2
+kem16,"detector3, kem16","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+kem16,"detector3, kem16","rtl, alone",syndromes of one error at no place,512,0,0,512,0,2,2,2
+kem16,"detector3, kem16","rtl, alone",wrong outputs of the devices of E29,512,0,0,512,0,2,2,2
+kem16,"detector3, kem16",zero delay,no error,16,16,0,0,0,2,2,0
+kem16,"detector3, kem16",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+kem16,"detector3, kem16",zero delay,a pair that cancels in s0,24,0,0,24,0,2,2,2
+kem16,"detector3, kem16",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem16,"detector3, kem16",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem16,"detector3, kem16",zero delay,"eight wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem16,"detector3, kem16",zero delay,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+kem16,"detector3, kem16",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+kem16,"detector3, kem16",zero delay,syndromes of one error at no place,24,0,0,24,0,2,2,2
+kem16,"detector3, kem16",zero delay,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+kem16,"detector3, kem16",cell delays,no error,16,16,0,0,0,2,2,0
+kem16,"detector3, kem16",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+kem16,"detector3, kem16",cell delays,a pair that cancels in s0,24,0,0,24,0,2,2,2
+kem16,"detector3, kem16",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem16,"detector3, kem16",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem16,"detector3, kem16",cell delays,"eight wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem16,"detector3, kem16",cell delays,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+kem16,"detector3, kem16",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+kem16,"detector3, kem16",cell delays,syndromes of one error at no place,24,0,0,24,0,2,2,2
+kem16,"detector3, kem16",cell delays,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+kem16,"detector4, kem16",rtl,no error,16,16,0,0,0,2,2,0
+kem16,"detector4, kem16",rtl,"one wrong coefficient, every coordinate and value of A",736,0,0,736,0,2,2,2
+kem16,"detector4, kem16",rtl,a pair that cancels in s0,512,0,0,512,0,2,2,2
+kem16,"detector4, kem16",rtl,"two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem16,"detector4, kem16",rtl,"three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem16,"detector4, kem16",rtl,"eight wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem16,"detector4, kem16",rtl,two wrong coefficients of any value,512,0,0,512,0,2,2,2
+kem16,"detector4, kem16",rtl,"wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+kem16,"detector4, kem16",rtl,syndromes of one error at no place,512,0,0,512,0,2,2,2
+kem16,"detector4, kem16",rtl,wrong outputs of the devices of E29,512,0,0,512,0,2,2,2
+kem16,"detector4, kem16","rtl, alone",no error,16,16,0,0,0,2,2,0
+kem16,"detector4, kem16","rtl, alone","one wrong coefficient, every coordinate and value of A",736,0,0,736,0,2,2,2
+kem16,"detector4, kem16","rtl, alone",a pair that cancels in s0,512,0,0,512,0,2,2,2
+kem16,"detector4, kem16","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem16,"detector4, kem16","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem16,"detector4, kem16","rtl, alone","eight wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem16,"detector4, kem16","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,2,2,2
+kem16,"detector4, kem16","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+kem16,"detector4, kem16","rtl, alone",syndromes of one error at no place,512,0,0,512,0,2,2,2
+kem16,"detector4, kem16","rtl, alone",wrong outputs of the devices of E29,512,0,0,512,0,2,2,2
+kem16,"detector4, kem16",zero delay,no error,16,16,0,0,0,2,2,0
+kem16,"detector4, kem16",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+kem16,"detector4, kem16",zero delay,a pair that cancels in s0,24,0,0,24,0,2,2,2
+kem16,"detector4, kem16",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem16,"detector4, kem16",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem16,"detector4, kem16",zero delay,"eight wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem16,"detector4, kem16",zero delay,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+kem16,"detector4, kem16",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+kem16,"detector4, kem16",zero delay,syndromes of one error at no place,24,0,0,24,0,2,2,2
+kem16,"detector4, kem16",zero delay,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+kem16,"detector4, kem16",cell delays,no error,16,16,0,0,0,2,2,0
+kem16,"detector4, kem16",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+kem16,"detector4, kem16",cell delays,a pair that cancels in s0,24,0,0,24,0,2,2,2
+kem16,"detector4, kem16",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem16,"detector4, kem16",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem16,"detector4, kem16",cell delays,"eight wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem16,"detector4, kem16",cell delays,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+kem16,"detector4, kem16",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+kem16,"detector4, kem16",cell delays,syndromes of one error at no place,24,0,0,24,0,2,2,2
+kem16,"detector4, kem16",cell delays,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+kem16,"trial3, kem16",rtl,no error,16,16,0,0,0,3,3,0
+kem16,"trial3, kem16",rtl,"one wrong coefficient, every coordinate and value of A",736,0,736,0,0,14,39,0
+kem16,"trial3, kem16",rtl,a pair that cancels in s0,512,0,0,512,0,3,14,14
+kem16,"trial3, kem16",rtl,"two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+kem16,"trial3, kem16",rtl,"three wrong coefficients, values in A",512,0,0,512,0,3,9,9
+kem16,"trial3, kem16",rtl,"eight wrong coefficients, values in A",512,0,0,512,0,9,9,9
+kem16,"trial3, kem16",rtl,two wrong coefficients of any value,512,0,0,512,0,9,9,9
+kem16,"trial3, kem16",rtl,"wrong in every coefficient, any value",512,0,0,512,0,9,9,9
+kem16,"trial3, kem16",rtl,syndromes of one error at no place,512,0,0,512,0,29,40,40
+kem16,"trial3, kem16",rtl,wrong outputs of the devices of E29,512,0,106,406,0,9,36,20
+kem16,"trial3, kem16","rtl, alone",no error,16,16,0,0,0,3,3,0
+kem16,"trial3, kem16","rtl, alone","one wrong coefficient, every coordinate and value of A",736,0,736,0,0,14,29,0
+kem16,"trial3, kem16","rtl, alone",a pair that cancels in s0,512,0,0,512,0,3,3,3
+kem16,"trial3, kem16","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+kem16,"trial3, kem16","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,3,9,9
+kem16,"trial3, kem16","rtl, alone","eight wrong coefficients, values in A",512,0,0,512,0,9,9,9
+kem16,"trial3, kem16","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,9,9,9
+kem16,"trial3, kem16","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,9,9,9
+kem16,"trial3, kem16","rtl, alone",syndromes of one error at no place,512,0,0,512,0,29,29,29
+kem16,"trial3, kem16","rtl, alone",wrong outputs of the devices of E29,512,0,106,406,0,9,29,9
+kem16,"trial3, kem16",zero delay,no error,16,16,0,0,0,3,3,0
+kem16,"trial3, kem16",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,14,40,0
+kem16,"trial3, kem16",zero delay,a pair that cancels in s0,24,0,0,24,0,3,14,14
+kem16,"trial3, kem16",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,9,9,9
+kem16,"trial3, kem16",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,9,9,9
+kem16,"trial3, kem16",zero delay,"eight wrong coefficients, values in A",24,0,0,24,0,9,9,9
+kem16,"trial3, kem16",zero delay,two wrong coefficients of any value,24,0,0,24,0,9,9,9
+kem16,"trial3, kem16",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,9,9,9
+kem16,"trial3, kem16",zero delay,syndromes of one error at no place,24,0,0,24,0,29,40,40
+kem16,"trial3, kem16",zero delay,wrong outputs of the devices of E29,24,0,4,20,0,9,25,15
+kem16,"trial3, kem16",cell delays,no error,16,16,0,0,0,3,3,0
+kem16,"trial3, kem16",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,14,40,0
+kem16,"trial3, kem16",cell delays,a pair that cancels in s0,24,0,0,24,0,3,14,14
+kem16,"trial3, kem16",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,9,9,9
+kem16,"trial3, kem16",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,9,9,9
+kem16,"trial3, kem16",cell delays,"eight wrong coefficients, values in A",24,0,0,24,0,9,9,9
+kem16,"trial3, kem16",cell delays,two wrong coefficients of any value,24,0,0,24,0,9,9,9
+kem16,"trial3, kem16",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,9,9,9
+kem16,"trial3, kem16",cell delays,syndromes of one error at no place,24,0,0,24,0,29,40,40
+kem16,"trial3, kem16",cell delays,wrong outputs of the devices of E29,24,0,4,20,0,9,25,15
+kem16,"trial4, kem16",rtl,no error,16,16,0,0,0,3,3,0
+kem16,"trial4, kem16",rtl,"one wrong coefficient, every coordinate and value of A",736,0,736,0,0,16,43,0
+kem16,"trial4, kem16",rtl,a pair that cancels in s0,512,0,0,512,0,3,16,16
+kem16,"trial4, kem16",rtl,"two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+kem16,"trial4, kem16",rtl,"three wrong coefficients, values in A",512,0,0,512,0,3,9,9
+kem16,"trial4, kem16",rtl,"eight wrong coefficients, values in A",512,0,0,512,0,9,9,9
+kem16,"trial4, kem16",rtl,two wrong coefficients of any value,512,0,0,512,0,9,9,9
+kem16,"trial4, kem16",rtl,"wrong in every coefficient, any value",512,0,0,512,0,9,9,9
+kem16,"trial4, kem16",rtl,syndromes of one error at no place,512,0,0,512,0,31,44,44
+kem16,"trial4, kem16",rtl,wrong outputs of the devices of E29,512,0,106,406,0,9,40,22
+kem16,"trial4, kem16","rtl, alone",no error,16,16,0,0,0,3,3,0
+kem16,"trial4, kem16","rtl, alone","one wrong coefficient, every coordinate and value of A",736,0,736,0,0,16,31,0
+kem16,"trial4, kem16","rtl, alone",a pair that cancels in s0,512,0,0,512,0,3,3,3
+kem16,"trial4, kem16","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+kem16,"trial4, kem16","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,3,9,9
+kem16,"trial4, kem16","rtl, alone","eight wrong coefficients, values in A",512,0,0,512,0,9,9,9
+kem16,"trial4, kem16","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,9,9,9
+kem16,"trial4, kem16","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,9,9,9
+kem16,"trial4, kem16","rtl, alone",syndromes of one error at no place,512,0,0,512,0,31,31,31
+kem16,"trial4, kem16","rtl, alone",wrong outputs of the devices of E29,512,0,106,406,0,9,31,9
+kem16,"trial4, kem16",zero delay,no error,16,16,0,0,0,3,3,0
+kem16,"trial4, kem16",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,16,44,0
+kem16,"trial4, kem16",zero delay,a pair that cancels in s0,24,0,0,24,0,3,16,16
+kem16,"trial4, kem16",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,9,9,9
+kem16,"trial4, kem16",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,9,9,9
+kem16,"trial4, kem16",zero delay,"eight wrong coefficients, values in A",24,0,0,24,0,9,9,9
+kem16,"trial4, kem16",zero delay,two wrong coefficients of any value,24,0,0,24,0,9,9,9
+kem16,"trial4, kem16",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,9,9,9
+kem16,"trial4, kem16",zero delay,syndromes of one error at no place,24,0,0,24,0,31,44,44
+kem16,"trial4, kem16",zero delay,wrong outputs of the devices of E29,24,0,4,20,0,9,29,17
+kem16,"trial4, kem16",cell delays,no error,16,16,0,0,0,3,3,0
+kem16,"trial4, kem16",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,16,44,0
+kem16,"trial4, kem16",cell delays,a pair that cancels in s0,24,0,0,24,0,3,16,16
+kem16,"trial4, kem16",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,9,9,9
+kem16,"trial4, kem16",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,9,9,9
+kem16,"trial4, kem16",cell delays,"eight wrong coefficients, values in A",24,0,0,24,0,9,9,9
+kem16,"trial4, kem16",cell delays,two wrong coefficients of any value,24,0,0,24,0,9,9,9
+kem16,"trial4, kem16",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,9,9,9
+kem16,"trial4, kem16",cell delays,syndromes of one error at no place,24,0,0,24,0,31,44,44
+kem16,"trial4, kem16",cell delays,wrong outputs of the devices of E29,24,0,4,20,0,9,29,17
+kem8,"detector3, kem8",rtl,no error,16,16,0,0,0,2,2,0
+kem8,"detector3, kem8",rtl,"one wrong coefficient, every coordinate and value of A",368,0,0,368,0,2,2,2
+kem8,"detector3, kem8",rtl,a pair that cancels in s0,512,0,0,512,0,2,2,2
+kem8,"detector3, kem8",rtl,"two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem8,"detector3, kem8",rtl,"three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem8,"detector3, kem8",rtl,"eight wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem8,"detector3, kem8",rtl,two wrong coefficients of any value,512,0,0,512,0,2,2,2
+kem8,"detector3, kem8",rtl,"wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+kem8,"detector3, kem8",rtl,syndromes of one error at no place,512,0,0,512,0,2,2,2
+kem8,"detector3, kem8",rtl,wrong outputs of the devices of E29,494,0,0,494,0,2,2,2
+kem8,"detector3, kem8","rtl, alone",no error,16,16,0,0,0,2,2,0
+kem8,"detector3, kem8","rtl, alone","one wrong coefficient, every coordinate and value of A",368,0,0,368,0,2,2,2
+kem8,"detector3, kem8","rtl, alone",a pair that cancels in s0,512,0,0,512,0,2,2,2
+kem8,"detector3, kem8","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem8,"detector3, kem8","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem8,"detector3, kem8","rtl, alone","eight wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem8,"detector3, kem8","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,2,2,2
+kem8,"detector3, kem8","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+kem8,"detector3, kem8","rtl, alone",syndromes of one error at no place,512,0,0,512,0,2,2,2
+kem8,"detector3, kem8","rtl, alone",wrong outputs of the devices of E29,494,0,0,494,0,2,2,2
+kem8,"detector3, kem8",zero delay,no error,16,16,0,0,0,2,2,0
+kem8,"detector3, kem8",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+kem8,"detector3, kem8",zero delay,a pair that cancels in s0,24,0,0,24,0,2,2,2
+kem8,"detector3, kem8",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem8,"detector3, kem8",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem8,"detector3, kem8",zero delay,"eight wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem8,"detector3, kem8",zero delay,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+kem8,"detector3, kem8",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+kem8,"detector3, kem8",zero delay,syndromes of one error at no place,24,0,0,24,0,2,2,2
+kem8,"detector3, kem8",zero delay,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+kem8,"detector3, kem8",cell delays,no error,16,16,0,0,0,2,2,0
+kem8,"detector3, kem8",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+kem8,"detector3, kem8",cell delays,a pair that cancels in s0,24,0,0,24,0,2,2,2
+kem8,"detector3, kem8",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem8,"detector3, kem8",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem8,"detector3, kem8",cell delays,"eight wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem8,"detector3, kem8",cell delays,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+kem8,"detector3, kem8",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+kem8,"detector3, kem8",cell delays,syndromes of one error at no place,24,0,0,24,0,2,2,2
+kem8,"detector3, kem8",cell delays,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+kem8,"detector4, kem8",rtl,no error,16,16,0,0,0,2,2,0
+kem8,"detector4, kem8",rtl,"one wrong coefficient, every coordinate and value of A",368,0,0,368,0,2,2,2
+kem8,"detector4, kem8",rtl,a pair that cancels in s0,512,0,0,512,0,2,2,2
+kem8,"detector4, kem8",rtl,"two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem8,"detector4, kem8",rtl,"three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem8,"detector4, kem8",rtl,"eight wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem8,"detector4, kem8",rtl,two wrong coefficients of any value,512,0,0,512,0,2,2,2
+kem8,"detector4, kem8",rtl,"wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+kem8,"detector4, kem8",rtl,syndromes of one error at no place,512,0,0,512,0,2,2,2
+kem8,"detector4, kem8",rtl,wrong outputs of the devices of E29,494,0,0,494,0,2,2,2
+kem8,"detector4, kem8","rtl, alone",no error,16,16,0,0,0,2,2,0
+kem8,"detector4, kem8","rtl, alone","one wrong coefficient, every coordinate and value of A",368,0,0,368,0,2,2,2
+kem8,"detector4, kem8","rtl, alone",a pair that cancels in s0,512,0,0,512,0,2,2,2
+kem8,"detector4, kem8","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem8,"detector4, kem8","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem8,"detector4, kem8","rtl, alone","eight wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem8,"detector4, kem8","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,2,2,2
+kem8,"detector4, kem8","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+kem8,"detector4, kem8","rtl, alone",syndromes of one error at no place,512,0,0,512,0,2,2,2
+kem8,"detector4, kem8","rtl, alone",wrong outputs of the devices of E29,494,0,0,494,0,2,2,2
+kem8,"detector4, kem8",zero delay,no error,16,16,0,0,0,2,2,0
+kem8,"detector4, kem8",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+kem8,"detector4, kem8",zero delay,a pair that cancels in s0,24,0,0,24,0,2,2,2
+kem8,"detector4, kem8",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem8,"detector4, kem8",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem8,"detector4, kem8",zero delay,"eight wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem8,"detector4, kem8",zero delay,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+kem8,"detector4, kem8",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+kem8,"detector4, kem8",zero delay,syndromes of one error at no place,24,0,0,24,0,2,2,2
+kem8,"detector4, kem8",zero delay,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+kem8,"detector4, kem8",cell delays,no error,16,16,0,0,0,2,2,0
+kem8,"detector4, kem8",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+kem8,"detector4, kem8",cell delays,a pair that cancels in s0,24,0,0,24,0,2,2,2
+kem8,"detector4, kem8",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem8,"detector4, kem8",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem8,"detector4, kem8",cell delays,"eight wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem8,"detector4, kem8",cell delays,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+kem8,"detector4, kem8",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+kem8,"detector4, kem8",cell delays,syndromes of one error at no place,24,0,0,24,0,2,2,2
+kem8,"detector4, kem8",cell delays,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+kem8,"trial3, kem8",rtl,no error,16,16,0,0,0,3,3,0
+kem8,"trial3, kem8",rtl,"one wrong coefficient, every coordinate and value of A",368,0,368,0,0,14,31,0
+kem8,"trial3, kem8",rtl,a pair that cancels in s0,512,0,0,512,0,3,14,14
+kem8,"trial3, kem8",rtl,"two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+kem8,"trial3, kem8",rtl,"three wrong coefficients, values in A",512,0,0,512,0,3,9,9
+kem8,"trial3, kem8",rtl,"eight wrong coefficients, values in A",512,0,0,512,0,9,9,9
+kem8,"trial3, kem8",rtl,two wrong coefficients of any value,512,0,0,512,0,9,9,9
+kem8,"trial3, kem8",rtl,"wrong in every coefficient, any value",512,0,0,512,0,9,9,9
+kem8,"trial3, kem8",rtl,syndromes of one error at no place,512,0,0,512,0,21,32,32
+kem8,"trial3, kem8",rtl,wrong outputs of the devices of E29,494,0,170,324,0,9,30,20
+kem8,"trial3, kem8","rtl, alone",no error,16,16,0,0,0,3,3,0
+kem8,"trial3, kem8","rtl, alone","one wrong coefficient, every coordinate and value of A",368,0,368,0,0,14,21,0
+kem8,"trial3, kem8","rtl, alone",a pair that cancels in s0,512,0,0,512,0,3,3,3
+kem8,"trial3, kem8","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+kem8,"trial3, kem8","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,3,9,9
+kem8,"trial3, kem8","rtl, alone","eight wrong coefficients, values in A",512,0,0,512,0,9,9,9
+kem8,"trial3, kem8","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,9,9,9
+kem8,"trial3, kem8","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,9,9,9
+kem8,"trial3, kem8","rtl, alone",syndromes of one error at no place,512,0,0,512,0,21,21,21
+kem8,"trial3, kem8","rtl, alone",wrong outputs of the devices of E29,494,0,170,324,0,9,20,9
+kem8,"trial3, kem8",zero delay,no error,16,16,0,0,0,3,3,0
+kem8,"trial3, kem8",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,14,32,0
+kem8,"trial3, kem8",zero delay,a pair that cancels in s0,24,0,0,24,0,3,14,14
+kem8,"trial3, kem8",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,9,9,9
+kem8,"trial3, kem8",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,9,9,9
+kem8,"trial3, kem8",zero delay,"eight wrong coefficients, values in A",24,0,0,24,0,9,9,9
+kem8,"trial3, kem8",zero delay,two wrong coefficients of any value,24,0,0,24,0,9,9,9
+kem8,"trial3, kem8",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,9,9,9
+kem8,"trial3, kem8",zero delay,syndromes of one error at no place,24,0,0,24,0,21,32,32
+kem8,"trial3, kem8",zero delay,wrong outputs of the devices of E29,24,0,9,15,0,9,25,20
+kem8,"trial3, kem8",cell delays,no error,16,16,0,0,0,3,3,0
+kem8,"trial3, kem8",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,14,32,0
+kem8,"trial3, kem8",cell delays,a pair that cancels in s0,24,0,0,24,0,3,14,14
+kem8,"trial3, kem8",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,9,9,9
+kem8,"trial3, kem8",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,9,9,9
+kem8,"trial3, kem8",cell delays,"eight wrong coefficients, values in A",24,0,0,24,0,9,9,9
+kem8,"trial3, kem8",cell delays,two wrong coefficients of any value,24,0,0,24,0,9,9,9
+kem8,"trial3, kem8",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,9,9,9
+kem8,"trial3, kem8",cell delays,syndromes of one error at no place,24,0,0,24,0,21,32,32
+kem8,"trial3, kem8",cell delays,wrong outputs of the devices of E29,24,0,9,15,0,9,25,20
+kem8,"trial4, kem8",rtl,no error,16,16,0,0,0,3,3,0
+kem8,"trial4, kem8",rtl,"one wrong coefficient, every coordinate and value of A",368,0,368,0,0,16,35,0
+kem8,"trial4, kem8",rtl,a pair that cancels in s0,512,0,0,512,0,3,16,16
+kem8,"trial4, kem8",rtl,"two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+kem8,"trial4, kem8",rtl,"three wrong coefficients, values in A",512,0,0,512,0,3,9,9
+kem8,"trial4, kem8",rtl,"eight wrong coefficients, values in A",512,0,0,512,0,9,9,9
+kem8,"trial4, kem8",rtl,two wrong coefficients of any value,512,0,0,512,0,9,9,9
+kem8,"trial4, kem8",rtl,"wrong in every coefficient, any value",512,0,0,512,0,9,9,9
+kem8,"trial4, kem8",rtl,syndromes of one error at no place,512,0,0,512,0,23,36,36
+kem8,"trial4, kem8",rtl,wrong outputs of the devices of E29,494,0,170,324,0,9,34,22
+kem8,"trial4, kem8","rtl, alone",no error,16,16,0,0,0,3,3,0
+kem8,"trial4, kem8","rtl, alone","one wrong coefficient, every coordinate and value of A",368,0,368,0,0,16,23,0
+kem8,"trial4, kem8","rtl, alone",a pair that cancels in s0,512,0,0,512,0,3,3,3
+kem8,"trial4, kem8","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+kem8,"trial4, kem8","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,3,9,9
+kem8,"trial4, kem8","rtl, alone","eight wrong coefficients, values in A",512,0,0,512,0,9,9,9
+kem8,"trial4, kem8","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,9,9,9
+kem8,"trial4, kem8","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,9,9,9
+kem8,"trial4, kem8","rtl, alone",syndromes of one error at no place,512,0,0,512,0,23,23,23
+kem8,"trial4, kem8","rtl, alone",wrong outputs of the devices of E29,494,0,170,324,0,9,22,9
+kem8,"trial4, kem8",zero delay,no error,16,16,0,0,0,3,3,0
+kem8,"trial4, kem8",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,16,36,0
+kem8,"trial4, kem8",zero delay,a pair that cancels in s0,24,0,0,24,0,3,16,16
+kem8,"trial4, kem8",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,9,9,9
+kem8,"trial4, kem8",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,9,9,9
+kem8,"trial4, kem8",zero delay,"eight wrong coefficients, values in A",24,0,0,24,0,9,9,9
+kem8,"trial4, kem8",zero delay,two wrong coefficients of any value,24,0,0,24,0,9,9,9
+kem8,"trial4, kem8",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,9,9,9
+kem8,"trial4, kem8",zero delay,syndromes of one error at no place,24,0,0,24,0,23,36,36
+kem8,"trial4, kem8",zero delay,wrong outputs of the devices of E29,24,0,9,15,0,9,29,22
+kem8,"trial4, kem8",cell delays,no error,16,16,0,0,0,3,3,0
+kem8,"trial4, kem8",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,16,36,0
+kem8,"trial4, kem8",cell delays,a pair that cancels in s0,24,0,0,24,0,3,16,16
+kem8,"trial4, kem8",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,9,9,9
+kem8,"trial4, kem8",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,9,9,9
+kem8,"trial4, kem8",cell delays,"eight wrong coefficients, values in A",24,0,0,24,0,9,9,9
+kem8,"trial4, kem8",cell delays,two wrong coefficients of any value,24,0,0,24,0,9,9,9
+kem8,"trial4, kem8",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,9,9,9
+kem8,"trial4, kem8",cell delays,syndromes of one error at no place,24,0,0,24,0,23,36,36
+kem8,"trial4, kem8",cell delays,wrong outputs of the devices of E29,24,0,9,15,0,9,29,22
+kem4,"detector3, kem4",rtl,no error,16,16,0,0,0,2,2,0
+kem4,"detector3, kem4",rtl,"one wrong coefficient, every coordinate and value of A",184,0,0,184,0,2,2,2
+kem4,"detector3, kem4",rtl,a pair that cancels in s0,512,0,0,512,0,2,2,2
+kem4,"detector3, kem4",rtl,"two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem4,"detector3, kem4",rtl,"three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem4,"detector3, kem4",rtl,two wrong coefficients of any value,512,0,0,512,0,2,2,2
+kem4,"detector3, kem4",rtl,"wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+kem4,"detector3, kem4",rtl,syndromes of one error at no place,512,0,0,512,0,2,2,2
+kem4,"detector3, kem4",rtl,wrong outputs of the devices of E29,78,0,0,78,0,2,2,2
+kem4,"detector3, kem4","rtl, alone",no error,16,16,0,0,0,2,2,0
+kem4,"detector3, kem4","rtl, alone","one wrong coefficient, every coordinate and value of A",184,0,0,184,0,2,2,2
+kem4,"detector3, kem4","rtl, alone",a pair that cancels in s0,512,0,0,512,0,2,2,2
+kem4,"detector3, kem4","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem4,"detector3, kem4","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem4,"detector3, kem4","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,2,2,2
+kem4,"detector3, kem4","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+kem4,"detector3, kem4","rtl, alone",syndromes of one error at no place,512,0,0,512,0,2,2,2
+kem4,"detector3, kem4","rtl, alone",wrong outputs of the devices of E29,78,0,0,78,0,2,2,2
+kem4,"detector3, kem4",zero delay,no error,16,16,0,0,0,2,2,0
+kem4,"detector3, kem4",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+kem4,"detector3, kem4",zero delay,a pair that cancels in s0,24,0,0,24,0,2,2,2
+kem4,"detector3, kem4",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem4,"detector3, kem4",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem4,"detector3, kem4",zero delay,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+kem4,"detector3, kem4",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+kem4,"detector3, kem4",zero delay,syndromes of one error at no place,24,0,0,24,0,2,2,2
+kem4,"detector3, kem4",zero delay,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+kem4,"detector3, kem4",cell delays,no error,16,16,0,0,0,2,2,0
+kem4,"detector3, kem4",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+kem4,"detector3, kem4",cell delays,a pair that cancels in s0,24,0,0,24,0,2,2,2
+kem4,"detector3, kem4",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem4,"detector3, kem4",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem4,"detector3, kem4",cell delays,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+kem4,"detector3, kem4",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+kem4,"detector3, kem4",cell delays,syndromes of one error at no place,24,0,0,24,0,2,2,2
+kem4,"detector3, kem4",cell delays,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+kem4,"detector4, kem4",rtl,no error,16,16,0,0,0,2,2,0
+kem4,"detector4, kem4",rtl,"one wrong coefficient, every coordinate and value of A",184,0,0,184,0,2,2,2
+kem4,"detector4, kem4",rtl,a pair that cancels in s0,512,0,0,512,0,2,2,2
+kem4,"detector4, kem4",rtl,"two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem4,"detector4, kem4",rtl,"three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem4,"detector4, kem4",rtl,two wrong coefficients of any value,512,0,0,512,0,2,2,2
+kem4,"detector4, kem4",rtl,"wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+kem4,"detector4, kem4",rtl,syndromes of one error at no place,512,0,0,512,0,2,2,2
+kem4,"detector4, kem4",rtl,wrong outputs of the devices of E29,78,0,0,78,0,2,2,2
+kem4,"detector4, kem4","rtl, alone",no error,16,16,0,0,0,2,2,0
+kem4,"detector4, kem4","rtl, alone","one wrong coefficient, every coordinate and value of A",184,0,0,184,0,2,2,2
+kem4,"detector4, kem4","rtl, alone",a pair that cancels in s0,512,0,0,512,0,2,2,2
+kem4,"detector4, kem4","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem4,"detector4, kem4","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem4,"detector4, kem4","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,2,2,2
+kem4,"detector4, kem4","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+kem4,"detector4, kem4","rtl, alone",syndromes of one error at no place,512,0,0,512,0,2,2,2
+kem4,"detector4, kem4","rtl, alone",wrong outputs of the devices of E29,78,0,0,78,0,2,2,2
+kem4,"detector4, kem4",zero delay,no error,16,16,0,0,0,2,2,0
+kem4,"detector4, kem4",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+kem4,"detector4, kem4",zero delay,a pair that cancels in s0,24,0,0,24,0,2,2,2
+kem4,"detector4, kem4",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem4,"detector4, kem4",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem4,"detector4, kem4",zero delay,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+kem4,"detector4, kem4",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+kem4,"detector4, kem4",zero delay,syndromes of one error at no place,24,0,0,24,0,2,2,2
+kem4,"detector4, kem4",zero delay,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+kem4,"detector4, kem4",cell delays,no error,16,16,0,0,0,2,2,0
+kem4,"detector4, kem4",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+kem4,"detector4, kem4",cell delays,a pair that cancels in s0,24,0,0,24,0,2,2,2
+kem4,"detector4, kem4",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem4,"detector4, kem4",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem4,"detector4, kem4",cell delays,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+kem4,"detector4, kem4",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+kem4,"detector4, kem4",cell delays,syndromes of one error at no place,24,0,0,24,0,2,2,2
+kem4,"detector4, kem4",cell delays,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+kem4,"trial3, kem4",rtl,no error,16,16,0,0,0,3,3,0
+kem4,"trial3, kem4",rtl,"one wrong coefficient, every coordinate and value of A",184,0,184,0,0,14,27,0
+kem4,"trial3, kem4",rtl,a pair that cancels in s0,512,0,0,512,0,3,14,14
+kem4,"trial3, kem4",rtl,"two wrong coefficients, values in A",512,0,0,512,0,6,12,12
+kem4,"trial3, kem4",rtl,"three wrong coefficients, values in A",512,0,0,512,0,6,20,20
+kem4,"trial3, kem4",rtl,two wrong coefficients of any value,512,0,0,512,0,12,12,12
+kem4,"trial3, kem4",rtl,"wrong in every coefficient, any value",512,0,0,512,0,12,20,20
+kem4,"trial3, kem4",rtl,syndromes of one error at no place,512,0,0,512,0,20,28,28
+kem4,"trial3, kem4",rtl,wrong outputs of the devices of E29,78,0,78,0,0,22,26,0
+kem4,"trial3, kem4","rtl, alone",no error,16,16,0,0,0,3,3,0
+kem4,"trial3, kem4","rtl, alone","one wrong coefficient, every coordinate and value of A",184,0,184,0,0,14,17,0
+kem4,"trial3, kem4","rtl, alone",a pair that cancels in s0,512,0,0,512,0,3,3,3
+kem4,"trial3, kem4","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+kem4,"trial3, kem4","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,3,17,17
+kem4,"trial3, kem4","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,9,9,9
+kem4,"trial3, kem4","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,9,17,17
+kem4,"trial3, kem4","rtl, alone",syndromes of one error at no place,512,0,0,512,0,17,17,17
+kem4,"trial3, kem4","rtl, alone",wrong outputs of the devices of E29,78,0,78,0,0,14,16,0
+kem4,"trial3, kem4",zero delay,no error,16,16,0,0,0,3,3,0
+kem4,"trial3, kem4",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,14,28,0
+kem4,"trial3, kem4",zero delay,a pair that cancels in s0,24,0,0,24,0,3,14,14
+kem4,"trial3, kem4",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,9,12,12
+kem4,"trial3, kem4",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,12,12,12
+kem4,"trial3, kem4",zero delay,two wrong coefficients of any value,24,0,0,24,0,12,12,12
+kem4,"trial3, kem4",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,12,12,12
+kem4,"trial3, kem4",zero delay,syndromes of one error at no place,24,0,0,24,0,20,28,28
+kem4,"trial3, kem4",zero delay,wrong outputs of the devices of E29,24,0,24,0,0,22,26,0
+kem4,"trial3, kem4",cell delays,no error,16,16,0,0,0,3,3,0
+kem4,"trial3, kem4",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,14,28,0
+kem4,"trial3, kem4",cell delays,a pair that cancels in s0,24,0,0,24,0,3,14,14
+kem4,"trial3, kem4",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,9,12,12
+kem4,"trial3, kem4",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,12,12,12
+kem4,"trial3, kem4",cell delays,two wrong coefficients of any value,24,0,0,24,0,12,12,12
+kem4,"trial3, kem4",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,12,12,12
+kem4,"trial3, kem4",cell delays,syndromes of one error at no place,24,0,0,24,0,20,28,28
+kem4,"trial3, kem4",cell delays,wrong outputs of the devices of E29,24,0,24,0,0,22,26,0
+kem4,"trial4, kem4",rtl,no error,16,16,0,0,0,3,3,0
+kem4,"trial4, kem4",rtl,"one wrong coefficient, every coordinate and value of A",184,0,184,0,0,16,31,0
+kem4,"trial4, kem4",rtl,a pair that cancels in s0,512,0,0,512,0,3,16,16
+kem4,"trial4, kem4",rtl,"two wrong coefficients, values in A",512,0,0,512,0,6,12,12
+kem4,"trial4, kem4",rtl,"three wrong coefficients, values in A",512,0,0,512,0,6,14,14
+kem4,"trial4, kem4",rtl,two wrong coefficients of any value,512,0,0,512,0,12,12,12
+kem4,"trial4, kem4",rtl,"wrong in every coefficient, any value",512,0,0,512,0,12,14,14
+kem4,"trial4, kem4",rtl,syndromes of one error at no place,512,0,0,512,0,22,32,32
+kem4,"trial4, kem4",rtl,wrong outputs of the devices of E29,78,0,78,0,0,26,30,0
+kem4,"trial4, kem4","rtl, alone",no error,16,16,0,0,0,3,3,0
+kem4,"trial4, kem4","rtl, alone","one wrong coefficient, every coordinate and value of A",184,0,184,0,0,16,19,0
+kem4,"trial4, kem4","rtl, alone",a pair that cancels in s0,512,0,0,512,0,3,3,3
+kem4,"trial4, kem4","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+kem4,"trial4, kem4","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,3,11,11
+kem4,"trial4, kem4","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,9,9,9
+kem4,"trial4, kem4","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,9,11,11
+kem4,"trial4, kem4","rtl, alone",syndromes of one error at no place,512,0,0,512,0,19,19,19
+kem4,"trial4, kem4","rtl, alone",wrong outputs of the devices of E29,78,0,78,0,0,16,18,0
+kem4,"trial4, kem4",zero delay,no error,16,16,0,0,0,3,3,0
+kem4,"trial4, kem4",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,16,32,0
+kem4,"trial4, kem4",zero delay,a pair that cancels in s0,24,0,0,24,0,3,16,16
+kem4,"trial4, kem4",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,9,12,12
+kem4,"trial4, kem4",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,12,12,12
+kem4,"trial4, kem4",zero delay,two wrong coefficients of any value,24,0,0,24,0,12,12,12
+kem4,"trial4, kem4",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,12,12,12
+kem4,"trial4, kem4",zero delay,syndromes of one error at no place,24,0,0,24,0,22,32,32
+kem4,"trial4, kem4",zero delay,wrong outputs of the devices of E29,24,0,24,0,0,26,30,0
+kem4,"trial4, kem4",cell delays,no error,16,16,0,0,0,3,3,0
+kem4,"trial4, kem4",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,16,32,0
+kem4,"trial4, kem4",cell delays,a pair that cancels in s0,24,0,0,24,0,3,16,16
+kem4,"trial4, kem4",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,9,12,12
+kem4,"trial4, kem4",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,12,12,12
+kem4,"trial4, kem4",cell delays,two wrong coefficients of any value,24,0,0,24,0,12,12,12
+kem4,"trial4, kem4",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,12,12,12
+kem4,"trial4, kem4",cell delays,syndromes of one error at no place,24,0,0,24,0,22,32,32
+kem4,"trial4, kem4",cell delays,wrong outputs of the devices of E29,24,0,24,0,0,26,30,0
+kem4c,"detector3, kem4c",rtl,no error,16,16,0,0,0,2,2,0
+kem4c,"detector3, kem4c",rtl,"one wrong coefficient, every coordinate and value of A",184,0,0,184,0,2,2,2
+kem4c,"detector3, kem4c",rtl,a pair that cancels in s0,512,0,0,512,0,2,2,2
+kem4c,"detector3, kem4c",rtl,"two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem4c,"detector3, kem4c",rtl,"three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem4c,"detector3, kem4c",rtl,two wrong coefficients of any value,512,0,0,512,0,2,2,2
+kem4c,"detector3, kem4c",rtl,"wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+kem4c,"detector3, kem4c",rtl,syndromes of one error at no place,512,0,0,512,0,2,2,2
+kem4c,"detector3, kem4c",rtl,wrong outputs of the devices of E29,143,0,0,143,0,2,2,2
+kem4c,"detector3, kem4c","rtl, alone",no error,16,16,0,0,0,2,2,0
+kem4c,"detector3, kem4c","rtl, alone","one wrong coefficient, every coordinate and value of A",184,0,0,184,0,2,2,2
+kem4c,"detector3, kem4c","rtl, alone",a pair that cancels in s0,512,0,0,512,0,2,2,2
+kem4c,"detector3, kem4c","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem4c,"detector3, kem4c","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem4c,"detector3, kem4c","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,2,2,2
+kem4c,"detector3, kem4c","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+kem4c,"detector3, kem4c","rtl, alone",syndromes of one error at no place,512,0,0,512,0,2,2,2
+kem4c,"detector3, kem4c","rtl, alone",wrong outputs of the devices of E29,143,0,0,143,0,2,2,2
+kem4c,"detector3, kem4c",zero delay,no error,16,16,0,0,0,2,2,0
+kem4c,"detector3, kem4c",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+kem4c,"detector3, kem4c",zero delay,a pair that cancels in s0,24,0,0,24,0,2,2,2
+kem4c,"detector3, kem4c",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem4c,"detector3, kem4c",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem4c,"detector3, kem4c",zero delay,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+kem4c,"detector3, kem4c",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+kem4c,"detector3, kem4c",zero delay,syndromes of one error at no place,24,0,0,24,0,2,2,2
+kem4c,"detector3, kem4c",zero delay,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+kem4c,"detector3, kem4c",cell delays,no error,16,16,0,0,0,2,2,0
+kem4c,"detector3, kem4c",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+kem4c,"detector3, kem4c",cell delays,a pair that cancels in s0,24,0,0,24,0,2,2,2
+kem4c,"detector3, kem4c",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem4c,"detector3, kem4c",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem4c,"detector3, kem4c",cell delays,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+kem4c,"detector3, kem4c",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+kem4c,"detector3, kem4c",cell delays,syndromes of one error at no place,24,0,0,24,0,2,2,2
+kem4c,"detector3, kem4c",cell delays,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+kem4c,"detector4, kem4c",rtl,no error,16,16,0,0,0,2,2,0
+kem4c,"detector4, kem4c",rtl,"one wrong coefficient, every coordinate and value of A",184,0,0,184,0,2,2,2
+kem4c,"detector4, kem4c",rtl,a pair that cancels in s0,512,0,0,512,0,2,2,2
+kem4c,"detector4, kem4c",rtl,"two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem4c,"detector4, kem4c",rtl,"three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem4c,"detector4, kem4c",rtl,two wrong coefficients of any value,512,0,0,512,0,2,2,2
+kem4c,"detector4, kem4c",rtl,"wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+kem4c,"detector4, kem4c",rtl,syndromes of one error at no place,512,0,0,512,0,2,2,2
+kem4c,"detector4, kem4c",rtl,wrong outputs of the devices of E29,143,0,0,143,0,2,2,2
+kem4c,"detector4, kem4c","rtl, alone",no error,16,16,0,0,0,2,2,0
+kem4c,"detector4, kem4c","rtl, alone","one wrong coefficient, every coordinate and value of A",184,0,0,184,0,2,2,2
+kem4c,"detector4, kem4c","rtl, alone",a pair that cancels in s0,512,0,0,512,0,2,2,2
+kem4c,"detector4, kem4c","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem4c,"detector4, kem4c","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+kem4c,"detector4, kem4c","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,2,2,2
+kem4c,"detector4, kem4c","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+kem4c,"detector4, kem4c","rtl, alone",syndromes of one error at no place,512,0,0,512,0,2,2,2
+kem4c,"detector4, kem4c","rtl, alone",wrong outputs of the devices of E29,143,0,0,143,0,2,2,2
+kem4c,"detector4, kem4c",zero delay,no error,16,16,0,0,0,2,2,0
+kem4c,"detector4, kem4c",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+kem4c,"detector4, kem4c",zero delay,a pair that cancels in s0,24,0,0,24,0,2,2,2
+kem4c,"detector4, kem4c",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem4c,"detector4, kem4c",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem4c,"detector4, kem4c",zero delay,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+kem4c,"detector4, kem4c",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+kem4c,"detector4, kem4c",zero delay,syndromes of one error at no place,24,0,0,24,0,2,2,2
+kem4c,"detector4, kem4c",zero delay,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+kem4c,"detector4, kem4c",cell delays,no error,16,16,0,0,0,2,2,0
+kem4c,"detector4, kem4c",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+kem4c,"detector4, kem4c",cell delays,a pair that cancels in s0,24,0,0,24,0,2,2,2
+kem4c,"detector4, kem4c",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem4c,"detector4, kem4c",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+kem4c,"detector4, kem4c",cell delays,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+kem4c,"detector4, kem4c",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+kem4c,"detector4, kem4c",cell delays,syndromes of one error at no place,24,0,0,24,0,2,2,2
+kem4c,"detector4, kem4c",cell delays,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+kem4c,"trial3, kem4c",rtl,no error,16,16,0,0,0,3,3,0
+kem4c,"trial3, kem4c",rtl,"one wrong coefficient, every coordinate and value of A",184,0,184,0,0,14,27,0
+kem4c,"trial3, kem4c",rtl,a pair that cancels in s0,512,0,0,512,0,3,14,14
+kem4c,"trial3, kem4c",rtl,"two wrong coefficients, values in A",512,0,0,512,0,6,12,12
+kem4c,"trial3, kem4c",rtl,"three wrong coefficients, values in A",512,0,0,512,0,6,20,20
+kem4c,"trial3, kem4c",rtl,two wrong coefficients of any value,512,0,0,512,0,12,12,12
+kem4c,"trial3, kem4c",rtl,"wrong in every coefficient, any value",512,0,0,512,0,12,20,20
+kem4c,"trial3, kem4c",rtl,syndromes of one error at no place,512,0,0,512,0,20,28,28
+kem4c,"trial3, kem4c",rtl,wrong outputs of the devices of E29,143,0,130,13,0,12,27,19
+kem4c,"trial3, kem4c","rtl, alone",no error,16,16,0,0,0,3,3,0
+kem4c,"trial3, kem4c","rtl, alone","one wrong coefficient, every coordinate and value of A",184,0,184,0,0,14,17,0
+kem4c,"trial3, kem4c","rtl, alone",a pair that cancels in s0,512,0,0,512,0,3,3,3
+kem4c,"trial3, kem4c","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+kem4c,"trial3, kem4c","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,3,17,17
+kem4c,"trial3, kem4c","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,9,9,9
+kem4c,"trial3, kem4c","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,9,17,17
+kem4c,"trial3, kem4c","rtl, alone",syndromes of one error at no place,512,0,0,512,0,17,17,17
+kem4c,"trial3, kem4c","rtl, alone",wrong outputs of the devices of E29,143,0,130,13,0,9,16,9
+kem4c,"trial3, kem4c",zero delay,no error,16,16,0,0,0,3,3,0
+kem4c,"trial3, kem4c",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,14,28,0
+kem4c,"trial3, kem4c",zero delay,a pair that cancels in s0,24,0,0,24,0,3,14,14
+kem4c,"trial3, kem4c",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,9,12,12
+kem4c,"trial3, kem4c",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,12,12,12
+kem4c,"trial3, kem4c",zero delay,two wrong coefficients of any value,24,0,0,24,0,12,12,12
+kem4c,"trial3, kem4c",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,12,12,12
+kem4c,"trial3, kem4c",zero delay,syndromes of one error at no place,24,0,0,24,0,20,28,28
+kem4c,"trial3, kem4c",zero delay,wrong outputs of the devices of E29,24,0,20,4,0,17,27,19
+kem4c,"trial3, kem4c",cell delays,no error,16,16,0,0,0,3,3,0
+kem4c,"trial3, kem4c",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,14,28,0
+kem4c,"trial3, kem4c",cell delays,a pair that cancels in s0,24,0,0,24,0,3,14,14
+kem4c,"trial3, kem4c",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,9,12,12
+kem4c,"trial3, kem4c",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,12,12,12
+kem4c,"trial3, kem4c",cell delays,two wrong coefficients of any value,24,0,0,24,0,12,12,12
+kem4c,"trial3, kem4c",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,12,12,12
+kem4c,"trial3, kem4c",cell delays,syndromes of one error at no place,24,0,0,24,0,20,28,28
+kem4c,"trial3, kem4c",cell delays,wrong outputs of the devices of E29,24,0,20,4,0,17,27,19
+kem4c,"trial4, kem4c",rtl,no error,16,16,0,0,0,3,3,0
+kem4c,"trial4, kem4c",rtl,"one wrong coefficient, every coordinate and value of A",184,0,184,0,0,16,31,0
+kem4c,"trial4, kem4c",rtl,a pair that cancels in s0,512,0,0,512,0,3,16,16
+kem4c,"trial4, kem4c",rtl,"two wrong coefficients, values in A",512,0,0,512,0,6,12,12
+kem4c,"trial4, kem4c",rtl,"three wrong coefficients, values in A",512,0,0,512,0,6,14,14
+kem4c,"trial4, kem4c",rtl,two wrong coefficients of any value,512,0,0,512,0,12,12,12
+kem4c,"trial4, kem4c",rtl,"wrong in every coefficient, any value",512,0,0,512,0,12,14,14
+kem4c,"trial4, kem4c",rtl,syndromes of one error at no place,512,0,0,512,0,22,32,32
+kem4c,"trial4, kem4c",rtl,wrong outputs of the devices of E29,143,0,130,13,0,12,31,21
+kem4c,"trial4, kem4c","rtl, alone",no error,16,16,0,0,0,3,3,0
+kem4c,"trial4, kem4c","rtl, alone","one wrong coefficient, every coordinate and value of A",184,0,184,0,0,16,19,0
+kem4c,"trial4, kem4c","rtl, alone",a pair that cancels in s0,512,0,0,512,0,3,3,3
+kem4c,"trial4, kem4c","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+kem4c,"trial4, kem4c","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,3,11,11
+kem4c,"trial4, kem4c","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,9,9,9
+kem4c,"trial4, kem4c","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,9,11,11
+kem4c,"trial4, kem4c","rtl, alone",syndromes of one error at no place,512,0,0,512,0,19,19,19
+kem4c,"trial4, kem4c","rtl, alone",wrong outputs of the devices of E29,143,0,130,13,0,9,18,9
+kem4c,"trial4, kem4c",zero delay,no error,16,16,0,0,0,3,3,0
+kem4c,"trial4, kem4c",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,16,32,0
+kem4c,"trial4, kem4c",zero delay,a pair that cancels in s0,24,0,0,24,0,3,16,16
+kem4c,"trial4, kem4c",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,9,12,12
+kem4c,"trial4, kem4c",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,12,12,12
+kem4c,"trial4, kem4c",zero delay,two wrong coefficients of any value,24,0,0,24,0,12,12,12
+kem4c,"trial4, kem4c",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,12,12,12
+kem4c,"trial4, kem4c",zero delay,syndromes of one error at no place,24,0,0,24,0,22,32,32
+kem4c,"trial4, kem4c",zero delay,wrong outputs of the devices of E29,24,0,20,4,0,19,31,21
+kem4c,"trial4, kem4c",cell delays,no error,16,16,0,0,0,3,3,0
+kem4c,"trial4, kem4c",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,16,32,0
+kem4c,"trial4, kem4c",cell delays,a pair that cancels in s0,24,0,0,24,0,3,16,16
+kem4c,"trial4, kem4c",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,9,12,12
+kem4c,"trial4, kem4c",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,12,12,12
+kem4c,"trial4, kem4c",cell delays,two wrong coefficients of any value,24,0,0,24,0,12,12,12
+kem4c,"trial4, kem4c",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,12,12,12
+kem4c,"trial4, kem4c",cell delays,syndromes of one error at no place,24,0,0,24,0,22,32,32
+kem4c,"trial4, kem4c",cell delays,wrong outputs of the devices of E29,24,0,20,4,0,19,31,21
+dsa16,"detector3, dsa16",rtl,no error,16,16,0,0,0,2,2,0
+dsa16,"detector3, dsa16",rtl,"one wrong coefficient, every coordinate and value of A",1440,0,0,1440,0,2,2,2
+dsa16,"detector3, dsa16",rtl,a pair that cancels in s0,512,0,0,512,0,2,2,2
+dsa16,"detector3, dsa16",rtl,"two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa16,"detector3, dsa16",rtl,"three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa16,"detector3, dsa16",rtl,"eight wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa16,"detector3, dsa16",rtl,two wrong coefficients of any value,512,0,0,512,0,2,2,2
+dsa16,"detector3, dsa16",rtl,"wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+dsa16,"detector3, dsa16",rtl,syndromes of one error at no place,512,0,0,512,0,2,2,2
+dsa16,"detector3, dsa16",rtl,wrong outputs of the devices of E29,512,0,0,512,0,2,2,2
+dsa16,"detector3, dsa16","rtl, alone",no error,16,16,0,0,0,2,2,0
+dsa16,"detector3, dsa16","rtl, alone","one wrong coefficient, every coordinate and value of A",1440,0,0,1440,0,2,2,2
+dsa16,"detector3, dsa16","rtl, alone",a pair that cancels in s0,512,0,0,512,0,2,2,2
+dsa16,"detector3, dsa16","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa16,"detector3, dsa16","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa16,"detector3, dsa16","rtl, alone","eight wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa16,"detector3, dsa16","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,2,2,2
+dsa16,"detector3, dsa16","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+dsa16,"detector3, dsa16","rtl, alone",syndromes of one error at no place,512,0,0,512,0,2,2,2
+dsa16,"detector3, dsa16","rtl, alone",wrong outputs of the devices of E29,512,0,0,512,0,2,2,2
+dsa16,"detector3, dsa16",zero delay,no error,16,16,0,0,0,2,2,0
+dsa16,"detector3, dsa16",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+dsa16,"detector3, dsa16",zero delay,a pair that cancels in s0,24,0,0,24,0,2,2,2
+dsa16,"detector3, dsa16",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa16,"detector3, dsa16",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa16,"detector3, dsa16",zero delay,"eight wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa16,"detector3, dsa16",zero delay,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+dsa16,"detector3, dsa16",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+dsa16,"detector3, dsa16",zero delay,syndromes of one error at no place,24,0,0,24,0,2,2,2
+dsa16,"detector3, dsa16",zero delay,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+dsa16,"detector3, dsa16",cell delays,no error,16,16,0,0,0,2,2,0
+dsa16,"detector3, dsa16",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+dsa16,"detector3, dsa16",cell delays,a pair that cancels in s0,24,0,0,24,0,2,2,2
+dsa16,"detector3, dsa16",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa16,"detector3, dsa16",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa16,"detector3, dsa16",cell delays,"eight wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa16,"detector3, dsa16",cell delays,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+dsa16,"detector3, dsa16",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+dsa16,"detector3, dsa16",cell delays,syndromes of one error at no place,24,0,0,24,0,2,2,2
+dsa16,"detector3, dsa16",cell delays,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+dsa16,"detector4, dsa16",rtl,no error,16,16,0,0,0,2,2,0
+dsa16,"detector4, dsa16",rtl,"one wrong coefficient, every coordinate and value of A",1440,0,0,1440,0,2,2,2
+dsa16,"detector4, dsa16",rtl,a pair that cancels in s0,512,0,0,512,0,2,2,2
+dsa16,"detector4, dsa16",rtl,"two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa16,"detector4, dsa16",rtl,"three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa16,"detector4, dsa16",rtl,"eight wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa16,"detector4, dsa16",rtl,two wrong coefficients of any value,512,0,0,512,0,2,2,2
+dsa16,"detector4, dsa16",rtl,"wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+dsa16,"detector4, dsa16",rtl,syndromes of one error at no place,512,0,0,512,0,2,2,2
+dsa16,"detector4, dsa16",rtl,wrong outputs of the devices of E29,512,0,0,512,0,2,2,2
+dsa16,"detector4, dsa16","rtl, alone",no error,16,16,0,0,0,2,2,0
+dsa16,"detector4, dsa16","rtl, alone","one wrong coefficient, every coordinate and value of A",1440,0,0,1440,0,2,2,2
+dsa16,"detector4, dsa16","rtl, alone",a pair that cancels in s0,512,0,0,512,0,2,2,2
+dsa16,"detector4, dsa16","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa16,"detector4, dsa16","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa16,"detector4, dsa16","rtl, alone","eight wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa16,"detector4, dsa16","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,2,2,2
+dsa16,"detector4, dsa16","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+dsa16,"detector4, dsa16","rtl, alone",syndromes of one error at no place,512,0,0,512,0,2,2,2
+dsa16,"detector4, dsa16","rtl, alone",wrong outputs of the devices of E29,512,0,0,512,0,2,2,2
+dsa16,"detector4, dsa16",zero delay,no error,16,16,0,0,0,2,2,0
+dsa16,"detector4, dsa16",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+dsa16,"detector4, dsa16",zero delay,a pair that cancels in s0,24,0,0,24,0,2,2,2
+dsa16,"detector4, dsa16",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa16,"detector4, dsa16",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa16,"detector4, dsa16",zero delay,"eight wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa16,"detector4, dsa16",zero delay,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+dsa16,"detector4, dsa16",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+dsa16,"detector4, dsa16",zero delay,syndromes of one error at no place,24,0,0,24,0,2,2,2
+dsa16,"detector4, dsa16",zero delay,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+dsa16,"detector4, dsa16",cell delays,no error,16,16,0,0,0,2,2,0
+dsa16,"detector4, dsa16",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+dsa16,"detector4, dsa16",cell delays,a pair that cancels in s0,24,0,0,24,0,2,2,2
+dsa16,"detector4, dsa16",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa16,"detector4, dsa16",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa16,"detector4, dsa16",cell delays,"eight wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa16,"detector4, dsa16",cell delays,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+dsa16,"detector4, dsa16",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+dsa16,"detector4, dsa16",cell delays,syndromes of one error at no place,24,0,0,24,0,2,2,2
+dsa16,"detector4, dsa16",cell delays,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+dsa16,"trial3, dsa16",rtl,no error,16,16,0,0,0,3,3,0
+dsa16,"trial3, dsa16",rtl,"one wrong coefficient, every coordinate and value of A",1440,0,1440,0,0,14,39,0
+dsa16,"trial3, dsa16",rtl,a pair that cancels in s0,512,0,0,512,0,3,14,14
+dsa16,"trial3, dsa16",rtl,"two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+dsa16,"trial3, dsa16",rtl,"three wrong coefficients, values in A",512,0,0,512,0,3,9,9
+dsa16,"trial3, dsa16",rtl,"eight wrong coefficients, values in A",512,0,0,512,0,9,9,9
+dsa16,"trial3, dsa16",rtl,two wrong coefficients of any value,512,0,0,512,0,9,9,9
+dsa16,"trial3, dsa16",rtl,"wrong in every coefficient, any value",512,0,0,512,0,9,9,9
+dsa16,"trial3, dsa16",rtl,syndromes of one error at no place,512,0,0,512,0,29,40,40
+dsa16,"trial3, dsa16",rtl,wrong outputs of the devices of E29,512,0,69,443,0,9,32,20
+dsa16,"trial3, dsa16","rtl, alone",no error,16,16,0,0,0,3,3,0
+dsa16,"trial3, dsa16","rtl, alone","one wrong coefficient, every coordinate and value of A",1440,0,1440,0,0,14,29,0
+dsa16,"trial3, dsa16","rtl, alone",a pair that cancels in s0,512,0,0,512,0,3,3,3
+dsa16,"trial3, dsa16","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+dsa16,"trial3, dsa16","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,3,9,9
+dsa16,"trial3, dsa16","rtl, alone","eight wrong coefficients, values in A",512,0,0,512,0,9,9,9
+dsa16,"trial3, dsa16","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,9,9,9
+dsa16,"trial3, dsa16","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,9,9,9
+dsa16,"trial3, dsa16","rtl, alone",syndromes of one error at no place,512,0,0,512,0,29,29,29
+dsa16,"trial3, dsa16","rtl, alone",wrong outputs of the devices of E29,512,0,69,443,0,9,29,9
+dsa16,"trial3, dsa16",zero delay,no error,16,16,0,0,0,3,3,0
+dsa16,"trial3, dsa16",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,14,38,0
+dsa16,"trial3, dsa16",zero delay,a pair that cancels in s0,24,0,0,24,0,3,14,14
+dsa16,"trial3, dsa16",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,9,9,9
+dsa16,"trial3, dsa16",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,9,9,9
+dsa16,"trial3, dsa16",zero delay,"eight wrong coefficients, values in A",24,0,0,24,0,9,9,9
+dsa16,"trial3, dsa16",zero delay,two wrong coefficients of any value,24,0,0,24,0,9,9,9
+dsa16,"trial3, dsa16",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,9,9,9
+dsa16,"trial3, dsa16",zero delay,syndromes of one error at no place,24,0,0,24,0,29,40,40
+dsa16,"trial3, dsa16",zero delay,wrong outputs of the devices of E29,24,0,3,21,0,9,25,20
+dsa16,"trial3, dsa16",cell delays,no error,16,16,0,0,0,3,3,0
+dsa16,"trial3, dsa16",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,14,38,0
+dsa16,"trial3, dsa16",cell delays,a pair that cancels in s0,24,0,0,24,0,3,14,14
+dsa16,"trial3, dsa16",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,9,9,9
+dsa16,"trial3, dsa16",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,9,9,9
+dsa16,"trial3, dsa16",cell delays,"eight wrong coefficients, values in A",24,0,0,24,0,9,9,9
+dsa16,"trial3, dsa16",cell delays,two wrong coefficients of any value,24,0,0,24,0,9,9,9
+dsa16,"trial3, dsa16",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,9,9,9
+dsa16,"trial3, dsa16",cell delays,syndromes of one error at no place,24,0,0,24,0,29,40,40
+dsa16,"trial3, dsa16",cell delays,wrong outputs of the devices of E29,24,0,3,21,0,9,25,20
+dsa16,"trial4, dsa16",rtl,no error,16,16,0,0,0,3,3,0
+dsa16,"trial4, dsa16",rtl,"one wrong coefficient, every coordinate and value of A",1440,0,1440,0,0,16,43,0
+dsa16,"trial4, dsa16",rtl,a pair that cancels in s0,512,0,0,512,0,3,16,16
+dsa16,"trial4, dsa16",rtl,"two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+dsa16,"trial4, dsa16",rtl,"three wrong coefficients, values in A",512,0,0,512,0,3,9,9
+dsa16,"trial4, dsa16",rtl,"eight wrong coefficients, values in A",512,0,0,512,0,9,9,9
+dsa16,"trial4, dsa16",rtl,two wrong coefficients of any value,512,0,0,512,0,9,9,9
+dsa16,"trial4, dsa16",rtl,"wrong in every coefficient, any value",512,0,0,512,0,9,9,9
+dsa16,"trial4, dsa16",rtl,syndromes of one error at no place,512,0,0,512,0,31,44,44
+dsa16,"trial4, dsa16",rtl,wrong outputs of the devices of E29,512,0,69,443,0,9,36,22
+dsa16,"trial4, dsa16","rtl, alone",no error,16,16,0,0,0,3,3,0
+dsa16,"trial4, dsa16","rtl, alone","one wrong coefficient, every coordinate and value of A",1440,0,1440,0,0,16,31,0
+dsa16,"trial4, dsa16","rtl, alone",a pair that cancels in s0,512,0,0,512,0,3,3,3
+dsa16,"trial4, dsa16","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+dsa16,"trial4, dsa16","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,3,9,9
+dsa16,"trial4, dsa16","rtl, alone","eight wrong coefficients, values in A",512,0,0,512,0,9,9,9
+dsa16,"trial4, dsa16","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,9,9,9
+dsa16,"trial4, dsa16","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,9,9,9
+dsa16,"trial4, dsa16","rtl, alone",syndromes of one error at no place,512,0,0,512,0,31,31,31
+dsa16,"trial4, dsa16","rtl, alone",wrong outputs of the devices of E29,512,0,69,443,0,9,31,9
+dsa16,"trial4, dsa16",zero delay,no error,16,16,0,0,0,3,3,0
+dsa16,"trial4, dsa16",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,16,42,0
+dsa16,"trial4, dsa16",zero delay,a pair that cancels in s0,24,0,0,24,0,3,16,16
+dsa16,"trial4, dsa16",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,9,9,9
+dsa16,"trial4, dsa16",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,9,9,9
+dsa16,"trial4, dsa16",zero delay,"eight wrong coefficients, values in A",24,0,0,24,0,9,9,9
+dsa16,"trial4, dsa16",zero delay,two wrong coefficients of any value,24,0,0,24,0,9,9,9
+dsa16,"trial4, dsa16",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,9,9,9
+dsa16,"trial4, dsa16",zero delay,syndromes of one error at no place,24,0,0,24,0,31,44,44
+dsa16,"trial4, dsa16",zero delay,wrong outputs of the devices of E29,24,0,3,21,0,9,27,22
+dsa16,"trial4, dsa16",cell delays,no error,16,16,0,0,0,3,3,0
+dsa16,"trial4, dsa16",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,16,42,0
+dsa16,"trial4, dsa16",cell delays,a pair that cancels in s0,24,0,0,24,0,3,16,16
+dsa16,"trial4, dsa16",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,9,9,9
+dsa16,"trial4, dsa16",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,9,9,9
+dsa16,"trial4, dsa16",cell delays,"eight wrong coefficients, values in A",24,0,0,24,0,9,9,9
+dsa16,"trial4, dsa16",cell delays,two wrong coefficients of any value,24,0,0,24,0,9,9,9
+dsa16,"trial4, dsa16",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,9,9,9
+dsa16,"trial4, dsa16",cell delays,syndromes of one error at no place,24,0,0,24,0,31,44,44
+dsa16,"trial4, dsa16",cell delays,wrong outputs of the devices of E29,24,0,3,21,0,9,27,22
+dsa16c,"detector3, dsa16c",rtl,no error,16,16,0,0,0,2,2,0
+dsa16c,"detector3, dsa16c",rtl,"one wrong coefficient, every coordinate and value of A",1440,0,0,1440,0,2,2,2
+dsa16c,"detector3, dsa16c",rtl,a pair that cancels in s0,512,0,0,512,0,2,2,2
+dsa16c,"detector3, dsa16c",rtl,"two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa16c,"detector3, dsa16c",rtl,"three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa16c,"detector3, dsa16c",rtl,"eight wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa16c,"detector3, dsa16c",rtl,two wrong coefficients of any value,512,0,0,512,0,2,2,2
+dsa16c,"detector3, dsa16c",rtl,"wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+dsa16c,"detector3, dsa16c",rtl,syndromes of one error at no place,512,0,0,512,0,2,2,2
+dsa16c,"detector3, dsa16c",rtl,wrong outputs of the devices of E29,512,0,0,512,0,2,2,2
+dsa16c,"detector3, dsa16c","rtl, alone",no error,16,16,0,0,0,2,2,0
+dsa16c,"detector3, dsa16c","rtl, alone","one wrong coefficient, every coordinate and value of A",1440,0,0,1440,0,2,2,2
+dsa16c,"detector3, dsa16c","rtl, alone",a pair that cancels in s0,512,0,0,512,0,2,2,2
+dsa16c,"detector3, dsa16c","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa16c,"detector3, dsa16c","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa16c,"detector3, dsa16c","rtl, alone","eight wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa16c,"detector3, dsa16c","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,2,2,2
+dsa16c,"detector3, dsa16c","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+dsa16c,"detector3, dsa16c","rtl, alone",syndromes of one error at no place,512,0,0,512,0,2,2,2
+dsa16c,"detector3, dsa16c","rtl, alone",wrong outputs of the devices of E29,512,0,0,512,0,2,2,2
+dsa16c,"detector3, dsa16c",zero delay,no error,16,16,0,0,0,2,2,0
+dsa16c,"detector3, dsa16c",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+dsa16c,"detector3, dsa16c",zero delay,a pair that cancels in s0,24,0,0,24,0,2,2,2
+dsa16c,"detector3, dsa16c",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa16c,"detector3, dsa16c",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa16c,"detector3, dsa16c",zero delay,"eight wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa16c,"detector3, dsa16c",zero delay,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+dsa16c,"detector3, dsa16c",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+dsa16c,"detector3, dsa16c",zero delay,syndromes of one error at no place,24,0,0,24,0,2,2,2
+dsa16c,"detector3, dsa16c",zero delay,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+dsa16c,"detector3, dsa16c",cell delays,no error,16,16,0,0,0,2,2,0
+dsa16c,"detector3, dsa16c",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+dsa16c,"detector3, dsa16c",cell delays,a pair that cancels in s0,24,0,0,24,0,2,2,2
+dsa16c,"detector3, dsa16c",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa16c,"detector3, dsa16c",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa16c,"detector3, dsa16c",cell delays,"eight wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa16c,"detector3, dsa16c",cell delays,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+dsa16c,"detector3, dsa16c",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+dsa16c,"detector3, dsa16c",cell delays,syndromes of one error at no place,24,0,0,24,0,2,2,2
+dsa16c,"detector3, dsa16c",cell delays,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+dsa16c,"detector4, dsa16c",rtl,no error,16,16,0,0,0,2,2,0
+dsa16c,"detector4, dsa16c",rtl,"one wrong coefficient, every coordinate and value of A",1440,0,0,1440,0,2,2,2
+dsa16c,"detector4, dsa16c",rtl,a pair that cancels in s0,512,0,0,512,0,2,2,2
+dsa16c,"detector4, dsa16c",rtl,"two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa16c,"detector4, dsa16c",rtl,"three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa16c,"detector4, dsa16c",rtl,"eight wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa16c,"detector4, dsa16c",rtl,two wrong coefficients of any value,512,0,0,512,0,2,2,2
+dsa16c,"detector4, dsa16c",rtl,"wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+dsa16c,"detector4, dsa16c",rtl,syndromes of one error at no place,512,0,0,512,0,2,2,2
+dsa16c,"detector4, dsa16c",rtl,wrong outputs of the devices of E29,512,0,0,512,0,2,2,2
+dsa16c,"detector4, dsa16c","rtl, alone",no error,16,16,0,0,0,2,2,0
+dsa16c,"detector4, dsa16c","rtl, alone","one wrong coefficient, every coordinate and value of A",1440,0,0,1440,0,2,2,2
+dsa16c,"detector4, dsa16c","rtl, alone",a pair that cancels in s0,512,0,0,512,0,2,2,2
+dsa16c,"detector4, dsa16c","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa16c,"detector4, dsa16c","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa16c,"detector4, dsa16c","rtl, alone","eight wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa16c,"detector4, dsa16c","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,2,2,2
+dsa16c,"detector4, dsa16c","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+dsa16c,"detector4, dsa16c","rtl, alone",syndromes of one error at no place,512,0,0,512,0,2,2,2
+dsa16c,"detector4, dsa16c","rtl, alone",wrong outputs of the devices of E29,512,0,0,512,0,2,2,2
+dsa16c,"detector4, dsa16c",zero delay,no error,16,16,0,0,0,2,2,0
+dsa16c,"detector4, dsa16c",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+dsa16c,"detector4, dsa16c",zero delay,a pair that cancels in s0,24,0,0,24,0,2,2,2
+dsa16c,"detector4, dsa16c",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa16c,"detector4, dsa16c",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa16c,"detector4, dsa16c",zero delay,"eight wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa16c,"detector4, dsa16c",zero delay,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+dsa16c,"detector4, dsa16c",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+dsa16c,"detector4, dsa16c",zero delay,syndromes of one error at no place,24,0,0,24,0,2,2,2
+dsa16c,"detector4, dsa16c",zero delay,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+dsa16c,"detector4, dsa16c",cell delays,no error,16,16,0,0,0,2,2,0
+dsa16c,"detector4, dsa16c",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+dsa16c,"detector4, dsa16c",cell delays,a pair that cancels in s0,24,0,0,24,0,2,2,2
+dsa16c,"detector4, dsa16c",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa16c,"detector4, dsa16c",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa16c,"detector4, dsa16c",cell delays,"eight wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa16c,"detector4, dsa16c",cell delays,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+dsa16c,"detector4, dsa16c",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+dsa16c,"detector4, dsa16c",cell delays,syndromes of one error at no place,24,0,0,24,0,2,2,2
+dsa16c,"detector4, dsa16c",cell delays,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+dsa16c,"trial3, dsa16c",rtl,no error,16,16,0,0,0,3,3,0
+dsa16c,"trial3, dsa16c",rtl,"one wrong coefficient, every coordinate and value of A",1440,0,1440,0,0,14,39,0
+dsa16c,"trial3, dsa16c",rtl,a pair that cancels in s0,512,0,0,512,0,3,14,14
+dsa16c,"trial3, dsa16c",rtl,"two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+dsa16c,"trial3, dsa16c",rtl,"three wrong coefficients, values in A",512,0,0,512,0,3,9,9
+dsa16c,"trial3, dsa16c",rtl,"eight wrong coefficients, values in A",512,0,0,512,0,9,9,9
+dsa16c,"trial3, dsa16c",rtl,two wrong coefficients of any value,512,0,0,512,0,9,9,9
+dsa16c,"trial3, dsa16c",rtl,"wrong in every coefficient, any value",512,0,0,512,0,9,9,9
+dsa16c,"trial3, dsa16c",rtl,syndromes of one error at no place,512,0,0,512,0,29,40,40
+dsa16c,"trial3, dsa16c",rtl,wrong outputs of the devices of E29,512,0,87,425,0,9,30,20
+dsa16c,"trial3, dsa16c","rtl, alone",no error,16,16,0,0,0,3,3,0
+dsa16c,"trial3, dsa16c","rtl, alone","one wrong coefficient, every coordinate and value of A",1440,0,1440,0,0,14,29,0
+dsa16c,"trial3, dsa16c","rtl, alone",a pair that cancels in s0,512,0,0,512,0,3,3,3
+dsa16c,"trial3, dsa16c","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+dsa16c,"trial3, dsa16c","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,3,9,9
+dsa16c,"trial3, dsa16c","rtl, alone","eight wrong coefficients, values in A",512,0,0,512,0,9,9,9
+dsa16c,"trial3, dsa16c","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,9,9,9
+dsa16c,"trial3, dsa16c","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,9,9,9
+dsa16c,"trial3, dsa16c","rtl, alone",syndromes of one error at no place,512,0,0,512,0,29,29,29
+dsa16c,"trial3, dsa16c","rtl, alone",wrong outputs of the devices of E29,512,0,87,425,0,9,29,9
+dsa16c,"trial3, dsa16c",zero delay,no error,16,16,0,0,0,3,3,0
+dsa16c,"trial3, dsa16c",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,14,38,0
+dsa16c,"trial3, dsa16c",zero delay,a pair that cancels in s0,24,0,0,24,0,3,14,14
+dsa16c,"trial3, dsa16c",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,9,9,9
+dsa16c,"trial3, dsa16c",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,9,9,9
+dsa16c,"trial3, dsa16c",zero delay,"eight wrong coefficients, values in A",24,0,0,24,0,9,9,9
+dsa16c,"trial3, dsa16c",zero delay,two wrong coefficients of any value,24,0,0,24,0,9,9,9
+dsa16c,"trial3, dsa16c",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,9,9,9
+dsa16c,"trial3, dsa16c",zero delay,syndromes of one error at no place,24,0,0,24,0,29,40,40
+dsa16c,"trial3, dsa16c",zero delay,wrong outputs of the devices of E29,24,0,4,20,0,9,29,20
+dsa16c,"trial3, dsa16c",cell delays,no error,16,16,0,0,0,3,3,0
+dsa16c,"trial3, dsa16c",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,14,38,0
+dsa16c,"trial3, dsa16c",cell delays,a pair that cancels in s0,24,0,0,24,0,3,14,14
+dsa16c,"trial3, dsa16c",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,9,9,9
+dsa16c,"trial3, dsa16c",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,9,9,9
+dsa16c,"trial3, dsa16c",cell delays,"eight wrong coefficients, values in A",24,0,0,24,0,9,9,9
+dsa16c,"trial3, dsa16c",cell delays,two wrong coefficients of any value,24,0,0,24,0,9,9,9
+dsa16c,"trial3, dsa16c",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,9,9,9
+dsa16c,"trial3, dsa16c",cell delays,syndromes of one error at no place,24,0,0,24,0,29,40,40
+dsa16c,"trial3, dsa16c",cell delays,wrong outputs of the devices of E29,24,0,4,20,0,9,29,20
+dsa16c,"trial4, dsa16c",rtl,no error,16,16,0,0,0,3,3,0
+dsa16c,"trial4, dsa16c",rtl,"one wrong coefficient, every coordinate and value of A",1440,0,1440,0,0,16,43,0
+dsa16c,"trial4, dsa16c",rtl,a pair that cancels in s0,512,0,0,512,0,3,16,16
+dsa16c,"trial4, dsa16c",rtl,"two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+dsa16c,"trial4, dsa16c",rtl,"three wrong coefficients, values in A",512,0,0,512,0,3,9,9
+dsa16c,"trial4, dsa16c",rtl,"eight wrong coefficients, values in A",512,0,0,512,0,9,9,9
+dsa16c,"trial4, dsa16c",rtl,two wrong coefficients of any value,512,0,0,512,0,9,9,9
+dsa16c,"trial4, dsa16c",rtl,"wrong in every coefficient, any value",512,0,0,512,0,9,9,9
+dsa16c,"trial4, dsa16c",rtl,syndromes of one error at no place,512,0,0,512,0,31,44,44
+dsa16c,"trial4, dsa16c",rtl,wrong outputs of the devices of E29,512,0,87,425,0,9,34,22
+dsa16c,"trial4, dsa16c","rtl, alone",no error,16,16,0,0,0,3,3,0
+dsa16c,"trial4, dsa16c","rtl, alone","one wrong coefficient, every coordinate and value of A",1440,0,1440,0,0,16,31,0
+dsa16c,"trial4, dsa16c","rtl, alone",a pair that cancels in s0,512,0,0,512,0,3,3,3
+dsa16c,"trial4, dsa16c","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+dsa16c,"trial4, dsa16c","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,3,9,9
+dsa16c,"trial4, dsa16c","rtl, alone","eight wrong coefficients, values in A",512,0,0,512,0,9,9,9
+dsa16c,"trial4, dsa16c","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,9,9,9
+dsa16c,"trial4, dsa16c","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,9,9,9
+dsa16c,"trial4, dsa16c","rtl, alone",syndromes of one error at no place,512,0,0,512,0,31,31,31
+dsa16c,"trial4, dsa16c","rtl, alone",wrong outputs of the devices of E29,512,0,87,425,0,9,31,9
+dsa16c,"trial4, dsa16c",zero delay,no error,16,16,0,0,0,3,3,0
+dsa16c,"trial4, dsa16c",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,16,42,0
+dsa16c,"trial4, dsa16c",zero delay,a pair that cancels in s0,24,0,0,24,0,3,16,16
+dsa16c,"trial4, dsa16c",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,9,9,9
+dsa16c,"trial4, dsa16c",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,9,9,9
+dsa16c,"trial4, dsa16c",zero delay,"eight wrong coefficients, values in A",24,0,0,24,0,9,9,9
+dsa16c,"trial4, dsa16c",zero delay,two wrong coefficients of any value,24,0,0,24,0,9,9,9
+dsa16c,"trial4, dsa16c",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,9,9,9
+dsa16c,"trial4, dsa16c",zero delay,syndromes of one error at no place,24,0,0,24,0,31,44,44
+dsa16c,"trial4, dsa16c",zero delay,wrong outputs of the devices of E29,24,0,4,20,0,9,31,22
+dsa16c,"trial4, dsa16c",cell delays,no error,16,16,0,0,0,3,3,0
+dsa16c,"trial4, dsa16c",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,16,42,0
+dsa16c,"trial4, dsa16c",cell delays,a pair that cancels in s0,24,0,0,24,0,3,16,16
+dsa16c,"trial4, dsa16c",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,9,9,9
+dsa16c,"trial4, dsa16c",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,9,9,9
+dsa16c,"trial4, dsa16c",cell delays,"eight wrong coefficients, values in A",24,0,0,24,0,9,9,9
+dsa16c,"trial4, dsa16c",cell delays,two wrong coefficients of any value,24,0,0,24,0,9,9,9
+dsa16c,"trial4, dsa16c",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,9,9,9
+dsa16c,"trial4, dsa16c",cell delays,syndromes of one error at no place,24,0,0,24,0,31,44,44
+dsa16c,"trial4, dsa16c",cell delays,wrong outputs of the devices of E29,24,0,4,20,0,9,31,22
+dsa4,"detector3, dsa4",rtl,no error,16,16,0,0,0,2,2,0
+dsa4,"detector3, dsa4",rtl,"one wrong coefficient, every coordinate and value of A",360,0,0,360,0,2,2,2
+dsa4,"detector3, dsa4",rtl,a pair that cancels in s0,512,0,0,512,0,2,2,2
+dsa4,"detector3, dsa4",rtl,"two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa4,"detector3, dsa4",rtl,"three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa4,"detector3, dsa4",rtl,two wrong coefficients of any value,512,0,0,512,0,2,2,2
+dsa4,"detector3, dsa4",rtl,"wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+dsa4,"detector3, dsa4",rtl,syndromes of one error at no place,512,0,0,512,0,2,2,2
+dsa4,"detector3, dsa4",rtl,wrong outputs of the devices of E29,338,0,0,338,0,2,2,2
+dsa4,"detector3, dsa4","rtl, alone",no error,16,16,0,0,0,2,2,0
+dsa4,"detector3, dsa4","rtl, alone","one wrong coefficient, every coordinate and value of A",360,0,0,360,0,2,2,2
+dsa4,"detector3, dsa4","rtl, alone",a pair that cancels in s0,512,0,0,512,0,2,2,2
+dsa4,"detector3, dsa4","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa4,"detector3, dsa4","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa4,"detector3, dsa4","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,2,2,2
+dsa4,"detector3, dsa4","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+dsa4,"detector3, dsa4","rtl, alone",syndromes of one error at no place,512,0,0,512,0,2,2,2
+dsa4,"detector3, dsa4","rtl, alone",wrong outputs of the devices of E29,338,0,0,338,0,2,2,2
+dsa4,"detector3, dsa4",zero delay,no error,16,16,0,0,0,2,2,0
+dsa4,"detector3, dsa4",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+dsa4,"detector3, dsa4",zero delay,a pair that cancels in s0,24,0,0,24,0,2,2,2
+dsa4,"detector3, dsa4",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa4,"detector3, dsa4",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa4,"detector3, dsa4",zero delay,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+dsa4,"detector3, dsa4",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+dsa4,"detector3, dsa4",zero delay,syndromes of one error at no place,24,0,0,24,0,2,2,2
+dsa4,"detector3, dsa4",zero delay,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+dsa4,"detector3, dsa4",cell delays,no error,16,16,0,0,0,2,2,0
+dsa4,"detector3, dsa4",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+dsa4,"detector3, dsa4",cell delays,a pair that cancels in s0,24,0,0,24,0,2,2,2
+dsa4,"detector3, dsa4",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa4,"detector3, dsa4",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa4,"detector3, dsa4",cell delays,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+dsa4,"detector3, dsa4",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+dsa4,"detector3, dsa4",cell delays,syndromes of one error at no place,24,0,0,24,0,2,2,2
+dsa4,"detector3, dsa4",cell delays,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+dsa4,"detector4, dsa4",rtl,no error,16,16,0,0,0,2,2,0
+dsa4,"detector4, dsa4",rtl,"one wrong coefficient, every coordinate and value of A",360,0,0,360,0,2,2,2
+dsa4,"detector4, dsa4",rtl,a pair that cancels in s0,512,0,0,512,0,2,2,2
+dsa4,"detector4, dsa4",rtl,"two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa4,"detector4, dsa4",rtl,"three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa4,"detector4, dsa4",rtl,two wrong coefficients of any value,512,0,0,512,0,2,2,2
+dsa4,"detector4, dsa4",rtl,"wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+dsa4,"detector4, dsa4",rtl,syndromes of one error at no place,512,0,0,512,0,2,2,2
+dsa4,"detector4, dsa4",rtl,wrong outputs of the devices of E29,338,0,0,338,0,2,2,2
+dsa4,"detector4, dsa4","rtl, alone",no error,16,16,0,0,0,2,2,0
+dsa4,"detector4, dsa4","rtl, alone","one wrong coefficient, every coordinate and value of A",360,0,0,360,0,2,2,2
+dsa4,"detector4, dsa4","rtl, alone",a pair that cancels in s0,512,0,0,512,0,2,2,2
+dsa4,"detector4, dsa4","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa4,"detector4, dsa4","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa4,"detector4, dsa4","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,2,2,2
+dsa4,"detector4, dsa4","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+dsa4,"detector4, dsa4","rtl, alone",syndromes of one error at no place,512,0,0,512,0,2,2,2
+dsa4,"detector4, dsa4","rtl, alone",wrong outputs of the devices of E29,338,0,0,338,0,2,2,2
+dsa4,"detector4, dsa4",zero delay,no error,16,16,0,0,0,2,2,0
+dsa4,"detector4, dsa4",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+dsa4,"detector4, dsa4",zero delay,a pair that cancels in s0,24,0,0,24,0,2,2,2
+dsa4,"detector4, dsa4",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa4,"detector4, dsa4",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa4,"detector4, dsa4",zero delay,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+dsa4,"detector4, dsa4",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+dsa4,"detector4, dsa4",zero delay,syndromes of one error at no place,24,0,0,24,0,2,2,2
+dsa4,"detector4, dsa4",zero delay,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+dsa4,"detector4, dsa4",cell delays,no error,16,16,0,0,0,2,2,0
+dsa4,"detector4, dsa4",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+dsa4,"detector4, dsa4",cell delays,a pair that cancels in s0,24,0,0,24,0,2,2,2
+dsa4,"detector4, dsa4",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa4,"detector4, dsa4",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa4,"detector4, dsa4",cell delays,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+dsa4,"detector4, dsa4",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+dsa4,"detector4, dsa4",cell delays,syndromes of one error at no place,24,0,0,24,0,2,2,2
+dsa4,"detector4, dsa4",cell delays,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+dsa4,"trial3, dsa4",rtl,no error,16,16,0,0,0,3,3,0
+dsa4,"trial3, dsa4",rtl,"one wrong coefficient, every coordinate and value of A",360,0,360,0,0,14,27,0
+dsa4,"trial3, dsa4",rtl,a pair that cancels in s0,512,0,0,512,0,3,14,14
+dsa4,"trial3, dsa4",rtl,"two wrong coefficients, values in A",512,0,0,512,0,6,12,12
+dsa4,"trial3, dsa4",rtl,"three wrong coefficients, values in A",512,0,0,512,0,6,12,12
+dsa4,"trial3, dsa4",rtl,two wrong coefficients of any value,512,0,0,512,0,12,12,12
+dsa4,"trial3, dsa4",rtl,"wrong in every coefficient, any value",512,0,0,512,0,12,12,12
+dsa4,"trial3, dsa4",rtl,syndromes of one error at no place,512,0,0,512,0,20,28,28
+dsa4,"trial3, dsa4",rtl,wrong outputs of the devices of E29,338,0,238,100,0,12,28,20
+dsa4,"trial3, dsa4","rtl, alone",no error,16,16,0,0,0,3,3,0
+dsa4,"trial3, dsa4","rtl, alone","one wrong coefficient, every coordinate and value of A",360,0,360,0,0,14,17,0
+dsa4,"trial3, dsa4","rtl, alone",a pair that cancels in s0,512,0,0,512,0,3,3,3
+dsa4,"trial3, dsa4","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+dsa4,"trial3, dsa4","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,3,9,9
+dsa4,"trial3, dsa4","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,9,9,9
+dsa4,"trial3, dsa4","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,9,9,9
+dsa4,"trial3, dsa4","rtl, alone",syndromes of one error at no place,512,0,0,512,0,17,17,17
+dsa4,"trial3, dsa4","rtl, alone",wrong outputs of the devices of E29,338,0,238,100,0,9,17,9
+dsa4,"trial3, dsa4",zero delay,no error,16,16,0,0,0,3,3,0
+dsa4,"trial3, dsa4",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,14,28,0
+dsa4,"trial3, dsa4",zero delay,a pair that cancels in s0,24,0,0,24,0,3,14,14
+dsa4,"trial3, dsa4",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,9,12,12
+dsa4,"trial3, dsa4",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,12,12,12
+dsa4,"trial3, dsa4",zero delay,two wrong coefficients of any value,24,0,0,24,0,12,12,12
+dsa4,"trial3, dsa4",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,12,12,12
+dsa4,"trial3, dsa4",zero delay,syndromes of one error at no place,24,0,0,24,0,20,28,28
+dsa4,"trial3, dsa4",zero delay,wrong outputs of the devices of E29,24,0,13,11,0,12,26,20
+dsa4,"trial3, dsa4",cell delays,no error,16,16,0,0,0,3,3,0
+dsa4,"trial3, dsa4",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,14,28,0
+dsa4,"trial3, dsa4",cell delays,a pair that cancels in s0,24,0,0,24,0,3,14,14
+dsa4,"trial3, dsa4",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,9,12,12
+dsa4,"trial3, dsa4",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,12,12,12
+dsa4,"trial3, dsa4",cell delays,two wrong coefficients of any value,24,0,0,24,0,12,12,12
+dsa4,"trial3, dsa4",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,12,12,12
+dsa4,"trial3, dsa4",cell delays,syndromes of one error at no place,24,0,0,24,0,20,28,28
+dsa4,"trial3, dsa4",cell delays,wrong outputs of the devices of E29,24,0,13,11,0,12,26,20
+dsa4,"trial4, dsa4",rtl,no error,16,16,0,0,0,3,3,0
+dsa4,"trial4, dsa4",rtl,"one wrong coefficient, every coordinate and value of A",360,0,360,0,0,16,31,0
+dsa4,"trial4, dsa4",rtl,a pair that cancels in s0,512,0,0,512,0,3,16,16
+dsa4,"trial4, dsa4",rtl,"two wrong coefficients, values in A",512,0,0,512,0,6,12,12
+dsa4,"trial4, dsa4",rtl,"three wrong coefficients, values in A",512,0,0,512,0,6,12,12
+dsa4,"trial4, dsa4",rtl,two wrong coefficients of any value,512,0,0,512,0,12,12,12
+dsa4,"trial4, dsa4",rtl,"wrong in every coefficient, any value",512,0,0,512,0,12,12,12
+dsa4,"trial4, dsa4",rtl,syndromes of one error at no place,512,0,0,512,0,22,32,32
+dsa4,"trial4, dsa4",rtl,wrong outputs of the devices of E29,338,0,238,100,0,12,32,22
+dsa4,"trial4, dsa4","rtl, alone",no error,16,16,0,0,0,3,3,0
+dsa4,"trial4, dsa4","rtl, alone","one wrong coefficient, every coordinate and value of A",360,0,360,0,0,16,19,0
+dsa4,"trial4, dsa4","rtl, alone",a pair that cancels in s0,512,0,0,512,0,3,3,3
+dsa4,"trial4, dsa4","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+dsa4,"trial4, dsa4","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,3,9,9
+dsa4,"trial4, dsa4","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,9,9,9
+dsa4,"trial4, dsa4","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,9,9,9
+dsa4,"trial4, dsa4","rtl, alone",syndromes of one error at no place,512,0,0,512,0,19,19,19
+dsa4,"trial4, dsa4","rtl, alone",wrong outputs of the devices of E29,338,0,238,100,0,9,19,9
+dsa4,"trial4, dsa4",zero delay,no error,16,16,0,0,0,3,3,0
+dsa4,"trial4, dsa4",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,16,32,0
+dsa4,"trial4, dsa4",zero delay,a pair that cancels in s0,24,0,0,24,0,3,16,16
+dsa4,"trial4, dsa4",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,9,12,12
+dsa4,"trial4, dsa4",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,12,12,12
+dsa4,"trial4, dsa4",zero delay,two wrong coefficients of any value,24,0,0,24,0,12,12,12
+dsa4,"trial4, dsa4",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,12,12,12
+dsa4,"trial4, dsa4",zero delay,syndromes of one error at no place,24,0,0,24,0,22,32,32
+dsa4,"trial4, dsa4",zero delay,wrong outputs of the devices of E29,24,0,13,11,0,12,30,22
+dsa4,"trial4, dsa4",cell delays,no error,16,16,0,0,0,3,3,0
+dsa4,"trial4, dsa4",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,16,32,0
+dsa4,"trial4, dsa4",cell delays,a pair that cancels in s0,24,0,0,24,0,3,16,16
+dsa4,"trial4, dsa4",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,9,12,12
+dsa4,"trial4, dsa4",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,12,12,12
+dsa4,"trial4, dsa4",cell delays,two wrong coefficients of any value,24,0,0,24,0,12,12,12
+dsa4,"trial4, dsa4",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,12,12,12
+dsa4,"trial4, dsa4",cell delays,syndromes of one error at no place,24,0,0,24,0,22,32,32
+dsa4,"trial4, dsa4",cell delays,wrong outputs of the devices of E29,24,0,13,11,0,12,30,22
+dsa4c,"detector3, dsa4c",rtl,no error,16,16,0,0,0,2,2,0
+dsa4c,"detector3, dsa4c",rtl,"one wrong coefficient, every coordinate and value of A",360,0,0,360,0,2,2,2
+dsa4c,"detector3, dsa4c",rtl,a pair that cancels in s0,512,0,0,512,0,2,2,2
+dsa4c,"detector3, dsa4c",rtl,"two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa4c,"detector3, dsa4c",rtl,"three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa4c,"detector3, dsa4c",rtl,two wrong coefficients of any value,512,0,0,512,0,2,2,2
+dsa4c,"detector3, dsa4c",rtl,"wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+dsa4c,"detector3, dsa4c",rtl,syndromes of one error at no place,512,0,0,512,0,2,2,2
+dsa4c,"detector3, dsa4c",rtl,wrong outputs of the devices of E29,104,0,0,104,0,2,2,2
+dsa4c,"detector3, dsa4c","rtl, alone",no error,16,16,0,0,0,2,2,0
+dsa4c,"detector3, dsa4c","rtl, alone","one wrong coefficient, every coordinate and value of A",360,0,0,360,0,2,2,2
+dsa4c,"detector3, dsa4c","rtl, alone",a pair that cancels in s0,512,0,0,512,0,2,2,2
+dsa4c,"detector3, dsa4c","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa4c,"detector3, dsa4c","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa4c,"detector3, dsa4c","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,2,2,2
+dsa4c,"detector3, dsa4c","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+dsa4c,"detector3, dsa4c","rtl, alone",syndromes of one error at no place,512,0,0,512,0,2,2,2
+dsa4c,"detector3, dsa4c","rtl, alone",wrong outputs of the devices of E29,104,0,0,104,0,2,2,2
+dsa4c,"detector3, dsa4c",zero delay,no error,16,16,0,0,0,2,2,0
+dsa4c,"detector3, dsa4c",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+dsa4c,"detector3, dsa4c",zero delay,a pair that cancels in s0,24,0,0,24,0,2,2,2
+dsa4c,"detector3, dsa4c",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa4c,"detector3, dsa4c",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa4c,"detector3, dsa4c",zero delay,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+dsa4c,"detector3, dsa4c",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+dsa4c,"detector3, dsa4c",zero delay,syndromes of one error at no place,24,0,0,24,0,2,2,2
+dsa4c,"detector3, dsa4c",zero delay,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+dsa4c,"detector3, dsa4c",cell delays,no error,16,16,0,0,0,2,2,0
+dsa4c,"detector3, dsa4c",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+dsa4c,"detector3, dsa4c",cell delays,a pair that cancels in s0,24,0,0,24,0,2,2,2
+dsa4c,"detector3, dsa4c",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa4c,"detector3, dsa4c",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa4c,"detector3, dsa4c",cell delays,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+dsa4c,"detector3, dsa4c",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+dsa4c,"detector3, dsa4c",cell delays,syndromes of one error at no place,24,0,0,24,0,2,2,2
+dsa4c,"detector3, dsa4c",cell delays,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+dsa4c,"detector4, dsa4c",rtl,no error,16,16,0,0,0,2,2,0
+dsa4c,"detector4, dsa4c",rtl,"one wrong coefficient, every coordinate and value of A",360,0,0,360,0,2,2,2
+dsa4c,"detector4, dsa4c",rtl,a pair that cancels in s0,512,0,0,512,0,2,2,2
+dsa4c,"detector4, dsa4c",rtl,"two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa4c,"detector4, dsa4c",rtl,"three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa4c,"detector4, dsa4c",rtl,two wrong coefficients of any value,512,0,0,512,0,2,2,2
+dsa4c,"detector4, dsa4c",rtl,"wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+dsa4c,"detector4, dsa4c",rtl,syndromes of one error at no place,512,0,0,512,0,2,2,2
+dsa4c,"detector4, dsa4c",rtl,wrong outputs of the devices of E29,104,0,0,104,0,2,2,2
+dsa4c,"detector4, dsa4c","rtl, alone",no error,16,16,0,0,0,2,2,0
+dsa4c,"detector4, dsa4c","rtl, alone","one wrong coefficient, every coordinate and value of A",360,0,0,360,0,2,2,2
+dsa4c,"detector4, dsa4c","rtl, alone",a pair that cancels in s0,512,0,0,512,0,2,2,2
+dsa4c,"detector4, dsa4c","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa4c,"detector4, dsa4c","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,2,2,2
+dsa4c,"detector4, dsa4c","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,2,2,2
+dsa4c,"detector4, dsa4c","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,2,2,2
+dsa4c,"detector4, dsa4c","rtl, alone",syndromes of one error at no place,512,0,0,512,0,2,2,2
+dsa4c,"detector4, dsa4c","rtl, alone",wrong outputs of the devices of E29,104,0,0,104,0,2,2,2
+dsa4c,"detector4, dsa4c",zero delay,no error,16,16,0,0,0,2,2,0
+dsa4c,"detector4, dsa4c",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+dsa4c,"detector4, dsa4c",zero delay,a pair that cancels in s0,24,0,0,24,0,2,2,2
+dsa4c,"detector4, dsa4c",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa4c,"detector4, dsa4c",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa4c,"detector4, dsa4c",zero delay,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+dsa4c,"detector4, dsa4c",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+dsa4c,"detector4, dsa4c",zero delay,syndromes of one error at no place,24,0,0,24,0,2,2,2
+dsa4c,"detector4, dsa4c",zero delay,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+dsa4c,"detector4, dsa4c",cell delays,no error,16,16,0,0,0,2,2,0
+dsa4c,"detector4, dsa4c",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,0,24,0,2,2,2
+dsa4c,"detector4, dsa4c",cell delays,a pair that cancels in s0,24,0,0,24,0,2,2,2
+dsa4c,"detector4, dsa4c",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa4c,"detector4, dsa4c",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,2,2,2
+dsa4c,"detector4, dsa4c",cell delays,two wrong coefficients of any value,24,0,0,24,0,2,2,2
+dsa4c,"detector4, dsa4c",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,2,2,2
+dsa4c,"detector4, dsa4c",cell delays,syndromes of one error at no place,24,0,0,24,0,2,2,2
+dsa4c,"detector4, dsa4c",cell delays,wrong outputs of the devices of E29,24,0,0,24,0,2,2,2
+dsa4c,"trial3, dsa4c",rtl,no error,16,16,0,0,0,3,3,0
+dsa4c,"trial3, dsa4c",rtl,"one wrong coefficient, every coordinate and value of A",360,0,360,0,0,14,27,0
+dsa4c,"trial3, dsa4c",rtl,a pair that cancels in s0,512,0,0,512,0,3,14,14
+dsa4c,"trial3, dsa4c",rtl,"two wrong coefficients, values in A",512,0,0,512,0,6,12,12
+dsa4c,"trial3, dsa4c",rtl,"three wrong coefficients, values in A",512,0,0,512,0,6,12,12
+dsa4c,"trial3, dsa4c",rtl,two wrong coefficients of any value,512,0,0,512,0,12,12,12
+dsa4c,"trial3, dsa4c",rtl,"wrong in every coefficient, any value",512,0,0,512,0,12,12,12
+dsa4c,"trial3, dsa4c",rtl,syndromes of one error at no place,512,0,0,512,0,20,28,28
+dsa4c,"trial3, dsa4c",rtl,wrong outputs of the devices of E29,104,0,83,21,0,12,28,20
+dsa4c,"trial3, dsa4c","rtl, alone",no error,16,16,0,0,0,3,3,0
+dsa4c,"trial3, dsa4c","rtl, alone","one wrong coefficient, every coordinate and value of A",360,0,360,0,0,14,17,0
+dsa4c,"trial3, dsa4c","rtl, alone",a pair that cancels in s0,512,0,0,512,0,3,3,3
+dsa4c,"trial3, dsa4c","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+dsa4c,"trial3, dsa4c","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,3,9,9
+dsa4c,"trial3, dsa4c","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,9,9,9
+dsa4c,"trial3, dsa4c","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,9,9,9
+dsa4c,"trial3, dsa4c","rtl, alone",syndromes of one error at no place,512,0,0,512,0,17,17,17
+dsa4c,"trial3, dsa4c","rtl, alone",wrong outputs of the devices of E29,104,0,83,21,0,9,17,9
+dsa4c,"trial3, dsa4c",zero delay,no error,16,16,0,0,0,3,3,0
+dsa4c,"trial3, dsa4c",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,14,28,0
+dsa4c,"trial3, dsa4c",zero delay,a pair that cancels in s0,24,0,0,24,0,3,14,14
+dsa4c,"trial3, dsa4c",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,9,12,12
+dsa4c,"trial3, dsa4c",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,12,12,12
+dsa4c,"trial3, dsa4c",zero delay,two wrong coefficients of any value,24,0,0,24,0,12,12,12
+dsa4c,"trial3, dsa4c",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,12,12,12
+dsa4c,"trial3, dsa4c",zero delay,syndromes of one error at no place,24,0,0,24,0,20,28,28
+dsa4c,"trial3, dsa4c",zero delay,wrong outputs of the devices of E29,24,0,19,5,0,17,28,20
+dsa4c,"trial3, dsa4c",cell delays,no error,16,16,0,0,0,3,3,0
+dsa4c,"trial3, dsa4c",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,14,28,0
+dsa4c,"trial3, dsa4c",cell delays,a pair that cancels in s0,24,0,0,24,0,3,14,14
+dsa4c,"trial3, dsa4c",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,9,12,12
+dsa4c,"trial3, dsa4c",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,12,12,12
+dsa4c,"trial3, dsa4c",cell delays,two wrong coefficients of any value,24,0,0,24,0,12,12,12
+dsa4c,"trial3, dsa4c",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,12,12,12
+dsa4c,"trial3, dsa4c",cell delays,syndromes of one error at no place,24,0,0,24,0,20,28,28
+dsa4c,"trial3, dsa4c",cell delays,wrong outputs of the devices of E29,24,0,19,5,0,17,28,20
+dsa4c,"trial4, dsa4c",rtl,no error,16,16,0,0,0,3,3,0
+dsa4c,"trial4, dsa4c",rtl,"one wrong coefficient, every coordinate and value of A",360,0,360,0,0,16,31,0
+dsa4c,"trial4, dsa4c",rtl,a pair that cancels in s0,512,0,0,512,0,3,16,16
+dsa4c,"trial4, dsa4c",rtl,"two wrong coefficients, values in A",512,0,0,512,0,6,12,12
+dsa4c,"trial4, dsa4c",rtl,"three wrong coefficients, values in A",512,0,0,512,0,6,12,12
+dsa4c,"trial4, dsa4c",rtl,two wrong coefficients of any value,512,0,0,512,0,12,12,12
+dsa4c,"trial4, dsa4c",rtl,"wrong in every coefficient, any value",512,0,0,512,0,12,12,12
+dsa4c,"trial4, dsa4c",rtl,syndromes of one error at no place,512,0,0,512,0,22,32,32
+dsa4c,"trial4, dsa4c",rtl,wrong outputs of the devices of E29,104,0,83,21,0,12,32,22
+dsa4c,"trial4, dsa4c","rtl, alone",no error,16,16,0,0,0,3,3,0
+dsa4c,"trial4, dsa4c","rtl, alone","one wrong coefficient, every coordinate and value of A",360,0,360,0,0,16,19,0
+dsa4c,"trial4, dsa4c","rtl, alone",a pair that cancels in s0,512,0,0,512,0,3,3,3
+dsa4c,"trial4, dsa4c","rtl, alone","two wrong coefficients, values in A",512,0,0,512,0,3,9,9
+dsa4c,"trial4, dsa4c","rtl, alone","three wrong coefficients, values in A",512,0,0,512,0,3,9,9
+dsa4c,"trial4, dsa4c","rtl, alone",two wrong coefficients of any value,512,0,0,512,0,9,9,9
+dsa4c,"trial4, dsa4c","rtl, alone","wrong in every coefficient, any value",512,0,0,512,0,9,9,9
+dsa4c,"trial4, dsa4c","rtl, alone",syndromes of one error at no place,512,0,0,512,0,19,19,19
+dsa4c,"trial4, dsa4c","rtl, alone",wrong outputs of the devices of E29,104,0,83,21,0,9,19,9
+dsa4c,"trial4, dsa4c",zero delay,no error,16,16,0,0,0,3,3,0
+dsa4c,"trial4, dsa4c",zero delay,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,16,32,0
+dsa4c,"trial4, dsa4c",zero delay,a pair that cancels in s0,24,0,0,24,0,3,16,16
+dsa4c,"trial4, dsa4c",zero delay,"two wrong coefficients, values in A",24,0,0,24,0,9,12,12
+dsa4c,"trial4, dsa4c",zero delay,"three wrong coefficients, values in A",24,0,0,24,0,12,12,12
+dsa4c,"trial4, dsa4c",zero delay,two wrong coefficients of any value,24,0,0,24,0,12,12,12
+dsa4c,"trial4, dsa4c",zero delay,"wrong in every coefficient, any value",24,0,0,24,0,12,12,12
+dsa4c,"trial4, dsa4c",zero delay,syndromes of one error at no place,24,0,0,24,0,22,32,32
+dsa4c,"trial4, dsa4c",zero delay,wrong outputs of the devices of E29,24,0,19,5,0,19,32,22
+dsa4c,"trial4, dsa4c",cell delays,no error,16,16,0,0,0,3,3,0
+dsa4c,"trial4, dsa4c",cell delays,"one wrong coefficient, every coordinate and value of A",24,0,24,0,0,16,32,0
+dsa4c,"trial4, dsa4c",cell delays,a pair that cancels in s0,24,0,0,24,0,3,16,16
+dsa4c,"trial4, dsa4c",cell delays,"two wrong coefficients, values in A",24,0,0,24,0,9,12,12
+dsa4c,"trial4, dsa4c",cell delays,"three wrong coefficients, values in A",24,0,0,24,0,12,12,12
+dsa4c,"trial4, dsa4c",cell delays,two wrong coefficients of any value,24,0,0,24,0,12,12,12
+dsa4c,"trial4, dsa4c",cell delays,"wrong in every coefficient, any value",24,0,0,24,0,12,12,12
+dsa4c,"trial4, dsa4c",cell delays,syndromes of one error at no place,24,0,0,24,0,22,32,32
+dsa4c,"trial4, dsa4c",cell delays,wrong outputs of the devices of E29,24,0,19,5,0,19,32,22

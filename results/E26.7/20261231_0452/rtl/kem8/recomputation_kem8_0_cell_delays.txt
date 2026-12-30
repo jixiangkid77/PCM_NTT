@@ -1,0 +1,44 @@
+WARNING: build/E26.7/tb_small_10ns.v:31: Excess hex digits (1 of '0081') while reading 12-bit words.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[0] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[1] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[2] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[3] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[4] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[5] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[6] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[7] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find u_cg_ctl in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find u_cg_dp in scope tb_small.DUT.
+Y 0 1156 763 1417 529 715 3086 2923 430
+T 0 35
+Y 1 1917 2552 635 1273 2787 2833 1333 2239
+T 1 35
+Y 2 774 1498 903 1135 329 2778 1459 2279
+T 2 35
+Y 3 866 1588 2720 2518 3137 845 2891 429
+T 3 35
+Y 4 2998 111 1332 3202 957 2054 86 2863
+T 4 35
+Y 5 2246 2683 532 1435 3017 1054 1337 1612
+T 5 35
+Y 6 383 124 1638 1510 258 124 2720 2469
+T 6 35
+Y 7 332 504 1156 1911 2807 160 998 388
+T 7 35
+Y 8 248 1011 984 2443 3166 181 2515 1947
+T 8 35
+Y 9 57 2896 1451 1257 382 2543 2460 2354
+T 9 35
+Y 10 3052 85 1796 814 749 301 1957 1752
+T 10 35
+Y 11 2340 1463 3121 108 832 3293 711 2604
+T 11 35
+Y 12 1080 1956 1698 1805 1768 1409 2424 825
+T 12 35
+Y 13 717 2274 1533 1664 3170 339 1827 2720
+T 13 35
+Y 14 72 2082 1770 9 199 2316 3219 2518
+T 14 35
+Y 15 981 259 90 1493 963 1771 3202 3309
+T 15 35
+W 576

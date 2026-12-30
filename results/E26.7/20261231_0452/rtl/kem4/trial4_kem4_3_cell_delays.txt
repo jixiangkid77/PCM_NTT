@@ -1,0 +1,14 @@
+WARNING: build/E26.7/tb_trial_10ns.v:51: Excess hex digits (1 of '043d') while reading 12-bit words.
+WARNING: build/E26.7/tb_trial_10ns.v:52: Excess hex digits (1 of '0c8f') while reading 12-bit words.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_four in scope tb_trial.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find u_decide in scope tb_trial.DUT.
+C 0 2 0 0 9
+C 1 2 0 0 9
+C 2 2 0 0 9
+C 3 2 0 0 9
+C 4 2 0 0 9
+C 5 2 0 0 9
+C 6 2 0 0 9
+C 7 2 0 0 9
+C 8 2 0 0 9
+W 1296

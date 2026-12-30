@@ -1,0 +1,11 @@
+WARNING: build/E26.7/tb_input_row_10ns.v:32: Excess hex digits (1 of '037b') while reading 12-bit words.
+WARNING: build/E26.7/tb_input_row_10ns.v:33: Excess hex digits (1 of '0735') while reading 12-bit words.
+G 0 1
+G 1 1
+G 2 1
+G 3 1
+G 4 1
+G 5 1
+G 6 1
+G 7 1
+W 1296

@@ -1,0 +1,12 @@
+WARNING: build/E26.7/tb_detect_10ns.v:45: Excess hex digits (1 of '0cac') while reading 12-bit words.
+WARNING: build/E26.7/tb_detect_10ns.v:46: Excess hex digits (1 of '0045') while reading 12-bit words.
+C 0 2 0 0 2
+C 1 2 0 0 2
+C 2 2 0 0 2
+C 3 2 0 0 2
+C 4 2 0 0 2
+C 5 2 0 0 2
+C 6 2 0 0 2
+C 7 2 0 0 2
+C 8 2 0 0 2
+W 1296

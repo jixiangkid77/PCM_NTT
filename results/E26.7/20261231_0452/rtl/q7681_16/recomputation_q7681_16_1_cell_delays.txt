@@ -1,0 +1,51 @@
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[0] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[10] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[11] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[12] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[13] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[14] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[15] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[1] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[2] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[3] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[4] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[5] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[6] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[7] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[8] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[9] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find u_cg_ctl in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find u_cg_dp in scope tb_small.DUT.
+Y 0 3166 7034 2203 5143 6028 2875 6398 3028 2188 2859 4963 5355 1145 6895 577 6658
+T 0 68
+Y 1 3666 6246 2794 2611 6516 6955 2332 1668 755 6849 7179 1933 2116 1786 7129 6925
+T 1 68
+Y 2 6118 1166 5038 4716 1142 411 6489 938 4481 5348 1601 3819 2651 485 6637 4562
+T 2 68
+Y 3 2560 244 2284 6763 1164 3480 1383 2806 887 724 2686 4285 3552 1007 4530 1507
+T 3 68
+Y 4 3382 1589 5183 6121 7653 882 4985 2722 6905 2549 5533 1346 7064 3116 7467 6061
+T 4 68
+Y 5 3792 7283 6820 3843 1553 5656 1096 3562 3214 478 12 5967 3419 3728 6649 6425
+T 5 68
+Y 6 6845 2699 3325 3909 4711 4203 1497 4128 3213 4894 4895 1872 5001 3673 969 5777
+T 6 68
+Y 7 1773 3442 6107 4822 6505 162 1025 1526 512 2957 600 5410 1898 5233 1527 6758
+T 7 68
+Y 8 6917 7366 691 3452 2455 6062 3590 6097 6860 6852 5058 347 3029 98 3748 5455
+T 8 68
+Y 9 5815 5700 1884 5144 6478 7185 3520 301 3150 7438 1262 1911 4922 1111 4886 2293
+T 9 68
+Y 10 6496 415 4215 5787 2838 6277 5286 4078 4699 2453 260 6143 7056 4125 3842 4202
+T 10 68
+Y 11 5836 289 3658 2260 1870 4951 3711 986 1397 5377 1763 6094 2044 5132 5262 7127
+T 11 68
+Y 12 3118 1117 5229 2492 7116 400 5364 1602 4444 4067 2895 2420 2157 6460 7172 5471
+T 12 68
+Y 13 1063 7454 7401 2022 446 483 1602 153 831 3934 3730 5446 2775 7376 4866 3193
+T 13 68
+Y 14 5402 6650 5563 6408 3777 5531 1302 3103 6545 399 7574 4466 7645 7635 2214 6404
+T 14 68
+Y 15 4406 4053 2785 4168 6303 1561 580 5886 6652 6197 2226 6390 6339 6848 6326 1273
+T 15 68
+W 4400

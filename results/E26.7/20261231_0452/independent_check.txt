@@ -1,0 +1,159 @@
+E26.7 independent check of 20261231_0452
+  files of the run, its circuits, scripts, netlists and reports, and the tables it reads            2311 values,       0 differ  PASS
+A. files, scripts, constants
+  programs, circuits, testbenches and earlier tables have the hashes that the run kept                73 values,       0 differ  PASS
+  the mapping of every circuit is that of E26.2 with these sources, aimed at 8 ns, for ML-DSA at 12.5 ns        55 values,       0 differ  PASS
+  the scripts of timing and power: library, netlist, clock of 10 ns or of 15 ns, ports at the clock edge, the activity of their window       566 values,       0 differ  PASS
+  R0: every constant and table of the nine stages from 7681 and 5685, 3329 and 17, 8380417 and 1753: g0, w^(-r), -m g0^r, w^(-i), w^t       240 values,       0 differ  PASS
+  log: modulus, g0, w, period and clock of every stage; the period is the time that the arrays of E10.1 take for a digit, times the digits        63 values,       0 differ  PASS
+B. arithmetic: references, plans, Horner step, reduction, multipliers
+  s_r = sum_i w^(-ri) y_i - m g0^r x_r is 0 for right outputs and e w^(-ri) for an error e at place i; the recurrence of the circuits gives the same     43200 values,       0 differ  PASS
+  the sub-transforms of every plan, with the products between the stages, give the transform of the standard: sum_j x_j zeta^((2k + 1) j)         4 values,       0 differ  PASS  (16 x 8: 16 kem16, 32 kem8; 4 x 4 x 8: 64 kem4, 64 kem4c, 32 kem8; 16 x 16: 16 dsa16, 16 dsa16c; 4 x 4 x 4 x 4: 64 dsa4, 192 dsa4c)
+  Horner step, exact bounds for every constant: the sum fits its W + 4 bits (W + 5 for ML-DSA), the next state is below q + 2^W and so below 2^(W + 1)        61 values,       0 differ  PASS  (largest H: q7681_16 12, kem16 7, kem8 8, kem4 10, kem4c 10, dsa16 23, dsa16c 23, dsa4 23, dsa4c 23)
+  Horner step and reduce_partial in simulation, every constant of every stage: congruent to a C + y, below 2^(W + 1), the state as I form it, reduced to [0, q)    942429 values,       0 differ  PASS  (all pairs of extremes and 4000 random ones for each stage)
+  reduce_partial takes two subtractions where 2^(W + 1) is at most 3 q, as for all three moduli; horner_wide.v holds up to 30 bits (32 terms, constants below 2^31 while they are doubled)         5 values,       0 differ  PASS
+    the fold of E26 in the place of the table: largest next state 7681 15345, below 2^(W + 1) = 16384; ML-KEM 12532, not below 2^(W + 1) = 8192; ML-DSA 8585191, below 2^(W + 1) = 16777216
+  the multipliers in simulation, all pairs of extremes and random ones (120 000 for 8380417): a b mod q; three folds of a product mod 8380417 end below 2 q    167018 values,       0 differ  PASS  (after the folds at most 68585340919, 75358223, 8454135)
+C. the vectors of the windows and of the decisions
+  rtl/: the inputs and the lines of every simulation of the protocol, no other                       960 values,       0 differ  PASS
+  q7681_16: 4912 outputs, every one with the syndromes of its set: one wrong coefficient at each of 16 places with all 50 values of A = +-2^k, k = 0 .. 24; the last 512 with the errors of the devices of E29 that I draw     10288 values,       0 differ  PASS  (up to 16 wrong coefficients)
+  kem16: 4848 outputs, every one with the syndromes of its set: one wrong coefficient at each of 16 places with all 46 values of A = +-2^k, k = 0 .. 22; the last 512 with the errors of the devices of E29 that I draw     10160 values,       0 differ  PASS  (up to 16 wrong coefficients)
+  kem8: 4462 outputs, every one with the syndromes of its set: one wrong coefficient at each of 8 places with all 46 values of A = +-2^k, k = 0 .. 22; the last 494 with the errors of the devices of E29 that I draw      9388 values,       0 differ  PASS  (up to 7 wrong coefficients)
+  kem4: 3350 outputs, every one with the syndromes of its set: one wrong coefficient at each of 4 places with all 46 values of A = +-2^k, k = 0 .. 22; the last 78 with the errors of the devices of E29 that I draw      7116 values,       0 differ  PASS  (up to 1 wrong coefficients)
+  kem4c: 3415 outputs, every one with the syndromes of its set: one wrong coefficient at each of 4 places with all 46 values of A = +-2^k, k = 0 .. 22; the last 143 with the errors of the devices of E29 that I draw      7246 values,       0 differ  PASS  (up to 2 wrong coefficients)
+  dsa16: 5552 outputs, every one with the syndromes of its set: one wrong coefficient at each of 16 places with all 90 values of A = +-2^k, k = 0 .. 44; the last 512 with the errors of the devices of E29 that I draw     11568 values,       0 differ  PASS  (up to 16 wrong coefficients)
+  dsa16c: 5552 outputs, every one with the syndromes of its set: one wrong coefficient at each of 16 places with all 90 values of A = +-2^k, k = 0 .. 44; the last 512 with the errors of the devices of E29 that I draw     11568 values,       0 differ  PASS  (up to 16 wrong coefficients)
+  dsa4: 3786 outputs, every one with the syndromes of its set: one wrong coefficient at each of 4 places with all 90 values of A = +-2^k, k = 0 .. 44; the last 338 with the errors of the devices of E29 that I draw      7988 values,       0 differ  PASS  (up to 3 wrong coefficients)
+  dsa4c: 3552 outputs, every one with the syndromes of its set: one wrong coefficient at each of 4 places with all 90 values of A = +-2^k, k = 0 .. 44; the last 104 with the errors of the devices of E29 that I draw      7520 values,       0 differ  PASS  (up to 2 wrong coefficients)
+  log: how many wrong sub-transforms of the devices every stage has, and their most wrong coefficients        18 values,       0 differ  PASS
+  windows of the checks: ten outputs of their kind, one more before and after the eight             1000 values,       0 differ  PASS
+  computing: the same 16 inputs one after the other and one in every period                         1408 values,       0 differ  PASS
+  first output: 64 transforms whose first output is sum_a x_a g0^a, 64 whose first output lacks the term of one line; 8 right ones in the window     46784 values,       0 differ  PASS
+D. the lines of every simulation of the run against my model; decisions.csv, first_output_cases.csv
+  q7681_16, detector: every line (clean where every syndrome is 0, else rejected)                 103960 values,       0 differ  PASS  (32 simulations)
+  q7681_16, trial: every line (one wrong coefficient repaired, any other error rejected, every one at my cycle)    103960 values,       0 differ  PASS  (32 simulations)
+  q7681_16, recomputation: every line (w^(jk) x mod q)                                              1088 values,       0 differ  PASS  (4 simulations)
+  q7681_16, first output: every line (agrees with sum_a x_a g0^a or not)                             800 values,       0 differ  PASS  (5 simulations)
+  kem16, detector: every line (clean where every syndrome is 0, else rejected)                    102680 values,       0 differ  PASS  (32 simulations)
+  kem16, trial: every line (one wrong coefficient repaired, any other error rejected, every one at my cycle)    102680 values,       0 differ  PASS  (32 simulations)
+  kem16, recomputation: every line (w^(jk) x mod q)                                                 1088 values,       0 differ  PASS  (4 simulations)
+  kem16, first output: every line (agrees with sum_a x_a g0^a or not)                                800 values,       0 differ  PASS  (5 simulations)
+  kem8, detector: every line (clean where every syndrome is 0, else rejected)                      94960 values,       0 differ  PASS  (32 simulations)
+  kem8, trial: every line (one wrong coefficient repaired, any other error rejected, every one at my cycle)     94960 values,       0 differ  PASS  (32 simulations)
+  kem8, recomputation: every line (w^(jk) x mod q)                                                   576 values,       0 differ  PASS  (4 simulations)
+  kem8, first output: every line (agrees with sum_a x_a g0^a or not)                                 800 values,       0 differ  PASS  (5 simulations)
+  kem4, detector: every line (clean where every syndrome is 0, else rejected)                      72060 values,       0 differ  PASS  (28 simulations)
+  kem4, trial: every line (one wrong coefficient repaired, any other error rejected, every one at my cycle)     72060 values,       0 differ  PASS  (28 simulations)
+  kem4, recomputation: every line (w^(jk) x mod q)                                                   320 values,       0 differ  PASS  (4 simulations)
+  kem4, first output: every line (agrees with sum_a x_a g0^a or not)                                 800 values,       0 differ  PASS  (5 simulations)
+  kem4c, detector: every line (clean where every syndrome is 0, else rejected)                     73360 values,       0 differ  PASS  (28 simulations)
+  kem4c, trial: every line (one wrong coefficient repaired, any other error rejected, every one at my cycle)     73360 values,       0 differ  PASS  (28 simulations)
+  kem4c, recomputation: every line (w^(jk) x mod q)                                                  320 values,       0 differ  PASS  (4 simulations)
+  kem4c, first output: every line (agrees with sum_a x_a g0^a or not)                                800 values,       0 differ  PASS  (5 simulations)
+  dsa16, detector: every line (clean where every syndrome is 0, else rejected)                    116760 values,       0 differ  PASS  (32 simulations)
+  dsa16, trial: every line (one wrong coefficient repaired, any other error rejected, every one at my cycle)    116760 values,       0 differ  PASS  (32 simulations)
+  dsa16, recomputation: every line (w^(jk) x mod q)                                                 1088 values,       0 differ  PASS  (4 simulations)
+  dsa16, first output: every line (agrees with sum_a x_a g0^a or not)                                800 values,       0 differ  PASS  (5 simulations)
+  dsa16c, detector: every line (clean where every syndrome is 0, else rejected)                   116760 values,       0 differ  PASS  (32 simulations)
+  dsa16c, trial: every line (one wrong coefficient repaired, any other error rejected, every one at my cycle)    116760 values,       0 differ  PASS  (32 simulations)
+  dsa16c, recomputation: every line (w^(jk) x mod q)                                                1088 values,       0 differ  PASS  (4 simulations)
+  dsa16c, first output: every line (agrees with sum_a x_a g0^a or not)                               800 values,       0 differ  PASS  (5 simulations)
+  dsa4, detector: every line (clean where every syndrome is 0, else rejected)                      80780 values,       0 differ  PASS  (28 simulations)
+  dsa4, trial: every line (one wrong coefficient repaired, any other error rejected, every one at my cycle)     80780 values,       0 differ  PASS  (28 simulations)
+  dsa4, recomputation: every line (w^(jk) x mod q)                                                   320 values,       0 differ  PASS  (4 simulations)
+  dsa4, first output: every line (agrees with sum_a x_a g0^a or not)                                 800 values,       0 differ  PASS  (5 simulations)
+  dsa4c, detector: every line (clean where every syndrome is 0, else rejected)                     76100 values,       0 differ  PASS  (28 simulations)
+  dsa4c, trial: every line (one wrong coefficient repaired, any other error rejected, every one at my cycle)     76100 values,       0 differ  PASS  (28 simulations)
+  dsa4c, recomputation: every line (w^(jk) x mod q)                                                  320 values,       0 differ  PASS  (4 simulations)
+  dsa4c, first output: every line (agrees with sum_a x_a g0^a or not)                                800 values,       0 differ  PASS  (5 simulations)
+  256 points, first output: every line (agrees with sum_a x_a g0^a or not)                           800 values,       0 differ  PASS  (5 simulations)
+  decisions.csv: every set in every simulation: number, verdicts, mismatches, cycles from the last coefficient to the verdict and to the longest rejection, all from my model     16512 values,       0 differ  PASS  (1376 rows)
+  G4: in every check the longest verdict that waits for no other comes before the outputs of the next sub-transform        36 values,       0 differ  PASS  (at most 31 cycles after the last output; the shortest period is 162 cycles)
+  first_output_cases.csv: 64 right transforms and 64 with a line at 0, RTL and both simulations of the netlist       480 values,       0 differ  PASS  (60 rows)
+E. the circuits: netlists, areas, timing
+  implementation.csv: the 55 circuits, their stages, netlists and clocks                             220 values,       0 differ  PASS
+  15 netlists that I map again from the sources, line for line                                        15 values,       0 differ  PASS  (all of kem16 and dsa4c, detector3 of 7681, trial4 of dsa16, the first output of 256 points)
+  implementation.csv from the reports of the run (area, slacks, pins above the limits, clock net, the clock of the slow corner)       385 values,       0 differ  PASS  (largest deviation 4e-07)
+  the same from the cells of the netlists with the areas of the library, and from my timing at both corners       385 values,       0 differ  PASS  (largest deviation 4e-07)
+  G3: setup and hold met at the typical corner, no pin above the limits                               55 values,       0 differ  PASS  (smallest setup slack 1.1280 ns, hold 0.1558 ns)
+F. energy.csv from the reports and the lines; my simulations
+  energy.csv: every window in both simulations, in the order of the circuits                        1824 values,       0 differ  PASS
+  energy.csv: cadence, number of outputs, cycles as printed, mismatches as I count them             1824 values,       0 differ  PASS
+  energy.csv: power of the reports (mW), (power + clock net) x cycles x clock, and for each output (nJ)      1368 values,       0 differ  PASS  (largest deviation 5e-05)
+  the outputs of my simulations are those of my model, those of the checks at my cycle             16864 values,       0 differ  PASS  (two windows of each of the 55 circuits, of a first output its window and its cases, RTL and netlist: 275 simulations)
+  every pin of my power reports has its activity from the simulation, and the simulator takes every delay without an error    976795 values,       0 differ  PASS
+  with the delays of the cells, first window of every circuit: my power (mW) and energy of an output (nJ) against energy.csv, within 1e-4 and the digits of the table       110 values,       0 differ  PASS  (55 windows, largest relative deviation 2.8e-04)
+  the same with every gate at once for the circuits of kem16, kem4, 256 points, within 0.5 %          26 values,       0 differ  PASS  (13 windows, largest relative deviation 2.8e-03)
+  switching power by my count of the changes of every net and the pins behind it, against my power reports (mW)       204 values,       0 differ  PASS  (largest relative deviation 4.8e-06)
+G. each.csv, per_polynomial.csv and first_output.csv
+  each.csv: the check without an error and with one wrong coefficient, computing, the first output, their ratios, and pJ for each output and bit; E26.2 and E26.6 from their runs       672 values,       0 differ  PASS
+  per_polynomial.csv: sub-transforms, all checks, all first outputs, computing all sub-transforms, their ratios       192 values,       0 differ  PASS
+  first_output.csv: 256 points beside the checkers and the digital transform of E26.1                 14 values,       0 differ  PASS
+H. log and gates
+  log: ends with done                                                                                  1 values,       0 differ  PASS
+  implementation.csv equals its lines in the log                                                     605 values,       0 differ  PASS  (55 rows)
+  energy.csv equals its lines in the log                                                            5016 values,       0 differ  PASS  (456 rows)
+  log: the decisions of every check, no mismatch                                                     108 values,       0 differ  PASS
+  R0_constants_and_tables: this check, the log and config.json                                         2 values,       0 differ  PASS
+  G1_verdicts_equal_the_decisions: this check, the log and config.json                                 2 values,       0 differ  PASS
+  G2_outputs_equal_the_model: this check, the log and config.json                                      2 values,       0 differ  PASS
+  G3_timing_met_at_the_typical_corner: this check, the log and config.json                             2 values,       0 differ  PASS
+  G4_every_verdict_before_the_next_outputs: this check, the log and config.json                        2 values,       0 differ  PASS
+  log and config.json: these gates and no other                                                        5 values,       0 differ  PASS
+I. Record (R4)
+  Record: the run, the first and the last line of its log, its files                                   1 values,       0 differ  PASS
+  Record: the gates and the decisions                                                                  3 values,       0 differ  PASS
+  Record: the check works for both moduli, and its share is larger for ML-DSA, with 16 and with 4 points and every kind of check         1 values,       0 differ  PASS  (16 of 16)
+  Record: table, energy of one check and its share                                                    54 values,       0 differ  PASS
+  Record: the shares with 16 points; that for ML-DSA is above that for 7681, against the expectation         7 values,       0 differ  PASS
+  Record: a Horner step is a product with a constant, one term for each bit of the state               1 values,       0 differ  PASS  (14, 15, 25 terms with W = 12, 13, 23: the W + 1 bits of the state and the new coefficient)
+  Record: what grows from 12 to 23 bits: the check less than the square of the bits, computing less than the bits         7 values,       0 differ  PASS  (check: dsa16 over kem16 2.984, dsa16c over kem16 2.926, dsa4 over kem4 2.775, dsa4c over kem4c 2.762; computing 16 points 1.782)
+  Record: the products in the two multipliers                                                          1 values,       0 differ  PASS  (1 and 3 products in the code)
+  Record: what the delays of the cells add, and where                                                  5 values,       0 differ  PASS  (98.3 to 99.2 % of what the checks take more is in the combinational cells)
+  Record: the shares with every gate at once                                                           8 values,       0 differ  PASS
+  Record: the shares with 4 points                                                                     7 values,       0 differ  PASS
+  Record: what the shares of a polynomial are sums of                                                  1 values,       0 differ  PASS
+  Record: table, all checks of a polynomial over computing all its sub-transforms                     24 values,       0 differ  PASS
+  Record: the Horner step with a table against that of E26                                             6 values,       0 differ  PASS  (the four checks take -0.8 to +2.6 %)
+  Record: the fold for the other two moduli                                                            1 values,       0 differ  PASS  (7681: next state up to 15345, limit 16384; ML-KEM: next state up to 12532, limit 8192; ML-DSA: next state up to 8585191, limit 16777216)
+  Record: the first output against the checkers and the digital transform of E26.1                    11 values,       0 differ  PASS
+  Record: the area of the first output of 256 points                                                   2 values,       0 differ  PASS
+  Record: the first output of a stage                                                                  6 values,       0 differ  PASS  (flip-flops: {'q7681_16': 16, 'kem16': 15, 'kem8': 15, 'kem4': 15, 'kem4c': 15, 'dsa16': 26, 'dsa16c': 26, 'dsa4': 26, 'dsa4c': 26, '256 points': 16})
+  Record: the cases of the first output                                                                3 values,       0 differ  PASS  (every first output of the 64 lacks the term of one line)
+  Record: several dead lines whose terms add up to 0                                                   1 values,       0 differ  PASS  (two such lines in 200 transforms of every stage: 9 of 9 stages blind)
+  Record: the reading of the inputs is outside the circuit                                             1 values,       0 differ  PASS  (ports: begin_t, clk, rst_n, x, x_valid, y, y_valid)
+  Record: the clock of the table and the smallest slack                                                4 values,       0 differ  PASS
+  Record: table, areas and the clock of the slow corner                                               54 values,       0 differ  PASS
+  Record: the longest verdict                                                                          3 values,       0 differ  PASS  (the shortest period is 162 cycles)
+  Record: what the ratio compares                                                                      1 values,       0 differ  PASS  (one multiplier in the unit)
+  Record: what is not built                                                                            1 values,       0 differ  PASS
+  Record: what the layout adds (E26.3)                                                                 7 values,       0 differ  PASS  (16 points: checks without an error 2.00 to 2.14, computing 1.72 times: the shares would rise by 16 to 24 %)
+  Record: the periods of the stages                                                                    1 values,       0 differ  PASS  (detector3, kem4 with twice the period: 12.94 pJ more for each output, 100.1 % in the clock net and its gates, leakage 0.010 pJ)
+  Record: the buffers                                                                                  1 values,       0 differ  PASS
+  Record: the products that a first stage would need                                                   3 values,       0 differ  PASS
+  Record: every sentence and every number is checked by an item                                     7640 values,       0 differ  PASS
+  Record: the line on R3 and R4 says what this check finds                                             1 values,       0 differ  PASS  (0 items before this one fail)
+    values half-way between two roundings to the digits of the Record: 2: ML-DSA, 16 points, second stage, column 6: 1.6755; the shares with every gate at once: 0.235004
+P. planted errors, one at a time, in copies in the work folder
+  planted a starting value of a first stage (I2_CONST  1005 made I2_CONST  1006): caught               1 values,       0 differ  PASS  (by 4 items: R0: every constant and table of the nine stages from 7681 an; R0_constants_and_tables: this check, the log and config.json; Record: the gates and the decisions)
+  planted a value of a table (line 3: 8380416 made 0): caught                                          1 values,       0 differ  PASS  (by 4 items: R0: every constant and table of the nine stages from 7681 an; R0_constants_and_tables: this check, the log and config.json; Record: the gates and the decisions)
+  planted a state of the Horner step (R 000000 000000 made R 000000 1): caught                         1 values,       0 differ  PASS  (by 2 items: Horner step and reduce_partial in simulation, every constant; Record: the line on R3 and R4 says what this check finds)
+  planted a product mod 8380417 (R 000000 made R 7fdfff): caught                                       1 values,       0 differ  PASS  (by 2 items: the multipliers in simulation, all pairs of extremes and ran; Record: the line on R3 and R4 says what this check finds)
+  planted an energy of energy.csv (row 291, energy_each_nJ: 0.87438 made 0.87448): caught              1 values,       0 differ  PASS  (by 3 items: energy.csv: power of the reports (mW), (power + clock net) x; energy.csv equals its lines in the log; Record: the line on R3 and R4 says what this check finds)
+  planted a slack of implementation.csv (row 17, setup_slack_ns: 3.7132 made 3.7142): caught           1 values,       0 differ  PASS  (by 4 items: implementation.csv from the reports of the run (area, slacks; the same from the cells of the netlists with the areas of th; implementation.csv equals its lines in the log)
+  planted a longest verdict of decisions.csv (row 897, cycles_to_verdict_max: 44 made 45): caught         1 values,       0 differ  PASS  (by 2 items: decisions.csv: every set in every simulation: number, verdic; Record: the line on R3 and R4 says what this check finds)
+  planted a ratio of each.csv (row 66, check_over_computing: 0.7117 made 0.7120): caught               1 values,       0 differ  PASS  (by 2 items: each.csv: the check without an error and with one wrong coef; Record: the line on R3 and R4 says what this check finds)
+  planted a ratio of per_polynomial.csv (row 21, checks_over_computing: 0.3679 made 0.3682): caught         1 values,       0 differ  PASS  (by 2 items: per_polynomial.csv: sub-transforms, all checks, all first ou; Record: the line on R3 and R4 says what this check finds)
+  planted a share of first_output.csv (row 2, over_checker4: 0.0694 made 0.0697): caught               1 values,       0 differ  PASS  (by 2 items: first_output.csv: 256 points beside the checkers and the dig; Record: the line on R3 and R4 says what this check finds)
+  planted a place that a check printed (C 16 1 0 made C 16 1 1): caught                                1 values,       0 differ  PASS  (by 5 items: dsa16, trial: every line (one wrong coefficient repaired, an; G1_verdicts_equal_the_decisions: this check, the log and con; Record: the gates and the decisions)
+  planted a verdict one cycle later (C 384 2 0 0 3 made C 384 2 0 0 4): caught                         1 values,       0 differ  PASS  (by 5 items: kem8, trial: every line (one wrong coefficient repaired, any; G1_verdicts_equal_the_decisions: this check, the log and con; Record: the gates and the decisions)
+  planted a dead line that was accepted (G 70 0 made G 70 1): caught                                   1 values,       0 differ  PASS  (by 4 items: kem16, first output: every line (agrees with sum_a x_a g0^a ; G2_outputs_equal_the_model: this check, the log and config.j; Record: the gates and the decisions)
+  planted a coefficient of the decisions (line 701: 2866999 made 2867000): caught                      1 values,       0 differ  PASS  (by 7 items: dsa4: 3786 outputs, every one with the syndromes of its set:; dsa4, trial: every line (one wrong coefficient repaired, any; decisions.csv: every set in every simulation: number, verdic)
+  planted a gate of a netlist (sky130_fd_sc_hd__xor2_1 made sky130_fd_sc_hd__or2_1): caught            1 values,       0 differ  PASS  (by 4 items: 15 netlists that I map again from the sources, line for line; the same from the cells of the netlists with the areas of th; Record: table, areas and the clock of the slow corner)
+  planted a power report (Total                6.924290e-05 5.816518e-05 1.632363e-08 1.274244e-04 made Total                6.924290e-05 5.816518e-05 1.632363e-08 1.274881e-04): caught         1 values,       0 differ  PASS  (by 4 items: energy.csv: power of the reports (mW), (power + clock net) x; each.csv: the check without an error and with one wrong coef; per_polynomial.csv: sub-transforms, all checks, all first ou)
+  planted an energy of E26.6 (row 2, energy_each_nJ: 0.18546 made 0.18646): caught                     1 values,       0 differ  PASS  (by 2 items: each.csv: the check without an error and with one wrong coef; Record: the line on R3 and R4 says what this check finds)
+  planted a factor of the Record (grows 3.0 times made grows 3.1 times): caught                        1 values,       0 differ  PASS  (by 2 items: Record: what grows from 12 to 23 bits: the check less than t; Record: the line on R3 and R4 says what this check finds)
+  planted a cell of a table of the Record (0.561 nJ, 0.31 made 0.561 nJ, 0.32): caught                 1 values,       0 differ  PASS  (by 2 items: Record: table, energy of one check and its share; Record: the line on R3 and R4 says what this check finds)
+  planted a word of the Record (less than the square of the bits made as the square of the bits): caught         1 values,       0 differ  PASS  (by 3 items: Record: what grows from 12 to 23 bits: the check less than t; Record: every sentence and every number is checked by an ite; Record: the line on R3 and R4 says what this check finds)
+  planted a sentence that nothing supports (Only a line at 0 was tried. made Only a line at 0 was tried. No other kind of line can fail.): caught         1 values,       0 differ  PASS  (by 2 items: Record: every sentence and every number is checked by an ite; Record: the line on R3 and R4 says what this check finds)
+TOTAL  145 PASS, 0 FAIL

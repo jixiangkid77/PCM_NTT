@@ -1,0 +1,101 @@
+E7.2 independent check of 20261231_0144
+A. the run
+PASS  the plan is that of the protocol, and the records that it names: 22 entries, E21.1 20261224_2311, E25.1 20261229_2134, E25.2 20261229_2230
+PASS  the code of the run is the code of the repository: 17 hashes
+PASS  by_mean_events.csv is the last table of that name in the log: 121 rows, 24 columns
+PASS  boundaries.csv is the last table of that name in the log: 16 rows, 25 columns
+PASS  fitted_devices.csv is the last table of that name in the log: 21 rows, 11 columns
+PASS  spread_over_instances.csv is the last table of that name in the log: 6 rows, 13 columns
+PASS  counts_digits_of_8_bits.csv is the last table of that name in the log: 20 rows, 17 columns
+PASS  counts_again.csv is the last table of that name in the log: 2 rows, 17 columns
+PASS  every table but counts_again stands twice in the log, with the same numbers but for boundaries for digits of 8 bits: those of the law of the digits are no longer given, that of the counts is now taken only above 1/q: 24 cells and 109 now 106, >641 now 406
+PASS  log: every start ends with done: 5 starts
+B. the drift scales and the statements of the protocol
+PASS  first part: normal residuals of the lines give the means of the plan at these scales, to three digits: 121 scales of 16 geometries
+PASS  second part: the same: 20 scales, 1 bits: 0.000103, 0.000107, 0.000111, 0.000116, 0.000122, 0.000136; 2 bits: 4.72e-05, 5.29e-05, 6.07e-05, 7.29e-05; 3 bits: 2.57e-05, 3.02e-05, 3.76e-05, 4.36e-05, 5.3e-05; 4 bits: 1.57e-05, 2.04e-05, 3.17e-05, 4.79e-05, 0.000104
+PASS  the repetition of the last count: the same scale, and one for 900 events: 0.000104, 0.000192
+PASS  the scale 0.00663 is 83 t0 at a spread of 0.0015, and cells and digits of 1 bit need more than 10^4 t0 for as many events: 83.1 t0, the first scale of 2-bit cells with 1-bit digits; 0.0164 for 1-bit cells is 56013 t0
+PASS  equal values: the alphabets of 14 and 12 values, 72 events for 4-bit cells with 8-bit digits, more than 20 only for the three geometries with ten scales: values, events for 10 % and 1 %: 1/1: 50, 12, 17; 1/2: 50, 12, 17; 1/4: 50, 12, 17; 1/8: 42, 15, 22; 2/1: 50, 12, 17; 2/2: 26, 13, 17; 2/4: 26, 13, 17; 2/8: 22, 15, 21; 3/1: 50, 12, 17; 3/2: 46, 13, 19; 3/4: 38, 16, 23; 3/8: 20, 21, 32; 4/1: 50, 12, 17; 4/2: 26, 13, 17; 4/4: 14, 49, 75; 4/8: 12, 72, 117
+PASS  E19.2 and E19.3 count 2.6/q to 3.0/q at 100 to 149 events: s_0: 3.04 in E19.2, 2.57 in E19.3
+C. the first part from the seeds
+PASS  1-bit cells, 1-bit digits: every count, the four laws and P(K = 0): instance 7 at 7 scales, 84 counts, 0 differ, the laws by at most 2e-14 of their value
+PASS  1-bit cells, 2-bit digits: every count, the four laws and P(K = 0): instance 10 at 7 scales, 84 counts, 0 differ, the laws by at most 2e-14 of their value
+PASS  1-bit cells, 4-bit digits: every count, the four laws and P(K = 0): instance 13 at 7 scales, 84 counts, 0 differ, the laws by at most 2e-14 of their value
+PASS  1-bit cells, 8-bit digits: every count, the four laws and P(K = 0): instance 0 at 7 scales, 84 counts, 0 differ, the laws by at most 2e-13 of their value
+PASS  2-bit cells, 1-bit digits: every count, the four laws and P(K = 0): instance 12 at 7 scales, 84 counts, 0 differ, the laws by at most 2e-14 of their value
+PASS  2-bit cells, 2-bit digits: every count, the four laws and P(K = 0): instance 15 at 7 scales, 84 counts, 0 differ, the laws by at most 8e-15 of their value
+PASS  2-bit cells, 4-bit digits: every count, the four laws and P(K = 0): instance 2 at 7 scales, 84 counts, 0 differ, the laws by at most 2e-14 of their value
+PASS  2-bit cells, 8-bit digits: every count, the four laws and P(K = 0): instance 5 at 7 scales, 84 counts, 0 differ, the laws by at most 1e-14 of their value
+PASS  3-bit cells, 1-bit digits: every count, the four laws and P(K = 0): instance 1 at 7 scales, 84 counts, 0 differ, the laws by at most 1e-14 of their value
+PASS  3-bit cells, 2-bit digits: every count, the four laws and P(K = 0): instance 4 at 7 scales, 84 counts, 0 differ, the laws by at most 8e-15 of their value
+PASS  3-bit cells, 4-bit digits: every count, the four laws and P(K = 0): instance 7 at 7 scales, 84 counts, 0 differ, the laws by at most 2e-14 of their value
+PASS  3-bit cells, 8-bit digits: every count, the four laws and P(K = 0): instance 10 at 10 scales, 120 counts, 0 differ, the laws by at most 5e-13 of their value
+PASS  4-bit cells, 1-bit digits: every count, the four laws and P(K = 0): instance 6 at 7 scales, 84 counts, 0 differ, the laws by at most 3e-14 of their value
+PASS  4-bit cells, 2-bit digits: every count, the four laws and P(K = 0): instance 9 at 7 scales, 84 counts, 0 differ, the laws by at most 1e-14 of their value
+PASS  4-bit cells, 4-bit digits: every count, the four laws and P(K = 0): instance 12 at 10 scales, 120 counts, 0 differ, the laws by at most 1e-13 of their value
+PASS  4-bit cells, 8-bit digits: every count, the four laws and P(K = 0): instance 15 at 10 scales, 120 counts, 0 differ, the laws by at most 2e-13 of their value
+D. what the law of the digits is worth
+PASS  digits of 1 to 4 bits: from two halves of its inputs its statistical error is small: standard error of one array at one scale, root mean square over the scales, in % of the law: 1/1: 0.3; 1/2: 0.4; 1/4: 0.7; 2/1: 1.1; 2/2: 1.8; 2/4: 1.3; 3/1: 3.3; 3/2: 1.0; 3/4: 1.5; 4/1: 2.9; 4/2: 1.8; 4/4: 1.6
+PASS  digits of 8 bits: it is larger in each geometry than in any with digits of 1 to 4 bits: 1/8: 53.3; 2/8: 48.3; 3/8: 46.6; 4/8: 35.1
+PASS  digits of 8 bits: nearly all events come from the lower digit: share of the upper digit from the first to the last scale, %: 1-bit cells 0, 0, 0, 0, 0, 0, 0; 2-bit cells 0, 0, 0, 0, 0, 0, 0; 3-bit cells 0, 0, 0, 0, 0, 0, 0, 0, 0, 0.0076; 4-bit cells 0, 0, 0, 0, 0, 0, 0, 0, 0.00087, 4
+E. arrays with seeds of my own
+PASS  1-bit cells, 1-bit digits: the misses agree with the law of the digits within the error: 6 arrays with 4096 inputs at 2 scales, 5.8, 12.2 events (run: 5.7, 11.9); 166 misses, 154.1 expected, +1.0 standard errors
+PASS  1-bit cells, 4-bit digits: the misses agree with the law of the digits within the error: 6 arrays with 8192 inputs at 2 scales, 5.7, 11.1 events (run: 5.2, 10.3); 420 misses, 409.0 expected, +0.5 standard errors
+PASS  2-bit cells, 2-bit digits: the misses agree with the law of the digits within the error: 6 arrays with 8192 inputs at 2 scales, 6.2, 11.5 events (run: 4.5, 8.9); 661 misses, 716.9 expected, -2.1 standard errors
+PASS  3-bit cells, 1-bit digits: the misses agree with the law of the digits within the error: 6 arrays with 8192 inputs at 2 scales, 6.5, 12.5 events (run: 4.6, 9.4); 279 misses, 300.9 expected, -1.2 standard errors
+PASS  3-bit cells, 4-bit digits: the misses agree with the law of the digits within the error: 6 arrays with 8192 inputs at 2 scales, 5.0, 10.1 events (run: 5.1, 10.1); 850 misses, 815.5 expected, +1.0 standard errors
+PASS  4-bit cells, 4-bit digits: the misses agree with the law of the digits within the error: 6 arrays with 8192 inputs at 2 scales, 10.5, 21.6 events (run: 9.9, 19.9); 718 misses, 728.2 expected, -0.4 standard errors
+F. the tables from the records
+PASS  records: no transform with more than 1200 events, no more wrong outputs than transforms with events, no more misses than wrong outputs: 16 geometries; 1 transforms with events have every output right
+PASS  by_mean_events: counts, rates and laws: 121 rows, 16 columns (cell_bits, digit_bits, drift_scale, mean_events, with_events, wrong_outputs, levels_above_1, uniform_times_q, values_times_q, lines_times_q, digits_times_q, missed, counted_times_q, predicted_by_digits, counted_over_lines, counted_over_digits), 1936 cells, 0 differ
+PASS  by_mean_events: intervals: 121 rows, 8 columns (lo, hi, exact_lo, exact_hi, counted_over_lines_lo, counted_over_lines_hi, counted_over_digits_lo, counted_over_digits_hi), 968 cells, 0 differ
+PASS  by_mean_events: every column is recounted: 24 columns
+PASS  boundaries: counts, rates and laws: 16 rows, 21 columns (cell_bits, digit_bits, missed, counted_over_lines, counted_over_digits, uniform_10%, values_10%, lines_10%, digits_10%, digits_10%_median_instance, digits_10%_largest_instance, K_own_values_10%_median_instance, K_own_values_10%_largest_instance, uniform_1%, values_1%, lines_1%, digits_1%, digits_1%_median_instance, digits_1%_largest_instance, K_own_values_1%_median_instance, K_own_values_1%_largest_instance), 336 cells, 0 differ
+PASS  boundaries: intervals: 16 rows, 4 columns (counted_over_lines_lo, counted_over_lines_hi, counted_over_digits_lo, counted_over_digits_hi), 64 cells, 0 differ
+PASS  boundaries: every column is recounted: 25 columns
+PASS  fitted_devices: counts, rates and laws: 21 rows, 7 columns (geometries, mean_events, cases, arrays, wrong_outputs, missed_by_s0, times_q), 147 cells, 0 differ
+PASS  fitted_devices: intervals: 21 rows, 4 columns (lo, hi, exact_lo, exact_hi), 84 cells, 0 differ
+PASS  fitted_devices: every column is recounted: 11 columns
+PASS  spread_over_instances: counts, rates and laws: 6 rows, 13 columns (time_t0, instances, wrong_outputs, missed, times_q, instances_5%, median, instances_95%, largest, counting_5%, counting_median, counting_95%, spread_beyond_counting), 78 cells, 0 differ
+PASS  spread_over_instances: every column is recounted: 13 columns
+PASS  spread_over_instances: the percentiles of the counts are drawn in the run, mine are exact; accepted up to 0.15/q: largest difference 0.09/q
+PASS  the 1-bit cells with 1-bit digits of E25.2 are left out of fitted_devices.csv, they are the arrays of E25.1 once more: 12 cases, equal in events, wrong and missed outputs
+G. the second part
+PASS  1-bit cells from the seeds: events, those of the upper digit, transforms with events, wrong ones, misses of both references: instance 13 at scale 1, 262144 inputs: 3309355 events, 190 and 187 misses
+PASS  2-bit cells from the seeds: events, those of the upper digit, transforms with events, wrong ones, misses of both references: instance 6 at scale 2, 262144 inputs: 8845437 events, 35 and 45 misses
+PASS  3-bit cells from the seeds: events, those of the upper digit, transforms with events, wrong ones, misses of both references: instance 11 at scale 3, 262144 inputs: 42773241 events, 35 and 35 misses
+PASS  4-bit cells from the seeds: events, those of the upper digit, transforms with events, wrong ones, misses of both references: instance 3 at scale 1, 262144 inputs: 20899610 events, 255 and 125 misses
+PASS  the repetition from the seeds: the same counts: instance 3 at scale 1, 1048576 inputs: 671692573 events, 111 and 110 misses
+PASS  counts_digits_of_8_bits: counts, rates and laws: 20 rows, 13 columns (cell_bits, digit_bits, drift_scale, mean_events, with_events, events_of_the_upper_digit, missed_by_s0, missed_by_s128, times_q, smallest_instance, largest_instance, counting_error_of_an_instance, boundary_10%), 260 cells, 0 differ
+PASS  counts_digits_of_8_bits: intervals: 20 rows, 4 columns (lo, hi, exact_lo, exact_hi), 80 cells, 0 differ
+PASS  counts_digits_of_8_bits: every column is recounted: 17 columns
+PASS  counts_again: counts, rates and laws: 2 rows, 13 columns (cell_bits, digit_bits, drift_scale, mean_events, with_events, events_of_the_upper_digit, missed_by_s0, missed_by_s128, times_q, smallest_instance, largest_instance, counting_error_of_an_instance, boundary_10%), 26 cells, 0 differ
+PASS  counts_again: intervals: 2 rows, 4 columns (lo, hi, exact_lo, exact_hi), 8 cells, 0 differ
+PASS  counts_again: every column is recounted: 17 columns
+H. the gate
+PASS  log: the misses of all geometries against the law of the lines, at every writing of the tables: all geometries: 10002 misses of both references, 9210.1 from the law of the lines, 1.0860 (1.0595 to 1.1126)
+PASS  log: the misses of all geometries against the law of the digits, at every writing of the tables: all geometries: 10002 misses of both references, 10053.6 from the law of the digits, 0.9949 (0.9721 to 1.0169)
+PASS  G1, the only gate: mine, the log and config.json: 0.9949 times the law of the digits
+I. the Record (R4)
+PASS  the Record has its four tables: 4 found
+PASS  table 'cells, digits (bits) | equal values | values of the instance ...': 16 rows, 148 numbers, 0 cells differ
+PASS  table 'cells (bits) | mean events | misses of s_0 and s_128 ...': 20 rows, 120 numbers, 0 cells differ
+PASS  table 'arrays of fitted devices | mean events | arrays ...': 21 rows, 126 numbers, 0 cells differ
+PASS  table 'time, t0 | instances | misses, 1/q ...': 6 rows, 48 numbers, 0 cells differ
+PASS  Record, the run and its files: 9 numbers
+PASS  Record, more events than for equal values: 15 numbers; times equal values: 1/1 1.1, 1/2 1.2, 1/4 1.1, 1/8 1.3, 2/1 1.1, 2/2 1.3, 2/4 1.4, 2/8 4.3, 3/1 1.2, 3/2 1.2, 3/4 1.4, 3/8 4.2, 4/1 1.2, 4/2 1.3, 4/4 2.9, 4/8 5.5
+PASS  Record, the eleven geometries and the paper's: 11 numbers
+PASS  Record, the number of events of one transform: 8 numbers; values law over digits or counts: 1/1 1.01, 1/2 1.01, 1/4 1.06, 1/8 1.04, 2/1 1.01, 2/2 1.00, 2/4 0.97, 2/8 0.75, 3/1 1.00, 3/2 0.99, 3/4 0.95, 3/8 1.06, 4/1 1.01, 4/2 0.99, 4/4 0.73, 4/8 0.71; at 100 to 149 events the law of the values gives 1.85/q in E19.2
+PASS  Record, 4-bit cells with 4-bit digits and a single instance: 4 numbers; largest instance over all together: 1.68 for 10 % (4/4), 1.82 for 1 % (4/4)
+PASS  Record, what the counts can test: 6 numbers; where the law is above 1.5/q the count is 0.998 times the law; between 1.05/q and 1.5/q digits of 8 bits have 101 misses against 102
+PASS  Record, digits of 8 bits: 17 numbers; resampled over the instances: 1 bits 23 to 40; 2 bits 65 to 107; 3 bits 100 to 159; 4 bits 335 to 476; share of the upper digit at most 0.040, above 0.001 at 1 scale
+PASS  Record, the last count: 10 numbers; 981 against 1092; law of the digits for these arrays 0.997 with a standard error of 0.005; counted again with inputs of my own: 1119 misses, 1.025/q (0.965 to 1.086)
+PASS  Record, the title of the fitted devices: 4 numbers; 2/8, 3/8, 4/4 and 4/8 at 20 to 40 events: 3022 misses of 23470079 wrong outputs, 0.989/q, 78 % of the events over one level; one by one: 1/2 1.10 (0.99 to 1.21), 1/4 0.93 (0.73 to 1.13), 1/8 1.17 (1.07 to 1.28), 2/2 1.14 (1.00 to 1.28), 2/4 1.01 (0.91 to 1.12), 2/8 1.01 (0.92 to 1.10), 3/2 1.04 (0.92 to 1.16), 3/4 1.00 (0.91 to 1.09), 3/8 0.97 (0.91 to 1.03), 4/2 1.09 (0.99 to 1.19), 4/4 0.98 (0.89 to 1.07), 4/8 1.00 (0.94 to 1.06)
+PASS  Record, the fitted devices by the number of events: 35 numbers; 2/8, 3/8, 4/4 and 4/8 at 20 to 40 events: 3022 misses of 23470079 wrong outputs, 0.989/q, 78 % of the events over one level; one by one: 1/2 1.10 (0.99 to 1.21), 1/4 0.93 (0.73 to 1.13), 1/8 1.17 (1.07 to 1.28), 2/2 1.14 (1.00 to 1.28), 2/4 1.01 (0.91 to 1.12), 2/8 1.01 (0.92 to 1.10), 3/2 1.04 (0.92 to 1.16), 3/4 1.00 (0.91 to 1.09), 3/8 0.97 (0.91 to 1.03), 4/2 1.09 (0.99 to 1.19), 4/4 0.98 (0.89 to 1.07), 4/8 1.00 (0.94 to 1.06)
+PASS  Record, the title of the spread over instances: 0 numbers; beyond counting at 40, 63 and 100 t0
+PASS  Record, the spread over instances: 6 numbers; mine for the counts: 50.4 to 91.9
+PASS  Record, what this says: 4 numbers; paper's geometry 19.0 and 26.5
+PASS  Record, the limits: 1 numbers
+PASS  Record: no sentence and no number is left over: 0 left
+PASS  Record: it says that R3 and R4 PASS on every item, which every item above supports: 89 PASS, 0 FAIL before this one
+TOTAL  90 PASS, 0 FAIL

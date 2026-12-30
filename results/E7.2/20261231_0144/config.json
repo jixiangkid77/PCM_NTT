@@ -1,0 +1,216 @@
+{
+  "config": {
+    "BATCH": 2048,
+    "CHUNK": 1024,
+    "CLASSES": [
+      [
+        1,
+        5
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        10,
+        20
+      ],
+      [
+        20,
+        40
+      ],
+      [
+        40,
+        80
+      ],
+      [
+        80,
+        160
+      ],
+      [
+        160,
+        1000000000
+      ]
+    ],
+    "COUNT_INPUTS": 262144,
+    "COUNT_MEANS": {
+      "1": [
+        10,
+        14,
+        20,
+        28,
+        40,
+        80
+      ],
+      "2": [
+        20,
+        40,
+        80,
+        160
+      ],
+      "3": [
+        40,
+        80,
+        160,
+        226,
+        320
+      ],
+      "4": [
+        80,
+        160,
+        320,
+        452,
+        640
+      ]
+    },
+    "COUNT_SEED": 722,
+    "FIRST_INPUTS": {
+      "1": 2048,
+      "2": 4096,
+      "4": 8192,
+      "8": 16384
+    },
+    "FIRST_SEED": 7200,
+    "G1_TOLERANCE": 0.1,
+    "GEOMETRIES": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        8
+      ]
+    ],
+    "INPUT_SEED": 721,
+    "INSTANCES": 16,
+    "K_TOP": 1200,
+    "MEANS": [
+      5,
+      10,
+      14,
+      20,
+      28,
+      40,
+      80
+    ],
+    "MEANS_WIDE": [
+      10,
+      20,
+      40,
+      80,
+      113,
+      160,
+      226,
+      320,
+      452,
+      640
+    ],
+    "N": 256,
+    "Q": 7681,
+    "SCALE_INPUTS": 24,
+    "SCALE_SEED": 720,
+    "SPREAD_WRONG": 200,
+    "TOLERANCES": [
+      0.1,
+      0.01
+    ],
+    "WIDE": [
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        8
+      ]
+    ]
+  },
+  "files": {
+    "experiments/E7.2/E7_2_config.py": "2dac9830796ee40147ed184aad37fc9f5784f393b66cbd4043982df375549948",
+    "experiments/E7.2/E7_2_convergence_on_devices.py": "b945bbb2b624a4d070b181964a7183a2ab239874e6575e4d83291095aab0586f",
+    "src/pcm_ntt/__init__.py": "f1feb4aec5f521835a4885c44179528dc4c7195ad34c5f36967c95ef222551f9",
+    "src/pcm_ntt/alphabet.py": "5a33130e2e9d7e16d2a6c3686ec9c77d8c3c6d9d7507e1f032784acc93416359",
+    "src/pcm_ntt/checker.py": "74b0c17d3d81cc1920cc2dc22fb506abd3ede741c05ea703f9cf4f7d7f368010",
+    "src/pcm_ntt/codewords.py": "46df69e3c4b0689cb4074af0f610dfcf28af3e1b3b3f7d0627b74a867bc09464",
+    "src/pcm_ntt/crossbar.py": "5e49c27bb5f09cbd9280da5eccbee043ec37f60588064f337d785e7f5692b154",
+    "src/pcm_ntt/decoders.py": "ecd7297f33ca4c091e153f716c1254c4849d7ad849780b13da82a1f2e6a11afb",
+    "src/pcm_ntt/devices.py": "a881c3c840664a4dd7401da3af423ff5f2a2f1e8735715c69e07c17347882a43",
+    "src/pcm_ntt/digit_law.py": "439dea948e1fc06ce7301b0db2ce49050ea875c1ff45193b1bca1a34f3b0ea4b",
+    "src/pcm_ntt/events.py": "268eaae394771d8fa5518f4c43dc658fa9bed08295ea03d97a40557b2bcc5227",
+    "src/pcm_ntt/half_turn.py": "51de2b19385ad0df772d7f2bf6de57b9a88648ca1352ba69af4c7b9fdf1a8973",
+    "src/pcm_ntt/report.py": "5f58d3dbee98012d4c17681bf0a295e22ab99a7633568127253f291cc8180d56",
+    "src/pcm_ntt/runs.py": "d4260d7b72a810e4133a1df661067e569ad499be441e2bce326c20e038912462",
+    "src/pcm_ntt/stats.py": "52e4a4f192afd02a6706e9257f60155945da71691e1917469f0331d5ef14dd06",
+    "src/pcm_ntt/traces.py": "00e32b5fe40da51c542658b5a712135e2503fea5e87045e31b8fce1e16d59a0e",
+    "src/pcm_ntt/transform.py": "abd6037de1362183457c0ae8cec2b189bebd1cacc9114786106d2469ea09225c"
+  },
+  "records": {
+    "E21.1": "20261224_2311",
+    "E25.1": "20261229_2134",
+    "E25.2": "20261229_2230"
+  },
+  "gates": {
+    "G1_the_digits_predict_the_misses": true
+  }
+}

@@ -1,0 +1,22 @@
+geometries,mean_events,cases,arrays,wrong_outputs,missed_by_s0,times_q,lo,hi,exact_lo,exact_hi
+"1-bit cells, 1-bit digits",1 to 5,16,971,2525962,10308,31.345,28.770,34.353,30.744,31.955
+"1-bit cells, 1-bit digits",5 to 10,13,756,1986941,1989,7.689,7.053,8.360,7.355,8.034
+"1-bit cells, 1-bit digits",10 to 20,11,761,2080694,432,1.595,1.440,1.765,1.448,1.752
+"1-bit cells, 1-bit digits",20 to 40,7,520,1384448,176,0.976,0.832,1.124,0.838,1.132
+"1-bit cells, 1-bit digits",40 to 80,9,485,1009664,127,0.966,0.799,1.140,0.805,1.150
+"1-bit cells, 1-bit digits",80 to 160,6,622,2134016,253,0.911,0.803,1.022,0.802,1.030
+"1-bit cells, 1-bit digits",160 and more,6,764,4487168,585,1.001,0.921,1.086,0.922,1.086
+"other geometries, digits of 1 bit",1 to 5,13,656,1930360,4659,18.538,7.682,35.302,18.010,19.078
+"other geometries, digits of 1 bit",5 to 10,16,721,2221974,1562,5.400,3.844,7.279,5.135,5.674
+"other geometries, digits of 1 bit",10 to 20,18,1066,3407742,2899,6.534,2.716,11.720,6.299,6.776
+"other geometries, digits of 1 bit",20 to 40,21,1521,5718014,1100,1.478,1.134,1.960,1.392,1.568
+"other geometries, digits of 1 bit",40 to 80,20,1959,8527872,1146,1.032,0.972,1.093,0.973,1.094
+"other geometries, digits of 1 bit",80 to 160,19,2020,8593408,1216,1.087,1.024,1.150,1.027,1.150
+"other geometries, digits of 1 bit",160 and more,14,1607,13033472,1700,1.002,0.953,1.050,0.955,1.051
+digits of 2 bits and more,1 to 5,15,1033,3822151,27633,55.531,45.114,67.678,54.881,56.188
+digits of 2 bits and more,5 to 10,18,1121,4373409,13861,24.344,21.312,27.898,23.941,24.752
+digits of 2 bits and more,10 to 20,28,1848,8650439,4415,3.920,3.486,4.404,3.805,4.038
+digits of 2 bits and more,20 to 40,59,5560,44171229,5907,1.027,1.001,1.054,1.001,1.054
+digits of 2 bits and more,40 to 80,60,6081,52815872,7042,1.024,1.001,1.048,1.000,1.048
+digits of 2 bits and more,80 to 160,57,6468,52824064,6863,0.998,0.974,1.021,0.974,1.022
+digits of 2 bits and more,160 and more,22,2239,17481728,2256,0.991,0.950,1.032,0.951,1.033

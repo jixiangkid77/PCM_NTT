@@ -1,0 +1,3 @@
+cell_bits,digit_bits,drift_scale,mean_events,with_events,events_of_the_upper_digit,missed_by_s0,missed_by_s128,times_q,lo,hi,exact_lo,exact_hi,smallest_instance,largest_instance,counting_error_of_an_instance,boundary_10%
+4,8,0.000104,641.1,16777216,432343472,2167,2143,0.987,0.952,1.015,0.957,1.017,0.81,1.09,0.06,<641
+4,8,0.000192,898.5,16777216,3152495005,2150,2285,1.015,0.987,1.046,0.986,1.046,0.93,1.17,0.06,

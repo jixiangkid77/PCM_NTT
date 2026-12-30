@@ -1,0 +1,44 @@
+E19.3 independent check of 20261230_1221
+A. the run and its files
+PASS  config.json: SHA-256 of the code against the repository: 20 values, 0 differ
+PASS  config.json: the plan of the protocol: 11 values, 0 differ
+PASS  log: names the run and ends with 'done': 'E19.3 run 20261230_1221: the law of the lines with chances from other inputs', 'done'
+PASS  log: its tables equal the csv files: 65 lines, 0 differ
+B. rebuilt devices
+PASS  4-bit cells, 8-bit digits: devices 2, 13, 24, 35, 46, 57 at 6 times, 16384 transforms in each set, equal the records: 21633476 events and 541127 wrong outputs in the second set, 8180 and 8355 misses of s_0 and s_128
+PASS  2-bit cells, 1-bit digits: devices 5, 26, 47 at 3 times, 32768 transforms in each set, equal the records: 877541 events and 187513 wrong outputs in the second set, 1003 and 1042 misses of s_0 and s_128
+C. the law of the lines
+PASS  expected misses with the chances of the first set, s_0 and s_128, every class of K: 45 devices and times, 18704.4 misses, largest relative difference 3e-09
+PASS  expected misses with the chances of the second set, s_0 and s_128, every class of K: 45 devices and times, 18705.6 misses, largest relative difference 3e-09
+D. the records and the tables
+PASS  shapes, misses and expected misses within the wrong outputs, none with one event, no law beyond 149 events: 2 cases
+PASS  by_events: counts, rates and laws: 38 rows, 10 columns (case, reference, K, wrong_outputs, missed, times_q, law_times_q, predicted, count_over_law, count_over_law_of_the_same_inputs), 380 cells, 0 differ
+PASS  by_events: intervals: 38 rows, 4 columns (exact_lo, exact_hi, lo, hi), 152 cells, 0 differ
+PASS  by_events: every column is recounted: 14 columns
+PASS  by_time: counts, rates and laws: 18 rows, 12 columns (case, reference, time_t0, events_per_transform, lines_with_events, wrong_outputs, missed, times_q, law_times_q, predicted, count_over_law, count_over_law_of_the_same_inputs), 216 cells, 0 differ
+PASS  by_time: intervals: 18 rows, 4 columns (exact_lo, exact_hi, lo, hi), 72 cells, 0 differ
+PASS  by_time: every column is recounted: 16 columns
+PASS  total: counts, rates and laws: 6 rows, 9 columns (case, reference, wrong_outputs, missed, times_q, law_times_q, predicted, count_over_law, count_over_law_of_the_same_inputs), 54 cells, 0 differ
+PASS  total: intervals: 6 rows, 4 columns (exact_lo, exact_hi, lo, hi), 24 cells, 0 differ
+PASS  total: every column is recounted: 13 columns
+E. the gate
+PASS  G1: holds for my values, true in config.json and PASS in the log, and there is no other gate: count over prediction, both references, 1.0006 (0.9940 to 1.0072) and 1.0425 (1.0286 to 1.0559)
+F. the text (R4)
+PASS  the Record has its three tables: 3 found
+PASS  table of the Record 'geometry | reference | wrong outputs ...': 6 rows, 30 cells, 0 differ
+PASS  table of the Record 'K | 4-bit, 8-bit, s_0 | 4-bit, 8-bit, s_128 ...': 10 rows, 40 cells, 0 differ
+PASS  table of the Record 'time, t0 | events per transform | s_0: counted over predicted ...': 9 rows, 27 cells, 0 differ
+PASS  plan, what is known of the second case: 3 numbers (0.7, 0.96, 1.040)
+PASS  plan, the short run, as the first block of both sets of four devices: 8 numbers (4096, 1.011, 1.000, 1.023, 1.120, 1.024, 1.197, 338)
+PASS  Record, the run: 4 numbers (1.029, 1.056, 7258, 2)
+PASS  Record, other inputs: 0 numbers
+PASS  Record, the first case: 9 numbers (1.001, 0.994, 1.007, 182671, 0.92, 1.07, 1.5, 1.4, 0.999)
+PASS  Record, the second case: 8 numbers (4, 1.043, 1.029, 1.056, 1.040, 154, 216, 220)
+PASS  Record, the table by the number of events: 0 numbers
+PASS  Record, by the number of events: 2 numbers (1.003, 1.091)
+PASS  Record, by time: 0 numbers
+PASS  Record, what this says: 3 numbers (16384, 32768, 4)
+PASS  plan, the column of the lines: 0 numbers
+PASS  Record: every other number traces to a table, the records or the log: 0 left
+PASS  Record: it says that R3 and R4 PASS on every item, which every item above supports: 35 PASS, 0 FAIL before this one
+TOTAL  36 PASS, 0 FAIL

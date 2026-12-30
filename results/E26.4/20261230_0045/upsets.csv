@@ -1,0 +1,33 @@
+circuit,output,upset,elements,cycles,upsets,same verdict,"same verdict, later or earlier",right output rejected,wrong output rejected instead of repaired,rejected output repaired wrongly,right output changed by a repair,wrong repair,wrong output passed as clean,no verdict,harmful,harmful_share,lo,hi,next_transform_harmful,next_transform_no_verdict,next_transform_rejected,not_two_verdicts
+"checker3, 256 points",no error,stored bits,304,299,90896,76460,260,8637,0,0,0,0,0,5539,0,0.00000,0.00000,0.00003,129,299,3611,2733
+"checker3, 256 points",no error,gate outputs,4845,299,524288,425690,1,80269,0,0,1,0,0,18327,1,0.00000,0.00000,0.00001,109,115,16720,1786
+"checker3, 256 points",one wrong coefficient,stored bits,304,683,207632,174304,2751,0,24126,0,0,3804,259,2388,4063,0.01957,0.01898,0.02017,95,761,3197,3928
+"checker3, 256 points",one wrong coefficient,gate outputs,4845,683,524288,468832,1328,0,51188,0,0,1886,0,1054,1886,0.00360,0.00344,0.00376,19,332,262,1257
+"checker3, 256 points","two wrong coefficients, values in A",stored bits,304,304,92416,87474,2335,0,0,10,0,0,259,2338,269,0.00291,0.00257,0.00328,30,304,0,2459
+"checker3, 256 points","two wrong coefficients, values in A",gate outputs,4845,304,524288,521276,1407,0,0,2,0,0,0,1603,2,0.00000,0.00000,0.00001,2,109,0,1828
+"checker3, 256 points","eight wrong coefficients, values in A",stored bits,304,304,92416,87476,2331,0,0,8,0,0,259,2342,267,0.00289,0.00255,0.00326,26,304,0,2459
+"checker3, 256 points","eight wrong coefficients, values in A",gate outputs,4845,304,524288,521341,1353,0,0,0,0,0,0,1594,0,0.00000,0.00000,0.00001,0,105,0,1868
+"checker4 without half-turn pairs, 256 points",no error,stored bits,617,299,184483,165143,260,12669,0,0,0,0,0,6411,0,0.00000,0.00000,0.00002,129,300,4831,3787
+"checker4 without half-turn pairs, 256 points",no error,gate outputs,9492,299,524288,453089,3,50336,0,0,0,0,0,20860,0,0.00000,0.00000,0.00001,46,71,20031,957
+"checker4 without half-turn pairs, 256 points",one wrong coefficient,stored bits,617,682,420794,378288,3232,0,32526,0,0,3985,259,2504,4244,0.01009,0.00979,0.01039,98,855,5592,4044
+"checker4 without half-turn pairs, 256 points",one wrong coefficient,gate outputs,9492,682,524288,484576,1040,0,36766,0,0,1029,0,877,1029,0.00196,0.00184,0.00209,17,263,810,1060
+"checker4 without half-turn pairs, 256 points","two wrong coefficients, values in A",stored bits,617,829,511493,430983,3209,0,70617,0,0,2295,259,4130,2554,0.00499,0.00480,0.00519,18,2290,6491,5978
+"checker4 without half-turn pairs, 256 points","two wrong coefficients, values in A",gate outputs,9492,829,524288,480524,1203,0,40595,0,0,797,0,1169,797,0.00152,0.00142,0.00163,2,593,1044,1431
+"checker4 without half-turn pairs, 256 points","eight wrong coefficients, values in A",stored bits,617,699,431283,412731,14946,0,0,29,0,0,259,3318,288,0.00067,0.00059,0.00075,0,1696,0,5025
+"checker4 without half-turn pairs, 256 points","eight wrong coefficients, values in A",gate outputs,9492,699,524288,519378,3824,0,0,4,0,0,0,1082,4,0.00001,0.00000,0.00002,1,475,0,1377
+"checker3, 16 points",no error,stored bits,292,59,17228,16296,20,565,0,0,0,0,0,347,0,0.00000,0.00000,0.00017,9,59,251,301
+"checker3, 16 points",no error,gate outputs,4115,59,524288,487829,0,28724,0,0,0,0,0,7735,0,0.00000,0.00000,0.00001,45,138,7163,764
+"checker3, 16 points",one wrong coefficient,stored bits,292,205,59860,47778,757,0,8665,0,0,1891,19,750,1910,0.03191,0.03051,0.03335,32,293,1359,917
+"checker3, 16 points",one wrong coefficient,gate outputs,4115,205,524288,477588,1383,0,40541,0,0,3267,0,1509,3267,0.00623,0.00602,0.00645,46,488,1575,979
+"checker3, 16 points","two wrong coefficients, values in A",stored bits,292,64,18688,18373,143,0,0,0,0,0,19,153,19,0.00102,0.00061,0.00159,0,64,0,287
+"checker3, 16 points","two wrong coefficients, values in A",gate outputs,4115,64,524288,522710,877,0,0,0,0,0,0,701,0,0.00000,0.00000,0.00001,0,138,0,771
+"checker3, 16 points","eight wrong coefficients, values in A",stored bits,292,64,18688,18373,139,0,0,0,0,0,19,157,19,0.00102,0.00061,0.00159,0,64,0,285
+"checker3, 16 points","eight wrong coefficients, values in A",gate outputs,4115,64,524288,523257,390,0,0,0,0,0,0,641,0,0.00000,0.00000,0.00001,2,157,0,697
+"checker4 without half-turn pairs, 16 points",no error,stored bits,572,59,33748,32472,20,869,0,0,0,0,0,387,0,0.00000,0.00000,0.00009,9,59,488,482
+"checker4 without half-turn pairs, 16 points",no error,gate outputs,7396,59,524288,493584,2,21189,0,0,0,0,0,9513,0,0.00000,0.00000,0.00001,24,29,9192,408
+"checker4 without half-turn pairs, 16 points",one wrong coefficient,stored bits,572,212,121264,106540,913,0,11033,0,0,1893,19,866,1912,0.01577,0.01507,0.01648,30,374,2735,1022
+"checker4 without half-turn pairs, 16 points",one wrong coefficient,gate outputs,7396,212,524288,491538,983,0,28563,0,0,1795,0,1409,1795,0.00342,0.00327,0.00359,18,488,2381,1201
+"checker4 without half-turn pairs, 16 points","two wrong coefficients, values in A",stored bits,572,349,199628,162066,1311,0,33307,0,0,1248,19,1677,1267,0.00635,0.00600,0.00670,3,1215,3741,2255
+"checker4 without half-turn pairs, 16 points","two wrong coefficients, values in A",gate outputs,7396,349,524288,482820,936,0,38007,0,0,847,0,1678,847,0.00162,0.00151,0.00173,0,925,2274,1725
+"checker4 without half-turn pairs, 16 points","eight wrong coefficients, values in A",stored bits,572,219,125268,120392,3865,0,0,5,0,0,19,987,24,0.00019,0.00012,0.00029,0,685,0,1340
+"checker4 without half-turn pairs, 16 points","eight wrong coefficients, values in A",gate outputs,7396,219,524288,518501,4366,0,0,10,0,0,0,1411,10,0.00002,0.00001,0.00004,0,731,0,1417

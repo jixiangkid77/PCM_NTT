@@ -1,0 +1,467 @@
+circuit,before,output,register,bits,harmful,next_right_output_changed,no_verdict_any_more
+"checker3, 256 points",right,no error,u_stream.count,9,0,128,0
+"checker3, 256 points",right,no error,u_decide.idle,1,0,0,258
+"checker3, 256 points",right,no error,u_decide.st,11,0,0,1
+"checker3, 256 points",right,no error,u_stream.full,1,0,1,0
+"checker3, 256 points",right,one wrong coefficient,u_stream.s1,14,1,0,0
+"checker3, 256 points",right,one wrong coefficient,u_decide.u_mm.t_s2,14,24,0,0
+"checker3, 256 points",right,one wrong coefficient,u_decide.idle,1,0,3,258
+"checker3, 256 points",right,one wrong coefficient,u_decide.st,11,371,149,355
+"checker3, 256 points",right,one wrong coefficient,u_decide.valid,1,258,0,0
+"checker3, 256 points",right,one wrong coefficient,u_decide.u_mm.r,13,14,0,0
+"checker3, 256 points",right,one wrong coefficient,u_decide.u_mm.p_s1,26,30,0,0
+"checker3, 256 points",right,one wrong coefficient,u_decide.u_mm.p_s2,14,11,0,0
+"checker3, 256 points",right,one wrong coefficient,u_decide.mm_b,13,21,0,0
+"checker3, 256 points",right,one wrong coefficient,u_decide.mm_a,13,17,0,0
+"checker3, 256 points",right,one wrong coefficient,u_decide.wait_c,3,15,0,0
+"checker3, 256 points",right,one wrong coefficient,u_decide.idx,8,8,0,0
+"checker3, 256 points",right,one wrong coefficient,u_decide.bit_i,5,80,0,0
+"checker3, 256 points",right,one wrong coefficient,u_decide.ratio,13,1,0,0
+"checker3, 256 points",right,one wrong coefficient,u_decide.base,13,67,0,0
+"checker3, 256 points",right,one wrong coefficient,u_decide.acc,13,43,0,0
+"checker3, 256 points",right,one wrong coefficient,u_decide.t1,13,58,0,0
+"checker3, 256 points",right,one wrong coefficient,u_decide.t0,13,3336,0,0
+"checker3, 256 points",right,one wrong coefficient,u_decide.repair_value,13,11,0,0
+"checker3, 256 points",right,one wrong coefficient,u_decide.location,8,6,0,0
+"checker3, 256 points",right,one wrong coefficient,u_stream.full,1,1,75,0
+"checker3, 256 points",right,"two wrong coefficients, values in A",u_decide.idle,1,0,0,258
+"checker3, 256 points",right,"two wrong coefficients, values in A",u_decide.st,11,274,8,6
+"checker3, 256 points",right,"two wrong coefficients, values in A",u_decide.valid,1,258,0,0
+"checker3, 256 points",right,"two wrong coefficients, values in A",u_stream.full,1,1,0,0
+"checker3, 256 points",right,"eight wrong coefficients, values in A",u_stream.s2,14,1,0,0
+"checker3, 256 points",right,"eight wrong coefficients, values in A",u_decide.idle,1,0,0,258
+"checker3, 256 points",right,"eight wrong coefficients, values in A",u_decide.st,11,274,0,6
+"checker3, 256 points",right,"eight wrong coefficients, values in A",u_decide.valid,1,258,0,0
+"checker3, 256 points",right,"eight wrong coefficients, values in A",u_stream.full,1,1,0,0
+"checker3, 256 points",repaired,no error,u_stream.count,9,0,128,0
+"checker3, 256 points",repaired,no error,u_decide.idle,1,0,0,258
+"checker3, 256 points",repaired,no error,u_decide.st,11,258,0,1
+"checker3, 256 points",repaired,no error,u_decide.valid,1,258,0,0
+"checker3, 256 points",repaired,no error,u_stream.full,1,1,1,0
+"checker3, 256 points",repaired,one wrong coefficient,_0016_,1,1,0,0
+"checker3, 256 points",repaired,one wrong coefficient,u_stream.count,9,3,0,0
+"checker3, 256 points",repaired,one wrong coefficient,u_decide.u_mm.t_s2,14,12,0,0
+"checker3, 256 points",repaired,one wrong coefficient,u_decide.idle,1,0,1,258
+"checker3, 256 points",repaired,one wrong coefficient,u_decide.st,11,613,185,331
+"checker3, 256 points",repaired,one wrong coefficient,u_decide.valid,1,258,0,0
+"checker3, 256 points",repaired,one wrong coefficient,u_decide.u_mm.r,13,16,0,0
+"checker3, 256 points",repaired,one wrong coefficient,u_decide.u_mm.p_s1,26,20,0,0
+"checker3, 256 points",repaired,one wrong coefficient,u_decide.u_mm.p_s2,14,16,0,0
+"checker3, 256 points",repaired,one wrong coefficient,u_decide.mm_b,13,17,0,0
+"checker3, 256 points",repaired,one wrong coefficient,u_decide.mm_a,13,15,0,0
+"checker3, 256 points",repaired,one wrong coefficient,u_decide.wait_c,3,18,0,0
+"checker3, 256 points",repaired,one wrong coefficient,u_decide.idx,8,9,0,0
+"checker3, 256 points",repaired,one wrong coefficient,u_decide.bit_i,5,94,0,0
+"checker3, 256 points",repaired,one wrong coefficient,u_decide.ratio,13,52,0,0
+"checker3, 256 points",repaired,one wrong coefficient,u_decide.base,13,63,0,0
+"checker3, 256 points",repaired,one wrong coefficient,u_decide.acc,13,32,0,0
+"checker3, 256 points",repaired,one wrong coefficient,u_decide.t1,13,86,0,0
+"checker3, 256 points",repaired,one wrong coefficient,u_decide.t0,13,3217,0,0
+"checker3, 256 points",repaired,one wrong coefficient,u_decide.repair_value,13,17,0,0
+"checker3, 256 points",repaired,one wrong coefficient,u_decide.location,8,9,0,0
+"checker3, 256 points",repaired,one wrong coefficient,u_stream.full,1,1,112,0
+"checker3, 256 points",repaired,"two wrong coefficients, values in A",u_decide.idle,1,0,0,258
+"checker3, 256 points",repaired,"two wrong coefficients, values in A",u_decide.st,11,280,24,6
+"checker3, 256 points",repaired,"two wrong coefficients, values in A",u_decide.valid,1,258,0,0
+"checker3, 256 points",repaired,"two wrong coefficients, values in A",u_decide.wait_c,3,2,0,0
+"checker3, 256 points",repaired,"two wrong coefficients, values in A",u_stream.full,1,1,0,0
+"checker3, 256 points",repaired,"eight wrong coefficients, values in A",u_decide.idle,1,0,0,258
+"checker3, 256 points",repaired,"eight wrong coefficients, values in A",u_decide.st,11,291,0,6
+"checker3, 256 points",repaired,"eight wrong coefficients, values in A",u_decide.valid,1,258,0,0
+"checker3, 256 points",repaired,"eight wrong coefficients, values in A",u_stream.full,1,1,0,0
+"checker3, 256 points",rejected,no error,u_stream.count,9,0,128,0
+"checker3, 256 points",rejected,no error,u_decide.idle,1,0,0,258
+"checker3, 256 points",rejected,no error,u_decide.st,11,0,0,1
+"checker3, 256 points",rejected,no error,u_stream.full,1,0,1,0
+"checker3, 256 points",rejected,one wrong coefficient,u_stream.s1,14,1,0,0
+"checker3, 256 points",rejected,one wrong coefficient,u_decide.u_mm.t_s2,14,19,0,0
+"checker3, 256 points",rejected,one wrong coefficient,u_decide.idle,1,0,1,258
+"checker3, 256 points",rejected,one wrong coefficient,u_decide.st,11,74,167,345
+"checker3, 256 points",rejected,one wrong coefficient,u_decide.u_mm.r,13,11,0,0
+"checker3, 256 points",rejected,one wrong coefficient,u_decide.u_mm.p_s1,26,31,0,0
+"checker3, 256 points",rejected,one wrong coefficient,u_decide.u_mm.p_s2,14,18,0,0
+"checker3, 256 points",rejected,one wrong coefficient,u_decide.mm_b,13,14,0,0
+"checker3, 256 points",rejected,one wrong coefficient,u_decide.mm_a,13,10,0,0
+"checker3, 256 points",rejected,one wrong coefficient,u_decide.wait_c,3,13,0,0
+"checker3, 256 points",rejected,one wrong coefficient,u_decide.idx,8,3,0,0
+"checker3, 256 points",rejected,one wrong coefficient,u_decide.bit_i,5,76,0,0
+"checker3, 256 points",rejected,one wrong coefficient,u_decide.ratio,13,36,0,0
+"checker3, 256 points",rejected,one wrong coefficient,u_decide.base,13,49,0,0
+"checker3, 256 points",rejected,one wrong coefficient,u_decide.acc,13,41,0,0
+"checker3, 256 points",rejected,one wrong coefficient,u_decide.t1,13,54,0,0
+"checker3, 256 points",rejected,one wrong coefficient,u_decide.t0,13,3351,0,0
+"checker3, 256 points",rejected,one wrong coefficient,u_decide.repair_value,13,8,0,0
+"checker3, 256 points",rejected,one wrong coefficient,u_decide.location,8,5,0,0
+"checker3, 256 points",rejected,one wrong coefficient,u_stream.full,1,0,94,0
+"checker3, 256 points",rejected,"two wrong coefficients, values in A",u_decide.idle,1,0,0,258
+"checker3, 256 points",rejected,"two wrong coefficients, values in A",u_decide.st,11,9,0,6
+"checker3, 256 points",rejected,"eight wrong coefficients, values in A",u_decide.idle,1,0,0,258
+"checker3, 256 points",rejected,"eight wrong coefficients, values in A",u_decide.st,11,34,0,6
+"checker3, 256 points",rejected,"eight wrong coefficients, values in A",u_decide.wait_c,3,1,0,0
+"checker4 without half-turn pairs, 256 points",right,no error,u_stream.full,1,0,1,0
+"checker4 without half-turn pairs, 256 points",right,no error,u_decide.idle,1,0,0,258
+"checker4 without half-turn pairs, 256 points",right,no error,u_decide.st,19,0,0,1
+"checker4 without half-turn pairs, 256 points",right,no error,u_stream.count,9,0,128,0
+"checker4 without half-turn pairs, 256 points",right,one wrong coefficient,u_stream.full,1,1,158,0
+"checker4 without half-turn pairs, 256 points",right,one wrong coefficient,_09441_,13,1,0,0
+"checker4 without half-turn pairs, 256 points",right,one wrong coefficient,u_decide.u_mm.r,13,12,0,0
+"checker4 without half-turn pairs, 256 points",right,one wrong coefficient,u_decide.u_mm.p_s1,26,32,0,0
+"checker4 without half-turn pairs, 256 points",right,one wrong coefficient,u_decide.u_mm.p_s2,14,19,0,0
+"checker4 without half-turn pairs, 256 points",right,one wrong coefficient,u_decide.t0,13,3550,0,0
+"checker4 without half-turn pairs, 256 points",right,one wrong coefficient,u_decide.t1,13,64,0,0
+"checker4 without half-turn pairs, 256 points",right,one wrong coefficient,u_decide.acc,13,29,0,0
+"checker4 without half-turn pairs, 256 points",right,one wrong coefficient,u_decide.base,13,55,0,0
+"checker4 without half-turn pairs, 256 points",right,one wrong coefficient,u_decide.ratio,13,22,0,0
+"checker4 without half-turn pairs, 256 points",right,one wrong coefficient,u_decide.bit_i,5,82,0,0
+"checker4 without half-turn pairs, 256 points",right,one wrong coefficient,u_decide.idx,8,8,0,0
+"checker4 without half-turn pairs, 256 points",right,one wrong coefficient,u_decide.valid,1,258,0,0
+"checker4 without half-turn pairs, 256 points",right,one wrong coefficient,u_decide.wait_c,3,11,0,0
+"checker4 without half-turn pairs, 256 points",right,one wrong coefficient,u_decide.mm_a,13,15,0,0
+"checker4 without half-turn pairs, 256 points",right,one wrong coefficient,u_decide.mm_b,13,12,0,0
+"checker4 without half-turn pairs, 256 points",right,one wrong coefficient,u_decide.location,8,6,0,0
+"checker4 without half-turn pairs, 256 points",right,one wrong coefficient,u_decide.repair_value,13,9,0,0
+"checker4 without half-turn pairs, 256 points",right,one wrong coefficient,u_decide.idle,1,0,1,258
+"checker4 without half-turn pairs, 256 points",right,one wrong coefficient,u_decide.st,19,395,156,435
+"checker4 without half-turn pairs, 256 points",right,one wrong coefficient,u_decide.u_mm.t_s2,14,15,0,0
+"checker4 without half-turn pairs, 256 points",right,"two wrong coefficients, values in A",u_decide.ret,2,5,0,0
+"checker4 without half-turn pairs, 256 points",right,"two wrong coefficients, values in A",u_stream.full,1,1,678,0
+"checker4 without half-turn pairs, 256 points",right,"two wrong coefficients, values in A",u_decide.u_mm.p_s1,26,1,0,0
+"checker4 without half-turn pairs, 256 points",right,"two wrong coefficients, values in A",u_decide.u_mm.p_s2,14,1,0,0
+"checker4 without half-turn pairs, 256 points",right,"two wrong coefficients, values in A",u_decide.t0,13,166,0,0
+"checker4 without half-turn pairs, 256 points",right,"two wrong coefficients, values in A",u_decide.base,13,1,0,0
+"checker4 without half-turn pairs, 256 points",right,"two wrong coefficients, values in A",u_decide.va,13,1,0,0
+"checker4 without half-turn pairs, 256 points",right,"two wrong coefficients, values in A",u_decide.vb,13,1,0,0
+"checker4 without half-turn pairs, 256 points",right,"two wrong coefficients, values in A",u_decide.bit_i,5,8,0,0
+"checker4 without half-turn pairs, 256 points",right,"two wrong coefficients, values in A",u_decide.root_i,8,1020,0,0
+"checker4 without half-turn pairs, 256 points",right,"two wrong coefficients, values in A",u_decide.root_j,8,1016,0,0
+"checker4 without half-turn pairs, 256 points",right,"two wrong coefficients, values in A",u_decide.valid,1,258,0,0
+"checker4 without half-turn pairs, 256 points",right,"two wrong coefficients, values in A",u_decide.mm_a,13,1,0,0
+"checker4 without half-turn pairs, 256 points",right,"two wrong coefficients, values in A",u_decide.location,8,8,0,0
+"checker4 without half-turn pairs, 256 points",right,"two wrong coefficients, values in A",u_decide.repair_value,13,13,0,0
+"checker4 without half-turn pairs, 256 points",right,"two wrong coefficients, values in A",u_decide.location2,8,8,0,0
+"checker4 without half-turn pairs, 256 points",right,"two wrong coefficients, values in A",u_decide.repair_value2,13,13,0,0
+"checker4 without half-turn pairs, 256 points",right,"two wrong coefficients, values in A",u_decide.two,1,1,0,0
+"checker4 without half-turn pairs, 256 points",right,"two wrong coefficients, values in A",u_decide.idle,1,0,1,258
+"checker4 without half-turn pairs, 256 points",right,"two wrong coefficients, values in A",u_decide.st,19,346,68,1669
+"checker4 without half-turn pairs, 256 points",right,"two wrong coefficients, values in A",u_stream.gclk,1,0,1,0
+"checker4 without half-turn pairs, 256 points",right,"eight wrong coefficients, values in A",u_stream.full,1,1,0,0
+"checker4 without half-turn pairs, 256 points",right,"eight wrong coefficients, values in A",u_decide.valid,1,258,0,0
+"checker4 without half-turn pairs, 256 points",right,"eight wrong coefficients, values in A",u_decide.idle,1,0,0,258
+"checker4 without half-turn pairs, 256 points",right,"eight wrong coefficients, values in A",u_decide.st,19,299,0,1120
+"checker4 without half-turn pairs, 256 points",repaired,no error,u_stream.full,1,1,1,0
+"checker4 without half-turn pairs, 256 points",repaired,no error,u_decide.valid,1,258,0,0
+"checker4 without half-turn pairs, 256 points",repaired,no error,u_decide.idle,1,0,0,258
+"checker4 without half-turn pairs, 256 points",repaired,no error,u_decide.st,19,258,40,1
+"checker4 without half-turn pairs, 256 points",repaired,no error,u_stream.count,9,0,128,0
+"checker4 without half-turn pairs, 256 points",repaired,one wrong coefficient,u_stream.full,1,1,142,0
+"checker4 without half-turn pairs, 256 points",repaired,one wrong coefficient,u_decide.u_mm.r,13,15,0,0
+"checker4 without half-turn pairs, 256 points",repaired,one wrong coefficient,u_decide.u_mm.p_s1,26,20,0,0
+"checker4 without half-turn pairs, 256 points",repaired,one wrong coefficient,u_decide.u_mm.p_s2,14,16,0,0
+"checker4 without half-turn pairs, 256 points",repaired,one wrong coefficient,u_decide.t0,13,3302,0,0
+"checker4 without half-turn pairs, 256 points",repaired,one wrong coefficient,u_decide.t1,13,46,0,0
+"checker4 without half-turn pairs, 256 points",repaired,one wrong coefficient,u_decide.acc,13,39,0,0
+"checker4 without half-turn pairs, 256 points",repaired,one wrong coefficient,u_decide.base,13,81,0,0
+"checker4 without half-turn pairs, 256 points",repaired,one wrong coefficient,u_decide.ratio,13,32,0,0
+"checker4 without half-turn pairs, 256 points",repaired,one wrong coefficient,u_decide.bit_i,5,93,0,0
+"checker4 without half-turn pairs, 256 points",repaired,one wrong coefficient,u_decide.idx,8,7,0,0
+"checker4 without half-turn pairs, 256 points",repaired,one wrong coefficient,u_decide.valid,1,258,0,0
+"checker4 without half-turn pairs, 256 points",repaired,one wrong coefficient,u_decide.wait_c,3,10,0,0
+"checker4 without half-turn pairs, 256 points",repaired,one wrong coefficient,u_decide.mm_a,13,20,0,0
+"checker4 without half-turn pairs, 256 points",repaired,one wrong coefficient,u_decide.mm_b,13,16,0,0
+"checker4 without half-turn pairs, 256 points",repaired,one wrong coefficient,u_decide.location,8,13,0,0
+"checker4 without half-turn pairs, 256 points",repaired,one wrong coefficient,u_decide.repair_value,13,12,0,0
+"checker4 without half-turn pairs, 256 points",repaired,one wrong coefficient,u_decide.two,1,266,0,0
+"checker4 without half-turn pairs, 256 points",repaired,one wrong coefficient,u_decide.idle,1,0,0,258
+"checker4 without half-turn pairs, 256 points",repaired,one wrong coefficient,u_decide.st,19,830,338,465
+"checker4 without half-turn pairs, 256 points",repaired,one wrong coefficient,u_decide.u_mm.t_s2,14,10,0,0
+"checker4 without half-turn pairs, 256 points",repaired,"two wrong coefficients, values in A",u_decide.ret,2,3,0,0
+"checker4 without half-turn pairs, 256 points",repaired,"two wrong coefficients, values in A",u_stream.full,1,1,677,0
+"checker4 without half-turn pairs, 256 points",repaired,"two wrong coefficients, values in A",u_decide.u_mm.p_s1,26,2,0,0
+"checker4 without half-turn pairs, 256 points",repaired,"two wrong coefficients, values in A",u_decide.u_mm.p_s2,14,1,0,0
+"checker4 without half-turn pairs, 256 points",repaired,"two wrong coefficients, values in A",u_decide.t0,13,140,0,0
+"checker4 without half-turn pairs, 256 points",repaired,"two wrong coefficients, values in A",u_decide.vb,13,1,0,0
+"checker4 without half-turn pairs, 256 points",repaired,"two wrong coefficients, values in A",u_decide.bit_i,5,12,0,0
+"checker4 without half-turn pairs, 256 points",repaired,"two wrong coefficients, values in A",u_decide.root_i,8,1016,0,0
+"checker4 without half-turn pairs, 256 points",repaired,"two wrong coefficients, values in A",u_decide.root_j,8,1021,0,0
+"checker4 without half-turn pairs, 256 points",repaired,"two wrong coefficients, values in A",u_decide.valid,1,258,0,0
+"checker4 without half-turn pairs, 256 points",repaired,"two wrong coefficients, values in A",u_decide.location,8,8,0,0
+"checker4 without half-turn pairs, 256 points",repaired,"two wrong coefficients, values in A",u_decide.repair_value,13,13,0,0
+"checker4 without half-turn pairs, 256 points",repaired,"two wrong coefficients, values in A",u_decide.location2,8,8,0,0
+"checker4 without half-turn pairs, 256 points",repaired,"two wrong coefficients, values in A",u_decide.repair_value2,13,13,0,0
+"checker4 without half-turn pairs, 256 points",repaired,"two wrong coefficients, values in A",u_decide.two,1,1,0,0
+"checker4 without half-turn pairs, 256 points",repaired,"two wrong coefficients, values in A",u_decide.idle,1,0,1,258
+"checker4 without half-turn pairs, 256 points",repaired,"two wrong coefficients, values in A",u_decide.st,19,1144,69,1720
+"checker4 without half-turn pairs, 256 points",repaired,"two wrong coefficients, values in A",u_stream.gclk,1,0,1,0
+"checker4 without half-turn pairs, 256 points",repaired,"eight wrong coefficients, values in A",u_stream.full,1,1,0,0
+"checker4 without half-turn pairs, 256 points",repaired,"eight wrong coefficients, values in A",u_decide.valid,1,258,0,0
+"checker4 without half-turn pairs, 256 points",repaired,"eight wrong coefficients, values in A",u_decide.idle,1,0,0,258
+"checker4 without half-turn pairs, 256 points",repaired,"eight wrong coefficients, values in A",u_decide.st,19,1004,0,1168
+"checker4 without half-turn pairs, 256 points",rejected,no error,u_stream.full,1,0,1,0
+"checker4 without half-turn pairs, 256 points",rejected,no error,u_decide.idle,1,0,0,258
+"checker4 without half-turn pairs, 256 points",rejected,no error,u_decide.st,19,0,0,1
+"checker4 without half-turn pairs, 256 points",rejected,no error,u_stream.count,9,0,128,0
+"checker4 without half-turn pairs, 256 points",rejected,one wrong coefficient,u_stream.full,1,0,172,0
+"checker4 without half-turn pairs, 256 points",rejected,one wrong coefficient,u_decide.u_mm.r,13,8,0,0
+"checker4 without half-turn pairs, 256 points",rejected,one wrong coefficient,u_decide.u_mm.p_s1,26,39,0,0
+"checker4 without half-turn pairs, 256 points",rejected,one wrong coefficient,u_decide.u_mm.p_s2,14,20,0,0
+"checker4 without half-turn pairs, 256 points",rejected,one wrong coefficient,u_decide.t0,13,3524,0,0
+"checker4 without half-turn pairs, 256 points",rejected,one wrong coefficient,u_decide.t1,13,68,0,0
+"checker4 without half-turn pairs, 256 points",rejected,one wrong coefficient,u_decide.acc,13,52,0,0
+"checker4 without half-turn pairs, 256 points",rejected,one wrong coefficient,u_decide.base,13,53,0,0
+"checker4 without half-turn pairs, 256 points",rejected,one wrong coefficient,u_decide.ratio,13,40,0,0
+"checker4 without half-turn pairs, 256 points",rejected,one wrong coefficient,u_decide.bit_i,5,84,0,0
+"checker4 without half-turn pairs, 256 points",rejected,one wrong coefficient,u_decide.idx,8,9,0,0
+"checker4 without half-turn pairs, 256 points",rejected,one wrong coefficient,u_decide.wait_c,3,16,0,0
+"checker4 without half-turn pairs, 256 points",rejected,one wrong coefficient,u_decide.mm_a,13,17,0,0
+"checker4 without half-turn pairs, 256 points",rejected,one wrong coefficient,u_decide.mm_b,13,11,0,0
+"checker4 without half-turn pairs, 256 points",rejected,one wrong coefficient,u_decide.location,8,10,0,0
+"checker4 without half-turn pairs, 256 points",rejected,one wrong coefficient,u_decide.repair_value,13,11,0,0
+"checker4 without half-turn pairs, 256 points",rejected,one wrong coefficient,u_decide.idle,1,0,1,258
+"checker4 without half-turn pairs, 256 points",rejected,one wrong coefficient,u_decide.st,19,117,149,437
+"checker4 without half-turn pairs, 256 points",rejected,one wrong coefficient,u_decide.u_mm.t_s2,14,10,0,0
+"checker4 without half-turn pairs, 256 points",rejected,one wrong coefficient,u_stream.gclk,1,0,1,0
+"checker4 without half-turn pairs, 256 points",rejected,"two wrong coefficients, values in A",u_decide.ret,2,9,0,0
+"checker4 without half-turn pairs, 256 points",rejected,"two wrong coefficients, values in A",u_stream.full,1,0,677,0
+"checker4 without half-turn pairs, 256 points",rejected,"two wrong coefficients, values in A",u_decide.t0,13,148,0,0
+"checker4 without half-turn pairs, 256 points",rejected,"two wrong coefficients, values in A",u_decide.base,13,2,0,0
+"checker4 without half-turn pairs, 256 points",rejected,"two wrong coefficients, values in A",u_decide.va,13,1,0,0
+"checker4 without half-turn pairs, 256 points",rejected,"two wrong coefficients, values in A",u_decide.vb,13,2,0,0
+"checker4 without half-turn pairs, 256 points",rejected,"two wrong coefficients, values in A",u_decide.bit_i,5,4,0,0
+"checker4 without half-turn pairs, 256 points",rejected,"two wrong coefficients, values in A",u_decide.root_i,8,1016,0,0
+"checker4 without half-turn pairs, 256 points",rejected,"two wrong coefficients, values in A",u_decide.root_j,8,1016,0,0
+"checker4 without half-turn pairs, 256 points",rejected,"two wrong coefficients, values in A",u_decide.location,8,8,0,0
+"checker4 without half-turn pairs, 256 points",rejected,"two wrong coefficients, values in A",u_decide.repair_value,13,13,0,0
+"checker4 without half-turn pairs, 256 points",rejected,"two wrong coefficients, values in A",u_decide.location2,8,8,0,0
+"checker4 without half-turn pairs, 256 points",rejected,"two wrong coefficients, values in A",u_decide.repair_value2,13,13,0,0
+"checker4 without half-turn pairs, 256 points",rejected,"two wrong coefficients, values in A",u_decide.two,1,1,0,0
+"checker4 without half-turn pairs, 256 points",rejected,"two wrong coefficients, values in A",u_decide.idle,1,0,1,258
+"checker4 without half-turn pairs, 256 points",rejected,"two wrong coefficients, values in A",u_decide.st,19,97,68,1419
+"checker4 without half-turn pairs, 256 points",rejected,"two wrong coefficients, values in A",u_decide.u_mm.t_s2,14,2,0,0
+"checker4 without half-turn pairs, 256 points",rejected,"two wrong coefficients, values in A",u_stream.gclk,1,0,1,0
+"checker4 without half-turn pairs, 256 points",rejected,"eight wrong coefficients, values in A",u_decide.ret,2,1,0,0
+"checker4 without half-turn pairs, 256 points",rejected,"eight wrong coefficients, values in A",u_decide.idle,1,0,0,258
+"checker4 without half-turn pairs, 256 points",rejected,"eight wrong coefficients, values in A",u_decide.st,19,50,0,861
+"checker3, 16 points",right,no error,u_stream.count,5,0,8,0
+"checker3, 16 points",right,no error,u_decide.idle,1,0,0,18
+"checker3, 16 points",right,no error,u_decide.st,11,0,0,1
+"checker3, 16 points",right,no error,u_stream.full,1,0,1,0
+"checker3, 16 points",right,one wrong coefficient,u_stream.count,5,3,0,0
+"checker3, 16 points",right,one wrong coefficient,u_decide.u_mm.t_s2,14,4,0,0
+"checker3, 16 points",right,one wrong coefficient,u_decide.idle,1,0,1,18
+"checker3, 16 points",right,one wrong coefficient,u_decide.st,11,27,98,225
+"checker3, 16 points",right,one wrong coefficient,u_decide.valid,1,18,0,0
+"checker3, 16 points",right,one wrong coefficient,u_decide.u_mm.r,13,1,0,0
+"checker3, 16 points",right,one wrong coefficient,u_decide.u_mm.p_s1,26,4,0,0
+"checker3, 16 points",right,one wrong coefficient,u_decide.u_mm.p_s2,14,3,0,0
+"checker3, 16 points",right,one wrong coefficient,u_decide.mm_b,13,2,0,0
+"checker3, 16 points",right,one wrong coefficient,u_decide.mm_a,13,2,0,0
+"checker3, 16 points",right,one wrong coefficient,u_decide.idx,4,4,0,0
+"checker3, 16 points",right,one wrong coefficient,u_decide.bit_i,5,62,75,0
+"checker3, 16 points",right,one wrong coefficient,u_decide.base,13,6,0,0
+"checker3, 16 points",right,one wrong coefficient,u_decide.acc,13,5,0,0
+"checker3, 16 points",right,one wrong coefficient,u_decide.t1,13,35,0,0
+"checker3, 16 points",right,one wrong coefficient,u_decide.t0,13,1713,0,0
+"checker3, 16 points",right,one wrong coefficient,u_decide.repair_value,13,7,0,0
+"checker3, 16 points",right,one wrong coefficient,u_decide.location,4,2,0,0
+"checker3, 16 points",right,one wrong coefficient,u_stream.full,1,1,187,0
+"checker3, 16 points",right,one wrong coefficient,u_stream.gclk,1,0,1,0
+"checker3, 16 points",right,"two wrong coefficients, values in A",u_decide.idle,1,0,0,18
+"checker3, 16 points",right,"two wrong coefficients, values in A",u_decide.st,11,18,0,6
+"checker3, 16 points",right,"two wrong coefficients, values in A",u_decide.valid,1,18,0,0
+"checker3, 16 points",right,"two wrong coefficients, values in A",u_stream.full,1,1,0,0
+"checker3, 16 points",right,"eight wrong coefficients, values in A",u_decide.idle,1,0,0,18
+"checker3, 16 points",right,"eight wrong coefficients, values in A",u_decide.st,11,18,0,6
+"checker3, 16 points",right,"eight wrong coefficients, values in A",u_decide.valid,1,18,0,0
+"checker3, 16 points",right,"eight wrong coefficients, values in A",u_stream.full,1,1,0,0
+"checker3, 16 points",repaired,no error,u_stream.count,5,0,8,0
+"checker3, 16 points",repaired,no error,u_decide.idle,1,0,0,18
+"checker3, 16 points",repaired,no error,u_decide.st,11,18,0,1
+"checker3, 16 points",repaired,no error,u_decide.valid,1,18,0,0
+"checker3, 16 points",repaired,no error,u_stream.full,1,0,2,0
+"checker3, 16 points",repaired,one wrong coefficient,u_stream.count,5,1,0,0
+"checker3, 16 points",repaired,one wrong coefficient,u_decide.u_mm.t_s2,14,2,0,0
+"checker3, 16 points",repaired,one wrong coefficient,u_decide.idle,1,0,1,18
+"checker3, 16 points",repaired,one wrong coefficient,u_decide.st,11,169,95,225
+"checker3, 16 points",repaired,one wrong coefficient,u_decide.valid,1,18,0,0
+"checker3, 16 points",repaired,one wrong coefficient,u_decide.u_mm.r,13,3,0,0
+"checker3, 16 points",repaired,one wrong coefficient,u_decide.u_mm.p_s1,26,3,0,0
+"checker3, 16 points",repaired,one wrong coefficient,u_decide.u_mm.p_s2,14,3,0,0
+"checker3, 16 points",repaired,one wrong coefficient,u_decide.mm_b,13,4,0,0
+"checker3, 16 points",repaired,one wrong coefficient,u_decide.mm_a,13,1,0,0
+"checker3, 16 points",repaired,one wrong coefficient,u_decide.idx,4,8,0,0
+"checker3, 16 points",repaired,one wrong coefficient,u_decide.bit_i,5,62,68,0
+"checker3, 16 points",repaired,one wrong coefficient,u_decide.base,13,1,0,0
+"checker3, 16 points",repaired,one wrong coefficient,u_decide.acc,13,4,0,0
+"checker3, 16 points",repaired,one wrong coefficient,u_decide.t1,13,17,0,0
+"checker3, 16 points",repaired,one wrong coefficient,u_decide.t0,13,1729,0,0
+"checker3, 16 points",repaired,one wrong coefficient,u_decide.repair_value,13,13,0,0
+"checker3, 16 points",repaired,one wrong coefficient,u_decide.location,4,6,0,0
+"checker3, 16 points",repaired,one wrong coefficient,u_stream.full,1,1,188,0
+"checker3, 16 points",repaired,one wrong coefficient,u_stream.gclk,1,0,1,0
+"checker3, 16 points",repaired,"two wrong coefficients, values in A",u_decide.idle,1,0,0,18
+"checker3, 16 points",repaired,"two wrong coefficients, values in A",u_decide.st,11,32,1,6
+"checker3, 16 points",repaired,"two wrong coefficients, values in A",u_decide.valid,1,18,0,0
+"checker3, 16 points",repaired,"two wrong coefficients, values in A",u_stream.full,1,0,1,0
+"checker3, 16 points",repaired,"eight wrong coefficients, values in A",u_decide.idle,1,0,0,18
+"checker3, 16 points",repaired,"eight wrong coefficients, values in A",u_decide.st,11,38,2,6
+"checker3, 16 points",repaired,"eight wrong coefficients, values in A",u_decide.valid,1,18,0,0
+"checker3, 16 points",repaired,"eight wrong coefficients, values in A",u_stream.full,1,0,1,0
+"checker3, 16 points",rejected,no error,u_stream.count,5,0,8,0
+"checker3, 16 points",rejected,no error,u_decide.idle,1,0,0,18
+"checker3, 16 points",rejected,no error,u_decide.st,11,0,0,1
+"checker3, 16 points",rejected,no error,u_stream.full,1,0,1,0
+"checker3, 16 points",rejected,one wrong coefficient,u_stream.s1,14,1,0,0
+"checker3, 16 points",rejected,one wrong coefficient,u_decide.u_mm.t_s2,14,2,0,0
+"checker3, 16 points",rejected,one wrong coefficient,u_decide.idle,1,0,0,18
+"checker3, 16 points",rejected,one wrong coefficient,u_decide.st,11,4,100,224
+"checker3, 16 points",rejected,one wrong coefficient,u_decide.u_mm.r,13,1,0,0
+"checker3, 16 points",rejected,one wrong coefficient,u_decide.u_mm.p_s1,26,4,0,0
+"checker3, 16 points",rejected,one wrong coefficient,u_decide.u_mm.p_s2,14,5,0,0
+"checker3, 16 points",rejected,one wrong coefficient,u_decide.mm_b,13,1,0,0
+"checker3, 16 points",rejected,one wrong coefficient,u_decide.mm_a,13,1,0,0
+"checker3, 16 points",rejected,one wrong coefficient,u_decide.idx,4,2,0,0
+"checker3, 16 points",rejected,one wrong coefficient,u_decide.bit_i,5,56,58,0
+"checker3, 16 points",rejected,one wrong coefficient,u_decide.base,13,5,0,0
+"checker3, 16 points",rejected,one wrong coefficient,u_decide.acc,13,4,0,0
+"checker3, 16 points",rejected,one wrong coefficient,u_decide.t1,13,14,0,0
+"checker3, 16 points",rejected,one wrong coefficient,u_decide.t0,13,1744,0,0
+"checker3, 16 points",rejected,one wrong coefficient,u_decide.repair_value,13,11,0,0
+"checker3, 16 points",rejected,one wrong coefficient,u_decide.location,4,5,0,0
+"checker3, 16 points",rejected,one wrong coefficient,u_stream.full,1,0,187,0
+"checker3, 16 points",rejected,one wrong coefficient,u_stream.gclk,1,0,1,0
+"checker3, 16 points",rejected,"two wrong coefficients, values in A",u_decide.idle,1,0,0,18
+"checker3, 16 points",rejected,"two wrong coefficients, values in A",u_decide.st,11,0,0,6
+"checker3, 16 points",rejected,"eight wrong coefficients, values in A",u_decide.idle,1,0,0,18
+"checker3, 16 points",rejected,"eight wrong coefficients, values in A",u_decide.st,11,0,0,6
+"checker4 without half-turn pairs, 16 points",right,no error,u_decide.idle,1,0,0,18
+"checker4 without half-turn pairs, 16 points",right,no error,u_decide.st,19,0,0,1
+"checker4 without half-turn pairs, 16 points",right,no error,u_stream.count,5,0,8,0
+"checker4 without half-turn pairs, 16 points",right,no error,u_stream.full,1,0,1,0
+"checker4 without half-turn pairs, 16 points",right,one wrong coefficient,u_decide.location,4,1,0,0
+"checker4 without half-turn pairs, 16 points",right,one wrong coefficient,u_decide.repair_value,13,6,0,0
+"checker4 without half-turn pairs, 16 points",right,one wrong coefficient,u_decide.idle,1,0,0,18
+"checker4 without half-turn pairs, 16 points",right,one wrong coefficient,u_decide.st,19,24,61,306
+"checker4 without half-turn pairs, 16 points",right,one wrong coefficient,u_stream.count,5,0,1,0
+"checker4 without half-turn pairs, 16 points",right,one wrong coefficient,u_stream.full,1,1,209,0
+"checker4 without half-turn pairs, 16 points",right,one wrong coefficient,u_decide.u_mm.r,13,1,0,0
+"checker4 without half-turn pairs, 16 points",right,one wrong coefficient,u_decide.u_mm.p_s1,26,3,0,0
+"checker4 without half-turn pairs, 16 points",right,one wrong coefficient,u_decide.u_mm.p_s2,14,1,0,0
+"checker4 without half-turn pairs, 16 points",right,one wrong coefficient,u_decide.t0,13,1772,0,0
+"checker4 without half-turn pairs, 16 points",right,one wrong coefficient,u_decide.t1,13,3,0,0
+"checker4 without half-turn pairs, 16 points",right,one wrong coefficient,u_decide.acc,13,9,0,0
+"checker4 without half-turn pairs, 16 points",right,one wrong coefficient,u_decide.base,13,4,0,0
+"checker4 without half-turn pairs, 16 points",right,one wrong coefficient,u_decide.bit_i,5,53,56,0
+"checker4 without half-turn pairs, 16 points",right,one wrong coefficient,u_decide.idx,4,1,0,0
+"checker4 without half-turn pairs, 16 points",right,one wrong coefficient,u_decide.valid,1,18,0,0
+"checker4 without half-turn pairs, 16 points",right,one wrong coefficient,u_decide.mm_a,13,3,0,0
+"checker4 without half-turn pairs, 16 points",right,one wrong coefficient,u_decide.mm_b,13,2,0,0
+"checker4 without half-turn pairs, 16 points",right,one wrong coefficient,u_stream.gclk,1,0,1,0
+"checker4 without half-turn pairs, 16 points",right,"two wrong coefficients, values in A",u_decide.location,4,4,0,0
+"checker4 without half-turn pairs, 16 points",right,"two wrong coefficients, values in A",u_decide.repair_value,13,13,0,0
+"checker4 without half-turn pairs, 16 points",right,"two wrong coefficients, values in A",u_decide.location2,4,4,0,0
+"checker4 without half-turn pairs, 16 points",right,"two wrong coefficients, values in A",u_decide.repair_value2,13,13,0,0
+"checker4 without half-turn pairs, 16 points",right,"two wrong coefficients, values in A",u_decide.two,1,1,0,0
+"checker4 without half-turn pairs, 16 points",right,"two wrong coefficients, values in A",u_decide.idle,1,0,1,18
+"checker4 without half-turn pairs, 16 points",right,"two wrong coefficients, values in A",u_decide.st,19,31,80,813
+"checker4 without half-turn pairs, 16 points",right,"two wrong coefficients, values in A",u_decide.ret,2,2,0,0
+"checker4 without half-turn pairs, 16 points",right,"two wrong coefficients, values in A",u_stream.full,1,1,347,0
+"checker4 without half-turn pairs, 16 points",right,"two wrong coefficients, values in A",u_decide.u_mm.p_s1,26,1,0,0
+"checker4 without half-turn pairs, 16 points",right,"two wrong coefficients, values in A",u_decide.t0,13,157,0,0
+"checker4 without half-turn pairs, 16 points",right,"two wrong coefficients, values in A",u_decide.t1,13,3,0,0
+"checker4 without half-turn pairs, 16 points",right,"two wrong coefficients, values in A",u_decide.base,13,1,0,0
+"checker4 without half-turn pairs, 16 points",right,"two wrong coefficients, values in A",u_decide.bit_i,5,0,81,0
+"checker4 without half-turn pairs, 16 points",right,"two wrong coefficients, values in A",u_decide.root_i,4,508,0,0
+"checker4 without half-turn pairs, 16 points",right,"two wrong coefficients, values in A",u_decide.root_j,4,508,0,0
+"checker4 without half-turn pairs, 16 points",right,"two wrong coefficients, values in A",u_decide.valid,1,18,0,0
+"checker4 without half-turn pairs, 16 points",right,"two wrong coefficients, values in A",u_decide.wait_c,3,1,0,0
+"checker4 without half-turn pairs, 16 points",right,"two wrong coefficients, values in A",u_stream.gclk,1,0,1,0
+"checker4 without half-turn pairs, 16 points",right,"eight wrong coefficients, values in A",u_decide.idle,1,0,0,18
+"checker4 without half-turn pairs, 16 points",right,"eight wrong coefficients, values in A",u_decide.st,19,22,0,400
+"checker4 without half-turn pairs, 16 points",right,"eight wrong coefficients, values in A",u_stream.full,1,1,0,0
+"checker4 without half-turn pairs, 16 points",right,"eight wrong coefficients, values in A",u_decide.valid,1,18,0,0
+"checker4 without half-turn pairs, 16 points",repaired,no error,u_decide.idle,1,0,0,18
+"checker4 without half-turn pairs, 16 points",repaired,no error,u_decide.st,19,18,40,1
+"checker4 without half-turn pairs, 16 points",repaired,no error,u_stream.count,5,0,8,0
+"checker4 without half-turn pairs, 16 points",repaired,no error,u_stream.full,1,0,2,0
+"checker4 without half-turn pairs, 16 points",repaired,no error,u_decide.valid,1,18,0,0
+"checker4 without half-turn pairs, 16 points",repaired,one wrong coefficient,u_decide.location,4,3,0,0
+"checker4 without half-turn pairs, 16 points",repaired,one wrong coefficient,u_decide.repair_value,13,12,0,0
+"checker4 without half-turn pairs, 16 points",repaired,one wrong coefficient,u_decide.two,1,151,0,0
+"checker4 without half-turn pairs, 16 points",repaired,one wrong coefficient,u_decide.idle,1,0,1,18
+"checker4 without half-turn pairs, 16 points",repaired,one wrong coefficient,u_decide.st,19,210,108,352
+"checker4 without half-turn pairs, 16 points",repaired,one wrong coefficient,u_stream.count,5,2,0,0
+"checker4 without half-turn pairs, 16 points",repaired,one wrong coefficient,u_decide.u_mm.t_s2,14,3,0,0
+"checker4 without half-turn pairs, 16 points",repaired,one wrong coefficient,u_stream.full,1,1,211,0
+"checker4 without half-turn pairs, 16 points",repaired,one wrong coefficient,u_decide.u_mm.r,13,2,0,0
+"checker4 without half-turn pairs, 16 points",repaired,one wrong coefficient,u_decide.u_mm.p_s1,26,3,0,0
+"checker4 without half-turn pairs, 16 points",repaired,one wrong coefficient,u_decide.t0,13,1736,0,0
+"checker4 without half-turn pairs, 16 points",repaired,one wrong coefficient,u_decide.t1,13,17,0,0
+"checker4 without half-turn pairs, 16 points",repaired,one wrong coefficient,u_decide.acc,13,18,0,0
+"checker4 without half-turn pairs, 16 points",repaired,one wrong coefficient,u_decide.base,13,7,0,0
+"checker4 without half-turn pairs, 16 points",repaired,one wrong coefficient,u_decide.bit_i,5,55,80,0
+"checker4 without half-turn pairs, 16 points",repaired,one wrong coefficient,u_decide.idx,4,5,0,0
+"checker4 without half-turn pairs, 16 points",repaired,one wrong coefficient,u_decide.valid,1,18,0,0
+"checker4 without half-turn pairs, 16 points",repaired,one wrong coefficient,u_decide.wait_c,3,4,0,0
+"checker4 without half-turn pairs, 16 points",repaired,one wrong coefficient,u_stream.gclk,1,0,1,0
+"checker4 without half-turn pairs, 16 points",repaired,"two wrong coefficients, values in A",u_decide.location,4,4,0,0
+"checker4 without half-turn pairs, 16 points",repaired,"two wrong coefficients, values in A",u_decide.repair_value,13,13,0,0
+"checker4 without half-turn pairs, 16 points",repaired,"two wrong coefficients, values in A",u_decide.location2,4,4,0,0
+"checker4 without half-turn pairs, 16 points",repaired,"two wrong coefficients, values in A",u_decide.repair_value2,13,13,0,0
+"checker4 without half-turn pairs, 16 points",repaired,"two wrong coefficients, values in A",u_decide.two,1,1,0,0
+"checker4 without half-turn pairs, 16 points",repaired,"two wrong coefficients, values in A",u_decide.idle,1,0,1,18
+"checker4 without half-turn pairs, 16 points",repaired,"two wrong coefficients, values in A",u_decide.st,19,354,81,853
+"checker4 without half-turn pairs, 16 points",repaired,"two wrong coefficients, values in A",u_stream.full,1,1,348,0
+"checker4 without half-turn pairs, 16 points",repaired,"two wrong coefficients, values in A",u_decide.t0,13,190,0,0
+"checker4 without half-turn pairs, 16 points",repaired,"two wrong coefficients, values in A",u_decide.base,13,1,0,0
+"checker4 without half-turn pairs, 16 points",repaired,"two wrong coefficients, values in A",u_decide.va,13,2,0,0
+"checker4 without half-turn pairs, 16 points",repaired,"two wrong coefficients, values in A",u_decide.bit_i,5,3,102,0
+"checker4 without half-turn pairs, 16 points",repaired,"two wrong coefficients, values in A",u_decide.root_i,4,508,0,0
+"checker4 without half-turn pairs, 16 points",repaired,"two wrong coefficients, values in A",u_decide.root_j,4,508,0,0
+"checker4 without half-turn pairs, 16 points",repaired,"two wrong coefficients, values in A",u_decide.valid,1,18,0,0
+"checker4 without half-turn pairs, 16 points",repaired,"two wrong coefficients, values in A",u_stream.gclk,1,0,1,0
+"checker4 without half-turn pairs, 16 points",repaired,"eight wrong coefficients, values in A",u_decide.idle,1,0,0,18
+"checker4 without half-turn pairs, 16 points",repaired,"eight wrong coefficients, values in A",u_decide.st,19,208,0,444
+"checker4 without half-turn pairs, 16 points",repaired,"eight wrong coefficients, values in A",u_stream.full,1,0,1,0
+"checker4 without half-turn pairs, 16 points",repaired,"eight wrong coefficients, values in A",u_decide.valid,1,18,0,0
+"checker4 without half-turn pairs, 16 points",rejected,no error,u_decide.idle,1,0,0,18
+"checker4 without half-turn pairs, 16 points",rejected,no error,u_decide.st,19,0,0,1
+"checker4 without half-turn pairs, 16 points",rejected,no error,u_stream.count,5,0,8,0
+"checker4 without half-turn pairs, 16 points",rejected,no error,u_stream.full,1,0,1,0
+"checker4 without half-turn pairs, 16 points",rejected,one wrong coefficient,u_decide.location,4,3,0,0
+"checker4 without half-turn pairs, 16 points",rejected,one wrong coefficient,u_decide.repair_value,13,19,0,0
+"checker4 without half-turn pairs, 16 points",rejected,one wrong coefficient,u_decide.idle,1,0,1,18
+"checker4 without half-turn pairs, 16 points",rejected,one wrong coefficient,u_decide.st,19,0,61,302
+"checker4 without half-turn pairs, 16 points",rejected,one wrong coefficient,u_stream.count,5,1,0,0
+"checker4 without half-turn pairs, 16 points",rejected,one wrong coefficient,u_decide.u_mm.t_s2,14,2,0,0
+"checker4 without half-turn pairs, 16 points",rejected,one wrong coefficient,u_stream.full,1,0,210,0
+"checker4 without half-turn pairs, 16 points",rejected,one wrong coefficient,u_decide.u_mm.r,13,4,0,0
+"checker4 without half-turn pairs, 16 points",rejected,one wrong coefficient,u_decide.u_mm.p_s1,26,2,0,0
+"checker4 without half-turn pairs, 16 points",rejected,one wrong coefficient,u_decide.u_mm.p_s2,14,1,0,0
+"checker4 without half-turn pairs, 16 points",rejected,one wrong coefficient,u_decide.t0,13,1727,0,0
+"checker4 without half-turn pairs, 16 points",rejected,one wrong coefficient,u_decide.t1,13,18,0,0
+"checker4 without half-turn pairs, 16 points",rejected,one wrong coefficient,u_decide.acc,13,6,0,0
+"checker4 without half-turn pairs, 16 points",rejected,one wrong coefficient,u_decide.base,13,7,0,0
+"checker4 without half-turn pairs, 16 points",rejected,one wrong coefficient,u_decide.bit_i,5,54,60,0
+"checker4 without half-turn pairs, 16 points",rejected,one wrong coefficient,u_decide.idx,4,7,0,0
+"checker4 without half-turn pairs, 16 points",rejected,one wrong coefficient,u_decide.mm_a,13,1,0,0
+"checker4 without half-turn pairs, 16 points",rejected,one wrong coefficient,u_decide.mm_b,13,6,0,0
+"checker4 without half-turn pairs, 16 points",rejected,one wrong coefficient,u_stream.gclk,1,0,1,0
+"checker4 without half-turn pairs, 16 points",rejected,"two wrong coefficients, values in A",u_decide.location,4,4,0,0
+"checker4 without half-turn pairs, 16 points",rejected,"two wrong coefficients, values in A",u_decide.repair_value,13,13,0,0
+"checker4 without half-turn pairs, 16 points",rejected,"two wrong coefficients, values in A",u_decide.location2,4,4,0,0
+"checker4 without half-turn pairs, 16 points",rejected,"two wrong coefficients, values in A",u_decide.repair_value2,13,13,0,0
+"checker4 without half-turn pairs, 16 points",rejected,"two wrong coefficients, values in A",u_decide.two,1,1,0,0
+"checker4 without half-turn pairs, 16 points",rejected,"two wrong coefficients, values in A",u_decide.idle,1,0,1,18
+"checker4 without half-turn pairs, 16 points",rejected,"two wrong coefficients, values in A",u_decide.st,19,22,80,780
+"checker4 without half-turn pairs, 16 points",rejected,"two wrong coefficients, values in A",u_decide.u_mm.t_s2,14,1,0,0
+"checker4 without half-turn pairs, 16 points",rejected,"two wrong coefficients, values in A",u_stream.full,1,0,348,0
+"checker4 without half-turn pairs, 16 points",rejected,"two wrong coefficients, values in A",u_decide.u_mm.p_s1,26,2,0,0
+"checker4 without half-turn pairs, 16 points",rejected,"two wrong coefficients, values in A",u_decide.t0,13,173,0,0
+"checker4 without half-turn pairs, 16 points",rejected,"two wrong coefficients, values in A",u_decide.va,13,1,0,0
+"checker4 without half-turn pairs, 16 points",rejected,"two wrong coefficients, values in A",u_decide.vb,13,2,0,0
+"checker4 without half-turn pairs, 16 points",rejected,"two wrong coefficients, values in A",u_decide.bit_i,5,2,111,0
+"checker4 without half-turn pairs, 16 points",rejected,"two wrong coefficients, values in A",u_decide.root_i,4,508,0,0
+"checker4 without half-turn pairs, 16 points",rejected,"two wrong coefficients, values in A",u_decide.root_j,4,508,0,0
+"checker4 without half-turn pairs, 16 points",rejected,"two wrong coefficients, values in A",u_stream.gclk,1,0,1,0
+"checker4 without half-turn pairs, 16 points",rejected,"eight wrong coefficients, values in A",u_decide.idle,1,0,0,18
+"checker4 without half-turn pairs, 16 points",rejected,"eight wrong coefficients, values in A",u_decide.st,19,5,0,381

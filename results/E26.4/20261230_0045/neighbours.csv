@@ -1,0 +1,49 @@
+circuit,before,output,cycles,upsets,same verdict,"same verdict, later or earlier",right output rejected,wrong output rejected instead of repaired,rejected output repaired wrongly,right output changed by a repair,wrong repair,wrong output passed as clean,no verdict,harmful,next_right_output_changed,harmful_in_either,share,next_right_output_rejected,next_no_verdict,no_verdict_any_more
+"checker3, 256 points",right,no error,299,90896,76460,518,8378,0,0,0,0,0,5540,0,129,129,0.00142,3611,299,259
+"checker3, 256 points",right,one wrong coefficient,675,205200,171550,2778,0,24086,0,0,3856,517,2413,4373,227,4600,0.02242,155,769,613
+"checker3, 256 points",right,"two wrong coefficients, values in A",304,92416,87475,2075,0,0,16,0,0,517,2333,533,8,541,0.00585,599,304,264
+"checker3, 256 points",right,"eight wrong coefficients, values in A",304,92416,87476,2073,0,0,17,0,0,517,2333,534,0,534,0.00578,607,304,264
+"checker3, 256 points",repaired,no error,299,90896,76200,1,8638,0,0,517,0,0,5540,517,129,646,0.00711,3908,299,259
+"checker3, 256 points",repaired,one wrong coefficient,685,208240,174995,2115,0,24166,0,0,4569,0,2395,4569,298,4867,0.02337,199,751,589
+"checker3, 256 points",repaired,"two wrong coefficients, values in A",304,92416,86740,3074,0,0,541,0,0,0,2061,541,24,565,0.00611,354,305,264
+"checker3, 256 points",repaired,"eight wrong coefficients, values in A",304,92416,86942,2855,0,0,550,0,0,0,2069,550,0,550,0.00595,346,304,264
+"checker3, 256 points",rejected,no error,299,90896,76201,1,9154,0,0,0,0,0,5540,0,129,129,0.00142,3908,299,259
+"checker3, 256 points",rejected,one wrong coefficient,683,207632,173956,2612,0,24845,0,0,3814,0,2405,3814,262,4076,0.01963,173,767,603
+"checker3, 256 points",rejected,"two wrong coefficients, values in A",304,92416,87218,2852,0,0,9,0,0,0,2337,9,0,9,0.00010,871,304,264
+"checker3, 256 points",rejected,"eight wrong coefficients, values in A",304,92416,87216,2852,0,0,35,0,0,0,2313,35,0,35,0.00038,847,304,264
+"checker4 without half-turn pairs, 256 points",right,no error,299,184483,165143,518,12411,0,0,0,0,0,6411,0,129,129,0.00070,4829,301,259
+"checker4 without half-turn pairs, 256 points",right,one wrong coefficient,688,424496,381403,3578,0,32402,0,0,4079,517,2517,4596,315,4911,0.01157,1592,839,693
+"checker4 without half-turn pairs, 256 points",right,"two wrong coefficients, values in A",829,511493,430782,3220,0,70488,0,0,2352,517,4134,2869,748,3617,0.00707,2859,1967,1927
+"checker4 without half-turn pairs, 256 points",right,"eight wrong coefficients, values in A",699,431283,412729,14677,0,0,41,0,0,517,3319,558,0,558,0.00129,3435,1418,1378
+"checker4 without half-turn pairs, 256 points",repaired,no error,299,184483,165918,1,11636,0,0,517,0,0,6411,517,169,686,0.00372,4712,300,259
+"checker4 without half-turn pairs, 256 points",repaired,one wrong coefficient,692,426964,385216,3056,0,31075,0,0,5087,0,2530,5087,480,5567,0.01304,965,891,723
+"checker4 without half-turn pairs, 256 points",repaired,"two wrong coefficients, values in A",829,511493,430612,3706,0,69348,0,0,3642,0,4185,3642,748,4389,0.00858,1950,2018,1978
+"checker4 without half-turn pairs, 256 points",repaired,"eight wrong coefficients, values in A",699,431283,412991,13662,0,0,1263,0,0,0,3367,1263,0,1263,0.00293,2494,1466,1426
+"checker4 without half-turn pairs, 256 points",rejected,no error,299,184483,165659,1,12410,0,0,0,0,0,6413,0,129,129,0.00070,4793,300,259
+"checker4 without half-turn pairs, 256 points",rejected,one wrong coefficient,688,424496,381441,3486,0,32966,0,0,4089,0,2514,4089,323,4412,0.01039,1235,845,695
+"checker4 without half-turn pairs, 256 points",rejected,"two wrong coefficients, values in A",829,511493,430551,3517,0,71201,0,0,2340,0,3884,2340,747,3087,0.00604,2177,1717,1677
+"checker4 without half-turn pairs, 256 points",rejected,"eight wrong coefficients, values in A",699,431283,412981,15191,0,0,51,0,0,0,3060,51,0,51,0.00012,2763,1159,1119
+"checker3, 16 points",right,no error,59,17228,16296,38,546,0,0,0,0,0,348,0,9,9,0.00052,251,59,19
+"checker3, 16 points",right,one wrong coefficient,205,59860,47806,728,0,8676,0,0,1862,37,751,1899,362,2261,0.03777,242,294,243
+"checker3, 16 points",right,"two wrong coefficients, values in A",64,18688,18364,133,0,0,0,0,0,37,154,37,0,37,0.00198,146,64,24
+"checker3, 16 points",right,"eight wrong coefficients, values in A",64,18688,18373,121,0,0,0,0,0,37,157,37,0,37,0.00198,143,64,24
+"checker3, 16 points",repaired,no error,59,17228,16274,1,568,0,0,36,0,0,349,36,10,46,0.00267,312,59,19
+"checker3, 16 points",repaired,one wrong coefficient,205,59860,47727,737,0,8594,0,0,2045,0,757,2045,353,2397,0.04004,257,290,243
+"checker3, 16 points",repaired,"two wrong coefficients, values in A",64,18688,18324,181,0,0,50,0,0,0,133,50,2,52,0.00278,126,64,24
+"checker3, 16 points",repaired,"eight wrong coefficients, values in A",64,18688,18321,179,0,0,56,0,0,0,132,56,3,59,0.00316,124,64,24
+"checker3, 16 points",rejected,no error,59,17228,16277,1,602,0,0,0,0,0,348,0,9,9,0.00052,308,59,19
+"checker3, 16 points",rejected,one wrong coefficient,205,59860,47726,751,0,8765,0,0,1860,0,758,1860,346,2206,0.03685,253,289,242
+"checker3, 16 points",rejected,"two wrong coefficients, values in A",64,18688,18354,180,0,0,0,0,0,0,154,0,0,0,0.00000,160,64,24
+"checker3, 16 points",rejected,"eight wrong coefficients, values in A",64,18688,18354,180,0,0,0,0,0,0,154,0,0,0,0.00000,160,64,24
+"checker4 without half-turn pairs, 16 points",right,no error,59,33748,32472,38,851,0,0,0,0,0,387,0,9,9,0.00027,487,59,19
+"checker4 without half-turn pairs, 16 points",right,one wrong coefficient,212,121264,106493,899,0,11100,0,0,1865,37,870,1902,328,2230,0.01839,474,371,324
+"checker4 without half-turn pairs, 16 points",right,"two wrong coefficients, values in A",349,199628,162040,1275,0,33360,0,0,1229,37,1687,1266,510,1776,0.00890,580,871,831
+"checker4 without half-turn pairs, 16 points",right,"eight wrong coefficients, values in A",219,125268,120391,3848,0,0,4,0,0,37,988,41,0,41,0.00033,847,458,418
+"checker4 without half-turn pairs, 16 points",repaired,no error,59,33748,32526,1,797,0,0,36,0,0,388,36,50,86,0.00255,370,59,19
+"checker4 without half-turn pairs, 16 points",repaired,one wrong coefficient,212,121264,106556,768,0,10743,0,0,2247,0,950,2247,401,2647,0.02183,393,415,370
+"checker4 without half-turn pairs, 16 points",repaired,"two wrong coefficients, values in A",349,199628,162044,1351,0,32881,0,0,1620,0,1732,1620,533,2151,0.01078,538,911,871
+"checker4 without half-turn pairs, 16 points",repaired,"eight wrong coefficients, values in A",219,125268,120418,3558,0,0,226,0,0,0,1066,226,1,227,0.00181,850,502,462
+"checker4 without half-turn pairs, 16 points",rejected,no error,59,33748,32508,1,851,0,0,0,0,0,388,0,9,9,0.00027,448,59,19
+"checker4 without half-turn pairs, 16 points",rejected,one wrong coefficient,212,121264,106555,872,0,11085,0,0,1858,0,894,1858,333,2191,0.01807,484,367,320
+"checker4 without half-turn pairs, 16 points",rejected,"two wrong coefficients, values in A",349,199628,162027,1318,0,33375,0,0,1254,0,1654,1254,541,1795,0.00899,528,838,798
+"checker4 without half-turn pairs, 16 points",rejected,"eight wrong coefficients, values in A",219,125268,120404,3858,0,0,5,0,0,0,1001,5,0,5,0.00004,855,439,399

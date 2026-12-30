@@ -1,0 +1,81 @@
+E29.3 independent check of 20261230_2314
+A. the run
+PASS  the plan is that of the protocol: 12 entries
+PASS  the code of the run is the code of the repository: 25 hashes
+PASS  system.csv is the table of the log: 450 rows, 22 columns
+PASS  summary.csv is the table of the log: 24 rows, 16 columns
+PASS  log: every case done, the last line says so: 54 of 54
+B. the transforms
+PASS  ML-KEM: Algorithm 9 of FIPS 203 is the direct matrix y_k = sum_j x_j zeta^(j (2k + 1)), in bit-reversed order: 256 unit vectors and 64 random polynomials, 2 x 128 points
+PASS  ML-DSA: Algorithm 41 of FIPS 204 is the direct matrix y_k = sum_j x_j zeta^(j (2k + 1)), in bit-reversed order: 256 unit vectors and 64 random polynomials, 1 x 256 points
+PASS  R0, 7681, stages of 16: the stages and the products between them give the direct matrix: 16 x 16 points, every stage cyclic, 225 products other than 1, 32 sub-transforms of a transform; 256 unit vectors and 64 random inputs, 0 differ
+PASS  7681, stages of 16: the four references of every stage collapse to r times one input: 2 stages, 50 values of A
+PASS  R0, 7681, stages of 4: the stages and the products between them give the direct matrix: 4 x 4 x 4 x 4 points, every stage cyclic, 513 products other than 1, 256 sub-transforms of a transform; 256 unit vectors and 64 random inputs, 0 differ
+PASS  7681, stages of 4: the four references of every stage collapse to r times one input: 4 stages, 50 values of A
+PASS  R0, ML-KEM, stages of 16 and 8: the stages and the products between them give the direct matrix: 16 x 8 points, points zeta^(n/r (2i + 1)) in the first stage, 224 products other than 1, 48 sub-transforms of a transform; 128 unit vectors and 64 random inputs, 0 differ
+PASS  ML-KEM, stages of 16 and 8: the four references of every stage collapse to r times one input: 2 stages, 46 values of A
+PASS  R0, ML-DSA, stages of 16: the stages and the products between them give the direct matrix: 16 x 16 points, points zeta^(n/r (2i + 1)) in the first stage, 240 products other than 1, 32 sub-transforms of a transform; 256 unit vectors and 64 random inputs, 0 differ
+PASS  ML-DSA, stages of 16: the four references of every stage collapse to r times one input: 2 stages, 90 values of A
+PASS  R0, ML-KEM, stages of 4, 4 and 8: the stages and the products between them give the direct matrix: 4 x 4 x 8 points, points zeta^(n/r (2i + 1)) in the first stage, 416 products other than 1, 160 sub-transforms of a transform; 128 unit vectors and 64 random inputs, 0 differ
+PASS  ML-KEM, stages of 4, 4 and 8: the four references of every stage collapse to r times one input: 3 stages, 46 values of A
+PASS  R0, ML-DSA, stages of 4: the stages and the products between them give the direct matrix: 4 x 4 x 4 x 4 points, points zeta^(n/r (2i + 1)) in the first stage, 576 products other than 1, 256 sub-transforms of a transform; 256 unit vectors and 64 random inputs, 0 differ
+PASS  ML-DSA, stages of 4: the four references of every stage collapse to r times one input: 4 stages, 90 values of A
+C. the cells and the calibrations
+PASS  R0: with the one draw of E25 put back the cells are those of E29 and E29.2, last instance, population and per line: 693120 deviations, largest difference 0.0e+00 levels
+PASS  per line, no noise: the least-squares line through the cells of every output line without noise; per line, one read: that through one read of them, taken off the cells without noise: 21732 lines, what they leave has no mean and no slope to 3.0e-15 levels
+PASS  the mean of many reads gives the calibration without noise: 4000 reads of one array of 16 rows: the deviations move by at most 0.0009 levels
+D. instances built again from their seeds
+PASS  7681, stages of 16: events, erroneous, missed_by_s0, blocks, wrong, without_recomputing: 9 instances (5, 16, 27, 24, 35, 46, 43, 54, 1) at 1 x 5 laws and times, 1620 counts, 0 differ
+PASS  7681, stages of 4: events, erroneous, missed_by_s0, blocks, wrong, without_recomputing: 9 instances (12, 23, 34, 31, 42, 53, 50, 61, 8) at 1 x 5 laws and times, 2970 counts, 0 differ
+PASS  ML-KEM, stages of 16 and 8: events, erroneous, missed_by_s0, blocks, wrong, without_recomputing: 9 instances (19, 30, 41, 38, 49, 60, 57, 4, 15) at 2 x 5 laws and times, 3240 counts, 0 differ
+PASS  ML-DSA, stages of 16: events, erroneous, missed_by_s0, blocks, wrong, without_recomputing: 9 instances (26, 37, 48, 45, 56, 3, 0, 11, 22) at 2 x 5 laws and times, 3240 counts, 0 differ
+PASS  ML-KEM, stages of 4, 4 and 8: events, erroneous, missed_by_s0, blocks, wrong, without_recomputing: 9 instances (33, 44, 55, 52, 63, 10, 7, 18, 29) at 2 x 5 laws and times, 4590 counts, 0 differ
+PASS  ML-DSA, stages of 4: events, erroneous, missed_by_s0, blocks, wrong, without_recomputing: 9 instances (40, 51, 62, 59, 6, 17, 14, 25, 36) at 2 x 5 laws and times, 5940 counts, 0 differ
+PASS  every transform that three references deliver wrong, built again: each has a wrong repair, of an output with at least three wrong coefficients: 35 batches, 35 wrong repairs, by wrong coefficients 3: 9, 4: 13, 5: 2, 7: 3, 11: 1, 12: 1, 13: 1, 15: 2, 16: 3; 11 on 16 rows, 22 on 8
+E. my own noise
+PASS  the events of the records against what the definition gives for their cells and inputs, P(|D b + sqrt(V b) xi| > 1/2) added up over all conversions: 37081107 events, 37081719 expected, -0.12 standard deviations; 170 batches, largest 2.41, mean square 0.98
+PASS  a draw for every cell and conversion gives as many events as one for every line: 7681, stages of 16: 14690 against 14639; 7681, stages of 4: 7354 against 7444; ML-KEM, stages of 16 and 8: 8392 against 8303; ML-DSA, stages of 16: 61516 against 61430; ML-KEM, stages of 4, 4 and 8: 14313 against 14169; ML-DSA, stages of 4: 23246 against 23237
+PASS  7681, stages of 16: events, wrong sub-transforms, missed by s_0, repaired and computed again with three and with four references: 9 instances, 18 batches of 128 transforms: mine 3952017, 71467, 81, 3041, 68426, 5246, 66221; the run 3949455, 71549, 52, 3026, 68523, 5239, 66310; largest gap 2.5 standard deviations
+PASS  7681, stages of 4: events, wrong sub-transforms, missed by s_0, repaired and computed again with three and with four references: 9 instances, 18 batches of 128 transforms: mine 287414, 109307, 150, 68396, 40911, 80883, 28424; the run 286747, 109339, 152, 68842, 40497, 81230, 28109; largest gap 1.5 standard deviations
+PASS  ML-KEM, stages of 16 and 8: events, wrong sub-transforms, missed by s_0, repaired and computed again with three and with four references: 9 instances, 36 batches of 128 transforms: mine 2504772, 133030, 314, 29866, 103164, 40628, 92402; the run 2505200, 132837, 281, 29724, 103113, 40350, 92487; largest gap 1.4 standard deviations
+PASS  ML-DSA, stages of 16: events, wrong sub-transforms, missed by s_0, repaired and computed again with three and with four references: 9 instances, 36 batches of 128 transforms: mine 27511460, 146246, 36, 2084, 144162, 3990, 142256; the run 27510301, 146278, 28, 2105, 144173, 4026, 142252; largest gap 1.0 standard deviations
+PASS  ML-KEM, stages of 4, 4 and 8: events, wrong sub-transforms, missed by s_0, repaired and computed again with three and with four references: 9 instances, 36 batches of 128 transforms: mine 665442, 138277, 360, 65313, 72964, 79778, 58499; the run 666622, 138491, 360, 65553, 72938, 80072, 58419; largest gap 1.0 standard deviations
+PASS  ML-DSA, stages of 4: events, wrong sub-transforms, missed by s_0, repaired and computed again with three and with four references: 9 instances, 36 batches of 128 transforms: mine 1227849, 322261, 198, 142391, 179870, 171659, 150602; the run 1226900, 322523, 183, 143291, 179232, 172334, 150189; largest gap 1.7 standard deviations
+PASS  calibration population: events, wrong sub-transforms, missed by s_0, repaired and computed again with three and with four references: 18 instances, 60 batches of 128 transforms: mine 18402515, 425705, 434, 138875, 286830, 167795, 257910; the run 18403557, 425944, 428, 139421, 286523, 168349, 257595; largest gap 1.0 standard deviations
+PASS  calibration per line, no noise: events, wrong sub-transforms, missed by s_0, repaired and computed again with three and with four references: 18 instances, 60 batches of 128 transforms: mine 5231538, 151347, 340, 48698, 102649, 62814, 88533; the run 5227427, 151489, 274, 48969, 102520, 62959, 88530; largest gap 2.7 standard deviations
+PASS  calibration per line, one read: events, wrong sub-transforms, missed by s_0, repaired and computed again with three and with four references: 18 instances, 60 batches of 128 transforms: mine 12514901, 343536, 365, 123518, 220018, 151575, 191961; the run 12514241, 343584, 354, 124151, 219433, 151943, 191641; largest gap 1.3 standard deviations
+PASS  no wrong sub-transform clean, and none repaired wrongly by four references: 180 batches
+F. the tables from the records
+PASS  records: every sub-transform has one outcome, none is a false alarm, the wrong ones are those not right: 54 cases
+PASS  noise_kept_events of the systems of E29.2 is the sum of its two stages as its table prints them; the records give the same: 120 cases, relative gap at most 3.4e-04
+PASS  system: counts, rates and laws: 450 rows, 22 columns (system, inputs, device, calibration, time, transforms, sub_transforms_per_transform, events_per_transform, erroneous_per_transform, wrong_without_check, wrong_with_s0, wrong_3 references, repaired_3 references, recomputed_3 references, right_without_recomputing_3 references, wrong_4 references, rule 7, repaired_4 references, rule 7, recomputed_4 references, rule 7, right_without_recomputing_4 references, rule 7, noise_kept_events, noise_kept_repaired_4, noise_kept_recomputed_4), 9900 cells, 0 differ
+PASS  system: every column is recounted: 22 columns
+PASS  summary: counts, rates and laws: 24 rows, 16 columns (system, calibration, transforms, sub_transforms, wrong_sub_transforms, missed_by_s0, wrong_without_check, wrong_with_s0, wrong_3 references, upper_limit_3 references, silent_3 references, wrong_repair_3 references, wrong_4 references, rule 7, upper_limit_4 references, rule 7, silent_4 references, rule 7, wrong_repair_4 references, rule 7), 384 cells, 0 differ
+PASS  summary: every column is recounted: 16 columns
+G. the gates
+PASS  R0_cells_and_transform: mine, the log and config.json: True, True, True
+PASS  G1_no_silent_sub_transform: mine, the log and config.json: True, True, True
+PASS  G2_no_wrong_transform_with_four_references: mine, the log and config.json: True, True, True
+PASS  no other gate: R0_cells_and_transform, G1_no_silent_sub_transform, G2_no_wrong_transform_with_four_references
+H. the Record (R4)
+PASS  the Record has its three tables: 3 found
+PASS  table 'system | transforms | wrong sub-transforms ...': 6 rows, 36 numbers, 0 cells differ
+PASS  table 'system (sub-transforms of a transform) | device | population ...': 18 rows, 204 numbers, 0 cells differ
+PASS  table 'system | device | population ...': 18 rows, 162 numbers, 0 cells differ
+PASS  Record, the run and its files: 0 numbers
+PASS  Record, four references, three, and s_0 alone: 13 numbers; events in these cases 109.5 or more
+PASS  Record, where stages of 16 rows deliver transforms alone: 0 numbers; more than half in 32 of 225 cases
+PASS  Record, hermes1 on stages of 16 rows: 3 numbers; smallest share of `hermes1` 0.258, mod 7681 1.00000, for ML-DSA 0.99974
+PASS  Record, hermes2 with calibrated lines against the noise kept: 5 numbers
+PASS  Record, a calibration from one read against the population: 4 numbers; events with one read against the population, stages of 16 rows: 0 +11 to +23 %, 1 h +20 to +32 %, 1 day +10 to +20 %, 30 days -9 to -1 %, 1 year -20 to -13 %
+PASS  Record, the noise kept: 6 numbers; 4 cases more in stages of 4 have events with the new noise only; with calibrated lines and stages of 16 rows the new noise never gives fewer events than the noise kept: True
+PASS  Record, for which devices, times and calibrations the small arrays work: 0 numbers; at least 0.7087 up to a day, 0.9399 without noise up to a year, both input laws
+PASS  Record, the lowest shares of the small arrays: 9 numbers; 0.93994, 0.98401, 0.70874
+PASS  Record, sub-transforms of the small arrays that are computed again: 6 numbers; `hermes2`: 4.978
+PASS  Record, hermes1 in the small arrays: 7 numbers
+PASS  Record, small inputs: 6 numbers; events in the first stage: 0.98 of all here, 0.04 in stages of 4, 4 and 8
+PASS  Record, what this says: 1 numbers; after a year at least 0.961 of the sub-transforms on 16 rows, uniform residues
+PASS  Record, the limits: 0 numbers; as I built it in D and E
+PASS  Record: no sentence and no number is left over: 0 left
+PASS  Record: it says that R3 and R4 PASS on every item, which every item above supports: 70 PASS, 0 FAIL before this one
+TOTAL  71 PASS, 0 FAIL

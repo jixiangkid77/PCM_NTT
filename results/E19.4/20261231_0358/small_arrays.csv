@@ -1,0 +1,241 @@
+rows,device,calibration,in_common,share,time,events_per_product,wrong_share,delivered_right,lo,hi,silent_3 references,wrong_repair_3 references,"silent_4 references, rule 7","wrong_repair_4 references, rule 7"
+16,hermes1,population,independent,0.0,0,91.85,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,population,independent,0.0,1 h,105.7,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,population,independent,0.0,1 day,128.8,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,population,independent,0.0,30 days,163.9,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,population,independent,0.0,1 year,196.1,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,"per line, no noise",independent,0.0,0,27.31,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,"per line, no noise",independent,0.0,1 h,36.37,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,"per line, no noise",independent,0.0,1 day,49.74,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,"per line, no noise",independent,0.0,30 days,69.34,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,"per line, no noise",independent,0.0,1 year,87.4,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,population,output line,0.5,0,91.94,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,population,output line,0.5,1 h,112.2,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,population,output line,0.5,1 day,154.8,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,population,output line,0.5,30 days,222.9,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,population,output line,0.5,1 year,284,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,"per line, no noise",output line,0.5,0,27.34,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,"per line, no noise",output line,0.5,1 h,35.72,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,"per line, no noise",output line,0.5,1 day,46.99,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,"per line, no noise",output line,0.5,30 days,62.2,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,"per line, no noise",output line,0.5,1 year,75.35,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,population,input line,0.5,0,91.91,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,population,input line,0.5,1 h,105.7,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,population,input line,0.5,1 day,128.8,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,population,input line,0.5,30 days,164,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,population,input line,0.5,1 year,196.3,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,"per line, no noise",input line,0.5,0,27.32,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,"per line, no noise",input line,0.5,1 h,36.28,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,"per line, no noise",input line,0.5,1 day,49.67,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,"per line, no noise",input line,0.5,30 days,69.25,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,"per line, no noise",input line,0.5,1 year,87.32,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,population,block,0.5,0,91.88,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,population,block,0.5,1 h,106.7,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,population,block,0.5,1 day,133.1,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,population,block,0.5,30 days,174.3,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,population,block,0.5,1 year,212.1,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,"per line, no noise",block,0.5,0,27.3,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,"per line, no noise",block,0.5,1 h,36.15,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,"per line, no noise",block,0.5,1 day,49.04,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,"per line, no noise",block,0.5,30 days,67.8,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes1,"per line, no noise",block,0.5,1 year,84.84,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes2,population,independent,0.0,0,3.888,0.9593,0.3202,0.2981,0.3437,0,0,0,0
+16,hermes2,population,independent,0.0,1 h,5.659,0.9893,0.1354,0.1226,0.1494,0,0,0,0
+16,hermes2,population,independent,0.0,1 day,10.28,0.9995,0.0124,0.0104,0.0147,0,0,0,0
+16,hermes2,population,independent,0.0,30 days,20.74,1.0000,0.0001,0.0000,0.0002,0,0,0,0
+16,hermes2,population,independent,0.0,1 year,33.71,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes2,"per line, no noise",independent,0.0,0,0.5556,0.4228,0.9798,0.9786,0.9811,0,0,0,0
+16,hermes2,"per line, no noise",independent,0.0,1 h,0.9948,0.6243,0.9199,0.9171,0.9227,0,0,0,0
+16,hermes2,"per line, no noise",independent,0.0,1 day,2.071,0.8649,0.6638,0.6573,0.6705,0,0,0,0
+16,hermes2,"per line, no noise",independent,0.0,30 days,4.522,0.9862,0.1926,0.1866,0.1987,0,0,0,0
+16,hermes2,"per line, no noise",independent,0.0,1 year,7.744,0.9992,0.0249,0.0233,0.0267,0,0,0,0
+16,hermes2,population,output line,0.5,0,3.891,0.9607,0.3204,0.2985,0.3434,0,0,0,0
+16,hermes2,population,output line,0.5,1 h,6.877,0.9951,0.0768,0.0679,0.0865,0,0,0,0
+16,hermes2,population,output line,0.5,1 day,19.6,1.0000,0.0004,0.0002,0.0006,0,0,0,0
+16,hermes2,population,output line,0.5,30 days,53.34,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes2,population,output line,0.5,1 year,93.57,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes2,"per line, no noise",output line,0.5,0,0.5556,0.4224,0.9801,0.9789,0.9813,0,0,0,0
+16,hermes2,"per line, no noise",output line,0.5,1 h,0.959,0.6098,0.9254,0.9226,0.9282,0,0,0,0
+16,hermes2,"per line, no noise",output line,0.5,1 day,1.81,0.8265,0.7311,0.7255,0.7365,0,0,0,0
+16,hermes2,"per line, no noise",output line,0.5,30 days,3.465,0.9619,0.3473,0.3406,0.3540,0,0,0,0
+16,hermes2,"per line, no noise",output line,0.5,1 year,5.351,0.9932,0.1188,0.1145,0.1230,0,0,0,0
+16,hermes2,population,input line,0.5,0,3.879,0.9603,0.3218,0.2994,0.3454,0,0,0,0
+16,hermes2,population,input line,0.5,1 h,5.559,0.9891,0.1393,0.1271,0.1533,0,0,0,0
+16,hermes2,population,input line,0.5,1 day,10.1,0.9995,0.0144,0.0119,0.0172,0,0,0,0
+16,hermes2,population,input line,0.5,30 days,20.43,1.0000,0.0002,0.0001,0.0003,0,0,0,0
+16,hermes2,population,input line,0.5,1 year,33.28,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes2,"per line, no noise",input line,0.5,0,0.5555,0.4225,0.9798,0.9784,0.9810,0,0,0,0
+16,hermes2,"per line, no noise",input line,0.5,1 h,0.9911,0.6204,0.9196,0.9166,0.9225,0,0,0,0
+16,hermes2,"per line, no noise",input line,0.5,1 day,2.048,0.8620,0.6713,0.6634,0.6789,0,0,0,0
+16,hermes2,"per line, no noise",input line,0.5,30 days,4.488,0.9849,0.2035,0.1942,0.2132,0,0,0,0
+16,hermes2,"per line, no noise",input line,0.5,1 year,7.704,0.9988,0.0319,0.0287,0.0353,0,0,0,0
+16,hermes2,population,block,0.5,0,3.897,0.9600,0.3186,0.2969,0.3419,0,0,0,0
+16,hermes2,population,block,0.5,1 h,5.957,0.9918,0.1153,0.1045,0.1268,0,0,0,0
+16,hermes2,population,block,0.5,1 day,12.21,0.9999,0.0045,0.0037,0.0055,0,0,0,0
+16,hermes2,population,block,0.5,30 days,27.17,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes2,population,block,0.5,1 year,45.67,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,hermes2,"per line, no noise",block,0.5,0,0.5541,0.4211,0.9803,0.9789,0.9815,0,0,0,0
+16,hermes2,"per line, no noise",block,0.5,1 h,0.9869,0.6194,0.9208,0.9178,0.9237,0,1,0,0
+16,hermes2,"per line, no noise",block,0.5,1 day,2.029,0.8585,0.6753,0.6679,0.6826,0,0,0,0
+16,hermes2,"per line, no noise",block,0.5,30 days,4.347,0.9838,0.2142,0.2070,0.2215,0,0,0,0
+16,hermes2,"per line, no noise",block,0.5,1 year,7.386,0.9988,0.0326,0.0303,0.0349,0,0,0,0
+16,pcmlike,population,independent,0.0,0,0.172,0.1522,0.9984,0.9977,0.9990,0,0,0,0
+16,pcmlike,population,independent,0.0,1 h,2.82,0.9025,0.5151,0.4839,0.5453,0,0,0,0
+16,pcmlike,population,independent,0.0,1 day,16.85,1.0000,0.0010,0.0004,0.0022,0,0,0,0
+16,pcmlike,population,independent,0.0,30 days,60.67,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,pcmlike,population,independent,0.0,1 year,115.3,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,pcmlike,"per line, no noise",independent,0.0,0,0.005737,0.0057,1.0000,1.0000,1.0000,0,0,0,0
+16,pcmlike,"per line, no noise",independent,0.0,1 h,0.119,0.1113,0.9997,0.9995,0.9998,0,0,0,0
+16,pcmlike,"per line, no noise",independent,0.0,1 day,0.9944,0.6178,0.9192,0.9110,0.9269,0,0,0,0
+16,pcmlike,"per line, no noise",independent,0.0,30 days,6.053,0.9962,0.0803,0.0717,0.0895,0,1,0,0
+16,pcmlike,"per line, no noise",independent,0.0,1 year,16.42,1.0000,0.0001,0.0000,0.0002,0,0,0,0
+16,pcmlike,population,output line,0.5,0,0.173,0.1529,0.9982,0.9976,0.9988,0,0,0,0
+16,pcmlike,population,output line,0.5,1 h,21.1,0.9999,0.0014,0.0005,0.0026,0,0,0,0
+16,pcmlike,population,output line,0.5,1 day,98.63,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,pcmlike,population,output line,0.5,30 days,238.2,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,pcmlike,population,output line,0.5,1 year,357.4,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,pcmlike,"per line, no noise",output line,0.5,0,0.005432,0.0054,1.0000,1.0000,1.0000,0,0,0,0
+16,pcmlike,"per line, no noise",output line,0.5,1 h,0.05325,0.0517,1.0000,0.9999,1.0000,0,0,0,0
+16,pcmlike,"per line, no noise",output line,0.5,1 day,0.2722,0.2360,0.9967,0.9961,0.9972,0,0,0,0
+16,pcmlike,"per line, no noise",output line,0.5,30 days,1.309,0.7188,0.8549,0.8441,0.8648,0,0,0,0
+16,pcmlike,"per line, no noise",output line,0.5,1 year,3.46,0.9630,0.3535,0.3341,0.3720,0,0,0,0
+16,pcmlike,population,input line,0.5,0,0.1719,0.1516,0.9983,0.9976,0.9990,0,0,0,0
+16,pcmlike,population,input line,0.5,1 h,2.902,0.8687,0.5468,0.5036,0.5888,0,0,0,0
+16,pcmlike,population,input line,0.5,1 day,17.02,0.9997,0.0079,0.0055,0.0107,0,0,0,0
+16,pcmlike,population,input line,0.5,30 days,61.23,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,pcmlike,population,input line,0.5,1 year,117,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,pcmlike,"per line, no noise",input line,0.5,0,0.005371,0.0054,1.0000,1.0000,1.0000,0,0,0,0
+16,pcmlike,"per line, no noise",input line,0.5,1 h,0.126,0.1168,0.9994,0.9992,0.9996,0,0,0,0
+16,pcmlike,"per line, no noise",input line,0.5,1 day,1.045,0.5974,0.8945,0.8745,0.9136,0,0,0,0
+16,pcmlike,"per line, no noise",input line,0.5,30 days,6.291,0.9849,0.1641,0.1394,0.1906,0,0,0,0
+16,pcmlike,"per line, no noise",input line,0.5,1 year,16.88,0.9999,0.0035,0.0021,0.0052,0,0,0,0
+16,pcmlike,population,block,0.5,0,0.1731,0.1532,0.9983,0.9977,0.9989,0,0,0,0
+16,pcmlike,population,block,0.5,1 h,5.219,0.9712,0.2247,0.1939,0.2570,0,0,0,0
+16,pcmlike,population,block,0.5,1 day,29.81,1.0000,0.0001,0.0000,0.0002,0,0,0,0
+16,pcmlike,population,block,0.5,30 days,94.23,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,pcmlike,population,block,0.5,1 year,165.3,1.0000,0.0000,0.0000,0.0000,0,0,0,0
+16,pcmlike,"per line, no noise",block,0.5,0,0.005737,0.0057,1.0000,1.0000,1.0000,0,0,0,0
+16,pcmlike,"per line, no noise",block,0.5,1 h,0.1106,0.1041,0.9997,0.9996,0.9998,0,0,0,0
+16,pcmlike,"per line, no noise",block,0.5,1 day,0.9274,0.5864,0.9280,0.9193,0.9367,0,0,0,0
+16,pcmlike,"per line, no noise",block,0.5,30 days,5.49,0.9911,0.1336,0.1186,0.1499,0,0,0,0
+16,pcmlike,"per line, no noise",block,0.5,1 year,14.49,1.0000,0.0007,0.0004,0.0010,0,0,0,0
+4,hermes1,population,independent,0.0,0,0.5162,0.3343,0.9741,0.9618,0.9841,0,0,0,0
+4,hermes1,population,independent,0.0,1 h,0.6738,0.4100,0.9584,0.9416,0.9723,0,0,0,0
+4,hermes1,population,independent,0.0,1 day,0.9647,0.5220,0.9203,0.8968,0.9406,0,0,0,0
+4,hermes1,population,independent,0.0,30 days,1.495,0.6683,0.8339,0.8002,0.8658,0,0,0,0
+4,hermes1,population,independent,0.0,1 year,2.081,0.7724,0.7327,0.6908,0.7731,0,0,0,0
+4,hermes1,"per line, no noise",independent,0.0,0,0.01746,0.0169,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes1,"per line, no noise",independent,0.0,1 h,0.03103,0.0296,0.9999,0.9998,1.0000,0,0,0,0
+4,hermes1,"per line, no noise",independent,0.0,1 day,0.05418,0.0508,0.9999,0.9997,1.0000,0,0,0,0
+4,hermes1,"per line, no noise",independent,0.0,30 days,0.09874,0.0907,0.9997,0.9994,0.9999,0,0,0,0
+4,hermes1,"per line, no noise",independent,0.0,1 year,0.1482,0.1319,0.9993,0.9988,0.9997,0,0,0,0
+4,hermes1,population,output line,0.5,0,0.5064,0.3290,0.9754,0.9633,0.9853,0,0,0,0
+4,hermes1,population,output line,0.5,1 h,0.6859,0.4154,0.9580,0.9421,0.9715,0,0,0,0
+4,hermes1,population,output line,0.5,1 day,1.02,0.5452,0.9148,0.8909,0.9357,0,0,0,0
+4,hermes1,population,output line,0.5,30 days,1.67,0.7066,0.8045,0.7686,0.8377,0,0,0,0
+4,hermes1,population,output line,0.5,1 year,2.381,0.8099,0.6750,0.6328,0.7177,0,0,0,0
+4,hermes1,"per line, no noise",output line,0.5,0,0.01758,0.0171,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes1,"per line, no noise",output line,0.5,1 h,0.02872,0.0274,1.0000,0.9999,1.0000,0,0,0,0
+4,hermes1,"per line, no noise",output line,0.5,1 day,0.04939,0.0463,0.9998,0.9996,1.0000,0,0,0,0
+4,hermes1,"per line, no noise",output line,0.5,30 days,0.08078,0.0749,0.9996,0.9990,1.0000,0,0,0,0
+4,hermes1,"per line, no noise",output line,0.5,1 year,0.1171,0.1061,0.9991,0.9979,0.9998,0,0,0,0
+4,hermes1,population,input line,0.5,0,0.5124,0.3324,0.9744,0.9627,0.9842,0,0,0,0
+4,hermes1,population,input line,0.5,1 h,0.6669,0.4087,0.9579,0.9430,0.9712,0,0,0,0
+4,hermes1,population,input line,0.5,1 day,0.9594,0.5188,0.9189,0.8960,0.9397,0,0,0,0
+4,hermes1,population,input line,0.5,30 days,1.498,0.6580,0.8307,0.7948,0.8651,0,0,0,0
+4,hermes1,population,input line,0.5,1 year,2.081,0.7522,0.7328,0.6861,0.7789,0,0,0,0
+4,hermes1,"per line, no noise",input line,0.5,0,0.01701,0.0164,1.0000,0.9999,1.0000,0,0,0,0
+4,hermes1,"per line, no noise",input line,0.5,1 h,0.02881,0.0275,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes1,"per line, no noise",input line,0.5,1 day,0.05217,0.0492,0.9999,0.9998,1.0000,0,0,0,0
+4,hermes1,"per line, no noise",input line,0.5,30 days,0.09588,0.0882,0.9997,0.9994,0.9999,0,0,0,0
+4,hermes1,"per line, no noise",input line,0.5,1 year,0.1495,0.1326,0.9992,0.9985,0.9996,0,0,0,0
+4,hermes1,population,block,0.5,0,0.5102,0.3302,0.9749,0.9629,0.9847,0,0,0,0
+4,hermes1,population,block,0.5,1 h,0.6782,0.4156,0.9548,0.9369,0.9696,0,0,0,0
+4,hermes1,population,block,0.5,1 day,1.041,0.5499,0.9035,0.8762,0.9276,0,0,0,0
+4,hermes1,population,block,0.5,30 days,1.749,0.7143,0.7823,0.7408,0.8198,0,0,0,0
+4,hermes1,population,block,0.5,1 year,2.545,0.8193,0.6451,0.5968,0.6908,0,0,0,0
+4,hermes1,"per line, no noise",block,0.5,0,0.01728,0.0166,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes1,"per line, no noise",block,0.5,1 h,0.02976,0.0283,0.9999,0.9998,1.0000,0,0,0,0
+4,hermes1,"per line, no noise",block,0.5,1 day,0.04958,0.0468,0.9999,0.9997,1.0000,0,0,0,0
+4,hermes1,"per line, no noise",block,0.5,30 days,0.08422,0.0779,0.9997,0.9992,1.0000,0,0,0,0
+4,hermes1,"per line, no noise",block,0.5,1 year,0.1192,0.1085,0.9994,0.9985,0.9998,0,0,0,0
+4,hermes2,population,independent,0.0,0,0.002434,0.0023,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,population,independent,0.0,1 h,0.003853,0.0035,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,population,independent,0.0,1 day,0.008293,0.0077,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,population,independent,0.0,30 days,0.02536,0.0237,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,population,independent,0.0,1 year,0.06493,0.0579,0.9998,0.9996,1.0000,0,0,0,0
+4,hermes2,"per line, no noise",independent,0.0,0,0,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,"per line, no noise",independent,0.0,1 h,4.578e-05,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,"per line, no noise",independent,0.0,1 day,0.0001602,0.0002,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,"per line, no noise",independent,0.0,30 days,0.0004654,0.0005,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,"per line, no noise",independent,0.0,1 year,0.0009689,0.0010,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,population,output line,0.5,0,0.002571,0.0024,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,population,output line,0.5,1 h,0.004272,0.0040,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,population,output line,0.5,1 day,0.01126,0.0106,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,population,output line,0.5,30 days,0.04655,0.0417,0.9999,0.9998,1.0000,0,0,0,0
+4,hermes2,population,output line,0.5,1 year,0.1258,0.1024,0.9982,0.9954,0.9997,0,0,0,0
+4,hermes2,"per line, no noise",output line,0.5,0,0,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,"per line, no noise",output line,0.5,1 h,2.289e-05,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,"per line, no noise",output line,0.5,1 day,8.392e-05,0.0001,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,"per line, no noise",output line,0.5,30 days,0.0003128,0.0003,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,"per line, no noise",output line,0.5,1 year,0.0009537,0.0010,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,population,input line,0.5,0,0.002586,0.0024,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,population,input line,0.5,1 h,0.003403,0.0033,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,population,input line,0.5,1 day,0.006912,0.0067,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,population,input line,0.5,30 days,0.0206,0.0199,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,population,input line,0.5,1 year,0.0526,0.0488,0.9999,0.9997,1.0000,0,0,0,0
+4,hermes2,"per line, no noise",input line,0.5,0,2.289e-05,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,"per line, no noise",input line,0.5,1 h,4.578e-05,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,"per line, no noise",input line,0.5,1 day,0.0001526,0.0002,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,"per line, no noise",input line,0.5,30 days,0.0005798,0.0006,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,"per line, no noise",input line,0.5,1 year,0.001236,0.0012,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,population,block,0.5,0,0.002449,0.0023,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,population,block,0.5,1 h,0.004593,0.0042,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,population,block,0.5,1 day,0.01422,0.0127,1.0000,0.9999,1.0000,0,0,0,0
+4,hermes2,population,block,0.5,30 days,0.05628,0.0487,0.9997,0.9994,1.0000,0,0,0,0
+4,hermes2,population,block,0.5,1 year,0.1452,0.1123,0.9971,0.9946,0.9990,0,0,0,0
+4,hermes2,"per line, no noise",block,0.5,0,1.526e-05,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,"per line, no noise",block,0.5,1 h,3.815e-05,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,"per line, no noise",block,0.5,1 day,0.0001144,0.0001,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,"per line, no noise",block,0.5,30 days,0.0004959,0.0005,1.0000,1.0000,1.0000,0,0,0,0
+4,hermes2,"per line, no noise",block,0.5,1 year,0.0008163,0.0008,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,population,independent,0.0,0,0,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,population,independent,0.0,1 h,0.0002518,0.0003,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,population,independent,0.0,1 day,0.01379,0.0125,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,population,independent,0.0,30 days,0.1919,0.1240,0.9931,0.9858,0.9987,0,0,0,0
+4,pcmlike,population,independent,0.0,1 year,0.7029,0.3205,0.9527,0.9223,0.9779,0,0,0,0
+4,pcmlike,"per line, no noise",independent,0.0,0,0,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,"per line, no noise",independent,0.0,1 h,0,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,"per line, no noise",independent,0.0,1 day,7.629e-06,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,"per line, no noise",independent,0.0,30 days,0.0001678,0.0002,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,"per line, no noise",independent,0.0,1 year,0.002029,0.0020,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,population,output line,0.5,0,0,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,population,output line,0.5,1 h,0.003616,0.0035,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,population,output line,0.5,1 day,0.1018,0.0702,0.9982,0.9959,0.9998,0,0,0,0
+4,pcmlike,population,output line,0.5,30 days,0.6743,0.3138,0.9607,0.9354,0.9817,0,0,0,0
+4,pcmlike,population,output line,0.5,1 year,1.721,0.5748,0.8592,0.8111,0.9019,0,0,0,0
+4,pcmlike,"per line, no noise",output line,0.5,0,0,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,"per line, no noise",output line,0.5,1 h,0,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,"per line, no noise",output line,0.5,1 day,0,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,"per line, no noise",output line,0.5,30 days,3.052e-05,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,"per line, no noise",output line,0.5,1 year,0.0002289,0.0002,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,population,input line,0.5,0,0,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,population,input line,0.5,1 h,0.0007172,0.0007,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,population,input line,0.5,1 day,0.01775,0.0121,1.0000,0.9999,1.0000,0,0,0,0
+4,pcmlike,population,input line,0.5,30 days,0.1853,0.1059,0.9911,0.9806,0.9990,0,0,0,0
+4,pcmlike,population,input line,0.5,1 year,0.6789,0.2759,0.9481,0.9196,0.9718,0,0,0,0
+4,pcmlike,"per line, no noise",input line,0.5,0,0,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,"per line, no noise",input line,0.5,1 h,0,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,"per line, no noise",input line,0.5,1 day,0,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,"per line, no noise",input line,0.5,30 days,0.0001907,0.0002,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,"per line, no noise",input line,0.5,1 year,0.001671,0.0016,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,population,block,0.5,0,0,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,population,block,0.5,1 h,0.01762,0.0120,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,population,block,0.5,1 day,0.1312,0.0685,0.9993,0.9984,1.0000,0,0,0,0
+4,pcmlike,population,block,0.5,30 days,0.7069,0.3008,0.9539,0.9296,0.9741,0,0,0,0
+4,pcmlike,population,block,0.5,1 year,1.818,0.5319,0.8140,0.7603,0.8657,0,0,0,0
+4,pcmlike,"per line, no noise",block,0.5,0,0,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,"per line, no noise",block,0.5,1 h,0,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,"per line, no noise",block,0.5,1 day,0,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,"per line, no noise",block,0.5,30 days,1.526e-05,0.0000,1.0000,1.0000,1.0000,0,0,0,0
+4,pcmlike,"per line, no noise",block,0.5,1 year,5.341e-05,0.0001,1.0000,1.0000,1.0000,0,0,0,0

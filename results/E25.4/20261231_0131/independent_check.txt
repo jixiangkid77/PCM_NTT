@@ -1,0 +1,64 @@
+E25.4 independent check of 20261231_0131
+A. the run and its files
+PASS  config.json: SHA-256 of the code against the repository: 23 values, 0 differ
+PASS  config.json: the plan of the protocol: 17 values, 0 differ
+PASS  log: names the run and ends with 'done': 'E25.4 run 20261231_0131', 'done'
+PASS  log: its tables equal the csv files: 1020 lines, 0 differ
+PASS  log: R0, and the counts with the noise kept are those of E25.2: R0 cells of E25.2 with its read noise put back, and the generator before the inputs: equal
+B. the cells
+PASS  with the noise put back my cells are those of E25, both calibrations, and the generator stands where E25.2 draws the inputs: 232 instances of 192 cases at 5 times, largest difference 2e-15 of a level
+C. transforms with the noise of the run
+PASS  4 rows: transforms and zero sums by the number of events, events, those of more than one level, wrong outputs and misses equal the records: 620 instances and times of all 96 cases, 43593525 events, 1373 zero sums with two events or more, 0 counts differ
+PASS  8 rows: transforms and zero sums by the number of events, events, those of more than one level, wrong outputs and misses equal the records: 540 instances and times of all 96 cases, 128425394 events, 468 zero sums with two events or more, 0 counts differ
+D. the noise itself: expectation, and noise of my own
+PASS  calibration population: the events of the records scatter around my expectation for these cells and inputs as they should: 562 instances and times with a variance above 5: mean of the deviations 0.003, mean square 1.012, largest 3.5 standard deviations
+PASS  calibration per line: the events of the records scatter around my expectation for these cells and inputs as they should: 570 instances and times with a variance above 5: mean of the deviations 0.009, mean square 1.138, largest 3.0 standard deviations
+PASS  1-bit cells, 1-bit digits, 4 rows: my counts agree with those of the same instances within the spread of two counts: 46 instances and times, 9 counts, largest deviation 1.8 standard deviations (transforms at 9-16); at two events 39/q in 13926 transforms against 38/q in 13788
+PASS  1-bit cells, 2-bit digits, 4 rows: my counts agree with those of the same instances within the spread of two counts: 229 instances and times, 11 counts, largest deviation 1.4 standard deviations (zero sums at 17 and more); at two events 196/q in 41906 transforms against 200/q in 41689
+PASS  2-bit cells, 1-bit digits, 4 rows: my counts agree with those of the same instances within the spread of two counts: 184 instances and times, 11 counts, largest deviation 2.6 standard deviations (zero sums at 2); at two events 133/q in 31733 transforms against 154/q in 31898
+PASS  2-bit cells, 2-bit digits, 4 rows: my counts agree with those of the same instances within the spread of two counts: 127 instances and times, 10 counts, largest deviation 1.9 standard deviations (zero sums at 2); at two events 258/q in 416 transforms against 502/q in 398
+PASS  1-bit cells, 1-bit digits, 8 rows: my counts agree with those of the same instances within the spread of two counts: 136 instances and times, 11 counts, largest deviation 2.0 standard deviations (zero sums at 4-8); at two events 146/q in 27978 transforms against 150/q in 27888
+PASS  1-bit cells, 2-bit digits, 8 rows: my counts agree with those of the same instances within the spread of two counts: 110 instances and times, 11 counts, largest deviation 1.9 standard deviations (zero sums at 9-16); at two events 242/q in 5683 transforms against 197/q in 5690
+PASS  2-bit cells, 1-bit digits, 8 rows: my counts agree with those of the same instances within the spread of two counts: 45 instances and times, 11 counts, largest deviation 1.7 standard deviations (zero sums at 3); at two events 180/q in 2002 transforms against 193/q in 1952
+E. the laws
+PASS  closed form, and 1/q beyond 16 events: `by_uniform` of every instance and time of the sixteen geometries: largest difference 4e-15 zero sums
+PASS  independent decisions over the drawn inputs of the run: equal to mine at every number of events: 266 instances and times, 889.9 zero sums at 2 to 16 events, largest relative difference 9e-11
+PASS  independent decisions over all patterns of the inputs: the drawn inputs of the run change the sum by less than 2 %: 516.12 zero sums against 516.53, a ratio of 0.9992
+PASS  two events on 4 rows: the law in which the lines of a digit see the same input values gives the count, where independent decisions give too few: 1, 1 bits 1083 zero sums, 0.988 (0.936 to 1.041) times this law, 1.174 times independent decisions; 1, 2 bits 8805 zero sums, 1.003 (0.980 to 1.027) times this law, 1.418 times independent decisions; 2, 1 bits 4848 zero sums, 1.016 (0.987 to 1.044) times this law, 1.134 times independent decisions; 2, 2 bits 128 zero sums, 0.935 (0.777 to 1.102) times this law, 1.026 times independent decisions
+F. the records
+PASS  counts agree with each other: transforms, events, zero sums, right outputs, misses, and the instances and times with laws: 192 cases, 10 relations
+PASS  the noise kept: 64 of the 128 instances of E25.2 in every case: 192 cases
+G. the tables from the records
+PASS  cases: counts, rates and laws: 960 rows, 15 columns (cell_bits, digit_bits, device, rows, calibration, time, mean_K, noise_kept_mean_K, over_one_level, wrong_outputs, misses_of_s0, misses_times_q, transforms_with_two_events, zero_sums_at_two, instances_with_law), 14400 cells, 0 differ
+PASS  cases: every column is recounted: 15 columns
+PASS  zero_sums: counts, rates and laws: 58 rows, 13 columns (cell_bits, digit_bits, rows, K, transforms, zero_sums, share_times_q, closed_form_times_q, noise_kept_transforms, noise_kept_times_q, decisions_times_q, over_closed_form, over_decisions), 754 cells, 0 differ
+PASS  zero_sums: intervals: 58 rows, 10 columns (lo, hi, exact_lo, exact_hi, noise_kept_lo, noise_kept_hi, over_closed_form_lo, over_closed_form_hi, over_decisions_lo, over_decisions_hi), 580 cells, 0 differ
+PASS  zero_sums: every column is recounted: 23 columns
+H. the gates
+PASS  G1: holds for my values, true in config.json and PASS in the log: 1482611 transforms with one event, 0 zero sums; config.json True, log PASS
+PASS  R0 (section B): true in config.json and PASS in the log, and there is no other gate: R0, G1
+PASS  log: its line on two events: two events, 7 cases with 2000 transforms or more: 80.057/q to 336.701/q
+I. the text (R4)
+PASS  the Record has its two tables: 2 found
+PASS  table of the Record 'cells, digits (bits) | rows | transforms with two events ...': 7 rows, 42 cells, 0 differ
+PASS  table of the Record 'rows | K | transforms ...': 10 rows, 70 cells, 0 differ
+PASS  plan, what E25.2 finds: 2 numbers (5.9, 412)
+PASS  plan, the law of independent decisions: 0 numbers
+PASS  plan, the order of the draws: 0 numbers
+PASS  plan, the short run, as the first two instances of the records: 2 numbers (25, 193)
+PASS  Record, the run: 0 numbers
+PASS  Record, two events: 8 numbers (80, 60, 103, 337, 279, 398, 0.16, 254)
+PASS  Record, against the noise kept: 8 numbers (0.16, 5.9, 5.8, 84, 171, 186, 109, 1403)
+PASS  Record, no range: 5 numbers (63377, 482, 241, 173, 321)
+PASS  Record, the table of both laws: 0 numbers
+PASS  Record, independent decisions at two events: 3 numbers (29, 6, 42)
+PASS  Record, the reason: 12 numbers (0.99, 0.94, 1.04, 1.00, 0.98, 1.03, 1.02, 0.99, 1.04, 0.93, 0.78, 1.10)
+PASS  Record, levels, and three events and more: 4 numbers (1.7, 15, 22, 7)
+PASS  Record, what s_0 misses: 10 numbers (23, 40, 13, 2.3, 1.00, 1.01, 74, 1.6, 0.41, 1.58)
+PASS  Record, the calibration of the lines: 10 numbers (1.3, 451, 1.0, 20, 257, 1.9, 1.00, 0.72, 1.3, 471)
+PASS  Record, fewer than one event: 0 numbers
+PASS  Record, the limits: 0 numbers
+PASS  Record: every other number traces to a table, the records or the log: 0 left
+PASS  Record: every experiment that it cites has a Record: E25, E25.2, E25.3, E7
+PASS  Record: it says that R3 and R4 PASS on every item, which every item above supports: 52 PASS, 0 FAIL before this one
+TOTAL  53 PASS, 0 FAIL

@@ -1,0 +1,41 @@
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g[10] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g[11] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g[12] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g[13] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g[14] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g[15] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g[1] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g[2] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g[3] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g[4] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g[5] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g[6] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g[7] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g[8] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g[9] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find u_cg0 in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find u_cg1 in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find u_cgw in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+B 0 5743 6185 3789 1346 6580 4062 2036 4 704 1350 1511 4608 6060 7435 1175 117
+B 1 2899 5877 5589 4291 6349 7255 1778 1866 4120 1606 4501 5577 3261 4769 4269 4623
+B 2 4889 3566 6971 3158 4132 5077 5298 7352 358 5826 4957 5567 1269 2668 4834 2019
+B 3 1989 6361 832 1213 1456 6422 2880 2840 6722 2240 5857 1848 3816 397 7322 858
+B 4 5112 1834 7585 138 1129 356 4608 1694 976 4982 1170 4018 2901 5285 2973 2969
+B 5 5437 6499 6814 652 2269 4840 4156 1411 3538 2258 2460 6162 4665 6114 7284 5494
+B 6 5099 30 2359 125 108 3935 635 2804 4042 7150 3706 7418 5505 1708 3753 6103
+B 7 7147 5467 1918 95 6867 6961 2560 2676 1867 2530 1424 4023 1138 3986 1832 3690
+W 2200

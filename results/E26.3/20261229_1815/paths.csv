@@ -1,0 +1,25 @@
+path,check,netlist,blocks_nJ,digital_transform_nJ,array_as_modelled_nJ,path_as_modelled_nJ,as_modelled_over_digital,array_logic_at_1.8_V_nJ,path_logic_at_1.8_V_nJ,logic_at_1.8_V_over_digital,array_all_at_1.8_V_nJ,path_all_at_1.8_V_nJ,all_at_1.8_V_over_digital
+"residues, one array of 256 rows","three references, no error",before,17.03,79.19,222.28,239.31,3.022,318.97,336.00,4.243,426.15,443.18,5.597
+"residues, one array of 256 rows","four references, no error",before,19.84,79.19,222.28,242.12,3.058,318.97,338.81,4.279,426.15,445.99,5.632
+"residues, one array of 256 rows","four references, one error",before,27.99,79.19,222.28,250.27,3.161,318.97,346.96,4.382,426.15,454.14,5.735
+"residues, one array of 256 rows","four references, two errors",before,41.80,79.19,222.28,264.08,3.335,318.97,360.77,4.556,426.15,467.95,5.909
+"CBD(2), two passes on one array of 256 rows","three references, no error",before,25.07,75.36,54.85,79.93,1.061,87.35,112.42,1.492,105.16,130.23,1.728
+"CBD(2), two passes on one array of 256 rows","four references, no error",before,27.88,75.36,54.85,82.73,1.098,87.35,115.23,1.529,105.16,133.04,1.766
+"CBD(2), two passes on one array of 256 rows","four references, one error",before,36.03,75.36,54.85,90.89,1.206,87.35,123.39,1.637,105.16,141.20,1.874
+"CBD(2), two passes on one array of 256 rows","four references, two errors",before,49.84,75.36,54.85,104.69,1.389,87.35,137.19,1.821,105.16,155.00,2.057
+"residues, two stages of 16 points","3 references, no repair, least",before,30.79,79.19,380.60,411.40,5.195,667.25,698.04,8.815,729.67,760.47,9.603
+"residues, two stages of 16 points","3 references, no repair, most",before,83.42,79.19,380.60,464.02,5.860,667.25,750.67,9.480,729.67,813.09,10.268
+"residues, two stages of 16 points","4 references, repair of one by trial, least",before,38.48,79.19,380.60,419.08,5.292,667.25,705.72,8.912,729.67,768.15,9.700
+"residues, two stages of 16 points","4 references, repair of one by trial, most",before,96.23,79.19,380.60,476.83,6.022,667.25,763.48,9.642,729.67,825.90,10.430
+"residues, one array of 256 rows","three references, no error",layout,34.56,160.01,222.28,256.84,1.605,318.97,353.53,2.209,426.15,460.70,2.879
+"residues, one array of 256 rows","four references, no error",layout,39.62,160.01,222.28,261.90,1.637,318.97,358.59,2.241,426.15,465.77,2.911
+"residues, one array of 256 rows","four references, one error",layout,53.76,160.01,222.28,276.04,1.725,318.97,372.73,2.329,426.15,479.91,2.999
+"residues, one array of 256 rows","four references, two errors",layout,76.32,160.01,222.28,298.60,1.866,318.97,395.30,2.470,426.15,502.47,3.140
+"CBD(2), two passes on one array of 256 rows","three references, no error",layout,51.57,151.72,54.85,106.42,0.701,87.35,138.92,0.916,105.16,156.73,1.033
+"CBD(2), two passes on one array of 256 rows","four references, no error",layout,56.64,151.72,54.85,111.49,0.735,87.35,143.99,0.949,105.16,161.80,1.066
+"CBD(2), two passes on one array of 256 rows","four references, one error",layout,70.80,151.72,54.85,125.65,0.828,87.35,158.15,1.042,105.16,175.96,1.160
+"CBD(2), two passes on one array of 256 rows","four references, two errors",layout,93.36,151.72,54.85,148.22,0.977,87.35,180.71,1.191,105.16,198.53,1.309
+"residues, two stages of 16 points","3 references, no repair, least",layout,68.27,160.01,380.60,448.87,2.805,667.25,735.51,4.597,729.67,797.94,4.987
+"residues, two stages of 16 points","3 references, no repair, most",layout,158.98,160.01,380.60,539.58,3.372,667.25,826.23,5.164,729.67,888.65,5.554
+"residues, two stages of 16 points","4 references, repair of one by trial, least",layout,81.75,160.01,380.60,462.35,2.890,667.25,749.00,4.681,729.67,811.42,5.071
+"residues, two stages of 16 points","4 references, repair of one by trial, most",layout,179.35,160.01,380.60,559.95,3.499,667.25,846.59,5.291,729.67,909.02,5.681

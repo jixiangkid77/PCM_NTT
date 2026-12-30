@@ -16,6 +16,8 @@ logs/**/*_smoke.log
 # records of each transform and files for resuming; the records of a formal run are
 # attached to the releases of this repository
 results/**/*.npz
+results/**/*.def
+results/**/*.spef
 results/**/partial/
 
 # working documents

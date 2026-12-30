@@ -23,7 +23,7 @@ PCM_NTT/
 └── src/pcm_ntt/         shared library: transform, crossbar, alphabet, traces, checker, events, digit_law, decoders, half_turn, devices, stats, runs, report
 ```
 
-`<run>` is the start time of the run (YYYYMMDD_HHMM, JST); a run never overwrites an earlier one. `config.json` holds the parameters and the SHA-256 of the code of the run. Records of single transforms (`.npz`) are attached to the releases of this repository.
+`<run>` is the start time of the run (YYYYMMDD_HHMM, JST); a run never overwrites an earlier one. `config.json` holds the parameters and the SHA-256 of the code of the run. Records of single transforms (`.npz`) and the layouts of E26.3 (`.def`, `.spef`) are attached to the releases of this repository.
 
 ## Experiments
 
@@ -69,9 +69,10 @@ PCM_NTT/
 | [E25](experiments/E25) | [`E25_measured_devices.py`](experiments/E25/E25_measured_devices.py) | the events and the check with device statistics fitted to measurements (two HERMES fits and an earlier PCM model, as in aihwkit 1.2.0): four converter calibrations, arrays of 4 to 256 rows, 1- and 2-bit cells, up to a year; miss probability of s0 and verdicts of three references where events are few | `20261225_0414`: [tables](results/E25/20261225_0414), [log](logs/E25/E25_20261225_0414.log) |
 | [E25.1](experiments/E25.1) | [`E25_1_law_on_devices.py`](experiments/E25.1/E25_1_law_on_devices.py) | the laws of the miss probability at every number of events on the fitted devices of E25: independent contributions, independent decisions, and all decisions of a digit under the same input bits; pairs of events by position, both definitions of a miss, each reference alone | `20261229_2134`: [tables](results/E25.1/20261229_2134), [log](logs/E25.1/E25.1_20261229_2134.log) |
 | [E25.2](experiments/E25.2) | [`E25_2_geometries.py`](experiments/E25.2/E25_2_geometries.py) | the sixteen storage geometries of E7 on small arrays of the fitted devices of E25: which of them have few events at all, the zero sums at every number of events against the closed form and the law of the digits, and what s0 misses | `20261229_2230`: [tables](results/E25.2/20261229_2230), [log](logs/E25.2/E25.2_20261229_2230.log) |
-| [E26](experiments/E26) | [`E26_hardware.py`](experiments/E26/E26_hardware.py) | the check in one pass beside the array, with three and with four references, and a digital radix-2 transform built the same way: RTL, netlists, timing at two corners and energy per transform, with and without clock gates | `20261225_1425`: [tables](results/E26/20261225_1425), [log](logs/E26/E26_20261225_1425.log) |
+| [E26](experiments/E26) | [`E26_hardware.py`](experiments/E26/E26_hardware.py) | the check in one pass beside the array, with three and with four references, and a digital radix-2 transform built the same way: RTL, netlists, timing at two corners and energy per transform, with and without clock gates (energies with the delays of the cells: E26.1, with the layout: E26.3; the array: E10.1) | `20261225_1425`: [tables](results/E26/20261225_1425), [log](logs/E26/E26_20261225_1425.log) |
 | [E26.1](experiments/E26.1) | [`E26_1_cell_delays.py`](experiments/E26.1/E26_1_cell_delays.py) | the circuits of E26 with their inputs at the clock edge, simulated with every gate at once and with the delays of their cells, and the reduction of an array output and the buffer for repairs beside the array; energy against the array of E10.1 | `20261226_1439`: [tables](results/E26.1/20261226_1439), [log](logs/E26.1/E26.1_20261226_1439.log) |
 | [E26.2](experiments/E26.2) | [`E26_2_staged_check.py`](experiments/E26.2/E26_2_staged_check.py) | the circuits for a transform in stages of 16 points: checks with and without a repair, the digital recomputation of a sub-transform, buffers, and the cost and the cadence of a whole transform with the verdicts of E29; two output buffers, the difference of two passes and small signed inputs for the array of 256 rows | `20261227_0625`: [tables](results/E26.2/20261227_0625), [log](logs/E26.2/E26.2_20261227_0625.log) |
+| [E26.3](experiments/E26.3) | [`E26_3_hardware.py`](experiments/E26.3/E26_3_hardware.py) | the circuits of E26 to E27.2 placed and routed with one set of settings: clock trees, wires, timing at two corners, energies of the check and of the digital transform under the same conditions, and the sums for one array and for the transform in stages | `20261229_1815`: [tables](results/E26.3/20261229_1815), [log](logs/E26.3/E26.3_20261229_1815.log) |
 | [E27](experiments/E27) | [`E27_alphabet_decoding.py`](experiments/E27/E27_alphabet_decoding.py) | decoding with the alphabet and a fourth reference: seven rules on the 6.3 million transforms of E21.1, every pair of errors with values in A, and every set of five coordinates | `20261225_0902`: [tables](results/E27/20261225_0902), [log](logs/E27/E27_20261225_0902.log) |
 | [E27.1](experiments/E27.1) | [`E27_1_exact_counts.py`](experiments/E27.1/E27_1_exact_counts.py) | which errors with values in the alphabet the check can mistake, counted exactly: patterns of four and five values with zero syndromes for the transforms of ML-KEM and ML-DSA and their inverses, stages of 8 to 128 points, other moduli and wider alphabets; the wrong repairs of the small arrays of E25 against baselines that keep the values of the errors | `20261226_0315`: [tables](results/E27.1/20261226_0315), [log](logs/E27.1/E27.1_20261226_0315.log) |
 | [E27.2](experiments/E27.2) | [`E27_2_half_turn.py`](experiments/E27.2/E27_2_half_turn.py) | four references without the pairs of equal values half a turn apart: what that gives up and which failures of an input line it stops, counted exactly for the transforms of ML-KEM and ML-DSA, their inverses and the stages, in the transforms of E27 and E28 and the systems of E29, and in the circuits of E26 and E26.2 | `20261227_1438`: [tables](results/E27.2/20261227_1438), [log](logs/E27.2/E27.2_20261227_1438.log) |
@@ -91,6 +92,8 @@ PCM_NTT/
 pip install -r requirements.txt
 python experiments/E1/E1_exactness_baseline.py
 python experiments/E6.4/E6_4_device_quantities.py      # before E6.2, E7 and E20, which read its last run
+python experiments/E26.3/E26_3_hardware.py --openroad <program> --platform <sky130hd folder of OpenROAD-flow-scripts>   # about four hours on two cores, after E26, E26.1, E26.2 and E27.2, with the tools below; --resume <run>, --smoke
+python experiments/E26.3/independent/e26_3_check.py --run results/E26.3/<run> --work <empty folder>
 python experiments/E31.2/E31_2_reference_cells.py         # three to four hours on two cores, after E31.1; --resume <run>, --smoke
 python experiments/E31.2/E31_2_fits.py --run results/E31.2/<run>     # half an hour
 python experiments/E31.2/independent/e31_2_check.py --run results/E31.2/<run>
@@ -149,7 +152,7 @@ python experiments/E21.1/independent/e21_1_check.py --run results/E21.1/<run>
 
 Every other script runs the same way, without arguments, from the top directory of the repository. E17 takes one minute, E18 six, the others less than one, except E5.1 with two.
 
-E5.1, E21 and E22 need Icarus Verilog, E5.1 and E22 yosys, E5.1 OpenSTA, with the library files named in [`synth/README.md`](synth/README.md); E21.1 all three; E26 all three, E26.1 all three, E26.2 all three, E27.2 all three, E30.1 all three. E22 needs a yosys version with the pass `clockgate`, given by `--yosys`. E10 writes the input of NeuroSim (`E10_make_layer.py`) and reads its output (`E10_extract.py`); the settings are in [`E10_settings.md`](experiments/E10/E10_settings.md).
+E5.1, E21 and E22 need Icarus Verilog, E5.1 and E22 yosys, E5.1 OpenSTA, with the library files named in [`synth/README.md`](synth/README.md); E21.1 all three; E26 all three, E26.1 all three, E26.2 all three, E27.2 all three, E30.1 all three. E26.3 needs OpenROAD, OpenSTA and Icarus Verilog, and the technology files of the platform `sky130hd` of OpenROAD-flow-scripts (`--openroad`, `--platform`). E22 needs a yosys version with the pass `clockgate`, given by `--yosys`. E10 writes the input of NeuroSim (`E10_make_layer.py`) and reads its output (`E10_extract.py`); the settings are in [`E10_settings.md`](experiments/E10/E10_settings.md).
 
 E10.1 and E30.1 need a checkout of [DNN_NeuroSim_V1.3](https://github.com/neurosim/DNN_NeuroSim_V1.3) at the commit that the protocol of E10.1 names, which the scripts copy, edit and build with its makefile; the short excerpts of NeuroSim's source in `experiments/E10.1/E10_1_array.py` that locate the edits remain under NeuroSim's license (Creative Commons Attribution-NonCommercial 4.0). The script also corrects NeuroSim on the paths these cases take in three files, `Tile.cpp`, `SubArray.cpp` and `HTree.cpp` (see the protocol). Its independent check reads the copies that a run leaves in `build/E10.1/` and the library file `synth/sky130_fd_sc_hd__tt_025C_1v80.lib` (see `synth/README.md`).
 
@@ -157,7 +160,7 @@ Seeds are fixed, so every table is reproduced exactly.
 
 ## Scope
 
-The analog side is a device model and an array simulator; no fabricated array is measured. Digital figures are for sky130 at the typical corner before place and route.
+The analog side is a device model and an array simulator; no fabricated array is measured. Digital figures are for sky130 at the typical corner; those of E26.3 include the layout, its clock trees and wires, the others are before place and route.
 
 ## License
 

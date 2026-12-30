@@ -1,0 +1,273 @@
+worst slack max -3.3234
+worst slack min 0.6851
+Startpoint: _12909_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _12779_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   2.7957    2.7957   clock network delay (propagated)
+   0.0000    2.7957 ^ _12909_/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.8005    3.5962 ^ _12909_/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.3346    3.9308 ^ _07294_/Y (sky130_fd_sc_hd__xnor2_4)
+   0.2623    4.1931 v _07296_/Y (sky130_fd_sc_hd__o21ai_2)
+   0.9323    5.1254 v _07297_/X (sky130_fd_sc_hd__maj3_1)
+   0.9269    6.0524 v _07298_/X (sky130_fd_sc_hd__maj3_1)
+   0.8967    6.9491 v _07299_/X (sky130_fd_sc_hd__maj3_1)
+   0.9379    7.8870 v _07300_/X (sky130_fd_sc_hd__maj3_1)
+   0.9344    8.8214 v _07301_/X (sky130_fd_sc_hd__maj3_1)
+   0.9223    9.7437 v _07302_/X (sky130_fd_sc_hd__maj3_1)
+   0.9009   10.6446 v _07303_/X (sky130_fd_sc_hd__maj3_1)
+   0.9350   11.5796 v _07304_/X (sky130_fd_sc_hd__maj3_1)
+   0.9015   12.4810 v _07305_/X (sky130_fd_sc_hd__maj3_1)
+   0.8783   13.3594 v _07306_/X (sky130_fd_sc_hd__maj3_1)
+   0.3357   13.6951 ^ _07308_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.2715   13.9666 v _07340_/Y (sky130_fd_sc_hd__nand3_1)
+   0.1647   14.1313 ^ _07341_/Y (sky130_fd_sc_hd__nand2_1)
+   0.1181   14.2494 v _07342_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.6005   14.8499 ^ _07373_/Y (sky130_fd_sc_hd__nor3_1)
+   0.5279   15.3778 ^ _07375_/X (sky130_fd_sc_hd__and2_0)
+   0.3133   15.6911 ^ _07378_/X (sky130_fd_sc_hd__xor2_1)
+   0.1278   15.8189 v _07379_/Y (sky130_fd_sc_hd__nor2_1)
+   0.0002   15.8191 v _12779_/D (sky130_fd_sc_hd__dfxtp_1)
+            15.8191   data arrival time
+
+  10.0000   10.0000   clock clk (rise edge)
+   2.7689   12.7689   clock network delay (propagated)
+   0.0000   12.7689   clock reconvergence pessimism
+            12.7689 ^ _12779_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.2731   12.4957   library setup time
+            12.4957   data required time
+-------------------------------------------------------------
+            12.4957   data required time
+           -15.8191   data arrival time
+-------------------------------------------------------------
+            -3.3234   slack (VIOLATED)
+
+
+Startpoint: in_b[4] (input port clocked by clk)
+Endpoint: _14416_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+   0.3500    0.3500 v input external delay
+   0.0234    0.3734 v in_b[4] (in)
+   1.1948    1.5682 v hold23/X (sky130_fd_sc_hd__dlygate4sd3_1)
+   0.4197    1.9879 ^ _05859_/Y (sky130_fd_sc_hd__o21ai_1)
+   0.2726    2.2605 v _05860_/Y (sky130_fd_sc_hd__o22ai_4)
+   0.3504    2.6109 v hold16/X (sky130_fd_sc_hd__buf_16)
+   0.3333    2.9442 v u_b0.g_group[6].g_bit[4].u_buf/X (sky130_fd_sc_hd__buf_6)
+   0.0094    2.9536 v _14416_/D (sky130_fd_sc_hd__dfxtp_1)
+             2.9536   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   2.1551    2.1551   clock network delay (propagated)
+   0.0000    2.1551   clock reconvergence pessimism
+             2.1551 ^ _14416_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.1134    2.2685   library hold time
+             2.2685   data required time
+-------------------------------------------------------------
+             2.2685   data required time
+            -2.9536   data arrival time
+-------------------------------------------------------------
+             0.6851   slack (MET)
+
+
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+u_b1.g_group[6].g_bit[3].u_buf/A        1.50    1.95   -0.45 (VIOLATED)
+u_b1.g_group[7].g_bit[3].u_buf/A        1.50    1.95   -0.45 (VIOLATED)
+u_b1.g_group[5].g_bit[3].u_buf/A        1.50    1.95   -0.45 (VIOLATED)
+u_b1.g_group[4].g_bit[3].u_buf/A        1.50    1.95   -0.45 (VIOLATED)
+u_b1.g_group[3].g_bit[3].u_buf/A        1.50    1.95   -0.45 (VIOLATED)
+u_b1.g_group[1].g_bit[3].u_buf/A        1.50    1.95   -0.45 (VIOLATED)
+u_b1.g_group[6].g_bit[2].u_buf/A        1.50    1.95   -0.45 (VIOLATED)
+u_b1.g_group[7].g_bit[2].u_buf/A        1.50    1.95   -0.45 (VIOLATED)
+u_b1.g_group[4].g_bit[2].u_buf/A        1.50    1.95   -0.45 (VIOLATED)
+u_b1.g_group[3].g_bit[2].u_buf/A        1.50    1.95   -0.45 (VIOLATED)
+u_b1.g_group[0].g_bit[2].u_buf/A        1.50    1.95   -0.45 (VIOLATED)
+u_b1.g_group[1].g_bit[2].u_buf/A        1.50    1.95   -0.45 (VIOLATED)
+u_b1.g_group[7].g_bit[5].u_buf/A        1.50    1.92   -0.42 (VIOLATED)
+u_b1.g_group[6].g_bit[5].u_buf/A        1.50    1.92   -0.42 (VIOLATED)
+u_b1.g_group[4].g_bit[5].u_buf/A        1.50    1.92   -0.42 (VIOLATED)
+u_b1.g_group[7].g_bit[4].u_buf/A        1.50    1.91   -0.41 (VIOLATED)
+u_b1.g_group[6].g_bit[4].u_buf/A        1.50    1.91   -0.41 (VIOLATED)
+u_b1.g_group[4].g_bit[4].u_buf/A        1.50    1.91   -0.41 (VIOLATED)
+u_b1.g_group[3].g_bit[5].u_buf/A        1.50    1.91   -0.41 (VIOLATED)
+u_b1.g_group[3].g_bit[4].u_buf/A        1.50    1.91   -0.41 (VIOLATED)
+u_b1.g_group[1].g_bit[4].u_buf/A        1.50    1.91   -0.41 (VIOLATED)
+u_b1.g_group[0].g_bit[4].u_buf/A        1.50    1.91   -0.41 (VIOLATED)
+u_b1.g_group[1].g_bit[5].u_buf/A        1.50    1.91   -0.41 (VIOLATED)
+u_b1.g_group[0].g_bit[5].u_buf/A        1.50    1.91   -0.41 (VIOLATED)
+u_b1.g_group[6].g_bit[1].u_buf/A        1.50    1.91   -0.41 (VIOLATED)
+u_b1.g_group[4].g_bit[1].u_buf/A        1.50    1.91   -0.41 (VIOLATED)
+u_b1.g_group[7].g_bit[1].u_buf/A        1.50    1.91   -0.41 (VIOLATED)
+u_b1.g_group[3].g_bit[1].u_buf/A        1.50    1.91   -0.41 (VIOLATED)
+u_b1.g_group[1].g_bit[1].u_buf/A        1.50    1.91   -0.41 (VIOLATED)
+_05926_/Y                               1.56    1.95   -0.39 (VIOLATED)
+_05921_/Y                               1.56    1.95   -0.39 (VIOLATED)
+u_b1.g_group[7].g_bit[6].u_buf/A        1.50    1.88   -0.38 (VIOLATED)
+u_b1.g_group[6].g_bit[6].u_buf/A        1.50    1.88   -0.38 (VIOLATED)
+u_b1.g_group[4].g_bit[6].u_buf/A        1.50    1.88   -0.38 (VIOLATED)
+u_b1.g_group[3].g_bit[6].u_buf/A        1.50    1.88   -0.38 (VIOLATED)
+u_b1.g_group[1].g_bit[6].u_buf/A        1.50    1.88   -0.38 (VIOLATED)
+u_b1.g_group[0].g_bit[6].u_buf/A        1.50    1.88   -0.38 (VIOLATED)
+u_b1.g_group[7].g_bit[7].u_buf/A        1.50    1.87   -0.37 (VIOLATED)
+hold6/X                                 1.50    1.87   -0.37 (VIOLATED)
+u_b1.g_group[6].g_bit[7].u_buf/A        1.50    1.87   -0.37 (VIOLATED)
+u_b1.g_group[5].g_bit[7].u_buf/A        1.50    1.87   -0.37 (VIOLATED)
+u_b1.g_group[3].g_bit[7].u_buf/A        1.50    1.87   -0.37 (VIOLATED)
+u_b1.g_group[4].g_bit[7].u_buf/A        1.50    1.87   -0.37 (VIOLATED)
+u_b0.g_group[3].g_bit[2].u_buf/A        1.50    1.87   -0.37 (VIOLATED)
+u_b0.g_group[2].g_bit[2].u_buf/A        1.50    1.87   -0.37 (VIOLATED)
+u_b0.g_group[1].g_bit[2].u_buf/A        1.50    1.87   -0.37 (VIOLATED)
+u_b0.g_group[0].g_bit[2].u_buf/A        1.50    1.87   -0.37 (VIOLATED)
+u_b0.g_group[6].g_bit[2].u_buf/A        1.50    1.87   -0.37 (VIOLATED)
+u_b0.g_group[7].g_bit[2].u_buf/A        1.50    1.87   -0.37 (VIOLATED)
+u_b1.g_group[1].g_bit[7].u_buf/A        1.50    1.87   -0.37 (VIOLATED)
+u_b1.g_group[0].g_bit[7].u_buf/A        1.50    1.87   -0.37 (VIOLATED)
+u_b1.g_group[6].g_bit[8].u_buf/A        1.50    1.86   -0.36 (VIOLATED)
+u_b1.g_group[4].g_bit[8].u_buf/A        1.50    1.86   -0.36 (VIOLATED)
+u_b1.g_group[7].g_bit[8].u_buf/A        1.50    1.86   -0.36 (VIOLATED)
+u_b1.g_group[1].g_bit[8].u_buf/A        1.50    1.86   -0.36 (VIOLATED)
+u_b1.g_group[0].g_bit[8].u_buf/A        1.50    1.86   -0.36 (VIOLATED)
+_05931_/Y                               1.56    1.91   -0.35 (VIOLATED)
+_05936_/Y                               1.56    1.91   -0.35 (VIOLATED)
+_05916_/Y                               1.56    1.90   -0.34 (VIOLATED)
+_05941_/Y                               1.56    1.87   -0.31 (VIOLATED)
+u_b1.g_group[6].g_bit[0].u_buf/A        1.50    1.81   -0.31 (VIOLATED)
+u_b1.g_group[7].g_bit[0].u_buf/A        1.50    1.81   -0.31 (VIOLATED)
+u_b1.g_group[4].g_bit[0].u_buf/A        1.50    1.81   -0.31 (VIOLATED)
+u_b1.g_group[2].g_bit[0].u_buf/A        1.50    1.81   -0.31 (VIOLATED)
+u_b1.g_group[3].g_bit[0].u_buf/A        1.50    1.81   -0.31 (VIOLATED)
+u_b1.g_group[0].g_bit[0].u_buf/A        1.50    1.81   -0.31 (VIOLATED)
+_05947_/Y                               1.56    1.87   -0.31 (VIOLATED)
+_05952_/Y                               1.56    1.86   -0.30 (VIOLATED)
+_05911_/Y                               1.56    1.81   -0.25 (VIOLATED)
+u_b1.g_group[6].g_bit[9].u_buf/A        1.50    1.72   -0.22 (VIOLATED)
+u_b1.g_group[7].g_bit[9].u_buf/A        1.50    1.72   -0.22 (VIOLATED)
+u_b1.g_group[4].g_bit[9].u_buf/A        1.50    1.72   -0.22 (VIOLATED)
+u_b1.g_group[3].g_bit[9].u_buf/A        1.50    1.72   -0.22 (VIOLATED)
+u_b1.g_group[2].g_bit[9].u_buf/A        1.50    1.72   -0.22 (VIOLATED)
+u_b1.g_group[0].g_bit[9].u_buf/A        1.50    1.72   -0.22 (VIOLATED)
+u_b1.g_group[1].g_bit[9].u_buf/A        1.50    1.72   -0.22 (VIOLATED)
+_05957_/Y                               1.56    1.71   -0.15 (VIOLATED)
+_08942_/D                               1.50    1.65   -0.15 (VIOLATED)
+hold33/X                                1.50    1.62   -0.12 (VIOLATED)
+u_b0.g_group[1].g_bit[10].u_buf/A       1.50    1.62   -0.12 (VIOLATED)
+u_b0.g_group[2].g_bit[10].u_buf/A       1.50    1.62   -0.12 (VIOLATED)
+u_b0.g_group[3].g_bit[10].u_buf/A       1.50    1.62   -0.12 (VIOLATED)
+u_b0.g_group[7].g_bit[10].u_buf/A       1.50    1.62   -0.12 (VIOLATED)
+u_b0.g_group[0].g_bit[10].u_buf/A       1.50    1.62   -0.12 (VIOLATED)
+u_b0.g_group[4].g_bit[10].u_buf/A       1.50    1.62   -0.12 (VIOLATED)
+u_b0.g_group[5].g_bit[10].u_buf/A       1.50    1.62   -0.12 (VIOLATED)
+u_b0.g_group[6].g_bit[10].u_buf/A       1.50    1.62   -0.12 (VIOLATED)
+_05733_/Y                               1.49    1.60   -0.11 (VIOLATED)
+_05734_/A                               1.50    1.60   -0.10 (VIOLATED)
+_05752_/A                               1.50    1.60   -0.10 (VIOLATED)
+_05770_/A                               1.50    1.60   -0.10 (VIOLATED)
+_05788_/A                               1.50    1.60   -0.10 (VIOLATED)
+_09569_/D                               1.50    1.59   -0.09 (VIOLATED)
+u_b1.g_group[2].g_bit[11].u_buf/A       1.50    1.56   -0.06 (VIOLATED)
+u_b1.g_group[3].g_bit[11].u_buf/A       1.50    1.56   -0.06 (VIOLATED)
+u_b1.g_group[7].g_bit[11].u_buf/A       1.50    1.56   -0.06 (VIOLATED)
+u_b1.g_group[5].g_bit[11].u_buf/A       1.50    1.56   -0.06 (VIOLATED)
+u_b1.g_group[6].g_bit[11].u_buf/A       1.50    1.56   -0.06 (VIOLATED)
+u_b1.g_group[4].g_bit[11].u_buf/A       1.50    1.56   -0.06 (VIOLATED)
+u_b1.g_group[1].g_bit[11].u_buf/A       1.50    1.56   -0.06 (VIOLATED)
+u_b1.g_group[0].g_bit[11].u_buf/A       1.50    1.56   -0.06 (VIOLATED)
+u_b1.g_group[6].g_bit[10].u_buf/A       1.50    1.56   -0.06 (VIOLATED)
+u_b1.g_group[7].g_bit[10].u_buf/A       1.50    1.56   -0.06 (VIOLATED)
+u_b1.g_group[5].g_bit[10].u_buf/A       1.50    1.56   -0.06 (VIOLATED)
+u_b1.g_group[4].g_bit[10].u_buf/A       1.50    1.56   -0.06 (VIOLATED)
+u_b1.g_group[2].g_bit[10].u_buf/A       1.50    1.56   -0.06 (VIOLATED)
+u_b1.g_group[3].g_bit[10].u_buf/A       1.50    1.56   -0.06 (VIOLATED)
+u_b1.g_group[1].g_bit[10].u_buf/A       1.50    1.56   -0.06 (VIOLATED)
+u_b1.g_group[0].g_bit[10].u_buf/A       1.50    1.56   -0.06 (VIOLATED)
+u_b1.g_group[5].g_bit[12].u_buf/A       1.50    1.55   -0.05 (VIOLATED)
+u_b1.g_group[6].g_bit[12].u_buf/A       1.50    1.55   -0.05 (VIOLATED)
+u_b1.g_group[7].g_bit[12].u_buf/A       1.50    1.55   -0.05 (VIOLATED)
+u_b1.g_group[4].g_bit[12].u_buf/A       1.50    1.55   -0.05 (VIOLATED)
+u_b1.g_group[3].g_bit[12].u_buf/A       1.50    1.55   -0.05 (VIOLATED)
+u_b1.g_group[2].g_bit[12].u_buf/A       1.50    1.55   -0.05 (VIOLATED)
+u_b1.g_group[1].g_bit[12].u_buf/A       1.50    1.55   -0.05 (VIOLATED)
+u_b1.g_group[0].g_bit[12].u_buf/A       1.50    1.55   -0.05 (VIOLATED)
+_09257_/D                               1.50    1.54   -0.04 (VIOLATED)
+_08902_/Y                               1.50    1.51   -0.02 (VIOLATED)
+_08980_/A0                              1.50    1.51   -0.01 (VIOLATED)
+_10707_/A0                              1.50    1.51   -0.01 (VIOLATED)
+_05967_/Y                               1.56    1.56   -0.00 (VIOLATED)
+_09373_/Y                               1.50    1.50   -0.00 (VIOLATED)
+
+max capacitance
+
+Pin                                    Limit     Cap   Slack
+------------------------------------------------------------
+_05926_/Y                               0.14    0.18   -0.04 (VIOLATED)
+
+_05921_/Y                               0.14    0.18   -0.04 (VIOLATED)
+
+_05931_/Y                               0.14    0.17   -0.04 (VIOLATED)
+
+_05936_/Y                               0.14    0.17   -0.04 (VIOLATED)
+
+_05916_/Y                               0.14    0.17   -0.04 (VIOLATED)
+
+_05941_/Y                               0.14    0.17   -0.03 (VIOLATED)
+
+_05947_/Y                               0.14    0.17   -0.03 (VIOLATED)
+
+_05952_/Y                               0.14    0.17   -0.03 (VIOLATED)
+
+_05911_/Y                               0.14    0.16   -0.03 (VIOLATED)
+
+hold6/X                                 0.10    0.13   -0.03 (VIOLATED)
+
+_05957_/Y                               0.14    0.15   -0.02 (VIOLATED)
+
+_05733_/Y                               0.09    0.10   -0.01 (VIOLATED)
+
+hold33/X                                0.10    0.11   -0.01 (VIOLATED)
+
+_05967_/Y                               0.14    0.14   -0.00 (VIOLATED)
+
+_05962_/Y                               0.14    0.14   -0.00 (VIOLATED)
+
+_08902_/Y                               0.06    0.06   -0.00 (VIOLATED)
+
+_09373_/Y                               0.06    0.06   -0.00 (VIOLATED)
+
+_05972_/Y                               0.14    0.14   -0.00 (VIOLATED)
+
+Clock clk
+ 2.8044 source latency _12858_/CLK ^
+-1.0793 target latency u_b0.g_word[28].u_cg.u_icg/CLK ^
+ 0.0000 CRPR
+--------------
+ 1.7251 setup skew
+
+Net clk
+ Pin capacitance: 0.00796-0.00890
+ Wire capacitance: 0.05442-0.05442
+ Total capacitance: 0.06238-0.06332
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ clk input port
+
+Load pins
+ ANTENNA_4/DIODE input (sky130_fd_sc_hd__diode_2) 0.00095-0.00101
+ clkbuf_0_clk/A input (sky130_fd_sc_hd__clkbuf_16) 0.00701-0.00789
+
+Found 2 unannotated drivers.
+Found 0 partially unannotated drivers.

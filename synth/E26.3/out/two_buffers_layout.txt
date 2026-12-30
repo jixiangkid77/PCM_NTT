@@ -1,0 +1,1124 @@
+[INFO ORD-0030] Using 2 thread(s).
+[INFO ODB-0222] Reading LEF file: build/E26.3/platform/sky130_fd_sc_hd.tlef
+[INFO ODB-0223]     Created 13 technology layers
+[INFO ODB-0224]     Created 25 technology vias
+[INFO ODB-0226] Finished LEF file:  build/E26.3/platform/sky130_fd_sc_hd.tlef
+[INFO ODB-0222] Reading LEF file: build/E26.3/platform/sky130_fd_sc_hd_merged.lef
+[INFO ODB-0225]     Created 441 library cells
+[INFO ODB-0226] Finished LEF file:  build/E26.3/platform/sky130_fd_sc_hd_merged.lef
+[WARNING IFP-0028] Core area lower left (10.000, 10.000) snapped to (10.120, 10.880).
+[INFO IFP-0001] Added 292 rows of 1731 site unithd.
+[INFO IFP-0030] Inserted 0 tiecells using sky130_fd_sc_hd__conb_1/LO.
+[INFO IFP-0030] Inserted 0 tiecells using sky130_fd_sc_hd__conb_1/HI.
+[INFO TAP-0005] Inserted 8379 tapcells.
+[INFO PDN-0001] Inserting grid: grid
+Found 0 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0010] Tentative 0 to set up sections.
+[INFO PPL-0001] Number of slots           2974
+[INFO PPL-0002] Number of I/O             71
+[INFO PPL-0003] Number of I/O w/sink      71
+[INFO PPL-0004] Number of I/O w/o sink    0
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0006] Slots increase factor     0.01
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 30699.44 um.
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: 460 2720
+[INFO GPL-0004] CoreAreaLxLy: 10120 10880
+[INFO GPL-0005] CoreAreaUxUy: 806380 805120
+[INFO GPL-0006] NumInstances: 22746
+[INFO GPL-0007] NumPlaceInstances: 14367
+[INFO GPL-0008] NumFixedInstances: 8379
+[INFO GPL-0009] NumDummyInstances: 0
+[INFO GPL-0010] NumNets: 14427
+[INFO GPL-0011] NumPins: 52186
+[INFO GPL-0012] DieAreaLxLy: 0 0
+[INFO GPL-0013] DieAreaUxUy: 816500 816500
+[INFO GPL-0014] CoreAreaLxLy: 10120 10880
+[INFO GPL-0015] CoreAreaUxUy: 806380 805120
+[INFO GPL-0016] CoreArea: 632421542400
+[INFO GPL-0017] NonPlaceInstsArea: 10483804800
+[INFO GPL-0018] PlaceInstsArea: 226275766400
+[INFO GPL-0019] Util(%): 36.38
+[INFO GPL-0020] StdInstsArea: 226275766400
+[INFO GPL-0021] MacroInstsArea: 0
+[InitialPlace]  Iter: 1 CG residual: 0.00982396 HPWL: 203759930
+[InitialPlace]  Iter: 2 CG residual: 0.00003534 HPWL: 149971269
+[InitialPlace]  Iter: 3 CG residual: 0.00001259 HPWL: 139560820
+[InitialPlace]  Iter: 4 CG residual: 0.00000133 HPWL: 139705320
+[InitialPlace]  Iter: 5 CG residual: 0.00000086 HPWL: 139445150
+[INFO GPL-0031] FillerInit: NumGCells: 19694
+[INFO GPL-0032] FillerInit: NumGNets: 14427
+[INFO GPL-0033] FillerInit: NumGPins: 52186
+[INFO GPL-0023] TargetDensity: 0.50
+[INFO GPL-0024] AveragePlaceInstArea: 15749687
+[INFO GPL-0025] IdealBinArea: 31499374
+[INFO GPL-0026] IdealBinCnt: 20077
+[INFO GPL-0027] TotalBinArea: 632421542400
+[INFO GPL-0028] BinCnt: 128 128
+[INFO GPL-0029] BinSize: 6221 6205
+[INFO GPL-0030] NumBins: 16384
+[NesterovSolve] Iter: 1 overflow: 0.999117 HPWL: 43936928
+[NesterovSolve] Iter: 10 overflow: 0.998391 HPWL: 17356520
+[NesterovSolve] Iter: 20 overflow: 0.998204 HPWL: 13961688
+[NesterovSolve] Iter: 30 overflow: 0.998161 HPWL: 13288721
+[NesterovSolve] Iter: 40 overflow: 0.998184 HPWL: 13425657
+[NesterovSolve] Iter: 50 overflow: 0.998188 HPWL: 13468661
+[NesterovSolve] Iter: 60 overflow: 0.998178 HPWL: 13372039
+[NesterovSolve] Iter: 70 overflow: 0.998174 HPWL: 13370142
+[NesterovSolve] Iter: 80 overflow: 0.998173 HPWL: 13413825
+[NesterovSolve] Iter: 90 overflow: 0.998162 HPWL: 13415586
+[NesterovSolve] Iter: 100 overflow: 0.998141 HPWL: 13453173
+[NesterovSolve] Iter: 110 overflow: 0.998121 HPWL: 13610627
+[NesterovSolve] Iter: 120 overflow: 0.998113 HPWL: 13948085
+[NesterovSolve] Iter: 130 overflow: 0.998019 HPWL: 14615187
+[NesterovSolve] Iter: 140 overflow: 0.997585 HPWL: 16176830
+[NesterovSolve] Iter: 150 overflow: 0.996966 HPWL: 19234599
+[NesterovSolve] Iter: 160 overflow: 0.995973 HPWL: 22686138
+[NesterovSolve] Iter: 170 overflow: 0.994127 HPWL: 28681744
+[NesterovSolve] Iter: 180 overflow: 0.99193 HPWL: 40533860
+[NesterovSolve] Iter: 190 overflow: 0.987578 HPWL: 60940175
+[NesterovSolve] Iter: 200 overflow: 0.982317 HPWL: 82463341
+[NesterovSolve] Iter: 210 overflow: 0.977816 HPWL: 101123008
+[NesterovSolve] Iter: 220 overflow: 0.971653 HPWL: 124098915
+[NesterovSolve] Iter: 230 overflow: 0.961587 HPWL: 157829109
+[NesterovSolve] Iter: 240 overflow: 0.948681 HPWL: 196279674
+[NesterovSolve] Iter: 250 overflow: 0.933223 HPWL: 233739572
+[NesterovSolve] Iter: 260 overflow: 0.913115 HPWL: 269494560
+[NesterovSolve] Iter: 270 overflow: 0.888016 HPWL: 310803508
+[NesterovSolve] Iter: 280 overflow: 0.860117 HPWL: 354634195
+[NesterovSolve] Iter: 290 overflow: 0.828458 HPWL: 375653138
+[NesterovSolve] Iter: 300 overflow: 0.792952 HPWL: 415731665
+[NesterovSolve] Iter: 310 overflow: 0.756775 HPWL: 451905030
+[NesterovSolve] Iter: 320 overflow: 0.716909 HPWL: 481144105
+[NesterovSolve] Iter: 330 overflow: 0.673914 HPWL: 511492578
+[NesterovSolve] Iter: 340 overflow: 0.632274 HPWL: 540418015
+[NesterovSolve] Snapshot saved at iter = 347
+[NesterovSolve] Iter: 350 overflow: 0.586264 HPWL: 559029872
+[NesterovSolve] Iter: 360 overflow: 0.540011 HPWL: 572487926
+[NesterovSolve] Iter: 370 overflow: 0.494239 HPWL: 586049189
+[NesterovSolve] Iter: 380 overflow: 0.44333 HPWL: 593693561
+[NesterovSolve] Iter: 390 overflow: 0.394973 HPWL: 597204143
+[NesterovSolve] Iter: 400 overflow: 0.34693 HPWL: 599801018
+[NesterovSolve] Iter: 410 overflow: 0.30867 HPWL: 599999292
+[NesterovSolve] Iter: 420 overflow: 0.279112 HPWL: 601239997
+[NesterovSolve] Iter: 430 overflow: 0.246665 HPWL: 602020261
+[NesterovSolve] Iter: 440 overflow: 0.219303 HPWL: 603059919
+[INFO GPL-0075] Routability numCall: 1 inflationIterCnt: 1 bloatIterCnt: 0
+[INFO GPL-0036] TileLxLy: 0 0
+[INFO GPL-0037] TileSize: 6900 6900
+[INFO GPL-0038] TileCnt: 118 118
+[INFO GPL-0039] numRoutingLayers: 6
+[INFO GPL-0040] NumTiles: 13924
+[INFO GPL-0063] TotalRouteOverflowH2: 0.34999990463256836
+[INFO GPL-0064] TotalRouteOverflowV2: 0
+[INFO GPL-0065] OverflowTileCnt2: 5
+[INFO GPL-0066] 0.5%RC: 1.0016746406920218
+[INFO GPL-0067] 1.0%RC: 1.0008393283084713
+[INFO GPL-0068] 2.0%RC: 0.9910071918861472
+[INFO GPL-0069] 5.0%RC: 0.9240642992239767
+[INFO GPL-0070] 0.5rcK: 1
+[INFO GPL-0071] 1.0rcK: 1
+[INFO GPL-0072] 2.0rcK: 0
+[INFO GPL-0073] 5.0rcK: 0
+[INFO GPL-0074] FinalRC: 1.001257
+[NesterovSolve] Iter: 450 overflow: 0.193544 HPWL: 604391092
+[NesterovSolve] Iter: 460 overflow: 0.170197 HPWL: 605638563
+[NesterovSolve] Iter: 470 overflow: 0.148643 HPWL: 607020203
+[NesterovSolve] Iter: 480 overflow: 0.129335 HPWL: 608717980
+[NesterovSolve] Iter: 490 overflow: 0.112017 HPWL: 610649957
+[NesterovSolve] Finished with Overflow: 0.099912
+[INFO RSZ-0058] Using max wire length 1838um.
+[INFO RSZ-0034] Found 1 slew violations.
+[INFO RSZ-0038] Inserted 1 buffers in 1 nets.
+[INFO RSZ-0039] Resized 3686 instances.
+Placement Analysis
+---------------------------------
+total displacement      44057.3 u
+average displacement        1.9 u
+max displacement           29.8 u
+original HPWL          617749.1 u
+legalized HPWL         655801.8 u
+delta HPWL                    6 %
+
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_4
+                    sky130_fd_sc_hd__clkbuf_8
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0001] Running TritonCTS with user-specified clock roots: clk g_bank\[0\].u_buf.g\[0\].u_cg.clk g_bank\[0\].u_buf.gclk0 g_bank\[0\].u_buf.gclk1 g_bank\[1\].u_buf.g\[0\].u_cg.clk g_bank\[1\].u_buf.gclk0 g_bank\[1\].u_buf.gclk1.
+[INFO CTS-0095] Net "clk" found.
+[INFO CTS-0010]  Clock net "clk" has 10 sinks.
+[INFO CTS-0095] Net "g_bank\[0\].u_buf.g\[0\].u_cg.clk" found.
+[INFO CTS-0010]  Clock net "g_bank\[0\].u_buf.g\[0\].u_cg.clk" has 256 sinks.
+[INFO CTS-0095] Net "g_bank\[0\].u_buf.gclk0" found.
+[INFO CTS-0010]  Clock net "g_bank\[0\].u_buf.gclk0" has 21 sinks.
+[INFO CTS-0095] Net "g_bank\[0\].u_buf.gclk1" found.
+[INFO CTS-0010]  Clock net "g_bank\[0\].u_buf.gclk1" has 21 sinks.
+[INFO CTS-0095] Net "g_bank\[1\].u_buf.g\[0\].u_cg.clk" found.
+[INFO CTS-0010]  Clock net "g_bank\[1\].u_buf.g\[0\].u_cg.clk" has 256 sinks.
+[INFO CTS-0095] Net "g_bank\[1\].u_buf.gclk0" found.
+[INFO CTS-0010]  Clock net "g_bank\[1\].u_buf.gclk0" has 21 sinks.
+[INFO CTS-0095] Net "g_bank\[1\].u_buf.gclk1" found.
+[INFO CTS-0010]  Clock net "g_bank\[1\].u_buf.gclk1" has 21 sinks.
+[INFO CTS-0008] TritonCTS found 7 clock nets.
+[INFO CTS-0097] Characterization used 2 buffer(s) types.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 0 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net clk.
+[INFO CTS-0028]  Total number of sinks: 10.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0023]  Original sink region: [(688166, 303428), (801326, 523540)].
+[INFO CTS-0024]  Normalized sink region: [(50.6004, 22.3109), (58.921, 38.4956)].
+[INFO CTS-0025]     Width:  8.3206.
+[INFO CTS-0026]     Height: 16.1847.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 5
+    Sub-region size: 8.3206 X 8.0924
+[INFO CTS-0034]     Segment length (rounded): 4.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 10.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 0 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net g_bank\[0\].u_buf.g\[0\].u_cg.clk.
+[INFO CTS-0028]  Total number of sinks: 256.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0023]  Original sink region: [(271406, 137211), (690466, 281668)].
+[INFO CTS-0024]  Normalized sink region: [(19.9563, 10.089), (50.7696, 20.7109)].
+[INFO CTS-0025]     Width:  30.8132.
+[INFO CTS-0026]     Height: 10.6218.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 128
+    Sub-region size: 15.4066 X 10.6218
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 64
+    Sub-region size: 15.4066 X 5.3109
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 32
+    Sub-region size: 7.7033 X 5.3109
+[INFO CTS-0034]     Segment length (rounded): 4.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 16
+    Sub-region size: 7.7033 X 2.6555
+[INFO CTS-0034]     Segment length (rounded): 1.
+ Level 5
+    Direction: Horizontal
+    Sinks per sub-region: 8
+    Sub-region size: 3.8517 X 2.6555
+[INFO CTS-0034]     Segment length (rounded): 2.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 256.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 0 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net g_bank\[0\].u_buf.gclk0.
+[INFO CTS-0028]  Total number of sinks: 21.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0023]  Original sink region: [(714645, 376660), (798365, 417580)].
+[INFO CTS-0024]  Normalized sink region: [(52.5474, 27.6956), (58.7033, 30.7044)].
+[INFO CTS-0025]     Width:  6.1559.
+[INFO CTS-0026]     Height: 3.0088.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 11
+    Sub-region size: 3.0779 X 3.0088
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 21.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 0 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net g_bank\[0\].u_buf.gclk1.
+[INFO CTS-0028]  Total number of sinks: 21.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0023]  Original sink region: [(715565, 379500), (798365, 420180)].
+[INFO CTS-0024]  Normalized sink region: [(52.6151, 27.9044), (58.7033, 30.8956)].
+[INFO CTS-0025]     Width:  6.0882.
+[INFO CTS-0026]     Height: 2.9912.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 11
+    Sub-region size: 3.0441 X 2.9912
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 21.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 0 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net g_bank\[1\].u_buf.g\[0\].u_cg.clk.
+[INFO CTS-0028]  Total number of sinks: 256.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0023]  Original sink region: [(296246, 528891), (707946, 681211)].
+[INFO CTS-0024]  Normalized sink region: [(21.7828, 38.889), (52.0549, 50.089)].
+[INFO CTS-0025]     Width:  30.2721.
+[INFO CTS-0026]     Height: 11.2000.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 128
+    Sub-region size: 15.1360 X 11.2000
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 64
+    Sub-region size: 15.1360 X 5.6000
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 32
+    Sub-region size: 7.5680 X 5.6000
+[INFO CTS-0034]     Segment length (rounded): 4.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 16
+    Sub-region size: 7.5680 X 2.8000
+[INFO CTS-0034]     Segment length (rounded): 1.
+ Level 5
+    Direction: Horizontal
+    Sinks per sub-region: 8
+    Sub-region size: 3.7840 X 2.8000
+[INFO CTS-0034]     Segment length (rounded): 2.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 256.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 0 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net g_bank\[1\].u_buf.gclk0.
+[INFO CTS-0028]  Total number of sinks: 21.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0023]  Original sink region: [(770305, 428460), (798365, 512660)].
+[INFO CTS-0024]  Normalized sink region: [(56.6401, 31.5044), (58.7033, 37.6956)].
+[INFO CTS-0025]     Width:  2.0632.
+[INFO CTS-0026]     Height: 6.1912.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 11
+    Sub-region size: 2.0632 X 3.0956
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 21.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 0 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net g_bank\[1\].u_buf.gclk1.
+[INFO CTS-0028]  Total number of sinks: 21.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0023]  Original sink region: [(769385, 425620), (798365, 515500)].
+[INFO CTS-0024]  Normalized sink region: [(56.5724, 31.2956), (58.7033, 37.9044)].
+[INFO CTS-0025]     Width:  2.1309.
+[INFO CTS-0026]     Height: 6.6088.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 11
+    Sub-region size: 2.1309 X 3.3044
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 21.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 5:2..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 49 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 49 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 4:1, 5:2, 6:9, 7:1, 8:7, 9:2, 10:6, 11:2, 12:1, 13:1..
+[INFO CTS-0017]     Max level of the clock tree: 5.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 9:1, 12:1..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 9:1, 12:1..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 49 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 49 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 4:1, 5:4, 6:3, 7:7, 8:4, 9:6, 10:3, 11:1, 12:1, 13:2..
+[INFO CTS-0017]     Max level of the clock tree: 5.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 9:1, 12:1..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 9:1, 12:1..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0098] Clock net "clk"
+[INFO CTS-0099]  Sinks 10
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 238.77 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0098] Clock net "g_bank\[0\].u_buf.g\[0\].u_cg.clk"
+[INFO CTS-0099]  Sinks 256
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 510.82 um
+[INFO CTS-0102]  Path depth 3 - 3
+[INFO CTS-0098] Clock net "g_bank\[0\].u_buf.gclk0"
+[INFO CTS-0099]  Sinks 21
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 50.88 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0098] Clock net "g_bank\[0\].u_buf.gclk1"
+[INFO CTS-0099]  Sinks 21
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 65.24 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0098] Clock net "g_bank\[1\].u_buf.g\[0\].u_cg.clk"
+[INFO CTS-0099]  Sinks 256
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 481.93 um
+[INFO CTS-0102]  Path depth 3 - 3
+[INFO CTS-0098] Clock net "g_bank\[1\].u_buf.gclk0"
+[INFO CTS-0099]  Sinks 21
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 105.15 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0098] Clock net "g_bank\[1\].u_buf.gclk1"
+[INFO CTS-0099]  Sinks 21
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 104.77 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO RSZ-0058] Using max wire length 1838um.
+Placement Analysis
+---------------------------------
+total displacement       2086.3 u
+average displacement        0.1 u
+max displacement           20.7 u
+original HPWL          662420.6 u
+legalized HPWL         663806.9 u
+delta HPWL                    0 %
+
+[INFO RSZ-0046] Found 7252 endpoints with hold violations.
+[INFO RSZ-0032] Inserted 134 hold buffers.
+Placement Analysis
+---------------------------------
+total displacement       1519.9 u
+average displacement        0.1 u
+max displacement           25.5 u
+original HPWL          668449.4 u
+legalized HPWL         669400.3 u
+delta HPWL                    0 %
+
+[INFO GRT-0012] Found 36 antenna violations.
+[INFO GRT-0015] Inserted 46 diodes.
+[INFO GRT-0012] Found 7 antenna violations.
+[INFO GRT-0015] Inserted 10 diodes.
+[INFO GRT-0012] Found 1 antenna violations.
+[INFO GRT-0015] Inserted 1 diodes.
+[INFO GRT-0012] Found 0 antenna violations.
+[INFO DRT-0149] Reading tech and libs.
+
+Units:                1000
+Number of layers:     13
+Number of macros:     441
+Number of vias:       25
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+
+Design:                   output_buffer_pair
+Die area:                 ( 0 0 ) ( 816500 816500 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     23051
+Number of terminals:      73
+Number of snets:          2
+Number of nets:           14675
+
+[WARNING DRT-0422] No routing tracks pass through the center of Term VSS
+[WARNING DRT-0422] No routing tracks pass through the center of Term VDD
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+  Complete 10000 instances.
+  Complete 20000 instances.
+[INFO DRT-0164] Number of unique instances = 228.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0018]   Complete 10000 insts.
+[INFO DRT-0018]   Complete 20000 insts.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 719257.
+[INFO DRT-0033] mcon shape region query size = 424710.
+[INFO DRT-0033] met1 shape region query size = 111759.
+[INFO DRT-0033] via shape region query size = 42485.
+[INFO DRT-0033] met2 shape region query size = 25491.
+[INFO DRT-0033] via2 shape region query size = 33988.
+[INFO DRT-0033] met3 shape region query size = 25562.
+[INFO DRT-0033] via3 shape region query size = 33988.
+[INFO DRT-0033] met4 shape region query size = 10237.
+[INFO DRT-0033] via4 shape region query size = 1682.
+[INFO DRT-0033] met5 shape region query size = 1798.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 100 pins.
+[INFO DRT-0076]   Complete 200 pins.
+[INFO DRT-0076]   Complete 300 pins.
+[INFO DRT-0076]   Complete 400 pins.
+[INFO DRT-0076]   Complete 500 pins.
+[INFO DRT-0076]   Complete 600 pins.
+[INFO DRT-0076]   Complete 700 pins.
+[INFO DRT-0076]   Complete 800 pins.
+[INFO DRT-0078]   Complete 899 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0079]   Complete 200 unique inst patterns.
+[INFO DRT-0081]   Complete 226 unique inst patterns.
+[INFO DRT-0082]   Complete 1000 groups.
+[INFO DRT-0082]   Complete 2000 groups.
+[INFO DRT-0082]   Complete 3000 groups.
+[INFO DRT-0082]   Complete 4000 groups.
+[INFO DRT-0082]   Complete 5000 groups.
+[INFO DRT-0082]   Complete 6000 groups.
+[INFO DRT-0082]   Complete 7000 groups.
+[INFO DRT-0082]   Complete 8000 groups.
+[INFO DRT-0082]   Complete 9000 groups.
+[INFO DRT-0083]   Complete 10000 groups.
+[INFO DRT-0084]   Complete 14672 groups.
+#scanned instances     = 23051
+#unique  instances     = 228
+#stdCellGenAp          = 7028
+#stdCellValidPlanarAp  = 38
+#stdCellValidViaAp     = 5257
+#stdCellPinNoAp        = 2
+#stdCellPinCnt         = 52611
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0156] guideIn read 100000 guides.
+
+Number of guides:     137102
+
+[INFO DRT-0169] Post process guides.
+[INFO DRT-0176] GCELLGRID X 0 DO 118 STEP 6900 ;
+[INFO DRT-0177] GCELLGRID Y 0 DO 118 STEP 6900 ;
+[INFO DRT-0026]   Complete 10000 origin guides.
+[INFO DRT-0026]   Complete 20000 origin guides.
+[INFO DRT-0026]   Complete 30000 origin guides.
+[INFO DRT-0026]   Complete 40000 origin guides.
+[INFO DRT-0026]   Complete 50000 origin guides.
+[INFO DRT-0026]   Complete 60000 origin guides.
+[INFO DRT-0026]   Complete 70000 origin guides.
+[INFO DRT-0026]   Complete 80000 origin guides.
+[INFO DRT-0026]   Complete 90000 origin guides.
+[INFO DRT-0027]   Complete 100000 origin guides.
+[INFO DRT-0028]   Complete FR_MASTERSLICE.
+[INFO DRT-0028]   Complete Fr_VIA.
+[INFO DRT-0028]   Complete li1.
+[INFO DRT-0028]   Complete mcon.
+[INFO DRT-0028]   Complete met1.
+[INFO DRT-0028]   Complete via.
+[INFO DRT-0028]   Complete met2.
+[INFO DRT-0028]   Complete via2.
+[INFO DRT-0028]   Complete met3.
+[INFO DRT-0028]   Complete via3.
+[INFO DRT-0028]   Complete met4.
+[INFO DRT-0028]   Complete via4.
+[INFO DRT-0028]   Complete met5.
+  complete 10000 nets.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0029]   Complete 10000 nets (guide).
+[INFO DRT-0035]   Complete FR_MASTERSLICE (guide).
+[INFO DRT-0035]   Complete Fr_VIA (guide).
+[INFO DRT-0035]   Complete li1 (guide).
+[INFO DRT-0035]   Complete mcon (guide).
+[INFO DRT-0035]   Complete met1 (guide).
+[INFO DRT-0035]   Complete via (guide).
+[INFO DRT-0035]   Complete met2 (guide).
+[INFO DRT-0035]   Complete via2 (guide).
+[INFO DRT-0035]   Complete met3 (guide).
+[INFO DRT-0035]   Complete via3 (guide).
+[INFO DRT-0035]   Complete met4 (guide).
+[INFO DRT-0035]   Complete via4 (guide).
+[INFO DRT-0035]   Complete met5 (guide).
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.
+[INFO DRT-0036] FR_VIA guide region query size = 0.
+[INFO DRT-0036] li1 guide region query size = 45632.
+[INFO DRT-0036] mcon guide region query size = 0.
+[INFO DRT-0036] met1 guide region query size = 38977.
+[INFO DRT-0036] via guide region query size = 0.
+[INFO DRT-0036] met2 guide region query size = 22634.
+[INFO DRT-0036] via2 guide region query size = 0.
+[INFO DRT-0036] met3 guide region query size = 1517.
+[INFO DRT-0036] via3 guide region query size = 0.
+[INFO DRT-0036] met4 guide region query size = 450.
+[INFO DRT-0036] via4 guide region query size = 0.
+[INFO DRT-0036] met5 guide region query size = 10.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0245] skipped writing guide updates to database.
+[INFO DRT-0185] Post process initialize RPin region query.
+[INFO DRT-0181] Start track assignment.
+[INFO DRT-0184] Done with 68716 vertical wires in 3 frboxes and 40504 horizontal wires in 3 frboxes.
+[INFO DRT-0186] Done with 7107 vertical wires in 3 frboxes and 11620 horizontal wires in 3 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0187] Start routing data preparation.
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+[INFO DRT-0199]   Number of violations = 20045.
+Viol/Layer         li1   mcon   met1    via   met2   met3   met4   met5
+Cut Spacing          0     55      0      1      0      0      0      0
+Metal Spacing      117      0   4541      0    423     42      2      0
+Min Hole             0      0     43      0      0      0      0      0
+NS Metal             1      0     40      0      0      0      0      0
+Recheck              1      0   3615      0   1369    112     83      4
+Short                0      0   8375      0   1102    113      2      4
+Total wire length = 850227 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 396752 um.
+Total wire length on LAYER met2 = 350547 um.
+Total wire length on LAYER met3 = 72804 um.
+Total wire length on LAYER met4 = 28720 um.
+Total wire length on LAYER met5 = 1403 um.
+Total number of vias = 119027.
+Up-via summary (total 119027):.
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     52147
+           met1     63870
+           met2      2318
+           met3       674
+           met4        18
+-------------------------
+                   119027
+
+
+[INFO DRT-0195] Start 1st optimization iteration.
+[INFO DRT-0199]   Number of violations = 8667.
+Viol/Layer         li1   mcon   met1   met2   met3
+Cut Spacing          0     52      0      0      0
+Metal Spacing        3      0   3212    207      8
+Min Hole             0      0      5      0      0
+NS Metal             0      0      2      0      0
+Recheck              0      0     13      2      0
+Short                0      0   4863    298      2
+Total wire length = 845207 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 394991 um.
+Total wire length on LAYER met2 = 347959 um.
+Total wire length on LAYER met3 = 72384 um.
+Total wire length on LAYER met4 = 28468 um.
+Total wire length on LAYER met5 = 1402 um.
+Total number of vias = 118910.
+Up-via summary (total 118910):.
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     52145
+           met1     63811
+           met2      2314
+           met3       622
+           met4        18
+-------------------------
+                   118910
+
+
+[INFO DRT-0195] Start 2nd optimization iteration.
+[INFO DRT-0199]   Number of violations = 8451.
+Viol/Layer        mcon   met1   met2   met3   met4
+Cut Spacing         51      0      0      0      0
+Metal Spacing        0   3307    181     12      0
+Min Hole             0      3      0      0      0
+NS Metal             0      3      0      0      0
+Short                0   4613    270      7      4
+Total wire length = 841989 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 393803 um.
+Total wire length on LAYER met2 = 345935 um.
+Total wire length on LAYER met3 = 72387 um.
+Total wire length on LAYER met4 = 28470 um.
+Total wire length on LAYER met5 = 1391 um.
+Total number of vias = 118282.
+Up-via summary (total 118282):.
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     52145
+           met1     63144
+           met2      2344
+           met3       631
+           met4        18
+-------------------------
+                   118282
+
+
+[INFO DRT-0195] Start 3rd optimization iteration.
+[INFO DRT-0199]   Number of violations = 1537.
+Viol/Layer        mcon   met1    via   met2
+Cut Spacing         17      0      1      0
+Metal Spacing        0    776      0     48
+Min Hole             0      3      0      0
+NS Metal             0      2      0      0
+Short                0    633      0     57
+Total wire length = 841364 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 378231 um.
+Total wire length on LAYER met2 = 347803 um.
+Total wire length on LAYER met3 = 84982 um.
+Total wire length on LAYER met4 = 28967 um.
+Total wire length on LAYER met5 = 1379 um.
+Total number of vias = 121708.
+Up-via summary (total 121708):.
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     52145
+           met1     64977
+           met2      3891
+           met3       677
+           met4        18
+-------------------------
+                   121708
+
+
+[INFO DRT-0195] Start 4th optimization iteration.
+[INFO DRT-0199]   Number of violations = 450.
+Viol/Layer        mcon   met1   met2
+Cut Spacing         11      0      0
+Metal Spacing        0    281      6
+Min Hole             0      1      0
+Short                0    151      0
+Total wire length = 841366 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 377636 um.
+Total wire length on LAYER met2 = 347940 um.
+Total wire length on LAYER met3 = 85491 um.
+Total wire length on LAYER met4 = 28919 um.
+Total wire length on LAYER met5 = 1379 um.
+Total number of vias = 121789.
+Up-via summary (total 121789):.
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     52145
+           met1     64998
+           met2      3955
+           met3       673
+           met4        18
+-------------------------
+                   121789
+
+
+[INFO DRT-0195] Start 5th optimization iteration.
+[INFO DRT-0199]   Number of violations = 199.
+Viol/Layer        mcon   met1   met2
+Cut Spacing          2      0      0
+Metal Spacing        0    129      2
+Min Hole             0      1      0
+Short                0     65      0
+Total wire length = 841413 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 377426 um.
+Total wire length on LAYER met2 = 347991 um.
+Total wire length on LAYER met3 = 85697 um.
+Total wire length on LAYER met4 = 28919 um.
+Total wire length on LAYER met5 = 1379 um.
+Total number of vias = 121831.
+Up-via summary (total 121831):.
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     52145
+           met1     65020
+           met2      3975
+           met3       673
+           met4        18
+-------------------------
+                   121831
+
+
+[INFO DRT-0195] Start 6th optimization iteration.
+[INFO DRT-0199]   Number of violations = 78.
+Viol/Layer        mcon   met1
+Cut Spacing          2      0
+Metal Spacing        0     45
+Short                0     31
+Total wire length = 841410 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 377470 um.
+Total wire length on LAYER met2 = 347985 um.
+Total wire length on LAYER met3 = 85656 um.
+Total wire length on LAYER met4 = 28919 um.
+Total wire length on LAYER met5 = 1379 um.
+Total number of vias = 121822.
+Up-via summary (total 121822):.
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     52145
+           met1     65024
+           met2      3962
+           met3       673
+           met4        18
+-------------------------
+                   121822
+
+
+[INFO DRT-0195] Start 7th optimization iteration.
+[INFO DRT-0199]   Number of violations = 29.
+Viol/Layer        mcon   met1
+Cut Spacing          2      0
+Metal Spacing        0     12
+Short                0     15
+Total wire length = 841377 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 377385 um.
+Total wire length on LAYER met2 = 347993 um.
+Total wire length on LAYER met3 = 85700 um.
+Total wire length on LAYER met4 = 28919 um.
+Total wire length on LAYER met5 = 1379 um.
+Total number of vias = 121821.
+Up-via summary (total 121821):.
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     52145
+           met1     65021
+           met2      3964
+           met3       673
+           met4        18
+-------------------------
+                   121821
+
+
+[INFO DRT-0195] Start 8th optimization iteration.
+[INFO DRT-0199]   Number of violations = 19.
+Viol/Layer        mcon   met1
+Cut Spacing          2      0
+Metal Spacing        0      9
+Short                0      8
+Total wire length = 841385 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 377390 um.
+Total wire length on LAYER met2 = 347995 um.
+Total wire length on LAYER met3 = 85700 um.
+Total wire length on LAYER met4 = 28919 um.
+Total wire length on LAYER met5 = 1379 um.
+Total number of vias = 121818.
+Up-via summary (total 121818):.
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     52145
+           met1     65018
+           met2      3964
+           met3       673
+           met4        18
+-------------------------
+                   121818
+
+
+[INFO DRT-0195] Start 9th optimization iteration.
+[INFO DRT-0199]   Number of violations = 19.
+Viol/Layer        mcon   met1
+Cut Spacing          2      0
+Metal Spacing        0      9
+Short                0      8
+Total wire length = 841385 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 377390 um.
+Total wire length on LAYER met2 = 347995 um.
+Total wire length on LAYER met3 = 85700 um.
+Total wire length on LAYER met4 = 28919 um.
+Total wire length on LAYER met5 = 1379 um.
+Total number of vias = 121818.
+Up-via summary (total 121818):.
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     52145
+           met1     65018
+           met2      3964
+           met3       673
+           met4        18
+-------------------------
+                   121818
+
+
+[INFO DRT-0195] Start 10th optimization iteration.
+[INFO DRT-0199]   Number of violations = 0.
+Total wire length = 841375 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 377368 um.
+Total wire length on LAYER met2 = 348003 um.
+Total wire length on LAYER met3 = 85705 um.
+Total wire length on LAYER met4 = 28919 um.
+Total wire length on LAYER met5 = 1379 um.
+Total number of vias = 121815.
+Up-via summary (total 121815):.
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     52145
+           met1     65015
+           met2      3964
+           met3       673
+           met4        18
+-------------------------
+                   121815
+
+
+[INFO DRT-0198] Complete detail routing.
+Total wire length = 841375 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 377368 um.
+Total wire length on LAYER met2 = 348003 um.
+Total wire length on LAYER met3 = 85705 um.
+Total wire length on LAYER met4 = 28919 um.
+Total wire length on LAYER met5 = 1379 um.
+Total number of vias = 121815.
+Up-via summary (total 121815):.
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     52145
+           met1     65015
+           met2      3964
+           met3       673
+           met4        18
+-------------------------
+                   121815
+
+
+
+[INFO DRT-0180] Post processing.
+Net: _02509_
+  Pin: _11234_/B (sky130_fd_sc_hd__nand4_1)
+    Layer: met1
+      Partial area ratio:  501.51
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+Net: _04246_
+  Pin: _06915_/B (sky130_fd_sc_hd__or3_1)
+    Layer: met1
+      Partial area ratio: 1108.22
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+Net: fix_value[0]
+  Pin: hold125/A (sky130_fd_sc_hd__dlygate4sd3_1)
+    Layer: met3
+      Partial area ratio:  421.21
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+Net: g_bank\[0\].u_buf.g\[153\].gclk
+  Pin: _18187_/CLK (sky130_fd_sc_hd__dfxtp_1)
+    Layer: met1
+      Partial area ratio:  430.13
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+Net: g_bank\[0\].u_buf.g\[190\].gclk
+  Pin: _18667_/CLK (sky130_fd_sc_hd__dfxtp_1)
+    Layer: met1
+      Partial area ratio:  508.93
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+Net: g_bank\[0\].u_buf.g\[224\].gclk
+  Pin: _19117_/CLK (sky130_fd_sc_hd__dfxtp_1)
+    Layer: met1
+      Partial area ratio:  423.17
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+Net: g_bank\[0\].u_buf.g\[43\].gclk
+  Pin: _16757_/CLK (sky130_fd_sc_hd__dfxtp_1)
+    Layer: met1
+      Partial area ratio:  435.50
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+Net: g_bank\[0\].u_buf.wd[22]
+  Pin: _15949_/D (sky130_fd_sc_hd__dfxtp_1)
+    Layer: met1
+      Partial area ratio:  400.67
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+Net: g_bank\[0\].u_buf.wd[48]
+  Pin: _16828_/D (sky130_fd_sc_hd__dfxtp_1)
+    Layer: met1
+      Partial area ratio:  553.78
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+Net: g_bank\[0\].u_buf.wd[59]
+  Pin: _17125_/D (sky130_fd_sc_hd__dfxtp_1)
+    Layer: met1
+      Partial area ratio:  594.11
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+Net: g_bank\[1\].u_buf.g\[132\].gclk
+  Pin: _14880_/CLK (sky130_fd_sc_hd__dfxtp_1)
+    Layer: met1
+      Partial area ratio:  449.32
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+Net: g_bank\[1\].u_buf.g\[227\].gclk
+  Pin: _16237_/CLK (sky130_fd_sc_hd__dfxtp_1)
+    Layer: met1
+      Partial area ratio:  421.50
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+Net: g_bank\[1\].u_buf.wd[104]
+  Pin: _14900_/D (sky130_fd_sc_hd__dfxtp_1)
+    Layer: met1
+      Partial area ratio:  572.67
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+Net: g_bank\[1\].u_buf.wd[113]
+  Pin: _14839_/D (sky130_fd_sc_hd__dfxtp_1)
+    Layer: met1
+      Partial area ratio:  426.83
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+Net: g_bank\[1\].u_buf.wd[114]
+  Pin: _14825_/D (sky130_fd_sc_hd__dfxtp_1)
+    Layer: met1
+      Partial area ratio:  538.78
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+Net: g_bank\[1\].u_buf.wd[99]
+  Pin: _14737_/D (sky130_fd_sc_hd__dfxtp_1)
+    Layer: met1
+      Partial area ratio:  410.11
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+Net: g_bank\[1\].u_buf.wr_data[10]
+  Pin: g_bank\[1\].u_buf.wb\[4\].bb\[10\].u_buf/A (sky130_fd_sc_hd__buf_4)
+    Layer: met1
+      Partial area ratio:  416.61
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+Net: g_bank\[1\].u_buf.wr_data[11]
+  Pin: g_bank\[1\].u_buf.wb\[5\].bb\[11\].u_buf/A (sky130_fd_sc_hd__buf_4)
+    Layer: met1
+      Partial area ratio:  567.18
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+Net: g_bank\[1\].u_buf.wr_data[12]
+  Pin: g_bank\[1\].u_buf.wb\[8\].bb\[12\].u_buf/A (sky130_fd_sc_hd__buf_4)
+    Layer: met1
+      Partial area ratio:  509.09
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+Net: g_bank\[1\].u_buf.wr_data[2]
+  Pin: hold29/A (sky130_fd_sc_hd__dlygate4sd3_1)
+    Layer: met2
+      Partial area ratio:  569.78
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+Net: net3
+  Pin: g_bank\[0\].u_buf.wb\[11\].bb\[0\].u_buf/A (sky130_fd_sc_hd__buf_4)
+    Layer: met1
+      Partial area ratio:  522.27
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+Net: net4
+  Pin: _12862_/D (sky130_fd_sc_hd__dfxtp_1)
+    Layer: met1
+      Partial area ratio:  411.89
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+Net: net7
+  Pin: _12915_/D (sky130_fd_sc_hd__dfxtp_1)
+    Layer: met1
+      Partial area ratio:  561.14
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+Net: net58
+  Pin: g_bank\[0\].u_buf.wb\[13\].bb\[8\].u_buf/A (sky130_fd_sc_hd__buf_4)
+    Layer: met1
+      Partial area ratio:  436.23
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+Net: net77
+  Pin: g_bank\[0\].u_buf.wb\[8\].bb\[6\].u_buf/A (sky130_fd_sc_hd__buf_4)
+    Layer: met1
+      Partial area ratio:  406.20
+      Required ratio:  400.00 (Side area) (VIOLATED)
+
+
+[INFO ANT-0002] Found 25 net violations.
+[INFO ANT-0001] Found 25 pin violations.
+[INFO DPL-0001] Placed 63354 filler instances.
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[INFO RCX-0008] extracting parasitics of output_buffer_pair ...
+[INFO RCX-0435] Reading extraction model file build/E26.3/platform/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation output_buffer_pair (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 71743 rc segments
+[INFO RCX-0439] Coupling Cap extraction output_buffer_pair ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0043] 168239 wires to be extracted
+[INFO RCX-0442] 54% completion -- 91182 wires have been extracted
+[INFO RCX-0442] 100% completion -- 168239 wires have been extracted
+[INFO RCX-0045] Extract 14675 nets, 86405 rsegs, 86405 caps, 166898 ccs
+[INFO RCX-0015] Finished extracting output_buffer_pair.
+[INFO RCX-0016] Writing SPEF ...
+[INFO RCX-0443] 14675 nets finished
+[INFO RCX-0017] Finished writing SPEF ...
+Design area 239609 u^2 38% utilization.

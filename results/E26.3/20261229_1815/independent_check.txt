@@ -1,0 +1,137 @@
+E26.3 independent check of 20261229_1815
+  files of the run, its scripts, netlists, layouts and reports, and the tables it reads              376 values,       0 differ  PASS
+A. files, layout scripts, vectors
+  programs, netlists before and after the layout and technology files have the hashes that the run kept        64 values,       0 differ  PASS
+  layout scripts: the same for every circuit, but for its names and its clock nets                    15 values,       0 differ  PASS
+  the settings of the protocol are in the script                                                      10 values,       0 differ  PASS
+  a clock tree for the clock and for every clock gate with more than 20 clock pins behind it, for no other        43 values,       0 differ  PASS
+  the vectors of the windows are those of E26.1, E26.2 and E27.2                                      76 values,       0 differ  PASS
+B. the logic of every routed netlist against the netlist before the layout; its cells
+  layout.csv: the 15 circuits of the protocol                                                         15 values,       0 differ  PASS
+  G2: every cell but the buffers does the same and every input, every output port is driven by the same cell or port    208359 values,       0 differ  PASS
+  the clock of every flip-flop and clock gate comes through the tree from the same clock gate or from the input     21583 values,       0 differ  PASS
+  layout.csv: cells and areas before and after, clock buffers, other new cells, diodes and their areas (um2), cells compared, differences       165 values,       0 differ  PASS  (largest deviation 0.0048)
+    new cells outside the clock trees: {'dlygate4sd3_1': 595, 'buf_12': 39, 'buf_16': 35, 'buf_6': 2, 'clkbuf_4': 1}; constant cells: 0; cells of the netlists that are gone: 0; the smallest clock tree has 3 buffers, the largest 81
+C. the wires of every circuit in its DEF, and the counts of its layout report
+  the DEF holds the cells of the routed netlist and joins the pins that it joins                  302906 values,       0 differ  PASS
+  every net with two or more pins is one piece of metal that lies on each of its pins              87769 values,       0 differ  PASS
+  no two nets closer than the smallest spacing of the layer (pairs of wires in one tile of 4 um)  20456319 values,       0 differ  PASS
+  layout.csv: die (um2), wire length (um), vias as I add them up; passes, violations and nets over the antenna limit of the reports, their wire length and vias       120 values,       0 differ  PASS  (largest deviation 0.78)
+  G1: no violation left after the last pass of the router                                             15 values,       0 differ  PASS
+  the cells of every netlist fill 30 to 31 % of its core, which is square within one row              15 values,       0 differ  PASS
+    cells fill 30.1 to 30.7 % of the core before and 34.1 to 37.3 % after the layout; share of the wires on metal 1 to 5: 0.452, 0.434, 0.080, 0.033, 0.001; of the clock nets 0.460, 0.462, 0.051, 0.027, 0.000; nets over the antenna limit: 10 circuits, 1 to 32, 105 in all
+D. timing with the extracted wires and the clock through its tree
+  timing.csv: the 15 circuits                                                                         15 values,       0 differ  PASS
+  timing.csv from the reports of the run (slacks, pins above the limits, the later clock pin of the largest skew, its size, the clock of the slow corner, wires, the clock net at the input)       195 values,       0 differ  PASS  (largest deviation 4.6e-05)
+  the same from my timing of every circuit at both corners                                           195 values,       0 differ  PASS  (largest deviation 4.6e-05)
+  latency of the two clock pins of the largest skew, and the skew over all pairs with logic between them, summed along the tree from the delays (ns)        45 values,       0 differ  PASS  (largest deviation 0.0003)
+  G3: setup and hold met at 10 ns at the typical corner, no pin above the limits                      15 values,       0 differ  PASS
+    longest latency of a flip-flop, ns (the column clock_latency_ns in brackets): checker3, 256 points 1.0833 (1.0646); checker4 without half-turn pairs, 256 points 1.4363 (1.4352); reduction 0.6730 (0.6731); buffer, 256 words 2.4040 (0.2327); digital transform 1.6082 (1.6061); checker3, 16 points 1.1075 (1.0981); checker4 without half-turn pairs, 16 points 1.2687 (1.2527); detector3, 16 points 0.7868 (0.7795); detector4, 16 points 0.8696 (0.8600); trial3, 16 points 0.9539 (0.9141); trial4, 16 points 1.0405 (1.0310); recomputation, 16 points 1.4781 (1.4712); buffer, 16 words 1.5650 (0.2313); two buffers 2.3650 (0.2719); subtraction of two passes 2.1596 (2.1596)
+    the largest skew ends at a clock gate in 12 of 15 circuits; longest delay of a wire behind a cell 0.1420 ns, mean over its pins 0.0956, behind an input port with its driver 0.6763 (not in the simulation)
+    pins above the limits of transition and of capacitance at the slow corner: checker3, 256 points 0 and 0; checker4 without half-turn pairs, 256 points 18 and 3; reduction 0 and 0; buffer, 256 words 151 and 14; digital transform 123 and 18; checker3, 16 points 0 and 0; checker4 without half-turn pairs, 16 points 0 and 0; detector3, 16 points 0 and 0; detector4, 16 points 0 and 0; trial3, 16 points 0 and 0; trial4, 16 points 0 and 0; recomputation, 16 points 0 and 0; buffer, 16 words 0 and 0; two buffers 198 and 31; subtraction of two passes 117 and 18
+E. the outputs of every window, and energy.csv from the reports
+  energy.csv: every window of the protocol, once                                                     148 values,       0 differ  PASS  (74 windows)
+  G4: the lines of every window against my model (decisions, transforms, reductions, words read), and its length     25292 values,       0 differ  PASS  (74 windows)
+  energy.csv: circuit, cadence, number of outputs, cycles as printed, mismatches as I count them       370 values,       0 differ  PASS
+  energy.csv: total, sequential, combinational and clock power of the reports, the clock net at the input (mW)       370 values,       0 differ  PASS  (largest deviation 5e-07)
+  energy.csv: (power + clock net) x cycles x 10 ns, for each output, before the layout as E26.1, E26.2 and E27.2 give it, and the ratio (nJ)       296 values,       0 differ  PASS  (largest deviation 8.3e-05)
+    with the layout 1.35 to 2.58 times the energy before; outside 1.3 to 2.6: 0 windows ; idle: checker3 9.42, ntt 2.11
+    messages of the simulator on the delays, in the lines the run kept: {'Cannot find': 10307}
+F. windows that I drive with my own bench and delays, and their power
+  the outputs of my simulations are those of my model                                               4400 values,       0 differ  PASS  (14 windows of 12 circuits)
+  every pin of the power reports has its activity from the simulation, and the simulator takes every delay without an error    211047 values,       0 differ  PASS
+  my power (total, sequential, combinational, clock, mW) and energy of an output (nJ) against energy.csv        65 values,       0 differ  PASS  (largest relative deviation 2.1e-05)
+  ntt, transforms back to back: the energy of the first transform alone against the mean of the window (nJ), within 1 %         1 values,       0 differ  PASS  (mine 160.157, run 160.007)
+  switching power by my count of the changes of every net, its wires and pins, against the power reports (mW)        42 values,       0 differ  PASS  (largest relative deviation 6.4e-05)
+    the nets behind the input ports, whose charge no report counts, as a share of the power: checker3, no error, slow 0.017; checker4 without half-turn pairs, 256 points, no error, slow 0.018; reduce, array outputs at the cadence of the array 0.038; reduction of a stage output, outputs of a stage 0.024; ntt, transforms back to back 0.000; checker3, 16 points, one wrong coefficient 0.003; detector3, 16 points, no error 0.016; detector4, 16 points, eight wrong coefficients, values in A 0.014; trial3, 16 points, one wrong coefficient 0.010; trial4, 16 points, two wrong coefficients, values in A 0.015; checker4 without half-turn pairs, 16 points, equal values half a turn apart 0.014; recomputation, 16 points, one after the other 0.000; recomputation, 16 points, one every 275 cycles 0.000; buffer, 16 words, 2 repairs, 275 cycles 0.011
+G. one_array.csv, stages.csv and R0
+  the array of E10.1: 222.28 nJ for a transform of 256 points, 380.6 nJ in stages                      2 values,       0 differ  PASS
+  R0: check, buffers and computation again with the energies before the layout are the sums of E26.2 and E27.2 (nJ; both print the shares of E29 and the energies rounded)       180 values,       0 differ  PASS  (largest deviation 0.0005)
+  stages.csv: its rows and columns are those I form                                                  193 values,       0 differ  PASS
+  stages.csv: every value from the energies of the windows, E10.1 and E29                           2340 values,       0 differ  PASS
+  one_array.csv: its rows and columns are those I form                                                28 values,       0 differ  PASS
+  one_array.csv: every value from the energies of the windows, E10.1 and E29                         132 values,       0 differ  PASS
+  wires.csv: the five windows                                                                         10 values,       0 differ  PASS
+  wires.csv: power with the wires of the layout, at 0.707 of their length and without wires from the reports (mW), and over the first        25 values,       0 differ  PASS  (largest deviation 4.8e-05)
+  wires.csv: the two ratios from my power of the same activity with my shorter wires                   8 values,       0 differ  PASS  (4 of 5 windows)
+  switching power with shorter wires and without, by my count, against my power reports (mW)          24 values,       0 differ  PASS  (largest relative deviation 2.8e-05)
+  wires.csv: the power goes with the length of the wires in a straight line, within 0.2 % (mW)         5 values,       0 differ  PASS  (largest deviation 0.0035)
+  paths.csv: its rows and columns are those I form                                                    35 values,       0 differ  PASS
+  paths.csv: every value from the energies of the windows, E10.1 and E29                             264 values,       0 differ  PASS
+H. log and gates
+  log: ends with done                                                                                  1 values,       0 differ  PASS
+  layout.csv equals its last lines in the log                                                        270 values,       0 differ  PASS  (15 rows)
+  timing.csv equals its last lines in the log                                                        210 values,       0 differ  PASS  (15 rows)
+  energy.csv equals its last lines in the log                                                       1184 values,       0 differ  PASS  (74 rows)
+  G1_routed_without_violations: this check, the log and config.json                                    2 values,       0 differ  PASS
+  G2_the_logic_is_that_of_the_netlist: this check, the log and config.json                             2 values,       0 differ  PASS
+  G3_timing_met_at_the_typical_corner: this check, the log and config.json                             2 values,       0 differ  PASS
+  G4_outputs_equal_the_model: this check, the log and config.json                                      2 values,       0 differ  PASS
+  R0_sums_of_E26_2_and_E27_2: this check, the log and config.json                                      2 values,       0 differ  PASS
+I. Record (R4)
+  Record: the run, the first and the last line of its log                                              7 values,       0 differ  PASS
+  Record, sentence: the run was continued; timing and energies twice, with the same values; no error on the delays is left         1 values,       0 differ  PASS  (continued 6 times; every line at least 2 times, the sums of the stages 3 times)
+  Record: the gates, the circuits and their cells before and after, the cells compared, the windows         9 values,       0 differ  PASS
+  Record: the clock of the layouts                                                                     1 values,       0 differ  PASS
+  Record: table, cells, areas, clock buffers, wire, passes, antenna, slacks and the clock of the slow corner       150 values,       0 differ  PASS
+  Record: the area                                                                                     2 values,       0 differ  PASS
+  Record: nets over the antenna limit                                                                  3 values,       0 differ  PASS
+  Record: a diode on the net                                                                           1 values,       0 differ  PASS
+  Record: the slow corner with the layout and before: the eight checks, the large buffers in one order, the digital transform, the pins above the limits        14 values,       0 differ  PASS
+  Record: the energies with the layout over those before, all windows but the idle ones                2 values,       0 differ  PASS
+  Record: table, energies for a transform of 256 points, before and with the layout, of the array and of the digital transform        56 values,       0 differ  PASS
+  Record: the check without an error, of the digital transform                                         4 values,       0 differ  PASS
+  Record: the shares of the checks with shorter wires and without, as the table forms them, with the clock net at the input         5 values,       0 differ  PASS
+  Record, sentence: the low filling helps the check: its nets are shorter than those of the digital transform         1 values,       0 differ  PASS  (29 and 34 um a net, digital transform 43)
+  Record: the digital transform without wires and its netlist, with the clock net at the input         2 values,       0 differ  PASS
+  Record: of the rest, the clock network with the clock net at the input, and the logic (mW)           2 values,       0 differ  PASS
+  Record, sentence: the two are all of the rest, and the logic has larger and more cells               1 values,       0 differ  PASS  (2.93 of 2.91 mW; 2461 cells of another size, together 14 % larger, 52 new ones beside the clock tree)
+  Record: the shares of reduction and buffer before and with the layout                                4 values,       0 differ  PASS
+  Record, sentence: they move more than the shares of every check                                      1 values,       0 differ  PASS  (with the layout over before: check, three references, no error 0.93, check, three references, one error 0.92, check, four references and rule 7, no error 0.92, check, four references and rule 7, one error 0.89, check, four references and rule 7, two errors 0.85, reduction 0.70, buffer of 256 words 1.23, digital transform 1.00)
+  Record: the growth of the buffer: its logic, its clock network and the share of that                 6 values,       0 differ  PASS
+  Record, sentence: the buffer grows most of the blocks of the table                                   1 values,       0 differ  PASS
+  Record: the growth of the reduction and of the buffer of 16 words, over their windows                5 values,       0 differ  PASS
+  Record, sentence: small circuits grow more among the eight checks, not over all circuits; the two smallest are the two ends         1 values,       0 differ  PASS  (correlation of the ranks of area and growth -0.86 among the checks, 0.23 over all)
+  Record: the idle windows                                                                             4 values,       0 differ  PASS
+  Record, sentence: no clock gate is open in the idle windows: the flip-flops take their leakage only         1 values,       0 differ  PASS  (2.5e-06 and 2.9e-05 mW)
+  Record: table, the paths over the digital transform, for each supply of the array                   84 values,       0 differ  PASS
+  Record: the array alone against the digital transform, with its layout and before                    2 values,       0 differ  PASS
+  Record: the array at the supply of the circuits                                                      4 values,       0 differ  PASS
+  Record: the read voltage of the array (E10.1)                                                        1 values,       0 differ  PASS
+  Record, sentence: the converters at the supply of the circuits are an upper bound: their part holds the current of the columns and the word lines (E10.1)         1 values,       0 differ  PASS
+  Record: small signed inputs, four references: no error, one and two in every transform, for each supply        10 values,       0 differ  PASS
+  Record: the filling of the core of the laid-out digital transform                                    1 values,       0 differ  PASS
+  Record: the digital transform with the wires of a denser layout                                      2 values,       0 differ  PASS
+  Record: the products between the stages (E26.2)                                                      1 values,       0 differ  PASS
+  Record: the netlists below the laid-out circuits, all windows but the idle ones                      2 values,       0 differ  PASS
+  Record: by how much the share of the check falls, over the five rows of the table, and the first of them         4 values,       0 differ  PASS
+  Record, sentence: the share of every check falls, by less than the shares of reduction and buffer move         1 values,       0 differ  PASS
+  Record: the stages                                                                                   2 values,       0 differ  PASS
+  Record: table, check, buffers and computation again over the cases of E29                           24 values,       0 differ  PASS
+  Record: which way costs least, and in how many cases                                                 3 values,       0 differ  PASS
+  Record, sentence: the same cases as before the layout, the repair by division in none                1 values,       0 differ  PASS
+  Record: every number is checked by an item                                                         499 values,       0 differ  PASS
+  Record: the line on R3 and R4 says what this check finds                                             1 values,       0 differ  PASS  (0 items before this one fail)
+    values half-way between two roundings to the digits of the Record: 15: check, three references, no error, share_of_digital_before as the table prints it: 8.65; paths.csv, residues, one array of 256 rows, four references, one error, before, all_at_1.8_V_over_digital: 5.735; paths.csv, residues, one array of 256 rows, four references, two errors, before, as_modelled_over_digital: 3.335; paths.csv, residues, two stages of 16 points, 3 references, no repair, least, before, as_modelled_over_digital: 5.195; paths.csv, residues, two stages of 16 points, 3 references, no repair, least, before, logic_at_1.8_V_over_digital: 8.815; paths.csv, residues, one array of 256 rows, three references, no error, layout, as_modelled_over_digital: 1.605; paths.csv, residues, one array of 256 rows, four references, one error, layout, as_modelled_over_digital: 1.725; paths.csv, CBD(2), two passes on one array of 256 rows, three references, no error, layout, array_as_modelled_nJ: 54.85; paths.csv, CBD(2), two passes on one array of 256 rows, four references, no error, layout, array_as_modelled_nJ: 54.85; paths.csv, CBD(2), two passes on one array of 256 rows, four references, no error, layout, as_modelled_over_digital: 0.735; paths.csv, CBD(2), two passes on one array of 256 rows, four references, one error, layout, array_as_modelled_nJ: 54.85; paths.csv, CBD(2), two passes on one array of 256 rows, four references, two errors, layout, array_as_modelled_nJ: 54.85; paths.csv, residues, two stages of 16 points, 3 references, no repair, least, layout, as_modelled_over_digital: 2.805; paths.csv, residues, two stages of 16 points, 4 references, repair of one by trial, least, layout, blocks_nJ: 81.75; paths.csv, residues, two stages of 16 points, 4 references, repair of one by trial, most, layout, blocks_nJ: 179.35
+P. planted errors, one at a time, in copies in the work folder
+  planted a power of energy.csv (row 60, power_mW: 0.478151 made 0.478161): caught                     1 values,       0 differ  PASS  (by 3 items: energy.csv: total, sequential, combinational and clock power; energy.csv equals its last lines in the log; Record: the line on R3 and R4 says what this check finds)
+  planted a slack of timing.csv (row 6, hold_slack_ns: 0.2707 made 0.2717): caught                     1 values,       0 differ  PASS  (by 4 items: timing.csv from the reports of the run (slacks, pins above t; the same from my timing of every circuit at both corners; timing.csv equals its last lines in the log)
+  planted a skew of timing.csv (row 14, clock_skew_ns: 0.0002 made 0.0012): caught                     1 values,       0 differ  PASS  (by 4 items: timing.csv from the reports of the run (slacks, pins above t; the same from my timing of every circuit at both corners; timing.csv equals its last lines in the log)
+  planted a wire length of layout.csv (row 5, wire_length_um: 425390 made 425392): caught              1 values,       0 differ  PASS  (by 3 items: layout.csv: die (um2), wire length (um), vias as I add them ; layout.csv equals its last lines in the log; Record: the line on R3 and R4 says what this check finds)
+  planted a share of one_array.csv (row 19, share_of_digital_layout: 0.1066 made 0.1068): caught         1 values,       0 differ  PASS  (by 2 items: one_array.csv: every value from the energies of the windows,; Record: the line on R3 and R4 says what this check finds)
+  planted a sum of stages.csv (row 122, protection_nJ_layout: 105.944 made 105.954): caught            1 values,       0 differ  PASS  (by 2 items: stages.csv: every value from the energies of the windows, E1; Record: the line on R3 and R4 says what this check finds)
+  planted a gate of a routed netlist (sky130_fd_sc_hd__nand2_1 made sky130_fd_sc_hd__nor2_1): caught         1 values,       0 differ  PASS  (by 6 items: G2: every cell but the buffers does the same and every input; layout.csv: cells and areas before and after, clock buffers,; the DEF holds the cells of the routed netlist and joins the )
+  the same gate in my simulation of the window without an error: caught                                1 values,       0 differ  PASS  (other verdicts, power 0.0947 instead of 0.3255 mW)
+  planted a net of a routed netlist (input A of _0644_: _0628_ made _0630_): caught                    1 values,       0 differ  PASS  (by 6 items: G2: every cell but the buffers does the same and every input; layout.csv: cells and areas before and after, clock buffers,; the DEF holds the cells of the routed netlist and joins the )
+  planted the clock of a flip-flop in a routed netlist (.CLK(\clknet_2_0__leaf_g_three.u_stream.gclk ) made .CLK(clknet_1_0__leaf_clk)): caught         1 values,       0 differ  PASS  (by 7 items: G2: every cell but the buffers does the same and every input; the clock of every flip-flop and clock gate comes through th; layout.csv: cells and areas before and after, clock buffers,)
+  planted an open wire in a DEF (cut after li1 ( 110170 18530 ) L1M1_PR): caught                       1 values,       0 differ  PASS  (by 5 items: every net with two or more pins is one piece of metal that l; layout.csv: die (um2), wire length (um), vias as I add them ; G1_routed_without_violations: this check, the log and config)
+  planted a wire of a DEF in the way of another (NEW met2 ( 60490 42670 ) ( * 55590 ) M1M2_PR moved by 0.46 um): caught         1 values,       0 differ  PASS  (by 5 items: every net with two or more pins is one piece of metal that l; no two nets closer than the smallest spacing of the layer (p; G1_routed_without_violations: this check, the log and config)
+  planted a violation of a layout report (Number of violations = 0. made Number of violations = 1.): caught         1 values,       0 differ  PASS  (by 5 items: layout.csv: die (um2), wire length (um), vias as I add them ; G1: no violation left after the last pass of the router; G1_routed_without_violations: this check, the log and config)
+  planted a value that a check printed (C 1 1 3 7425 made C 1 1 3 7426): caught                        1 values,       0 differ  PASS  (by 5 items: G4: the lines of every window against my model (decisions, t; energy.csv: circuit, cadence, number of outputs, cycles as p; G4_outputs_equal_the_model: this check, the log and config.j)
+  planted a power report (Total                3.011951e-04 2.393763e-04 1.391584e-08 5.405853e-04 made Total                3.011951e-04 2.393763e-04 1.391584e-08 5.406394e-04): caught         1 values,       0 differ  PASS  (by 3 items: energy.csv: total, sequential, combinational and clock power; energy.csv: (power + clock net) x cycles x 10 ns, for each o; Record: the line on R3 and R4 says what this check finds)
+  planted a verdict of E29 (row 64, recomputed_per_transform: 31.32 made 31.33000): caught             1 values,       0 differ  PASS  (by 5 items: R0: check, buffers and computation again with the energies b; stages.csv: every value from the energies of the windows, E1; R0_sums_of_E26_2_and_E27_2: this check, the log and config.j)
+  planted a power of wires.csv (row 3, power_mW_wires_x_0.707: 0.398956 made 0.398966): caught         1 values,       0 differ  PASS  (by 2 items: wires.csv: power with the wires of the layout, at 0.707 of t; Record: the line on R3 and R4 says what this check finds)
+  planted a ratio of paths.csv (row 17, logic_at_1.8_V_over_digital: 0.916 made 0.918): caught         1 values,       0 differ  PASS  (by 2 items: paths.csv: every value from the energies of the windows, E10; Record: the line on R3 and R4 says what this check finds)
+  planted a number of the Record (it takes 1.99 times made it takes 1.98 times): caught                1 values,       0 differ  PASS  (by 2 items: Record: the array at the supply of the circuits; Record: the line on R3 and R4 says what this check finds)
+  planted a cell of a table of the Record (71.9 to 439.7 made 71.9 to 438.7): caught                   1 values,       0 differ  PASS  (by 2 items: Record: table, check, buffers and computation again over the; Record: the line on R3 and R4 says what this check finds)
+TOTAL  116 PASS, 0 FAIL

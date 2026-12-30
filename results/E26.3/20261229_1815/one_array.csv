@@ -1,0 +1,23 @@
+circuit,window,before_nJ,layout_nJ,share_of_array,share_of_digital_before,share_of_digital_layout,array_nJ
+"checker3, 256 points","no error, slow",6.85169,12.81095,0.0576,0.0865,0.0801,222.28
+"checker3, 256 points","no error, fast",6.78174,12.16344,0.0547,0.0856,0.0760,222.28
+"checker3, 256 points","one wrong coefficient, slow",10.96276,20.31869,0.0914,0.1384,0.1270,222.28
+"checker3, 256 points","one wrong coefficient, fast",10.88831,19.6837,0.0886,0.1375,0.1230,222.28
+"checker3, 256 points","a pair that cancels in s0, slow",6.83569,12.8091,0.0576,0.0863,0.0801,222.28
+"checker3, 256 points","a pair that does not cancel, slow",6.93398,12.96268,0.0583,0.0876,0.0810,222.28
+"checker3, 256 points","three wrong coefficients, values in A, slow",6.96687,13.0279,0.0586,0.0880,0.0814,222.28
+"checker4 without half-turn pairs, 256 points","no error, slow",9.6603,17.87795,0.0804,0.1220,0.1117,222.28
+"checker4 without half-turn pairs, 256 points","no error, fast",9.5906,17.21902,0.0775,0.1211,0.1076,222.28
+"checker4 without half-turn pairs, 256 points","one wrong coefficient, slow",17.81384,32.03737,0.1441,0.2250,0.2002,222.28
+"checker4 without half-turn pairs, 256 points","one wrong coefficient, fast",17.73966,31.39356,0.1412,0.2240,0.1962,222.28
+"checker4 without half-turn pairs, 256 points","a pair that cancels in s0, slow",31.48998,54.46201,0.2450,0.3977,0.3404,222.28
+"checker4 without half-turn pairs, 256 points","two wrong coefficients, values in A, slow",31.62089,54.60464,0.2457,0.3993,0.3413,222.28
+"checker4 without half-turn pairs, 256 points","two wrong coefficients, values in A, fast",31.45755,53.99404,0.2429,0.3973,0.3374,222.28
+"checker4 without half-turn pairs, 256 points","two wrong coefficients of any value, slow",31.49495,54.38712,0.2447,0.3977,0.3399,222.28
+"checker4 without half-turn pairs, 256 points","three wrong coefficients, values in A, slow",27.5469,47.66786,0.2144,0.3479,0.2979,222.28
+"checker4 without half-turn pairs, 256 points","equal values half a turn apart, slow",9.69,17.85436,0.0803,0.1224,0.1116,222.28
+reduction,array outputs at the cadence of the array,3.29919,4.68646,0.0211,0.0417,0.0293,222.28
+"buffer, 256 words",0 repairs per transform,6.88136,17.05803,0.0767,0.0869,0.1066,222.28
+"buffer, 256 words",1 repair per transform,6.87819,17.03944,0.0767,0.0869,0.1065,222.28
+"buffer, 256 words",2 repairs per transform,6.87885,17.03344,0.0766,0.0869,0.1065,222.28
+digital transform,transforms back to back,79.1866,160.0075,0.7198,1.0000,1.0000,222.28

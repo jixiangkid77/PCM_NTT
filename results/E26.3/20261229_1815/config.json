@@ -1,0 +1,188 @@
+{
+  "config": {
+    "ARRAY_VDD": 1.3,
+    "CIRCUITS": {
+      "checker3, 256 points": [
+        "checker_top",
+        "synth/E26/out/checker3_gated.v"
+      ],
+      "checker4 without half-turn pairs, 256 points": [
+        "checker4_top",
+        "synth/E27.2/out/checker4_without_half_turn_pairs_256_points.v"
+      ],
+      "reduction": [
+        "reduce_fold",
+        "synth/E26.1/out/reduce.v"
+      ],
+      "buffer, 256 words": [
+        "output_buffer",
+        "synth/E26.1/out/buffer.v"
+      ],
+      "digital transform": [
+        "ntt_top",
+        "synth/E26/out/ntt_gated.v"
+      ],
+      "checker3, 16 points": [
+        "checker_top",
+        "synth/E26.2/out/checker3_16_points.v"
+      ],
+      "checker4 without half-turn pairs, 16 points": [
+        "checker4_top",
+        "synth/E27.2/out/checker4_without_half_turn_pairs_16_points.v"
+      ],
+      "detector3, 16 points": [
+        "detector_top",
+        "synth/E26.2/out/detector3_16_points.v"
+      ],
+      "detector4, 16 points": [
+        "detector_top",
+        "synth/E26.2/out/detector4_16_points.v"
+      ],
+      "trial3, 16 points": [
+        "trial_top",
+        "synth/E26.2/out/trial3_16_points.v"
+      ],
+      "trial4, 16 points": [
+        "trial_top",
+        "synth/E26.2/out/trial4_16_points.v"
+      ],
+      "recomputation, 16 points": [
+        "ntt_small",
+        "synth/E26.2/out/recomputation_16_points.v"
+      ],
+      "buffer, 16 words": [
+        "output_buffer",
+        "synth/E26.2/out/buffer_16_words.v"
+      ],
+      "two buffers": [
+        "output_buffer_pair",
+        "synth/E26.2/out/two_buffers.v"
+      ],
+      "subtraction of two passes": [
+        "split_subtract",
+        "synth/E26.2/out/subtraction_of_two_passes.v"
+      ]
+    },
+    "CLOCK_NS": 10,
+    "DENSITY": 0.5,
+    "E10_1_RUN": "results/E10.1/20261226_0226",
+    "E26_1_RUN": "results/E26.1/20261226_1439",
+    "E26_2_RUN": "results/E26.2/20261227_0625",
+    "E26_RUN": "results/E26/20261225_1425",
+    "E27_2_RUN": "results/E27.2/20261227_1438",
+    "E29_RUN": "results/E29/20261225_2249",
+    "GATE_DRIVES": 20,
+    "HOLD_MARGIN_NS": 0.25,
+    "INPUT_NS": 0.35,
+    "ITERATIONS": 64,
+    "ROUTING": {
+      "signal": "met1-met5",
+      "clock": "met3-met5",
+      "adjustment": 0.3
+    },
+    "SEVEN": "checker4 without half-turn pairs",
+    "UTILIZATION": 30,
+    "VDD": 1.8,
+    "WIRE_SCALES": [
+      0.707,
+      0
+    ],
+    "WIRE_WINDOWS": [
+      [
+        "checker3",
+        "no error, slow"
+      ],
+      [
+        "checker4 without half-turn pairs, 256 points",
+        "no error, slow"
+      ],
+      [
+        "reduce",
+        "array outputs at the cadence of the array"
+      ],
+      [
+        "buffer",
+        "0 repairs per transform"
+      ],
+      [
+        "ntt",
+        "transforms back to back"
+      ]
+    ]
+  },
+  "files": {
+    "experiments/E26.3/E26_3_config.py": "1bf703362b1950dbd211358b3b96fd61a4bf4ff6988ca8664525e2e40497edff",
+    "experiments/E26.3/E26_3_layout.py": "90fd5ae0fd947778037305e70f17eb287d66cc40466e16830f8e6c5f0e1e2957",
+    "experiments/E26.3/E26_3_hardware.py": "f120ddb78e0af682aed02d8a1eac2914a8b497a79d2178cf449c4f2a7e1eedf8",
+    "experiments/E26/E26_config.py": "034332c362900e66cf099a5b8e8de272aace6d53d64eebaefbc0468da1482f3c",
+    "experiments/E26/E26_hardware.py": "04e8268f331bc16619a8ab7c62834aca496b3d9f413cfdced1af2d70627d853f",
+    "experiments/E26.1/E26_1_config.py": "77d024f18b8a0420233704f30fab471c0379a3cf1bb962b2841b69d77219ca4f",
+    "experiments/E26.1/E26_1_cell_delays.py": "de4eab8230b32dd073d970648c718e5c99b559da657773a9dd96defc60b6566b",
+    "experiments/E26.2/E26_2_config.py": "9eb0f6ea5d674b4e2c637d97eef7249abf33c20dc9134d2381058c3b5734bfe2",
+    "experiments/E26.2/E26_2_staged_check.py": "5bb61f4dec1c53c170ff1109aead7fa5c648a008d4751e18ee31ae3b84af5886",
+    "experiments/E27.2/E27_2_circuit.py": "52a594692725037aec026645066a7ccd34246dc751c4a843908835a28fdde335",
+    "experiments/E27.2/E27_2_config.py": "30c6f943c5657c7fc0194dc033ee81f232521eb9ba521b0634ce022fadc725be",
+    "src/pcm_ntt/__init__.py": "f1feb4aec5f521835a4885c44179528dc4c7195ad34c5f36967c95ef222551f9",
+    "src/pcm_ntt/alphabet.py": "5a33130e2e9d7e16d2a6c3686ec9c77d8c3c6d9d7507e1f032784acc93416359",
+    "src/pcm_ntt/checker.py": "74b0c17d3d81cc1920cc2dc22fb506abd3ede741c05ea703f9cf4f7d7f368010",
+    "src/pcm_ntt/codewords.py": "46df69e3c4b0689cb4074af0f610dfcf28af3e1b3b3f7d0627b74a867bc09464",
+    "src/pcm_ntt/crossbar.py": "5e49c27bb5f09cbd9280da5eccbee043ec37f60588064f337d785e7f5692b154",
+    "src/pcm_ntt/decoders.py": "ecd7297f33ca4c091e153f716c1254c4849d7ad849780b13da82a1f2e6a11afb",
+    "src/pcm_ntt/devices.py": "a881c3c840664a4dd7401da3af423ff5f2a2f1e8735715c69e07c17347882a43",
+    "src/pcm_ntt/digit_law.py": "439dea948e1fc06ce7301b0db2ce49050ea875c1ff45193b1bca1a34f3b0ea4b",
+    "src/pcm_ntt/events.py": "268eaae394771d8fa5518f4c43dc658fa9bed08295ea03d97a40557b2bcc5227",
+    "src/pcm_ntt/half_turn.py": "51de2b19385ad0df772d7f2bf6de57b9a88648ca1352ba69af4c7b9fdf1a8973",
+    "src/pcm_ntt/report.py": "5f58d3dbee98012d4c17681bf0a295e22ab99a7633568127253f291cc8180d56",
+    "src/pcm_ntt/runs.py": "d4260d7b72a810e4133a1df661067e569ad499be441e2bce326c20e038912462",
+    "src/pcm_ntt/stats.py": "52e4a4f192afd02a6706e9257f60155945da71691e1917469f0331d5ef14dd06",
+    "src/pcm_ntt/traces.py": "00e32b5fe40da51c542658b5a712135e2503fea5e87045e31b8fce1e16d59a0e",
+    "src/pcm_ntt/transform.py": "abd6037de1362183457c0ae8cec2b189bebd1cacc9114786106d2469ea09225c",
+    "synth/E26/out/checker3_gated.v": "55305d840d80ac3bf68a3090ba6d17148ec00085ee5ac7789d36fa1e1d51f97b",
+    "synth/E27.2/out/checker4_without_half_turn_pairs_256_points.v": "62278135ac657f132fb67715e8c6438d25f8035bf3654e34777d70b11726318d",
+    "synth/E26.1/out/reduce.v": "5e39f7845108735453e138fb39a2b1a1ba9d23e5c8e78e90e6c94cd808508106",
+    "synth/E26.1/out/buffer.v": "c33646f6affabb86f42368172ed0dd242f01771707f440cd959c977efd1395fd",
+    "synth/E26/out/ntt_gated.v": "d6d103161821792a9b00c46ea34c16e48648490d6520e0a4337957ba2b5315bb",
+    "synth/E26.2/out/checker3_16_points.v": "26ee6eea3155d77f2496d93bf60558e397f7ae30165bdb47a64776cf3ae84464",
+    "synth/E27.2/out/checker4_without_half_turn_pairs_16_points.v": "624f63e905b9132ff62d1ca5cf11ba24132f6d48174998a2b2b52a683c2d2799",
+    "synth/E26.2/out/detector3_16_points.v": "299cf0e65cbab1dc9e313ba9ff245c4571aadddfa072eaaa30a10aa2bcc7ca4b",
+    "synth/E26.2/out/detector4_16_points.v": "ecb250a733fad63e551def08171f515267fde87553976dd6410ec96c687bdd89",
+    "synth/E26.2/out/trial3_16_points.v": "cdb0217f9c830dd8c13cff8e44b8a79f48c79d656eb8be066d6e8f65f74cbf26",
+    "synth/E26.2/out/trial4_16_points.v": "9c39b9daf3900e8b4da0ac8687a3dd9ff2030a007dddfbbb5cc31bd0a4021f4d",
+    "synth/E26.2/out/recomputation_16_points.v": "a7d3788c809dd44cb64eeaeb72bb5d6c011bd623a62a231b9ee48e9a346e1c43",
+    "synth/E26.2/out/buffer_16_words.v": "48aea47ec7f7d3fcdf4d0b4b78f833b97ca97b6082360a2de02c1cf02a5f2dda",
+    "synth/E26.2/out/two_buffers.v": "2140abcbafb16dd0cb7bb724342cd3fd747c1bf8a55f45120d63d6248a382f20",
+    "synth/E26.2/out/subtraction_of_two_passes.v": "be009610543a1e3d9b03662a76cefde827ae1caf00517124cc19ad4bdfa6e443",
+    "synth/E26.3/out/checker3_256_points_routed.v": "fa4f054a284743cb7a6972b846cfb51734766c5e3d56cdd195dbd009cdb1c275",
+    "synth/E26.3/out/checker4_without_half_turn_pairs_256_points_routed.v": "842243314720901b0411405caeeb619b49330af596f1cc2c4136a22b9e0a88c3",
+    "synth/E26.3/out/reduction_routed.v": "471e022aa5daa762403e1ebdb2a2cc2c9ff12b9bacf964a23725134432c20735",
+    "synth/E26.3/out/buffer_256_words_routed.v": "ef2d586ed0ebc4ecb4ecb40c88556023fc0376bcb19b1f7ed057b1af9ef3a866",
+    "synth/E26.3/out/digital_transform_routed.v": "9830da32e1f7eb7c3ca038334d6e56346e204b8f7cf0ba0f561d99b498b986c8",
+    "synth/E26.3/out/checker3_16_points_routed.v": "67142e1a7a395bf323d2a306a0334336357160c3d305ff24e4e3b0b4a7c1abbb",
+    "synth/E26.3/out/checker4_without_half_turn_pairs_16_points_routed.v": "d5bd804fcc92accb711fbfa07768fe8df4eb463f3b8b2d522dcf7c511726cbba",
+    "synth/E26.3/out/detector3_16_points_routed.v": "eaf96f098b7086c96972caeb2ab211964d93c0c53d55c201e5d699b53c36e4c6",
+    "synth/E26.3/out/detector4_16_points_routed.v": "5c7e37d56ccfebe97453801a56943b7ef7eafc3ab4fc34877812b7282a5c07d1",
+    "synth/E26.3/out/trial3_16_points_routed.v": "dc3489007a87ab2c860d871a19c74977f2544d760bbed362790d4bc6131a5bac",
+    "synth/E26.3/out/trial4_16_points_routed.v": "f5ac43f97f7e376f45da64be61abf950e30b121183ef93f68b58a4ffe2c7f136",
+    "synth/E26.3/out/recomputation_16_points_routed.v": "84658a13abb54297d054736aecdc967833fee8a6f150dbd85e7055154056dd65",
+    "synth/E26.3/out/buffer_16_words_routed.v": "3d0584f14f3cbe028a1c9cf757a85ffa332cf4f908ccd2cada21feff303af8c4",
+    "synth/E26.3/out/two_buffers_routed.v": "52a68185714dd6beb4bfcf400befc5e98605668fa35f810f28a3f7aed214e8f4",
+    "synth/E26.3/out/subtraction_of_two_passes_routed.v": "7e0084cc767e9687456f6de5573bb85cbaaedbfe5ad2cd89635b85f99b624e93",
+    "tb/E26.1/sdf_annotate.v": "07dd1239c130577d7ecab87ab8cc0bd2fc1c804babf2fd625b552f383d500bcf"
+  },
+  "gates": {
+    "G1_routed_without_violations": true,
+    "G2_the_logic_is_that_of_the_netlist": true,
+    "G3_timing_met_at_the_typical_corner": true,
+    "G4_outputs_equal_the_model": true,
+    "R0_sums_of_E26_2_and_E27_2": true
+  },
+  "technology_files": {
+    "sky130_fd_sc_hd.tlef": "8e99b4e8b016db0713029ebcae6b2cc2aedd9c2c49682e2f23521dd0b1a2085e",
+    "sky130_fd_sc_hd_merged.lef": "957ab0ab4e7a7ae260efd356ed39e5355f18331140f7797c609cd603b75554fe",
+    "make_tracks.tcl": "b4b280f0d5f3d52007e2531d2abd74d7f4aa600ceb9fffdf3041c781fe82ad8c",
+    "setRC.tcl": "6aeade350bf498177ea61506db8849a064a71848b05c18ad6a6e1fc5d62c962a",
+    "pdn.tcl": "9eaae847e8a513ab9b167ad23e81d44f3d8685e84f7f0e44592fbbecb3c01716",
+    "global_connect.tcl": "0445fb14dd1edd56ec49da41a9498499a9c33ddf12262143c48d0f48495a5130",
+    "rcx_patterns.rules": "d5bd9b1077ceac9929416abca272a6d52e51cd9a575453a31d129817bb286476"
+  }
+}

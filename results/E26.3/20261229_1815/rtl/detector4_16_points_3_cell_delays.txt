@@ -1,0 +1,21 @@
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find clkbuf_0_g_four in scope tb_detect.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find clkbuf_3_0__f_g_four in scope tb_detect.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find clkbuf_3_1__f_g_four in scope tb_detect.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find clkbuf_3_2__f_g_four in scope tb_detect.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find clkbuf_3_3__f_g_four in scope tb_detect.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find clkbuf_3_4__f_g_four in scope tb_detect.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find clkbuf_3_5__f_g_four in scope tb_detect.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find clkbuf_3_6__f_g_four in scope tb_detect.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find clkbuf_3_7__f_g_four in scope tb_detect.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_four in scope tb_detect.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find u_cg in scope tb_detect.DUT.
+C 0 2 0 0 2
+C 1 2 0 0 2
+C 2 2 0 0 2
+C 3 2 0 0 2
+C 4 2 0 0 2
+C 5 2 0 0 2
+C 6 2 0 0 2
+C 7 2 0 0 2
+C 8 2 0 0 2
+W 2200

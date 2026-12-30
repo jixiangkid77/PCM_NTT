@@ -1,0 +1,25 @@
+rows,calibration,pair,pairs_at_K_2,share,cancelling,noise_kept_pairs_at_K_2,noise_kept_share
+4,population,one line,92166,0.4310,0,88469,0.9768
+4,population,one digit,16672,0.0780,968,1310,0.0145
+4,population,other,104985,0.4910,1417,793,0.0088
+4,per line,one line,5625,0.7450,0,1005,1.0000
+4,per line,one digit,187,0.0248,11,0,0.0000
+4,per line,other,1738,0.2302,11,0,0.0000
+8,population,one line,41210,0.2097,0,117874,0.6783
+8,population,one digit,24656,0.1255,1329,13519,0.0778
+8,population,other,130665,0.6649,2425,42374,0.2439
+8,per line,one line,27895,0.1078,0,51278,0.9309
+8,per line,one digit,22231,0.0859,1160,159,0.0029
+8,per line,other,208684,0.8063,3303,3648,0.0662
+16,population,one line,9379,0.0740,0,40707,0.3102
+16,population,one digit,16598,0.1309,897,13702,0.1044
+16,population,other,100847,0.7952,2240,76804,0.5853
+16,per line,one line,10476,0.0445,0,39114,0.2556
+16,per line,one digit,23453,0.0996,1560,9772,0.0639
+16,per line,other,201656,0.8560,4092,104143,0.6805
+32,population,one line,57,0.0217,0,398,0.0879
+32,population,one digit,298,0.1136,13,519,0.1146
+32,population,other,2268,0.8647,48,3611,0.7975
+32,per line,one line,983,0.0200,0,8707,0.0538
+32,per line,one digit,4729,0.0964,238,12375,0.0764
+32,per line,other,43359,0.8836,955,140855,0.8698

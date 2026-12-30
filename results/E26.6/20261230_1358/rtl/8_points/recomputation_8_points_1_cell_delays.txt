@@ -1,0 +1,43 @@
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[0] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[1] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[2] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[3] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[4] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[5] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[6] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g_word[7] in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find u_cg_ctl in scope tb_small.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find u_cg_dp in scope tb_small.DUT.
+Y 0 2674 6297 4845 4993 1649 399 5167 7084
+T 0 35
+Y 1 4428 1855 1956 1569 6434 4628 2586 4800
+T 1 35
+Y 2 1794 6327 4430 4388 759 1150 1018 5881
+T 2 35
+Y 3 2005 409 3516 7152 7238 7258 1750 5274
+T 3 35
+Y 4 6925 1440 7463 4598 2208 3253 3490 2010
+T 4 35
+Y 5 5190 5365 5056 973 6961 5696 6938 3618
+T 5 35
+Y 6 888 4465 6723 1419 597 4509 3331 7031
+T 6 35
+Y 7 772 6136 6346 6727 6477 3427 6303 5903
+T 7 35
+Y 8 575 7518 2394 2914 7305 3404 5679 6723
+T 8 35
+Y 9 132 149 6168 5110 881 623 2853 7315
+T 9 35
+Y 10 7047 2649 5402 3841 1726 5964 3255 2031
+T 10 35
+Y 11 5405 6251 4770 7547 1923 5837 4070 5278
+T 11 35
+Y 12 2497 1174 1127 7550 4077 3160 700 1951
+T 12 35
+Y 13 1659 6158 2571 5568 7316 468 5185 3951
+T 13 35
+Y 14 171 1556 7098 2944 458 2466 4413 1334
+T 14 35
+Y 15 2270 2246 5506 3388 2218 182 2086 2267
+T 15 35
+W 4400

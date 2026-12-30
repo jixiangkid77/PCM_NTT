@@ -1,0 +1,131 @@
+E26.6 independent check of 20261230_1358
+  files of the run, its circuits, scripts, netlists and reports, and the tables it reads             556 values,       0 differ  PASS
+A. files, scripts, constants
+  programs, circuits, testbenches and earlier tables have the hashes that the run kept                52 values,       0 differ  PASS
+  the mapping of every circuit is that of E26.2, with these sources                                   12 values,       0 differ  PASS
+  the scripts of timing and power: library, netlist, clock of 10 ns, ports at the clock edge, the activity of their window       132 values,       0 differ  PASS
+  R0: w = omega^(256/n) has order n, the constants are w^(-1), w^(-2), w^(-3), the tables w^(-i) and w^t        32 values,       0 differ  PASS
+  output_buffer.v is that of E26.1 with the number of its groups of 16 words rounded up, nothing else         1 values,       0 differ  PASS
+B. the vectors of the windows and of the decisions
+  A: {+-2^k mod q, k = 0 .. 24}, 50 values                                                             1 values,       0 differ  PASS
+  rtl/: the inputs and the lines of every simulation of the protocol, no other                       226 values,       0 differ  PASS
+  decisions_3, 4 points: 3431 outputs, every one with the syndromes of its set                      3431 values,       0 differ  PASS
+  decisions_3, 4 points: one wrong coefficient at every place with each of the 50 values of A        400 values,       0 differ  PASS
+  decisions_3, 4 points: the last 143 carry the errors of the devices of E29 on arrays of 4 rows, as I draw them       429 values,       0 differ  PASS  (up to 2 wrong coefficients)
+  decisions_3, 4 points: the netlists take up to 24 vectors of every set                             208 values,       0 differ  PASS
+  decisions_4, 4 points: 3431 outputs, every one with the syndromes of its set                      3431 values,       0 differ  PASS
+  decisions_4, 4 points: one wrong coefficient at every place with each of the 50 values of A        400 values,       0 differ  PASS
+  decisions_4, 4 points: the last 143 carry the errors of the devices of E29 on arrays of 4 rows, as I draw them       572 values,       0 differ  PASS  (up to 2 wrong coefficients)
+  decisions_4, 4 points: the netlists take up to 24 vectors of every set                             208 values,       0 differ  PASS
+  decisions_3, 8 points: 4512 outputs, every one with the syndromes of its set                      4512 values,       0 differ  PASS
+  decisions_3, 8 points: one wrong coefficient at every place with each of the 50 values of A        800 values,       0 differ  PASS
+  decisions_3, 8 points: the last 512 carry the errors of the devices of E29 on arrays of 8 rows, as I draw them      1536 values,       0 differ  PASS  (up to 8 wrong coefficients)
+  decisions_3, 8 points: the netlists take up to 24 vectors of every set                             232 values,       0 differ  PASS
+  decisions_4, 8 points: 4512 outputs, every one with the syndromes of its set                      4512 values,       0 differ  PASS
+  decisions_4, 8 points: one wrong coefficient at every place with each of the 50 values of A        800 values,       0 differ  PASS
+  decisions_4, 8 points: the last 512 carry the errors of the devices of E29 on arrays of 8 rows, as I draw them      2048 values,       0 differ  PASS  (up to 8 wrong coefficients)
+  decisions_4, 8 points: the netlists take up to 24 vectors of every set                             232 values,       0 differ  PASS
+  windows of the checks: ten outputs of their kind, one more before and after the eight              220 values,       0 differ  PASS
+  computations: the same 16 inputs at both cadences; buffers: 8 outputs with 0, 1 and 2 repairs at different places         8 values,       0 differ  PASS
+C. the lines of every simulation of the run against my model; decisions.csv
+  detector3, 4 points: every line of every simulation (clean where every syndrome is 0, else rejected); the same lines in the simulations of a window     36840 values,       0 differ  PASS  (14 simulations)
+  detector4, 4 points: every line of every simulation (clean where every syndrome is 0, else rejected); the same lines in the simulations of a window     36840 values,       0 differ  PASS  (14 simulations)
+  trial3, 4 points: every line of every simulation (one wrong coefficient repaired, any other error rejected); the same lines in the simulations of a window     36840 values,       0 differ  PASS  (14 simulations)
+  trial4, 4 points: every line of every simulation (one wrong coefficient repaired, any other error rejected); the same lines in the simulations of a window     36840 values,       0 differ  PASS  (14 simulations)
+  recomputation, 4 points: every line of every simulation (w^(jk) x mod q); the same lines in the simulations of a window       384 values,       0 differ  PASS  (6 simulations)
+  buffer, 4 words: every line of every simulation (the words less their repairs); the same lines in the simulations of a window       288 values,       0 differ  PASS  (9 simulations)
+  detector3, 8 points: every line of every simulation (clean where every syndrome is 0, else rejected); the same lines in the simulations of a window     47980 values,       0 differ  PASS  (16 simulations)
+  detector4, 8 points: every line of every simulation (clean where every syndrome is 0, else rejected); the same lines in the simulations of a window     47980 values,       0 differ  PASS  (16 simulations)
+  trial3, 8 points: every line of every simulation (one wrong coefficient repaired, any other error rejected); the same lines in the simulations of a window     47980 values,       0 differ  PASS  (16 simulations)
+  trial4, 8 points: every line of every simulation (one wrong coefficient repaired, any other error rejected); the same lines in the simulations of a window     47980 values,       0 differ  PASS  (16 simulations)
+  recomputation, 8 points: every line of every simulation (w^(jk) x mod q); the same lines in the simulations of a window       768 values,       0 differ  PASS  (6 simulations)
+  buffer, 8 words: every line of every simulation (the words less their repairs); the same lines in the simulations of a window       576 values,       0 differ  PASS  (9 simulations)
+  decisions.csv: every set in every simulation: number, verdicts, mismatches, cycles from the last coefficient to the verdict and to the longest rejection      3648 values,       0 differ  PASS  (304 rows)
+D. the circuits: netlists, areas, timing
+  implementation.csv: the twelve circuits, their sizes and netlists                                   36 values,       0 differ  PASS
+  the twelve netlists are those that I map from the sources, line for line                            12 values,       0 differ  PASS
+  implementation.csv from the reports of the run (area, slacks, pins above the limits, clock net, the clock of the slow corner)        84 values,       0 differ  PASS  (largest deviation 4.2e-07)
+  the same from the cells of the netlists with the areas of the library, and from my timing at both corners        84 values,       0 differ  PASS  (largest deviation 4.2e-07)
+  G3: setup and hold met at the typical corner, no pin above the limits                               12 values,       0 differ  PASS
+    pins above the limits of transition and of capacitance at the slow corner: detector3, 4 points 10 and 1; detector4, 4 points 21 and 2; trial3, 4 points 8 and 1; trial4, 4 points 11 and 1; detector4, 8 points 11 and 1
+E. energy.csv from the reports and the lines; my simulations
+  energy.csv: every window in both simulations, in the order of the circuits                         432 values,       0 differ  PASS
+  energy.csv: cadence, number of outputs, cycles as printed, mismatches in the netlist and in RTL as I count them       540 values,       0 differ  PASS
+  energy.csv: power of the reports (mW), (power + clock net) x cycles x 10 ns, and for each output (nJ)       324 values,       0 differ  PASS  (largest deviation 5e-05)
+  the outputs of my simulations are those of my model                                               2208 values,       0 differ  PASS  (52 windows of 12 circuits)
+  every pin of my power reports has its activity from the simulation, and the simulator takes every delay without an error    480998 values,       0 differ  PASS
+  my power (mW) and energy of an output (nJ) with the delays of the cells against energy.csv, within 1e-4 and the digits of the table        52 values,       0 differ  PASS  (largest relative deviation 1.5e-04)
+  the same with every gate at once, within 0.5 %                                                      52 values,       0 differ  PASS  (largest relative deviation 2.8e-03)
+  switching power by my count of the changes of every net and the pins behind it, against my power reports (mW)       156 values,       0 differ  PASS  (largest relative deviation 1.2e-04)
+  one wrong coefficient at every place with all 50 values of A: the circuits that repair one repair each, RTL and netlists      3588 values,       0 differ  PASS  (the run gives the netlists 24 of these cases)
+F. each.csv and per_transform.csv
+  each.csv: the check without an error and with one wrong coefficient, for each output, computing, buffer, and the check without and with two buffers over computing       168 values,       0 differ  PASS
+  per_transform.csv: sub-transforms, checks, buffers, computing all of them, the digital transform, their ratios, the arrays of E10.1       216 values,       0 differ  PASS
+  the sub-transforms of every plan make up a transform of 256 points                                   3 values,       0 differ  PASS
+G. log and gates
+  log: ends with done                                                                                  1 values,       0 differ  PASS
+  implementation.csv equals its lines in the log                                                     120 values,       0 differ  PASS  (12 rows)
+  energy.csv equals its lines in the log                                                            1296 values,       0 differ  PASS  (108 rows)
+  log: the decisions of every check, no mismatch                                                      24 values,       0 differ  PASS
+  R0_tables: this check, the log and config.json                                                       2 values,       0 differ  PASS
+  G1_verdicts_equal_the_decisions: this check, the log and config.json                                 2 values,       0 differ  PASS
+  G2_outputs_equal_the_model: this check, the log and config.json                                      2 values,       0 differ  PASS
+  G3_timing_met_at_the_typical_corner: this check, the log and config.json                             2 values,       0 differ  PASS
+  log and config.json: these gates and no other                                                        4 values,       0 differ  PASS
+H. Record (R4)
+  Record: the run, the first and the last line of its log                                              5 values,       0 differ  PASS
+  Record: the gates and the decisions                                                                  5 values,       0 differ  PASS
+  Record: the heading on 4 points, with the delays of the cells, with every gate at once, and the same with two buffers        10 values,       0 differ  PASS
+  Record: table, one check of an output without an error, and over computing                          15 values,       0 differ  PASS
+  Record: the ratios at 4 points, with every gate at once, and with two buffers                        9 values,       0 differ  PASS
+  Record: the period of the array (E10.1), and the ratio with the computing at this period             4 values,       0 differ  PASS
+  Record: what the delays of the cells add at 4 points                                                 2 values,       0 differ  PASS
+  Record, sentence: the delays of the cells nearly double the energy of every check at 4 points         1 values,       0 differ  PASS  (1.76 to 1.96 times)
+  Record, sentence: what the delays add is added in the combinational cells                            1 values,       0 differ  PASS  (99 to 99 % of it)
+  Record: E26.1 has the check of 256 points with other times of the inputs                             2 values,       0 differ  PASS
+  Record: the ratios at 8 and at 16 points, and the period of 8 points                                12 values,       0 differ  PASS
+  Record: a check with three references for each output                                                3 values,       0 differ  PASS
+  Record: the straight line through 8 and 16 points, and 4 points against it                           4 values,       0 differ  PASS
+  Record: the transform and the digital transform                                                      2 values,       0 differ  PASS
+  Record: table, checks alone and with their buffers over the digital transform; with the arrays        18 values,       0 differ  PASS
+  Record: four stages of 4 points                                                                      9 values,       0 differ  PASS
+  Record: the products between the stages (E29), at the energy of a multiplier in E5.1                 8 values,       0 differ  PASS
+  Record: the clock of the table                                                                       1 values,       0 differ  PASS
+  Record: table, areas, slacks and the clock of the slow corner                                       48 values,       0 differ  PASS
+  Record, sentence: E31.2: without a calibration of the lines only 4 rows deliver on every device after a year         1 values,       0 differ  PASS  (4 rows 0.911 to 0.994; 8 rows 0.001 to 0.865; 16 rows 0.000 to 0.000)
+  Record, sentence: 4 rows are no cheaper way: every four stages of 4 points take more than every two of 16         1 values,       0 differ  PASS  (9.5 against 5.2 times the digital transform)
+  Record: the arrays of 4 rows alone, and the size of the sub-transform                                2 values,       0 differ  PASS
+  Record: checking 4 points costs about what computing costs, more with the buffers                    3 values,       0 differ  PASS
+  Record, sentence: four references on 4 points are the whole transform of the errors: it can be inverted         1 values,       0 differ  PASS
+  Record: the ratios at 16 points and for one array of 256 rows                                        6 values,       0 differ  PASS
+  Record, sentence: the ratio falls with the size for every check                                      1 values,       0 differ  PASS
+  Record: what the layout adds at 16 points (E26.3)                                                    5 values,       0 differ  PASS
+  Record: the factors of the checks without an error                                                   3 values,       0 differ  PASS
+  Record, sentence: with these factors the ratios rise by about a fifth                                1 values,       0 differ  PASS  (16 to 24 %)
+  Record: no layout of 4 or 8 points in E26.3                                                          2 values,       0 differ  PASS
+  Record: the supplies of the arrays (E10.1) and of the circuits (the corner of the library)           2 values,       0 differ  PASS
+  Record, sentence: the only data that a check takes are inputs x and outputs y                        1 values,       0 differ  PASS  (begin_t, clk, rst_n, x, y, y_valid)
+  Record: a circuit for 4 points                                                                       3 values,       0 differ  PASS
+  Record: the array of 8 rows is in no table of E10.1                                                  1 values,       0 differ  PASS
+  Record: the pins above the limits at the slow corner                                                 3 values,       0 differ  PASS
+  Record: one wrong coefficient repaired by trial at 4 points                                          3 values,       0 differ  PASS
+  Record: every number is checked by an item                                                         232 values,       0 differ  PASS
+  Record: the line on R3 and R4 says what this check finds                                             1 values,       0 differ  PASS  (0 items before this one fail)
+    values half-way between two roundings to the digits of the Record: 1: 8 x 8 x 4, column 5: 0.414987
+P. planted errors, one at a time, in copies in the work folder
+  planted an energy of energy.csv (row 31, energy_each_nJ: 0.16087 made 0.16187): caught               1 values,       0 differ  PASS  (by 5 items: energy.csv: power of the reports (mW), (power + clock net) x; each.csv: the check without an error and with one wrong coef; per_transform.csv: sub-transforms, checks, buffers, computin)
+  planted a slack of implementation.csv (row 12, hold_slack_ns: 0.0448 made 0.0458): caught            1 values,       0 differ  PASS  (by 5 items: implementation.csv from the reports of the run (area, slacks; the same from the cells of the netlists with the areas of th; implementation.csv equals its lines in the log)
+  planted a longest verdict of decisions.csv (row 116, cycles_to_verdict_max: 32 made 33): caught         1 values,       0 differ  PASS  (by 2 items: decisions.csv: every set in every simulation: number, verdic; Record: the line on R3 and R4 says what this check finds)
+  planted a ratio of each.csv (row 6, check_over_computing: 0.9539 made 0.9542): caught                1 values,       0 differ  PASS  (by 2 items: each.csv: the check without an error and with one wrong coef; Record: the line on R3 and R4 says what this check finds)
+  planted a ratio of per_transform.csv (row 5, arrays_checks_and_buffers_over_digital_transform: 5.098 made 5.100): caught         1 values,       0 differ  PASS  (by 2 items: per_transform.csv: sub-transforms, checks, buffers, computin; Record: the line on R3 and R4 says what this check finds)
+  planted a place that a check printed (C 16 1 0 made C 16 1 1): caught                                1 values,       0 differ  PASS  (by 5 items: trial4, 4 points: every line of every simulation (one wrong ; decisions.csv: every set in every simulation: number, verdic; G1_verdicts_equal_the_decisions: this check, the log and con)
+  planted a word read from a buffer (B 3 6061 made B 3 6062): caught                                   1 values,       0 differ  PASS  (by 5 items: buffer, 8 words: every line of every simulation (the words l; energy.csv: cadence, number of outputs, cycles as printed, m; G2_outputs_equal_the_model: this check, the log and config.j)
+  planted a coefficient of the decisions (line 1701: 3851 made 3852): caught                           1 values,       0 differ  PASS  (by 7 items: decisions_3, 8 points: 4512 outputs, every one with the synd; decisions_3, 8 points: one wrong coefficient at every place ; trial3, 8 points: every line of every simulation (one wrong )
+  planted a constant of the start values (line 6: 5756 made 5757): caught                              1 values,       0 differ  PASS  (by 4 items: R0: w = omega^(256/n) has order n, the constants are w^(-1),; R0_tables: this check, the log and config.json; Record: the gates and the decisions)
+  planted a gate of a netlist (sky130_fd_sc_hd__xor2_1 made sky130_fd_sc_hd__or2_1): caught            1 values,       0 differ  PASS  (by 3 items: the twelve netlists are those that I map from the sources, l; the same from the cells of the netlists with the areas of th; Record: the line on R3 and R4 says what this check finds)
+  planted a power report (Total                1.060029e-03 3.530492e-04 6.749687e-09 1.413085e-03 made Total                1.060029e-03 3.530492e-04 6.749687e-09 1.413792e-03): caught         1 values,       0 differ  PASS  (by 2 items: energy.csv: power of the reports (mW), (power + clock net) x; Record: the line on R3 and R4 says what this check finds)
+  planted an energy of E26.2 (row 26, energy_each_nJ: 0.43252 made 0.43352): caught                    1 values,       0 differ  PASS  (by 5 items: each.csv: the check without an error and with one wrong coef; per_transform.csv: sub-transforms, checks, buffers, computin; Record: table, one check of an output without an error, and )
+  planted a number of the Record (8.5 times the digital transform made 8.6 times the digital transform): caught         1 values,       0 differ  PASS  (by 2 items: Record: four stages of 4 points; Record: the line on R3 and R4 says what this check finds)
+  planted a ratio in a sentence of the Record (the ratio is 0.67 to 1.07 made the ratio is 0.67 to 1.08): caught         1 values,       0 differ  PASS  (by 2 items: Record: the period of the array (E10.1), and the ratio with ; Record: the line on R3 and R4 says what this check finds)
+  planted a cell of a table of the Record (| 0.60, 0.94 | made | 0.60, 0.95 |): caught                 1 values,       0 differ  PASS  (by 2 items: Record: table, checks alone and with their buffers over the ; Record: the line on R3 and R4 says what this check finds)
+TOTAL  118 PASS, 0 FAIL

@@ -1,0 +1,25 @@
+stages,simulation,way,references,sub_transforms,checks_nJ,buffers_nJ,computing_all_nJ,digital_transform_nJ,checks_over_digital_transform,checks_and_buffers_over_digital_transform,arrays_nJ,arrays_checks_and_buffers_over_digital_transform
+16 x 16,zero delay,no repair,3,32,8.01,7.82,47.30,64.23,0.1248,0.2465,380.6,6.172
+16 x 16,zero delay,no repair,4,32,11.52,7.82,47.30,64.23,0.1794,0.3011,380.6,6.226
+16 x 16,zero delay,repair of one by trial,3,32,9.03,7.82,47.30,64.23,0.1406,0.2624,380.6,6.188
+16 x 16,zero delay,repair of one by trial,4,32,12.51,7.82,47.30,64.23,0.1947,0.3164,380.6,6.242
+16 x 16,cell delays,no repair,3,32,13.84,9.27,52.84,79.19,0.1748,0.2918,380.6,5.098
+16 x 16,cell delays,no repair,4,32,21.32,9.27,52.84,79.19,0.2692,0.3863,380.6,5.193
+16 x 16,cell delays,repair of one by trial,3,32,14.96,9.27,52.84,79.19,0.1889,0.3060,380.6,5.112
+16 x 16,cell delays,repair of one by trial,4,32,21.53,9.27,52.84,79.19,0.2718,0.3889,380.6,5.195
+8 x 8 x 4,zero delay,no repair,3,128,15.85,17.18,55.09,64.23,0.2468,0.5142,,
+8 x 8 x 4,zero delay,no repair,4,128,21.23,17.18,55.09,64.23,0.3305,0.5980,,
+8 x 8 x 4,zero delay,repair of one by trial,3,128,19.58,17.18,55.09,64.23,0.3048,0.5722,,
+8 x 8 x 4,zero delay,repair of one by trial,4,128,25.19,17.18,55.09,64.23,0.3921,0.6595,,
+8 x 8 x 4,cell delays,no repair,3,128,28.40,18.30,59.85,79.19,0.3586,0.5897,,
+8 x 8 x 4,cell delays,no repair,4,128,39.36,18.30,59.85,79.19,0.4971,0.7282,,
+8 x 8 x 4,cell delays,repair of one by trial,3,128,32.86,18.30,59.85,79.19,0.4150,0.6461,,
+8 x 8 x 4,cell delays,repair of one by trial,4,128,43.72,18.30,59.85,79.19,0.5521,0.7832,,
+4 x 4 x 4 x 4,zero delay,no repair,3,256,24.65,25.22,64.70,64.23,0.3837,0.7763,675.55,11.294
+4 x 4 x 4 x 4,zero delay,no repair,4,256,33.52,25.22,64.70,64.23,0.5219,0.9146,675.55,11.432
+4 x 4 x 4 x 4,zero delay,repair of one by trial,3,256,32.18,25.22,64.70,64.23,0.5010,0.8936,675.55,11.411
+4 x 4 x 4 x 4,zero delay,repair of one by trial,4,256,41.18,25.22,64.70,64.23,0.6412,1.0338,675.55,11.551
+4 x 4 x 4 x 4,cell delays,no repair,3,256,47.48,26.85,68.80,79.19,0.5996,0.9387,675.55,9.470
+4 x 4 x 4 x 4,cell delays,no repair,4,256,65.62,26.85,68.80,79.19,0.8287,1.1678,675.55,9.699
+4 x 4 x 4 x 4,cell delays,repair of one by trial,3,256,56.73,26.85,68.80,79.19,0.7164,1.0555,675.55,9.587
+4 x 4 x 4 x 4,cell delays,repair of one by trial,4,256,75.18,26.85,68.80,79.19,0.9494,1.2885,675.55,9.820

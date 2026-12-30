@@ -1,0 +1,100 @@
+{
+  "config": {
+    "ARRAY_CASES": {
+      "16 x 16": "stage of 16 points of E29, 1-bit cells",
+      "4 x 4 x 4 x 4": "stage of 4 points of E29, 1-bit cells"
+    },
+    "E10_1_RUN": "results/E10.1/20261226_0226",
+    "E26_1_RUN": "results/E26.1/20261226_1439",
+    "E26_2_RUN": "results/E26.2/20261227_0625",
+    "KINDS": {
+      "4": 5,
+      "8": 6
+    },
+    "PERIODS": {
+      "4": 176,
+      "8": 275
+    },
+    "PLANS": {
+      "16 x 16": {
+        "16": 32
+      },
+      "8 x 8 x 4": {
+        "8": 64,
+        "4": 64
+      },
+      "4 x 4 x 4 x 4": {
+        "4": 256
+      }
+    },
+    "SINGLES": 50,
+    "SIZES": [
+      4,
+      8
+    ],
+    "WAYS": [
+      "detector",
+      "trial"
+    ]
+  },
+  "files": {
+    "experiments/E26.6/E26_6_config.py": "b37b3b4add647a88538b1dba3d241ce60319f05b142acbd4b3050b393bf8581f",
+    "experiments/E26.6/E26_6_small_stages.py": "64c3c5257bfb93f62a250c8cbcf2ed991c7a862da8dc9edc7101d2c39bc8712f",
+    "experiments/E26/E26_config.py": "034332c362900e66cf099a5b8e8de272aace6d53d64eebaefbc0468da1482f3c",
+    "experiments/E26/E26_hardware.py": "04e8268f331bc16619a8ab7c62834aca496b3d9f413cfdced1af2d70627d853f",
+    "experiments/E26.1/E26_1_config.py": "77d024f18b8a0420233704f30fab471c0379a3cf1bb962b2841b69d77219ca4f",
+    "experiments/E26.1/E26_1_cell_delays.py": "de4eab8230b32dd073d970648c718e5c99b559da657773a9dd96defc60b6566b",
+    "experiments/E26.2/E26_2_config.py": "9eb0f6ea5d674b4e2c637d97eef7249abf33c20dc9134d2381058c3b5734bfe2",
+    "experiments/E26.2/E26_2_staged_check.py": "5bb61f4dec1c53c170ff1109aead7fa5c648a008d4751e18ee31ae3b84af5886",
+    "experiments/E25/E25_measured_devices.py": "a4f5ae56f94476231aeea8d81d50553fa1a95a27e06dc4e8ccbdd4bd793ec954",
+    "experiments/E29/E29_config.py": "f860e5b2640940860e4e342c382935ed432d255b45e1e215942a3c85da309767",
+    "src/pcm_ntt/__init__.py": "f1feb4aec5f521835a4885c44179528dc4c7195ad34c5f36967c95ef222551f9",
+    "src/pcm_ntt/alphabet.py": "5a33130e2e9d7e16d2a6c3686ec9c77d8c3c6d9d7507e1f032784acc93416359",
+    "src/pcm_ntt/checker.py": "74b0c17d3d81cc1920cc2dc22fb506abd3ede741c05ea703f9cf4f7d7f368010",
+    "src/pcm_ntt/codewords.py": "46df69e3c4b0689cb4074af0f610dfcf28af3e1b3b3f7d0627b74a867bc09464",
+    "src/pcm_ntt/crossbar.py": "5e49c27bb5f09cbd9280da5eccbee043ec37f60588064f337d785e7f5692b154",
+    "src/pcm_ntt/decoders.py": "ecd7297f33ca4c091e153f716c1254c4849d7ad849780b13da82a1f2e6a11afb",
+    "src/pcm_ntt/devices.py": "a881c3c840664a4dd7401da3af423ff5f2a2f1e8735715c69e07c17347882a43",
+    "src/pcm_ntt/digit_law.py": "439dea948e1fc06ce7301b0db2ce49050ea875c1ff45193b1bca1a34f3b0ea4b",
+    "src/pcm_ntt/events.py": "268eaae394771d8fa5518f4c43dc658fa9bed08295ea03d97a40557b2bcc5227",
+    "src/pcm_ntt/half_turn.py": "51de2b19385ad0df772d7f2bf6de57b9a88648ca1352ba69af4c7b9fdf1a8973",
+    "src/pcm_ntt/report.py": "5f58d3dbee98012d4c17681bf0a295e22ab99a7633568127253f291cc8180d56",
+    "src/pcm_ntt/runs.py": "d4260d7b72a810e4133a1df661067e569ad499be441e2bce326c20e038912462",
+    "src/pcm_ntt/stats.py": "52e4a4f192afd02a6706e9257f60155945da71691e1917469f0331d5ef14dd06",
+    "src/pcm_ntt/traces.py": "00e32b5fe40da51c542658b5a712135e2503fea5e87045e31b8fce1e16d59a0e",
+    "src/pcm_ntt/transform.py": "abd6037de1362183457c0ae8cec2b189bebd1cacc9114786106d2469ea09225c",
+    "rtl/E26.6/output_buffer.v": "dc9a3fce004e2ca33f8694c0c5b784a44dc92886ddb73e0fa643ba7040c44028",
+    "rtl/E26.6/points4.v": "5ad1438c7e7d610a569c2793d6a8caff84a57ed64e263ad16362633aac0b4c4d",
+    "rtl/E26.6/points8.v": "9c9fdfb16ce6482bc1a5e4cf7ed35cd7fa5aef1f1eff208168fab3cd189284a7",
+    "rtl/E26.6/tab_inv4.hex": "aa7a306b0a9b8db812b68267ad3329a19c884a9194a546c431013bdc542e2b6a",
+    "rtl/E26.6/tab_inv8.hex": "e1af491a0b47e7de184020a46e4306a32d846a2d82b595de63d54a36073b7251",
+    "rtl/E26.6/tab_tw4.hex": "b864ef42a5a5a08817124a7e876b6ca8c8d28464d3dc2df33cfdfcbec660767d",
+    "rtl/E26.6/tab_tw8.hex": "c853fe21940aabf9b8805cebd2d7e1ebad8cd0138dc40c79917075e0fa7095f1",
+    "rtl/E26.2/detector_stream.v": "c9bd029daf4b947b414c4d0ce1e890cd1524279548adbca1f51d631a6510cc1d",
+    "rtl/E26.2/ntt_small.v": "1a8c299abf69b7bfd898722669fb3a317509bbddcc78c96236b3735193350b83",
+    "rtl/E26.2/three_references.v": "aae3347c243470c938e0fdd277c01dbf3b6b06c63c48948d63673966deabc617",
+    "rtl/E26.2/trial_stream.v": "ba35f65da6c78a1f0fb5dbe98af8fd0e472dcded2d60d997fc654630a9c31b77",
+    "rtl/E26/checker_stream.v": "f6e0caa4694a590b788c45c82d237fa1201fef53a0a44adeae4f3c1f055de050",
+    "rtl/E26/checker_stream4.v": "f2b01c4d7313696041b63a738eae1e5ccfbf022eee57b45599062045c3c04146",
+    "rtl/E26/clock_gate.v": "e7480f58e3aa53ea7e0cf5151c99d60bf71b97867847d255b3425a23c274d6bd",
+    "rtl/E26/horner_step.v": "7efa3942e5bd115272431f8c025cfd74fe8ed1ae36ddba7f1e32cc2db7f6ed20",
+    "rtl/E26/modsub.v": "d077819fab438e11c0455ac6980643d06a7a97e96fd2a572b9df8ab4c4b83726",
+    "rtl/E5.1/modadd.v": "ad91119a3866aa952a4176c29e4572e057032e8e18ca05c1a7175d6874131f8e",
+    "rtl/E5.1/modmul_barrett.v": "932f080e1fca920853cbe76dcf6856f8a29b91d7c6a9847c69b8d2ba0158f0d7",
+    "synth/E26/abc_constraints.txt": "178b3d64f9f7938d6f36d5eccd856291d14fa976abe8e5ce937aab57188f5afb",
+    "tb/E26.1/sdf_annotate.v": "07dd1239c130577d7ecab87ab8cc0bd2fc1c804babf2fd625b552f383d500bcf",
+    "tb/E26.1/tb_buffer.v": "fe5ba73ce4b021035f23ef2a00d2ac60249085d847d6ba969955837410d5c722",
+    "tb/E26.2/tb_detect.v": "43c85580204d2ba19f612e2888a679ecb006a86f7604c79344af66b5dceaf63a",
+    "tb/E26.2/tb_small.v": "4f88607f2cb2d5fae444295fea03c318ac76fa59e1c40181e7a700ac266b7f76",
+    "tb/E26.2/tb_trial.v": "4534baaa1e92c5ab7870729f5d991a5901d17ae5fb4c3ab52aabca297157006f",
+    "results/E10.1/20261226_0226/per_transform.csv": "14b284a5ebc8b907b53b41e35b3e5f128d14bb6d22f4e15491ef0f1e6faee4dc",
+    "results/E26.1/20261226_1439/energy.csv": "a9ccb0427f6fa60e713237d665db34617199aaddff70c52cee35a86974695460",
+    "results/E26.2/20261227_0625/energy.csv": "4c647c053a465af906a8436b57373c7ff239c68b696c7367fbc77b435dfebc3f"
+  },
+  "gates": {
+    "R0_tables": true,
+    "G1_verdicts_equal_the_decisions": true,
+    "G2_outputs_equal_the_model": true,
+    "G3_timing_met_at_the_typical_corner": true
+  }
+}

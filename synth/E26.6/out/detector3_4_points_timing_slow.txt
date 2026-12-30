@@ -1,0 +1,126 @@
+Startpoint: _4535_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _4542_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _4535_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.6887    0.6887 v _4535_/Q (sky130_fd_sc_hd__dfxtp_1)
+   1.0304    1.7192 v _2649_/X (sky130_fd_sc_hd__maj3_1)
+   0.5264    2.2455 ^ _2665_/X (sky130_fd_sc_hd__xor2_1)
+   0.9623    3.2079 v _2877_/X (sky130_fd_sc_hd__xnor3_1)
+   0.8428    4.0507 v _2884_/X (sky130_fd_sc_hd__maj3_1)
+   0.8067    4.8574 v _2889_/X (sky130_fd_sc_hd__xor3_1)
+   0.3381    5.1954 ^ _2895_/Y (sky130_fd_sc_hd__nor2_1)
+   0.4439    5.6393 v _2899_/Y (sky130_fd_sc_hd__a41oi_1)
+   0.9216    6.5609 v _2900_/X (sky130_fd_sc_hd__maj3_1)
+   0.8624    7.4233 v _2901_/X (sky130_fd_sc_hd__maj3_1)
+   0.8612    8.2844 v _2902_/X (sky130_fd_sc_hd__maj3_1)
+   0.8464    9.1308 v _2903_/X (sky130_fd_sc_hd__maj3_1)
+   0.4618    9.5926 ^ _2905_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.3987    9.9913 ^ _2907_/X (sky130_fd_sc_hd__a21o_1)
+   0.3717   10.3630 ^ _2908_/X (sky130_fd_sc_hd__maj3_1)
+   0.1992   10.5621 v _2910_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.5755   11.1377 ^ _2946_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.4655   11.6032 ^ _2963_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.3252   11.9284 v _2964_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.8354   12.7638 v _3015_/X (sky130_fd_sc_hd__maj3_1)
+   0.8523   13.6161 v _3050_/X (sky130_fd_sc_hd__maj3_1)
+   0.8444   14.4605 v _3077_/X (sky130_fd_sc_hd__maj3_1)
+   0.8285   15.2890 v _3097_/X (sky130_fd_sc_hd__maj3_1)
+   0.8594   16.1484 v _3113_/X (sky130_fd_sc_hd__maj3_1)
+   0.2063   16.3547 ^ _3147_/Y (sky130_fd_sc_hd__nand3b_1)
+   0.2513   16.6059 v _3152_/Y (sky130_fd_sc_hd__a21boi_0)
+   0.4056   17.0115 v _3176_/X (sky130_fd_sc_hd__o21a_1)
+   0.3498   17.3613 ^ _3197_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.2553   17.6166 v _3206_/Y (sky130_fd_sc_hd__nand2_1)
+   0.8074   18.4240 v _3227_/X (sky130_fd_sc_hd__maj3_1)
+   0.2899   18.7138 ^ _3232_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.2728   18.9866 ^ _3233_/X (sky130_fd_sc_hd__o21a_1)
+   0.1339   19.1205 v _3240_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.2691   19.3896 ^ _3241_/Y (sky130_fd_sc_hd__a21boi_0)
+   0.0000   19.3896 ^ _4542_/D (sky130_fd_sc_hd__dfxtp_1)
+            19.3896   data arrival time
+
+  10.0000   10.0000   clock clk (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+            10.0000 ^ _4542_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.1714    9.8286   library setup time
+             9.8286   data required time
+-------------------------------------------------------------
+             9.8286   data required time
+           -19.3896   data arrival time
+-------------------------------------------------------------
+            -9.5610   slack (VIOLATED)
+
+
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _4543_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ input external delay
+   0.0866    0.0866 ^ rst_n (in)
+   0.2126    0.2992 ^ _3247_/Y (sky130_fd_sc_hd__nor2b_1)
+   0.0000    0.2992 ^ _4543_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.2992   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _4543_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.0915   -0.0915   library hold time
+            -0.0915   data required time
+-------------------------------------------------------------
+            -0.0915   data required time
+            -0.2992   data arrival time
+-------------------------------------------------------------
+             0.3907   slack (MET)
+
+
+worst slack max -9.5610
+worst slack min 0.3907
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+_3070_/Y                                1.47    1.60   -0.13 (VIOLATED)
+_3074_/A                                1.50    1.60   -0.10 (VIOLATED)
+_3091_/A                                1.50    1.60   -0.10 (VIOLATED)
+_3092_/B                                1.50    1.60   -0.10 (VIOLATED)
+_3106_/A                                1.50    1.60   -0.10 (VIOLATED)
+_3108_/A                                1.50    1.60   -0.10 (VIOLATED)
+_3122_/A                                1.50    1.60   -0.10 (VIOLATED)
+_3127_/A                                1.50    1.60   -0.10 (VIOLATED)
+_3144_/A                                1.50    1.60   -0.10 (VIOLATED)
+_3160_/A                                1.50    1.60   -0.10 (VIOLATED)
+
+max capacitance
+
+Pin                                    Limit     Cap   Slack
+------------------------------------------------------------
+_3070_/Y                                0.03    0.03   -0.00 (VIOLATED)
+
+Net clk
+ Pin capacitance: 0.00744-0.00793
+ Wire capacitance: 0.00000
+ Total capacitance: 0.00744-0.00793
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ clk input port
+
+Load pins
+ g_three.u_stream.u_cg.u_icg/CLK input (sky130_fd_sc_hd__dlclkp_1) 0.00372-0.00396
+ u_cg.u_icg/CLK input (sky130_fd_sc_hd__dlclkp_1) 0.00372-0.00396
+

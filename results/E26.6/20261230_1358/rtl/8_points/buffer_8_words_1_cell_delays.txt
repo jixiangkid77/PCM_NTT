@@ -1,0 +1,33 @@
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g[1] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g[2] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g[3] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g[4] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g[5] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g[6] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find g[7] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find u_cg0 in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find u_cg1 in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find u_cgw in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+SDF WARNING: tb/E26.1/sdf_annotate.v:9: Cannot find wb[0] in scope tb_buffer.DUT.
+B 0 7282 59 1319 931 1185 2806 712 6512
+B 1 4230 6502 379 1128 4547 6800 3062 6549
+B 2 1040 2938 3320 2871 2405 7340 6777 3557
+B 3 1262 6164 4203 2142 5880 5164 160 5050
+B 4 357 2358 5411 4079 580 162 1016 7131
+B 5 540 6658 4939 580 7028 2680 122 6462
+B 6 4159 700 2173 2247 2305 6646 4790 3759
+B 7 1357 7081 751 3873 6199 6242 6891 6850
+W 2200

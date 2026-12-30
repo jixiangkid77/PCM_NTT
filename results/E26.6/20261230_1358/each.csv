@@ -1,0 +1,25 @@
+points,simulation,way,references,check_nJ,one_wrong_nJ,check_per_output_pJ,computing_nJ,buffer_nJ,check_over_computing,check_and_two_buffers_over_computing
+4,zero delay,no repair,3,0.09627,0.09651,24.07,0.25273,0.04926,0.3809,0.7707
+4,zero delay,no repair,4,0.13095,0.13019,32.74,0.25273,0.04926,0.5181,0.9080
+4,zero delay,repair of one by trial,3,0.1257,0.30666,31.43,0.25273,0.04926,0.4974,0.8872
+4,zero delay,repair of one by trial,4,0.16087,0.39601,40.22,0.25273,0.04926,0.6365,1.0264
+4,cell delays,no repair,3,0.18546,0.18175,46.37,0.26874,0.05245,0.6901,1.0804
+4,cell delays,no repair,4,0.25634,0.24907,64.09,0.26874,0.05245,0.9539,1.3442
+4,cell delays,repair of one by trial,3,0.22159,0.4293,55.40,0.26874,0.05245,0.8246,1.2149
+4,cell delays,repair of one by trial,4,0.29366,0.5717,73.41,0.26874,0.05245,1.0927,1.4831
+8,zero delay,no repair,3,0.15143,0.15246,18.93,0.60809,0.08494,0.2490,0.5284
+8,zero delay,no repair,4,0.2008,0.20237,25.10,0.60809,0.08494,0.3302,0.6096
+8,zero delay,repair of one by trial,3,0.18021,0.41091,22.53,0.60809,0.08494,0.2964,0.5757
+8,zero delay,repair of one by trial,4,0.23267,0.5261,29.08,0.60809,0.08494,0.3826,0.6620
+8,cell delays,no repair,3,0.25824,0.26431,32.28,0.66637,0.09052,0.3875,0.6592
+8,cell delays,no repair,4,0.35871,0.36497,44.84,0.66637,0.09052,0.5383,0.8100
+8,cell delays,repair of one by trial,3,0.29187,0.56946,36.48,0.66637,0.09052,0.4380,0.7097
+8,cell delays,repair of one by trial,4,0.38949,0.74401,48.69,0.66637,0.09052,0.5845,0.8562
+16,zero delay,no repair,3,0.25044,0.25085,15.65,1.47802,0.12215,0.1694,0.3347
+16,zero delay,no repair,4,0.36011,0.35861,22.51,1.47802,0.12215,0.2436,0.4089
+16,zero delay,repair of one by trial,3,0.28231,0.60949,17.64,1.47802,0.12215,0.1910,0.3563
+16,zero delay,repair of one by trial,4,0.39079,0.7794,24.42,1.47802,0.12215,0.2644,0.4297
+16,cell delays,no repair,3,0.43252,0.43299,27.03,1.65131,0.14483,0.2619,0.4373
+16,cell delays,no repair,4,0.66622,0.67059,41.64,1.65131,0.14483,0.4034,0.5789
+16,cell delays,repair of one by trial,3,0.46756,0.862,29.22,1.65131,0.14483,0.2831,0.4586
+16,cell delays,repair of one by trial,4,0.67268,1.15646,42.04,1.65131,0.14483,0.4074,0.5828

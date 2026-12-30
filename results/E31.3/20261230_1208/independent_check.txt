@@ -1,0 +1,66 @@
+E31.3 independent check of 20261230_1208
+A. the run and its files
+PASS  config.json: numbers of the protocol: 13 values, 0 differ
+PASS  config.json: SHA-256 of the code of the run against the repository: 26 values, 0 differ
+PASS  log: names the run and ends with 'done': 'E31.3 run 20261230_1208: arrays of 4 rows at other temperatures', 'done'
+PASS  log: its table equals temperature.csv: 226 lines, 0 differ
+PASS  records: 512 arrays and 75 cases of three devices; the six outcomes add up to 2048 products and hold the wrong ones, and no right product is rejected or changed: 115200 values
+B. the generators and my decisions on 4 rows
+PASS  no two generators of the run start in the same state (cells, energies, new noise, reference cells, inputs): 11265 generators, 11265 states
+PASS  my decisions against the decoders of the repository, on constructed errors of one to four outputs: 42100 errors, 0 and 0 differ (three references, rule 7); repaired, silent and wrongly repaired [6000, 0, 0] and [11951, 0, 0]
+PASS  on 4 points the four syndromes determine the error, so four references cannot pass a wrong product or repair one wrongly: rank 4 of the four references, 3 of three
+C. R0: the cases at 25 degrees C that E31.2 has too
+PASS  R0: events, wrong products and outcomes of the first 128 arrays: 37632 values, 0 differ; 21 cases
+PASS  log: the cases of R0: ('21', 'True'); mine 21, True
+D. the gain of the reference cells
+PASS  gain of every array and case, from the reference cells rebuilt: 115200 values, largest difference 2.6e-11, from the last digits of k_B
+PASS  its mean and its root mean square distance from 1 follow from the statistics of the devices: within 5 standard deviations of what 512 arrays with my own cells give: 360 values, farthest +3.1 (hermes2, 1 day to 1 year, 85 degrees C, fit, reference cells, mean), 16 beyond 2
+PASS  the gain of the population is 1: largest difference 2.2e-16
+PASS  protocol: 2.6 % per kelvin at 25 degrees C, 14 % at 5 K and with it half a unit of a sum of 4; 2 %, 4 % and 11 % for 1, 2 and 5 K at 55 degrees C: 2.64 %, 13.7 %, 0.55; -5 K -10.4 %, -2 K -4.2 %, -1 K -2.1 %, +1 K +2.2 %, +2 K +4.4 %, +5 K +11.2 %
+E. arrays rebuilt with my own model
+PASS  hermes1, 16 arrays from 0 to 511, 75 cases: events: 1200 values, 0 differ
+PASS  hermes1, 16 arrays from 0 to 511, 75 cases: wrong products: 1200 values, 0 differ
+PASS  hermes1, 16 arrays from 0 to 511, 75 cases: outcomes of three references and of rule 7: 14400 values, 0 differ; 695616 repaired and 737113 rejected by rule 7
+PASS  hermes2, 16 arrays from 0 to 511, 75 cases: events: 1200 values, 0 differ
+PASS  hermes2, 16 arrays from 0 to 511, 75 cases: wrong products: 1200 values, 0 differ
+PASS  hermes2, 16 arrays from 0 to 511, 75 cases: outcomes of three references and of rule 7: 14400 values, 0 differ; 286139 repaired and 373508 rejected by rule 7
+PASS  pcmlike, 16 arrays from 0 to 511, 75 cases: events: 1200 values, 0 differ
+PASS  pcmlike, 16 arrays from 0 to 511, 75 cases: wrong products: 1200 values, 0 differ
+PASS  pcmlike, 16 arrays from 0 to 511, 75 cases: outcomes of three references and of rule 7: 14400 values, 0 differ; 288840 repaired and 423867 rejected by rule 7
+PASS  the wrong repairs of three references, each found again in its array and case: 2 and 2: hermes2, array 356, 1 day, 85 degrees C, no fit, reference cells at 25 degrees C; pcmlike, array 288, 1 year, 55 degrees C, no fit, reference cells at 25 degrees C
+F. temperature.csv from the records
+PASS  temperature.csv: cases, gains, counts and shares: 225 rows, 19 columns (device, lines, calibrated, read, kelvin, reference_cells_apart_K, offset_and_gain, gain_over_known_mean, gain_over_known_rms_error, products, events_per_product, wrong_share, three_delivered_right, three_silent, three_wrong_repair, rule_7_delivered_right, rule_7_silent, rule_7_wrong_repair, arrays_below_half), 4275 cells, 0 differ
+PASS  temperature.csv: intervals: 225 rows, 4 columns (three_lo, three_hi, rule_7_lo, rule_7_hi), 900 cells, 0 differ
+G. the gates
+PASS  R0 holds for my values; config.json and the log say the same: section C; config.json True, log PASS
+PASS  G1 holds for my values; config.json and the log say the same: 0 silent or wrongly repaired by rule 7; config.json True, log PASS
+PASS  G2 does not hold for my values; config.json and the log say the same: 6 of 36 changes above 0.05: -0.1429 (hermes1, 0, 85 degrees C), -0.1816 (hermes1, 1 day, 85 degrees C), -0.0673 (hermes1, 1 year, 0 degrees C), -0.0809 (hermes1, 1 year, 55 degrees C), -0.2474 (hermes1, 1 year, 85 degrees C), -0.1625 (pcmlike, 1 year, 85 degrees C); config.json False, log FAIL
+PASS  config.json and the log have these three gates and no other
+PASS  log: products, wrong products, the limit for a count of 0 among them, and the range of the changes: ('235929600', '84273106', '3.6e-08'), ('-0.2474', '+0.0013'); mine 235929600, 84273106, -0.2474 to +0.0013
+H. the spread of the activation energies
+PASS  hermes1, no fit, population: with one activation energy for all cells every array delivers the same at 25, 55 and 85 degrees C; with the spread of 15 meV it loses: 24 arrays, 25 and 85 degrees C: 0 1.000 and 0.757, one energy 1.000 and 1.000; 1 day 0.957 and 0.767, one energy 0.957 and 0.957; 1 year 0.979 and 0.719, one energy 0.979 and 0.979
+PASS  protocol, limits: a spread of 27 meV at 55 degrees C leaves what 15 meV leave at 85: 27.49 meV
+I. the Record (R4)
+PASS  Record: it has the three tables that I know, in this order: 3 and 3
+PASS  Record, table 'device | read | 0 °C | 25 °C ...': every cell, and every row that belongs to it once: 9 rows, 99 numbers, 0 differ
+PASS  Record, table 'device | read | 5 K colder | 2 K ...': every cell, and every row that belongs to it once: 9 rows, 63 numbers, 0 differ
+PASS  Record, table 'device | fitted | read | 0 °C ...': every cell, and every row that belongs to it once: 9 rows, 45 numbers, 0 differ
+PASS  Record, the run: 4 numbers (235929600, 84273106, 4, 2); rank 4 of the four references (section B)
+PASS  Record, what the numbers are: 3 numbers (95, 512, 0.082); widest at hermes2, 1 year, 55 degrees C, no fit, reference cells, -5 K
+PASS  Record, the headline: 6 numbers (0, 55, 4, 0.042, 0.081, 85); at 85 degrees C from 0.0019 to 0.2474
+PASS  Record, the first table: 4 numbers (64, 512, 25, 5)
+PASS  Record, the changes: 11 numbers (25, -0.081, 0.001, 30, 55, -0.067, 0.000, 0, -0.247, -0.002, 85)
+PASS  Record, what is left, and G2: 10 numbers (5.3, 0, 55, 9.8, 85, 0.05, 85, 0, 55, 85); 5.34 %, 5.34 % and 9.78 %; 6 changes over 0.05, those that the sentence names: True
+PASS  Record, more reference cells: 2 numbers (0.032, 55); -0.008 at worst; with the population the same changes are over 0.05: True
+PASS  Record, a scale that does not follow: 7 numbers (7, 5, 0.16, 0.93, 0, 55, 85); against reference cells beside the array 0.0678 to 0.7608
+PASS  Record, reference cells apart, the headline: 3 numbers (2, 2, 55); largest loss 0.661 (5 K colder), 0.153 (2 K colder), 0.050 (1 K colder), 0.001 (1 K warmer), 0.004 (2 K warmer), 0.253 (5 K warmer); hermes2 2 K colder 0.020
+PASS  Record, colder and warmer: 4 numbers (0.004, 0.050, 0.153, 0.134)
+PASS  Record, a warmer scale after one year: 8 numbers (0.020, 1, 0.031, 2, 1, 0.036, 2, 0.008); 95 % intervals of the paired differences: +0.0363 (+0.0105 to +0.0635; hermes1, 1 K), +0.0083 (-0.0245 to +0.0415; hermes1, 2 K), -0.0010 (-0.0065 to +0.0045; hermes2, 1 K), -0.0018 (-0.0085 to +0.0046; hermes2, 2 K), +0.0197 (+0.0038 to +0.0364; pcmlike, 1 K), +0.0314 (+0.0098 to +0.0538; pcmlike, 2 K)
+PASS  Record, the third table: 2 numbers (25, 64)
+PASS  Record, what the fit does: 4 numbers (85, 0.015, 85, 85); it helps by 0.0030 to 0.1648, costs 0.0145 there; the others change by +0.0000 to +0.0114
+PASS  Record, arrays below half with the fit: 5 numbers (26, 512, 25, 127, 85)
+PASS  Record, what this says: 15 numbers (4, 0, 55, 0.996, 0.93, 17, 37, 512, 0.82, 0.90, 56, 103, 1, 2, 55); at 55 degrees C, after one year: 0.989 (hermes2, -1 K), 0.995 (hermes2, +2 K), 0.894 (pcmlike, -1 K), 0.962 (pcmlike, +2 K)
+PASS  Record, the cost: 0 numbers
+PASS  Record, R3 and R4: the line says PASS on every item, which every item above supports: 53 PASS, 0 FAIL before this one
+PASS  Record: no sentence and no number is left over: 0 numbers, 0 words left
+TOTAL  55 PASS, 0 FAIL

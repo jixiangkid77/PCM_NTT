@@ -86,6 +86,7 @@ PCM_NTT/
 | [E31](experiments/E31) | [`E31_other_errors.py`](experiments/E31/E31_other_errors.py) | stuck cells, line resistance, temperature, converter offset, read noise and dead lines on top of the devices: which promises of the check hold, every failure of one input line counted exactly, and the sum of the inputs as the test of a dead one | `20261227_0327`: [tables](results/E31/20261227_0327), [log](logs/E31/E31_20261227_0327.log) |
 | [E31.1](experiments/E31.1) | [`E31_1_measured_errors.py`](experiments/E31.1/E31_1_measured_errors.py) | the errors of E31 on every fitted device and at three times, with the wire resistance and the activation energy that other papers give: which array sizes a wire allows, what a change of temperature after the calibration does with and without its common part taken out, and four references without the pairs of equal values half a turn apart | `20261227_1550`: [tables](results/E31.1/20261227_1550), [log](logs/E31.1/E31.1_20261227_1550.log) |
 | [E31.2](experiments/E31.2) | [`E31_2_reference_cells.py`](experiments/E31.2/E31_2_reference_cells.py) | how long a calibration of the converter lasts, over time and over a change of temperature, on 16, 8 and 4 rows: reference cells give the common factor, the read noise stays or is drawn anew at the read, the calibration carries it or not, and an array whose lines are never calibrated; reads the records of E31.1 | `20261230_0029`: [tables](results/E31.2/20261230_0029), [log](logs/E31.2/E31.2_20261230_0029.log) |
+| [E31.3](experiments/E31.3) | [`E31_3_temperature.py`](experiments/E31.3/E31_3_temperature.py) | arrays of 4 rows read at 0 to 85 degrees C, without a calibration of their lines: reference cells beside the array or 1 to 5 K off, a scale that does not follow the temperature, and lines fitted once; reads the records of E31.2 | `20261230_1208`: [tables](results/E31.3/20261230_1208), [log](logs/E31.3/E31.3_20261230_1208.log) |
 
 ## Reproducing
 
@@ -93,6 +94,8 @@ PCM_NTT/
 pip install -r requirements.txt
 python experiments/E1/E1_exactness_baseline.py
 python experiments/E6.4/E6_4_device_quantities.py      # before E6.2, E7 and E20, which read its last run
+python experiments/E31.3/E31_3_temperature.py             # a quarter of an hour on two cores, after E31.2; --smoke
+python experiments/E31.3/independent/e31_3_check.py --run results/E31.3/<run>
 python experiments/E26.4/E26_4_upsets.py                  # about two hours on one core, after E26, E26.2 and E27.2; --resume <run>, --smoke
 python experiments/E26.4/E26_4_neighbours.py --run results/E26.4/<run>     # about two hours on two cores
 python experiments/E26.4/independent/e26_4_check.py --run results/E26.4/<run>

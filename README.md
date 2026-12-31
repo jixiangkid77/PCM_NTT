@@ -128,7 +128,7 @@ python experiments/E26.4/E26_4_upsets.py                  # about two hours on o
 python experiments/E26.4/E26_4_neighbours.py --run results/E26.4/<run>     # about two hours on two cores
 python experiments/E26.4/independent/e26_4_check.py --run results/E26.4/<run>
 python experiments/E26.3/E26_3_hardware.py --openroad <program> --platform <sky130hd folder of OpenROAD-flow-scripts>   # about four hours on two cores, after E26, E26.1, E26.2 and E27.2, with the tools below; --resume <run>, --smoke
-python experiments/E26.3/independent/e26_3_check.py --run results/E26.3/<run> --work <empty folder>
+python experiments/E26.3/independent/e26_3_check.py --run results/E26.3/<run> --work <empty folder>   # reads the .tlef and .lef files of the platform from build/E26.3/platform, where the run copies them
 python experiments/E31.2/E31_2_reference_cells.py         # three to four hours on two cores, after E31.1; --resume <run>, --smoke
 python experiments/E31.2/E31_2_fits.py --run results/E31.2/<run>     # half an hour
 python experiments/E31.2/independent/e31_2_check.py --run results/E31.2/<run>

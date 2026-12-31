@@ -1085,6 +1085,7 @@ def part_records(rep, trs, z, by_time, pooled, times, cfg, conv_rows, run=None, 
     exact_n, exact_bad = 0, []
     cp_n, cp_bad = 0, []
     files_n, files_bad = 0, []
+    has_files = run is not None and (run / "partial").is_dir()      # only on the machine of the run
     info = {"inst0": {}, "miss0": {}, "outside": 0, "silent": 0, "meanK": {}, "single_rejected_1": 0,
             "singles": 0, "single_outside_AA": 0, "w3_in_A": 0, "w3_in_A_wrong5": 0, "w3up": 0, "w3up_acc5": 0,
             "rep": {}, "wrong": {},
@@ -1137,7 +1138,9 @@ def part_records(rep, trs, z, by_time, pooled, times, cfg, conv_rows, run=None, 
                                    f"{int(ev.reshape(I, nt)[:, j].sum())} {sums.tolist()}")
         # the records of the case are its instance files of partial/, joined in instance order
         names = sorted((run / "partial").glob(f"{t}_{law}_{rp.replace(' ', '_')}_*.npz")) if run else []
-        if len(names) != I:
+        if not has_files:
+            pass
+        elif len(names) != I:
             files_bad.append(f"{case_name(case)}: {len(names)} files")
         else:
             files_n += I
@@ -1338,9 +1341,12 @@ def part_records(rep, trs, z, by_time, pooled, times, cfg, conv_rows, run=None, 
                  f"mine {'holds' if v else 'fails'}, config.json {stated}"
                  + (f"; {det[g][:4]}" if det[g] else "")
                  + ("; converter_level.csv: 4 inputs per time, none differs" if g == "G1" and v else ""))
-    rep.item(not files_bad and files_n == sum(INSTANCES[c[0]] for c in CASES),
-             "5.18 the records are the instance files of partial/, joined in instance order",
-             f"{files_n} files, every field equal" if not files_bad else "; ".join(files_bad[:6]))
+    if has_files:
+        rep.item(not files_bad and files_n == sum(INSTANCES[c[0]] for c in CASES),
+                 "5.18 the records are the instance files of partial/, joined in instance order",
+                 f"{files_n} files, every field equal" if not files_bad else "; ".join(files_bad[:6]))
+    else:
+        rep.note("5.18 not checked: the instance files of partial/ stay with the machine of the run; the records hold the same fields")
     return info
 
 

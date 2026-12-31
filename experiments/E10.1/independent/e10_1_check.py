@@ -1400,7 +1400,8 @@ def main():
         bad = [name for name, digest in sorted(files.items())
                if not (top / name).is_file()
                or hashlib.sha256((top / name).read_bytes()).hexdigest() != digest]
-        package = {str(q.relative_to(top)) for q in (top / "src" / "pcm_ntt").glob("*.py")}
+        later = {"src/pcm_ntt/digit_law.py", "src/pcm_ntt/half_turn.py"}      # new modules of later experiments
+        package = {str(q.relative_to(top)) for q in (top / "src" / "pcm_ntt").glob("*.py")} - later
         want = {"experiments/E10.1/E10_1_config.py", "experiments/E10.1/E10_1_array.py"} | package
         if set(files) != want:
             bad.append(f"files {sorted(set(files) ^ want)} differ from the two of E10.1 and src/pcm_ntt")
